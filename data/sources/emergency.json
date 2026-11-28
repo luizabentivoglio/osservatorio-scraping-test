@@ -4,7 +4,7 @@
   "sourceId": "emergency",
   "originUrl": "https://www.emergency.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-28T10:56:02.013455Z",
+  "collectedAt": "2026-11-28T21:55:18.297762Z",
   "status": "error",
   "diagnosticCode": "http_error",
   "method": "html",
@@ -19,5 +19,5 @@
   "message": "HTTP 415",
   "httpStatus": 415,
   "failedUrl": "https://www.emergency.it/robots.txt",
-  "durationSeconds": 0.78
+  "durationSeconds": 0.63
 }

@@ -4,93 +4,65 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-11-28T10:56:14.869205Z",
+  "collectedAt": "2026-11-28T21:55:30.644871Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
     {
-      "title": "Nordio ai magistrati: “La sentenza sugli stipendi va eseguita ma si può rateizzare”. No di Gratteri",
+      "title": "Askatasuna occupa una bocciofila abbandonata: “Ci riappropriamo di una sede”. Marrone: “Sgombero immediato”",
+      "url": "https://www.lastampa.it/torino/2026/11/28/news/corteo_carovita_guerra_percorso-15812366/",
+      "excerpt": "Ottavo sabato di proteste, nel pomeriggio il blitz nella struttura di parco Michelotti. La Circoscrizione: «Siamo contrari, via subito»",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Nordio ai magistrati: “La sentenza sugli stipendi va eseguita, ma si può rateizzare”. No di Gratteri",
       "url": "https://www.lastampa.it/politica/2026/11/28/news/nordio_prova_a_ricucire_con_i_magistrati_stiamo_superando_i_dissidi_dobbiamo_lavorare_insieme-15812275/",
       "excerpt": "Il ministro della Giustizia al congresso dell’Anm: «Abbiamo preso atto dei risultati del referendum». Il procuratore di Napoli: «La premier? Al suo posto sarei venuto. Gli aumenti ai magistrati? I soldi per i funzionari di Palazzo Chigi ci sono»",
       "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Quell'apertura di Nordio per interrompere la guerra permanente tra governo e magistrati",
-      "url": "https://www.lastampa.it/politica/2026/11/28/news/quell_apertura_di_nordio_per_interrompere_la_guerra_permanente_tra_governo_e_magistrati-15812317/",
-      "excerpt": "Il Guardasigilli ha scelto una postura diversa rispetto allo scontro che nelle ultime settimane ha caratterizzato il confronto politico sulla giustizia",
+      "title": "L’ultimo azzardo di Netanyahu: “Sì a Eisenkot primo ministro”",
+      "url": "https://www.lastampa.it/esteri/2026/11/28/news/netanyahu_accetto_eisenkot_premier_io_vice-15812555/",
+      "excerpt": "Bibi offre la rotazione e spinge per l’unità nazionale in chiave anti araba. Bennett lo sostiene. Ma il leader di Yashar! fa muro. Sospetti sul fattore Iran. Lapid: «È un truffatore seriale»",
       "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "La Russa avverte la Consulta: “Non indicare il premier sarebbe un aiuto alla sinistra”",
-      "url": "https://www.lastampa.it/politica/2026/11/28/news/la_russa_avverte_la_consulta_non_indicare_il_premier_sarebbe_un_aiuto_alla_sinistra-15812184/",
-      "excerpt": "Il presidente del Senato alla Versiliana difende la nuova legge elettorale. Le opposizioni parlano di intimidazione alla Corte: «Parole inaccettabili»",
+      "title": "Cosa cambia (per il mondo) con Eisenkot premier",
+      "url": "https://www.lastampa.it/esteri/2026/11/28/news/cosa_cambia_per_il_mondo_con_eisenkot_premier-15812673/",
+      "excerpt": "Soprattutto le regole del gioco. Il suo campo largo del cambiamento, che va dalla destra di Liberman alla sinistra di Yair Golan, ha già depositato le leggi per abrogare la riforma giudiziaria, istituire una commissione d'inchiesta statale sul 7 ottobre e porre limiti di mandato al premier",
       "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Pensioni 2027, aumenti o tagli? Chi rischia di perdere fino a 1.723 euro l’anno con le nuove regole",
-      "url": "https://www.lastampa.it/economia/2026/11/28/news/pensioni_2027_aumenti_o_tagli_chi_rischia_di_perdere_fino_a_1723_euro_l_anno_con_le_nuove_regole-15812011/",
-      "excerpt": "Meloni assicura che tutti gli assegni saliranno, Schlein replica: «Mente. Hanno tagliato le pensioni». Il nodo è la rivalutazione: sopra i 2.447 euro lordi il recupero dell’inflazione sarebbe solo parziale",
+      "title": "Il sogno della Lazio continua, il Toro va ancora ko ed è sempre più in crisi",
+      "url": "https://www.lastampa.it/sport/2026/11/28/news/toro_lazio_gol_highlights-15812806/",
+      "excerpt": "Due gol di marca danese in due minuti nel primo tempo piegano i granata, nella ripresa Che Adams accorcia ma non arriva un pari che sarebbe stato meritato",
       "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Raid ucraino in Libia. Italia e Nato all’oscuro, Zelensky chiama Meloni",
-      "url": "https://www.lastampa.it/esteri/2026/11/28/news/raid_ucraino_in_libia_italia_e_nato_all_oscuro_zelensky_chiama_meloni-15812152/",
-      "excerpt": "La premier: «Ha chiarito le sue parole, nessun coordinamento coi partner». La garanzie di Kiev dopo le proteste di Roma: «Daremo sempre comunicazione»",
+      "title": "L’Inter ne fa 4 al Genoa e resta nella scia della Lazio",
+      "url": "https://www.lastampa.it/sport/2026/11/28/news/inter_genoa_gol_highlights-15812917/",
+      "excerpt": "Poker nerazzurro con Lautaro, due volte Thuram e Sucic su rigore. La vetta resta a 3 punti di distanza. Martedì il bis in Coppa Italia",
       "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Kristen Michal: “I blitz di Kiev in Libia servono per difendersi. La responsabilità è soltanto di Putin”",
-      "url": "https://www.lastampa.it/esteri/2026/11/28/news/ucraina-raid-libia-bersagli-russi-kristen-michal-putin-15812026/",
-      "excerpt": "Il premier estone: «La nostra chiusura del confine con Mosca serve a proteggere tutta l'Europa»",
+      "title": "Gp Qatar: pole Russell, Antonelli si arrabbia. E per la Ferrari è buio",
+      "url": "https://www.lastampa.it/sport/2026/11/28/news/gp_qatar_pole_russell_antonelli_si_arrabbia_e_per_la_ferrari_e_buio-15812822/",
+      "excerpt": "Kimi (2°) se la prende con il muretto: «Perché mi avete fatto uscire per primo?». Wolff gli dà ragione: «Dovevamo fare in modo diverso». Disastro per le Rosse: Leclerc 7° a oltre un secondo, Hamilton 9° a quasi un secondo e mezzo",
       "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Eshkol Nevo: “Le mie figlie vedranno Israele convivere in pace con uno Stato palestinese”",
-      "url": "https://www.lastampa.it/esteri/2026/11/28/news/eshkol-nevo-israele-stato-palestinese-pace-figlie-15812057/",
-      "excerpt": "Lo scrittore: «Eisenkot il rivale più tosto per Netanyahu, ho speranza e paura»",
-      "publishedAt": "2026-11-28T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Msf: “Due colleghi uccisi in un attacco israeliano a Gaza, siamo indignati”. L’Idf: erano terroristi",
-      "url": "https://www.lastampa.it/esteri/2026/11/28/news/msf_due_colleghi_uccisi_in_un_attacco_israeliano_a_gaza_siamo_indignati_l_idf_erano_terroristi-15812321/",
-      "excerpt": "L’organizzazione sanitaria: già 17 vittime. L’esercito: avevano studiato piani per compiere attacchi contro civili",
-      "publishedAt": "2026-11-28T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Svolta nel giallo dei tre cacciatori uccisi a Messina: dopo 10 mesi arrestato l’unico superstite",
-      "url": "https://www.lastampa.it/cronaca/2026/11/28/news/svolta_nel_giallo_dei_tre_cacciatori_uccisi_a_messina_dopo_10_mesi_arrestato_l_unico_superstite-15812214/",
-      "excerpt": "Secondo gli investigatori un colpo sparato per errore avrebbe innescato una carneficina: ecco la ricostruzione dei fatti",
-      "publishedAt": "2026-11-28T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il padre di Emanuele, morto in Kuwait: “Dal governo neanche una telefonata. Lasciati soli come cani”",
-      "url": "https://www.lastampa.it/cronaca/2026/11/28/news/padre_emanuele_lo_russo_kuwait_governo_telefonata-15812251/",
-      "excerpt": "Nicola Lo Russo, il padre del tecnico della Rheinmetall di 36 anni ucciso da un drone: «Non abbiamo sentito nessuno, ho dovuto chiamare la Farnesina»",
-      "publishedAt": "2026-11-28T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Crans-Montana un anno dopo: boom di hotel, ma turisti in calo. “Manca la clientela europea”",
-      "url": "https://www.lastampa.it/cronaca/2026/11/28/news/crans_montana_un_anno_dopo_hotel_turisti_in_calo-15812038/",
-      "excerpt": "Il memoriale della strage spostato in posizione defilata. Un commerciante: «Non possiamo demonizzare in eterno questo luogo meraviglioso. Non ci riporterà indietro quei ragazzi»",
-      "publishedAt": "2026-11-28T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "“A casa mia donne vere, in piazza solo sciacquette”. Bufera sul portavoce dell’Osservatorio Ramelli",
-      "url": "https://www.lastampa.it/cronaca/2026/11/28/news/a_casa_mia_donne_vere_in_piazza_solo_sciacquette_bufera_sul_portavoce_dell_osservatorio_ramelli-15812270/",
-      "excerpt": "Il lungo post (poi ritirato) di Mariano Capuano contro il corteo per il 25 novembre. L’ente prende le distanze da lui: «Non ci rappresenta»",
+      "title": "Coppa Davis, la finale sarà Italia-Spagna: l’effetto Alcaraz e perché Musetti può essere decisivo",
+      "url": "https://www.lastampa.it/sport/2026/11/28/news/coppa_davis_finale_italia-spagna_l_effetto_alcaraz_e_perche_musetti_puo_essere_decisivo-15812461/",
+      "excerpt": "Il doppio è la variabile: sicuro Vavassori, il ct sceglierà all’ultimo il compagno",
       "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -102,9 +74,37 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "“Le ricchezze estreme sono esplose, la mia patrimoniale parla alla destra”",
-      "url": "https://www.lastampa.it/economia/2026/11/28/news/gabriel_zucman_le_ricchezze_estreme_esplose_patrimoniale_parla_alla_destra-15812088/",
-      "excerpt": "Il docente: «Difficile estendere la tassa in tutta Europa. Ma introdurla stravolge i miliardari»",
+      "title": "Svolta nel giallo dei tre cacciatori uccisi a Messina: dopo 10 mesi arrestato l’unico superstite",
+      "url": "https://www.lastampa.it/cronaca/2026/11/28/news/svolta_nel_giallo_dei_tre_cacciatori_uccisi_a_messina_dopo_10_mesi_arrestato_l_unico_superstite-15812214/",
+      "excerpt": "Secondo gli investigatori un colpo sparato per errore avrebbe innescato una carneficina: ecco la ricostruzione dei fatti",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "“A casa mia donne vere, in piazza solo sciacquette”. Bufera sul portavoce dell’Osservatorio Ramelli",
+      "url": "https://www.lastampa.it/cronaca/2026/11/28/news/a_casa_mia_donne_vere_in_piazza_solo_sciacquette_bufera_sul_portavoce_dell_osservatorio_ramelli-15812270/",
+      "excerpt": "Il lungo post (poi ritirato) di Mariano Capuano contro il corteo per il 25 novembre. L’ente prende le distanze da lui: «Non ci rappresenta»",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Una vita insieme, marito e moglie muoiono nel tragico schianto in auto",
+      "url": "https://www.lastampa.it/torino/2026/11/28/news/la_loggia_incidente_morti_due_anziani_frontale-15812376/",
+      "excerpt": "Scontro frontale sulla ex Statale 20: i due sono morti sul colpo",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La Dop economy vale oltre 21 miliardi: su il cibo, giù il vino. Veneto regione top, Piemonte quarta",
+      "url": "https://www.lastampa.it/sapore/2026/11/28/news/dop_economy_21_miliardi_valore_cibo_vino_classica_regioni_province-15812757/",
+      "excerpt": "L’export porta 12,5 miliardi: l’alimentare aumenta dell'8,2%, il vino diminuisce del 3,2%. Treviso in testa alle province, Cuneo sesta",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Roberto Bolle: “La Walk of Fame di Hollywood? Pensavo scherzassero. Sinner bravo a fermarsi, vorrei giocare a tennis”",
+      "url": "https://www.lastampa.it/spettacoli/2026/11/28/news/roberto_bolle_la_walk_of_fame_di_hollywood_pensavo_scherzassero_sinner_bravo_a_fermarsi_vorrei_giocare_a_tennis-15812440/",
+      "excerpt": "Un anno irripetibile per l’étoile, primo ballerino italiano a ricevere lo storico riconoscimento. Ci ha parlato di sè ma anche di Augias e di Sinner. E dal 2 al 4 dicembre torna al Teatro Regio di Torino con il Gala «Roberto Bolle and Friends»",
       "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -116,23 +116,51 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Gianni De Gennaro, aperta la camera ardente a Roma. Ai funerali ci sarà La Russa",
-      "url": "https://www.lastampa.it/politica/2026/11/28/news/gianni_de_gennaro_aperta_la_camera_ardente_a_roma_ai_funerali_ci_sara_la_russa-15812297/",
-      "excerpt": "L'esposizione si svolge in forma strettamente privata per volontà della famiglia. Presenti Gianni Letta e Angelino Alfano",
+      "title": "In Francia arriva la par condicio per gli influencer: come cambia la campagna elettorale",
+      "url": "https://www.lastampa.it/esteri/2026/11/28/news/elezioni_in_francia_come_funzionera_la_par_condicio_sui_social-15812534/",
+      "excerpt": "Alle presidenziali del 2027 i grandi influencer politici dovranno rispettare per la prima volta i tempi di parola come tv e radio. I creator parlano di censura",
       "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Alfonso Sabella: “De Gennaro suicida per tutelare la sua storia, la legge sui pentiti arrivò dopo”",
-      "url": "https://www.lastampa.it/politica/2026/11/28/news/alfonso_sabella_de_gennaro_suicida_per_tutelare_la_sua_storia_la_legge_sui_pentiti_arrivo_dopo-15812114/",
-      "excerpt": "Il magistrato: «Impossibile agisse di nascosto, Falcone non era uno sciocco»",
+      "title": "Platini in tribuna a tifare Sanremese: domani Le Roi ospite del presidente Karembeu",
+      "url": "https://www.lastampa.it/imperia-sanremo/2026/11/28/news/platini_ospite_della_sanremese-15811929/",
+      "excerpt": "Il tre volte Pallone d’Oro sugli spalti per la sfida con il Lascaris",
       "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Márquez lascia la MotoGP e spiega il perché: \"Ecco cosa mi fa davvero paura\"",
-      "url": "https://www.lastampa.it/sport/2026/11/28/video/marc_marquez_ritiro_motogp_paura_infortuni_visione_doppia-15812239/",
-      "excerpt": "«Sono un combattente, ma ho cominciato ad avere paura. Non della moto, non della velocità». Marc Márquez racconta le ragioni del suo addio alla MotoGP durante una conferenza stampa a Valencia, alla vigilia dell'ultimo Gran Premio della sua carriera. Il campione spagnolo, 33 anni, lascia le competizioni dopo aver conqui",
+      "title": "“Le ricchezze estreme sono esplose, la mia patrimoniale parla alla destra”",
+      "url": "https://www.lastampa.it/economia/2026/11/28/news/gabriel_zucman_le_ricchezze_estreme_esplose_patrimoniale_parla_alla_destra-15812088/",
+      "excerpt": "Il docente: «Difficile estendere la tassa in tutta Europa. Ma introdurla stravolge i miliardari»",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cacciati dal bar perché molesti, tornano e lo incendiano: le immagini che li incastrano",
+      "url": "https://www.lastampa.it/cronaca/2026/11/28/video/cala_gonone_bar_incendio_veranda_due_denunciati-15812400/",
+      "excerpt": "Allontanati da un bar perché molesti, sarebbero tornati dopo la chiusura per incendiarne la veranda esterna. È successo a Cala Gonone, nel Nuorese, nelle prime ore del 10 ottobre. A conclusione delle indagini, i carabinieri di Dorgali hanno identificato e denunciato due uomini, un 37enne cosentino e un 30enne nuorese, ",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Un nascondiglio da Breaking Bad: sotto il parco giochi c’è un bunker con duemila piante di cannabis",
+      "url": "https://www.lastampa.it/cronaca/2026/11/28/video/spagna-marijuana-bunker-sotto-parco-giochi-granada-15812529/",
+      "excerpt": "L’erba sintetica e i giochi per bambini nascondevano un enorme portellone idraulico. Sollevandolo, gli agenti della Guardia Civil hanno scoperto una rampa che conduceva a una coltivazione sotterranea di cannabis: 180 metri quadrati, cinque metri di altezza e due stanze attrezzate con illuminazione, ventilazione e clima",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Boosta: \"I politici parlano di musica per prendere voti\"",
+      "url": "https://www.lastampa.it/spettacoli/musica/2026/11/28/video/boosta-intervista-subsonica-pianorama-musica-politica-15812471/",
+      "excerpt": "Il 2026 è stato un annus mirabilis per Davide \"Boosta\" Dileo, co-fondatore e tastierista dei Subsonica. Oltre al festeggiatissimo trentennale della band torinese, infatti, il 9 ottobre scorso è uscito il suo quinto album da solista \"Pianorama\". Un anno da incorniciare per Boosta che si concluderà il 18 gennaio con il c",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Garlasco, cosa serve per ribaltare la condanna di Stasi? La spiegazione del giudice che lo assolse",
+      "url": "https://www.lastampa.it/economia/speciali/la-stampa-per-voi/2026/11/28/video/garlasco_revisione_vitelli_cosa_serve_riaprire_caso-15812256/",
+      "excerpt": "«Per arrivare a dubitare della colpevolezza di un condannato ci vogliono elementi seri e significativi». Stefano Vitelli, magistrato e autore con Giuseppe Legato del libro Il ragionevole dubbio di Garlasco, intervistato da Lodovico Poletto durante La Stampa per voi al Museo Nazionale dell’Automobile di Torino, spiega q",
       "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -151,6 +179,13 @@
       "dateEvidence": "feed:published"
     },
     {
+      "title": "Almodóvar irrompe a sorpresa al comizio di Sánchez: perché ha recitato una poesia contro la censura",
+      "url": "https://www.lastampa.it/esteri/2026/11/28/video/almodovar_comizio_sanchez_poesia_censura_spagna-15812338/",
+      "excerpt": "Pedro Almodóvar è salito a sorpresa sul palco della Caja Mágica di Madrid, durante il comizio conclusivo della campagna elettorale di Pedro Sánchez, a due giorni dalle elezioni politiche spagnole del 29 novembre. Il regista è stato accolto dagli applausi del pubblico e ha letto No quiero, una poesia di Ángela Figuera A",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
       "title": "Pablo Maqueda sulle orme di Nanni Moretti",
       "url": "https://www.lastampa.it/torino/speciali/torino-film-festival/2026/11/28/news/pablo_maqueda_sulle_orme_di_nanni_moretti-15811981/",
       "excerpt": "Nel film “Caro Nanni” l’autore spagnolo ripercorre in Vespa le strade del regista italiano: “La sua visione e la sua sensibilità hanno avuto un profondo impatto su generazioni di registi”",
@@ -158,65 +193,51 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "L’immensa Isabelle Huppert e la libertà come metodo",
-      "url": "https://www.lastampa.it/torino/speciali/torino-film-festival/2026/11/28/news/l_immensa_isabelle_huppert_e_la_liberta_come_metodo-15812008/",
-      "excerpt": "Se Isabelle Huppert fosse nata a Los Angeles e avesse costruito la propria carriera a Hollywood, forse sarebbe considerata una delle più grandi attrici del mondo. Per me lo è già, e da ...",
+      "title": "La tempesta disperde i palloni del Thanksgiving: la parata rinviata per la prima volta in un secolo",
+      "url": "https://www.lastampa.it/esteri/2026/11/28/video/thanksgiving-new-york-parata-macys-rinviata-tempesta-15812497/",
+      "excerpt": "Snoopy, Spider-Man e i Minions prendono forma tra le strade di Manhattan, ma devono aspettare per sfilare. La centesima edizione della parata di Macy’s è stata spostata dal 26 al 28 novembre per una tempesta con piogge intense e forti raffiche, pericolose per la gestione dei palloni giganti e la sicurezza del pubblico.",
       "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Paolo Zaccagnini: “Nanni trotzkista, io anarchico, quando casa nostra era il set”",
-      "url": "https://www.lastampa.it/spettacoli/2026/11/28/news/paolo_zaccagnini_nanni_trotzkista_io_anarchico_quando_casa_nostra_era_il_set-15811992/",
-      "excerpt": "Cinquant’anni fa usciva “Io sono un autarchico”, esordio del regista",
+      "title": "Napoli, arsenale segreto a casa della nonna: fucili pistole e bombe a mano sotto il letto",
+      "url": "https://www.lastampa.it/cronaca/2026/11/28/video/napoli-arsenale-bomba-arrestati-nonna-nipote-15812423/",
+      "excerpt": "Diciotto pistole, quattro fucili, centinaia di munizioni e una bomba a mano: è il materiale sequestrato dalla Polizia di Stato in un’abitazione ai Ponti Rossi, a Napoli. Durante la perquisizione, gli agenti hanno trovato anche giubbotti antiproiettili, tre maschere realistiche in gomma, oltre 25 chili di hashish e 765 ",
       "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Tartufi, Mattarella chiede di correggere la legge: il nodo delle multe nelle riserve di caccia",
-      "url": "https://www.lastampa.it/cuneo/2026/11/28/news/tartufi-nuove-regole-aziende-venatorie-mattarella-15812084/",
-      "excerpt": "I rilievi del Capo dello Stato sulla possibilità di introdurre sanzioni",
+      "title": "Márquez lascia la MotoGP e spiega il perché: \"Ecco cosa mi fa davvero paura\"",
+      "url": "https://www.lastampa.it/sport/2026/11/28/video/marc_marquez_ritiro_motogp_paura_infortuni_visione_doppia-15812239/",
+      "excerpt": "«Sono un combattente, ma ho cominciato ad avere paura. Non della moto, non della velocità». Marc Márquez racconta le ragioni del suo addio alla MotoGP durante una conferenza stampa a Valencia, alla vigilia dell'ultimo Gran Premio della sua carriera. Il campione spagnolo, 33 anni, lascia le competizioni dopo aver conqui",
       "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Guadagnino: “A Venezia fischiarono il mio primo film”",
-      "url": "https://www.lastampa.it/spettacoli/2026/11/28/news/guadagnino_a_venezia_fischiarono_il_mio_primo_film-15812329/",
-      "excerpt": "Dal gelo della Mostra a Melissa P, il regista ripercorre gli esordi difficili e la lezione che gli ha cambiato il modo di fare cinema",
+      "title": "La NASA colpisce un asteroide per difendere la Terra: quattro anni dopo si scopre cosa è successo",
+      "url": "https://www.lastampa.it/esteri/2026/11/28/video/asteroide_dimorphos_cratere_immagini_hera-15812378/",
+      "excerpt": "Le nuove immagini diffuse dall'Agenzia spaziale europea (ESA) mostrano per la prima volta con chiarezza le conseguenze dell'impatto della sonda DART della NASA contro l'asteroide Dimorphos, avvenuto il 26 settembre 2022. Le fotografie, scattate dalla sonda Hera a circa 29 chilometri di distanza, rivelano un enorme crat",
       "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Vino al metanolo, dopo 40 anni arriva il “risarcimento”: 124 euro per una vendemmia mai pagata",
-      "url": "https://www.lastampa.it/sapore/2026/11/28/news/vino_metanolo_risarcimento_124_euro_vendemmia_mai_pagata_fauri_chieti-15812021/",
-      "excerpt": "Il racconto di Valentina Di Camillo, produttrice abruzzese: nel 1986 i genitori, allora poco più che ventenni, avevano venduto una cisterna di vino per circa 80 milioni di lire: «Con quei soldi sognavano un piccolo appartamento al mare». La quota assegnata è appena lo 0,49%",
+      "title": "Il re-manager che affittava il suo castello: le sorprese dell'antico regno assiro di 4mila anni fa",
+      "url": "https://www.lastampa.it/cultura/2026/11/28/video/turchia-kultepe-commercio-4mila-anni-fa-re-manager-15812813/",
+      "excerpt": "Un re che affittava ai mercanti le stanze del palazzo, un’amministrazione che riscuoteva tasse e risolveva controversie, prestiti per finanziare i commerci e forme di risarcimento per le merci rubate. A Kültepe, nell’attuale Turchia centrale, gli scavi raccontano un sistema economico di circa 4mila anni fa con sorprend",
       "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "“È ora di fare la rivoluzione. Le donne si ribellino all’imbroglio del neutro”",
-      "url": "https://www.lastampa.it/cultura/2026/11/28/news/e_ora_di_fare_la_rivoluzionele_donne_si_ribellinoall_imbroglio_del_neutro-15812001/",
-      "excerpt": "Il confronto: «Gli uomini vivono la nostra libertà come una minaccia»",
+      "title": "Pensioni 2027, aumenti o tagli? Chi rischia di perdere fino a 1.723 euro l’anno con le nuove regole",
+      "url": "https://www.lastampa.it/economia/2026/11/28/news/pensioni_2027_aumenti_o_tagli_chi_rischia_di_perdere_fino_a_1723_euro_l_anno_con_le_nuove_regole-15812011/",
+      "excerpt": "Meloni assicura che tutti gli assegni saliranno, Schlein replica: «Mente. Hanno tagliato le pensioni». Il nodo è la rivalutazione: sopra i 2.447 euro lordi il recupero dell’inflazione sarebbe solo parziale",
       "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Garlasco, cosa serve per ribaltare la condanna di Stasi? La spiegazione del giudice che lo assolse",
-      "url": "https://www.lastampa.it/economia/speciali/la-stampa-per-voi/2026/11/28/video/garlasco_revisione_vitelli_cosa_serve_riaprire_caso-15812256/",
-      "excerpt": "«Per arrivare a dubitare della colpevolezza di un condannato ci vogliono elementi seri e significativi». Stefano Vitelli, magistrato e autore con Giuseppe Legato del libro Il ragionevole dubbio di Garlasco, intervistato da Lodovico Poletto durante La Stampa per voi al Museo Nazionale dell’Automobile di Torino, spiega q",
-      "publishedAt": "2026-11-28T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Uccisi in Kuwait, l’ira dei colleghi: “Troppi pericoli”",
-      "url": "https://www.lastampa.it/cronaca/2026/11/28/news/italiani_uccisi_kuwait_rheinmetall-15812188/",
-      "excerpt": "Passa la proposta Fiom: sciopero di otto ore quando rientreranno le salme",
-      "publishedAt": "2026-11-28T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Legge nazionale sul fine vita. Un questionario ai militanti FdI",
-      "url": "https://www.lastampa.it/politica/2026/11/28/news/legge_nazionale_fine_vita_questionario_militanti_fdi-15812126/",
-      "excerpt": "La mossa del partito a 24 ore dal secco no del Vaticano che insiste sulle cure palliative",
+      "title": "Kristen Michal, premier estone: “I blitz di Kiev servono per difendersi. La responsabilità è solo di Putin”",
+      "url": "https://www.lastampa.it/esteri/2026/11/28/news/ucraina-raid-libia-bersagli-russi-kristen-michal-putin-15812026/",
+      "excerpt": "Il premier estone: «La nostra chiusura del confine con Mosca serve a proteggere tutta l'Europa»",
       "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -249,23 +270,9 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Davis, Italia da brividi: Musetti e Vavassori firmano la rimonta, azzurri in finale",
-      "url": "https://www.lastampa.it/sport/2026/11/27/news/coppa-davis-italia-finale-rimonta-musetti-vavassori-15812107/",
-      "excerpt": "Sconfitta la Repubblica Ceca in tre set",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il testo integrale dell’ultima lettera di De Gennaro: “Una valanga di falsità mi sta travolgendo”",
-      "url": "https://www.lastampa.it/cronaca/2026/11/27/news/de_gennaro_ultima_lettera_testo_integrale-15811432/",
-      "excerpt": "A chi di competenza con l’auspicio che abbia l’onestà di renderlo pubblico 20 . XI . 2026 Questo è il mio testamento morale. Qui c’è l’oggetto dei ...",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Colau incalza Feijóo, lui replica, Sánchez interviene: cosa si sono detti in tv",
-      "url": "https://www.lastampa.it/esteri/2026/11/27/video/spagna_elezioni_colau_feijoo_sanchez_scontro_dibattito_tv-15811277/",
-      "excerpt": "Scintille durante il dibattito televisivo del 26 novembre tra i candidati alle elezioni politiche spagnole in programma il 29 novembre. Ada Colau, candidata di sinistra del Frente Amplio, incalza il leader del Partito popolare Alberto Núñez Feijóo sulla gestione dell’alluvione che nel 2024 devastò la Comunità Valencian",
+      "title": "Colpita a Berdyansk la base dell’unità russa per i droni “Rubicon”. Gli ucraini: almeno 30 morti",
+      "url": "https://www.lastampa.it/esteri/2026/11/28/diretta/guerra_russia_ucraina_news_oggi-15812160/",
+      "excerpt": "Zelensky ai suoi: pronti a distruggere il ponte di Crimea",
       "publishedAt": "2026-11-27T00:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -273,13 +280,6 @@
       "title": "Soldi, risparmio e futuro: a Torino il festival che insegna ai giovani a non farsi ingannare",
       "url": "https://www.lastampa.it/tuttosoldi/2026/11/27/news/tuttosoldi_festival_educazione_finanziaria_giovani-15811563/",
       "excerpt": "Due giorni al Collegio Carlo Alberto dedicati alla cultura finanziaria degli under 35. Tra Nobel, imprenditori, economisti e giornalisti, un viaggio per imparare a risparmiare, investire e difendersi dalle truffe",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Celeste Dalla Porta: \"Dopo Sorrentino imparo a ballare in un (quasi) musical\"",
-      "url": "https://www.lastampa.it/spettacoli/2026/11/27/video/celeste_dalla_porta_dopo_sorrentino_imparo_a_ballare_in_un_quasi_musical-15811940/",
-      "excerpt": "Ritorna Celeste Dalla Porta, dopo i fasti de \"Parthenope\" col film dell'esordiente italo-argentino Mauro Diéz Concari \"Costanera\" ed è tutt'altra musica: tra \"La La Land\" e il cinema di Jacques Demy \"Costanera\" è la sfida del suo autore a portare il musical nel cinema italiano contemporaneo. Accanto a Celeste Dalla Por",
       "publishedAt": "2026-11-27T00:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.75
+  "durationSeconds": 0.76
 }

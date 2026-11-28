@@ -4,19 +4,12 @@
   "sourceId": "osservatorio-cpi",
   "originUrl": "https://osservatoriocpi.unicatt.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-28T10:56:21.209677Z",
+  "collectedAt": "2026-11-28T21:55:37.434656Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
-    {
-      "title": "Le novità della cedolare secca",
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/le-novita-della-cedolare-secca.html",
-      "excerpt": "Introdotta nel 2011, la cedolare secca per i redditi da locazione era nata soprattutto per combattere l’evasione fiscale. A distanza di quindici anni, è innegabile il successo tra i proprietari di immobili, ma gli obiettivi di fondo non sembrano essere stati raggiunti.",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "dateEvidence": "html:article-header"
-    },
     {
       "title": "Le proposte di imposta patrimoniale a confronto: gettito, criticità e alternative",
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/le-proposte-di-imposta-patrimoniale-a-confronto-gettito-criticita-e-alternative.html",
@@ -63,10 +56,6 @@
       "status": 200
     },
     {
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/le-novita-della-cedolare-secca.html",
-      "status": 200
-    },
-    {
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/le-proposte-di-imposta-patrimoniale-a-confronto-gettito-criticita-e-alternative.html",
       "status": 200
     },
@@ -87,10 +76,16 @@
       "status": 200
     }
   ],
-  "message": "6 notizie recenti con data verificata; copertura parziale.",
+  "message": "5 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
-  "datedCount": 6,
+  "datedCount": 5,
   "listingUrl": "https://osservatoriocpi.unicatt.it/pubblicazioni.html",
-  "durationSeconds": 5.96
+  "durationSeconds": 5.75,
+  "attemptErrors": [
+    {
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/le-novita-della-cedolare-secca.html",
+      "code": "connection_error"
+    }
+  ]
 }

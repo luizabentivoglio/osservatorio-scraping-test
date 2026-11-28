@@ -4,7 +4,7 @@
   "sourceId": "patt",
   "originUrl": "https://patt.tn.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-28T10:56:23.758924Z",
+  "collectedAt": "2026-11-28T21:55:39.529990Z",
   "status": "error",
   "diagnosticCode": "http_error",
   "method": "html",
@@ -19,5 +19,5 @@
   "message": "HTTP 415",
   "httpStatus": 415,
   "failedUrl": "https://patt.tn.it/robots.txt",
-  "durationSeconds": 0.84
+  "durationSeconds": 0.95
 }

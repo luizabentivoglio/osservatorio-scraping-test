@@ -4,7 +4,7 @@
   "sourceId": "commissione-europea",
   "originUrl": "https://commission.europa.eu/news-and-media_en",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-28T10:55:42.923300Z",
+  "collectedAt": "2026-11-28T21:54:55.258542Z",
   "status": "blocked",
   "diagnosticCode": "rate_limited",
   "method": "html",
@@ -157,5 +157,5 @@
   ],
   "httpStatus": 429,
   "failedUrl": "https://commission.europa.eu/about/contact/press-services_en",
-  "durationSeconds": 2.66
+  "durationSeconds": 2.67
 }
