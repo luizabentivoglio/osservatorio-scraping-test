@@ -4,16 +4,16 @@
   "sourceId": "italia-domani-rizzo",
   "originUrl": "https://www.italiadomanirizzo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-28T21:55:29.437496Z",
+  "collectedAt": "2026-11-29T15:54:37.203365Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Italia Domani cresce a Torino: nuovi ingressi, sede a Borgo Vittoria e corsa a sindaco - Italia Domani",
-      "url": "https://www.italiadomanirizzo.it/italia-domani-cresce-a-torino-nuovi-ingressi-sede-a-borgo-vi/",
-      "excerpt": "Grande fermento a Torino per Italia Domani: accolti due consiglieri circoscrizionali, inaugurata la sede a Borgo Vittoria e presentate le proposte del candidato sindaco Salvatore Ippolito.",
+      "title": "Caro bollette: oltre 2,4 milioni di famiglie colpite da povertà energetica - Italia Domani",
+      "url": "https://www.italiadomanirizzo.it/caro-bollette-oltre-2-4-milioni-di-famiglie-colpite-da-pover/",
+      "excerpt": "Nel 2026 quasi 2,4 milioni di nuclei familiari non riescono a pagare riscaldamento e luce a causa dei pesanti rincari. L'allarme dello studio della CGIA di Mestre.",
       "publishedAt": "2026-11-27T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     },
@@ -25,10 +25,10 @@
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "Italia Domani fa tappa in Toscana: il 2 dicembre grande incontro a Campi Bisenzio - Italia Domani",
-      "url": "https://www.italiadomanirizzo.it/italia-domani-fa-tappa-in-toscana-il-2-dicembre-grande-incon/",
-      "excerpt": "Mercoledì 2 dicembre all'Hotel 500 di Campi Bisenzio si terrà l'evento regionale di Italia Domani con Marco Rizzo, la dirigenza nazionale e la cena per gli auguri natalizi.",
-      "publishedAt": "2026-11-24T00:00:00Z",
+      "title": "Italia Domani cresce a Torino: nuovi ingressi, sede a Borgo Vittoria e corsa a sindaco - Italia Domani",
+      "url": "https://www.italiadomanirizzo.it/italia-domani-cresce-a-torino-nuovi-ingressi-sede-a-borgo-vi/",
+      "excerpt": "Grande fermento a Torino per Italia Domani: accolti due consiglieri circoscrizionali, inaugurata la sede a Borgo Vittoria e presentate le proposte del candidato sindaco Salvatore Ippolito.",
+      "publishedAt": "2026-11-27T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -42,7 +42,7 @@
       "status": 200
     },
     {
-      "url": "https://www.italiadomanirizzo.it/italia-domani-cresce-a-torino-nuovi-ingressi-sede-a-borgo-vi/",
+      "url": "https://www.italiadomanirizzo.it/caro-bollette-oltre-2-4-milioni-di-famiglie-colpite-da-pover/",
       "status": 200
     },
     {
@@ -50,7 +50,7 @@
       "status": 200
     },
     {
-      "url": "https://www.italiadomanirizzo.it/italia-domani-fa-tappa-in-toscana-il-2-dicembre-grande-incon/",
+      "url": "https://www.italiadomanirizzo.it/italia-domani-cresce-a-torino-nuovi-ingressi-sede-a-borgo-vi/",
       "status": 200
     },
     {
@@ -94,5 +94,5 @@
   "candidateCount": 8,
   "datedCount": 3,
   "listingUrl": "https://www.italiadomanirizzo.it/",
-  "durationSeconds": 5.6
+  "durationSeconds": 6.33
 }

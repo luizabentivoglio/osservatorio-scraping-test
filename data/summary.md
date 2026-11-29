@@ -11,7 +11,7 @@
 | cisl | blocked | html | 0 | robots_disallowed |
 | cnr | ok | rss | 20 | — |
 | coldiretti | ok | trafilatura | 1 | — |
-| commissione-europea | blocked | html | 0 | rate_limited |
+| commissione-europea | ok | trafilatura | 1 | — |
 | comune-bollate | ok | trafilatura | 5 | — |
 | confcommercio | blocked | html | 0 | access_restricted |
 | confindustria | ok | trafilatura | 2 | — |
@@ -24,17 +24,17 @@
 | demos-partito | ok | rss | 1 | — |
 | emergency | error | html | 0 | http_error |
 | eurostat | blocked | html | 0 | robots_disallowed |
-| factanza | ok | rss | 2 | — |
+| factanza | blocked | html | 0 | access_restricted |
 | fanpage | blocked | html | 0 | access_restricted |
 | forza-italia | ok | trafilatura | 0 | — |
-| futuro-nazionale | error | html | 0 | robots_unavailable |
-| good-morning-italia | ok | rss | 2 | — |
+| futuro-nazionale | ok | rss | 0 | — |
+| good-morning-italia | blocked | html | 0 | access_restricted |
 | greenpeace | ok | trafilatura | 2 | — |
 | hrw | blocked | html | 0 | access_restricted |
 | iai | ok | trafilatura | 1 | — |
 | il-fatto | blocked | html | 0 | robots_disallowed |
 | il-notiziario | ok | rss | 15 | — |
-| il-post | ok | trafilatura | 5 | — |
+| il-post | ok | trafilatura | 6 | — |
 | ingv | ok | rss | 4 | — |
 | ispi | blocked | html | 0 | robots_disallowed |
 | ispra | ok | rss | 0 | — |
@@ -48,7 +48,7 @@
 | libera | ok | html | 2 | — |
 | mef | ok | trafilatura | 1 | — |
 | msf | ok | trafilatura | 6 | — |
-| osservatorio-cpi | ok | trafilatura | 5 | — |
+| osservatorio-cpi | ok | trafilatura | 6 | — |
 | oxfam | ok | trafilatura | 6 | — |
 | pagella-politica | ok | trafilatura | 6 | — |
 | palazzo-chigi | ok | rss | 10 | — |
@@ -56,18 +56,18 @@
 | partito-liberaldemocratico | ok | trafilatura | 0 | — |
 | patt | error | html | 0 | http_error |
 | patto-nord | no_feed | crawl4ai | 0 | parsing_error |
-| pillole-economia | ok | rss | 0 | — |
+| pillole-economia | blocked | html | 0 | access_restricted |
 | piu-europa | blocked | html | 0 | access_restricted |
 | piu-uno | ok | trafilatura | 0 | — |
 | pri | no_feed | crawl4ai | 0 | parsing_error |
 | quirinale | blocked | html | 0 | access_restricted |
-| rassegnally | ok | rss | 12 | — |
-| regione-lombardia | ok | rss | 40 | — |
+| rassegnally | blocked | html | 0 | access_restricted |
+| regione-lombardia | blocked | html | 0 | access_restricted |
 | reuters | blocked | html | 0 | robots_disallowed |
 | senato | no_feed | crawl4ai | 0 | parsing_error |
 | sud-chiama-nord | blocked | html | 0 | access_restricted |
 | svp | ok | trafilatura | 1 | — |
-| tgr-lombardia | no_feed | crawl4ai | 0 | parsing_error |
+| tgr-lombardia | ok | crawl4ai | 1 | — |
 | wwf | ok | trafilatura | 6 | — |
 
 Le date sono verificate nei feed o nei metadati di pubblicazione dei singoli articoli. Nessun dato personale dell’archivio è letto o pubblicato.

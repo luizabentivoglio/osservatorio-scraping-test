@@ -4,12 +4,40 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-11-28T21:55:26.929923Z",
+  "collectedAt": "2026-11-29T15:54:35.172745Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "Baranzate, Federica: dalla salvezza all’impegno anti-bulli",
+      "url": "https://www.ilnotiziario.net/baranzate-federica-dalla-salvezza-allimpegno-anti-bulli/",
+      "excerpt": "Baranzate, Federica: dalla salvezza all’impegno anti-bulli. Lo sport come educazione e valorizzazione di se stessi, per essere...",
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Finto carabiniere e gioielli d’oro, arrestato un 24enne dopo una truffa a Milano",
+      "url": "https://www.ilnotiziario.net/finto-carabiniere-e-gioielli-doro-arrestato-un-24enne-dopo-una-truffa-a-milano/",
+      "excerpt": "Finto carabiniere e gioielli d’oro, arrestato un 24enne dopo una truffa a Milano Un falso controllo legato a una rapina in...",
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Da Novate a Milano, regalo speciale per gli 80 anni di Shiro del Poporoya",
+      "url": "https://www.ilnotiziario.net/da-novate-a-milano-regalo-speciale-per-gli-80-anni-di-shiro-del-poporoya/",
+      "excerpt": "Da Novate a Milano, regalo speciale per gli 80 anni di Shiro del Poporoya. Un regalo originale, realizzato con pazienza e...",
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Baranzate, tre associazioni in corsa per il bene confiscato alla criminalità",
+      "url": "https://www.ilnotiziario.net/baranzate-tre-associazioni-in-corsa-per-il-bene-confiscato-alla-criminalita/",
+      "excerpt": "Baranzate, tre associazioni in corsa per il bene confiscato alla criminalità in via Montecassino. Sono tre i soggetti ammessi...",
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Bollate, ancora auto depredate di pezzi",
       "url": "https://www.ilnotiziario.net/bollate-ancora-auto-depredate-di-pezzi/",
@@ -86,34 +114,6 @@
       "excerpt": "di Stefano Di Maria Proprio a ridosso del 25 novembre, giornata contro la violenza sulle donne, Netflix ha rilasciato DELITTO IN...",
       "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Beni confiscati alle mafie, il comune di Solaro aderisce alla campagna di Libera",
-      "url": "https://www.ilnotiziario.net/beni-confiscati-alle-mafie-il-comune-di-solaro-aderisce-alla-campagna-di-libera/",
-      "excerpt": "Beni confiscati alle mafie, il comune di Solaro aderisce alla campagna di Libera Il comune di Solaro aderisce alla campagna...",
-      "publishedAt": "2026-11-28T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il Distretto del Commercio di Bresso diventa d’Eccellenza e finanzia due nuovi parcheggi pubblici in centro",
-      "url": "https://www.ilnotiziario.net/il-distretto-del-commercio-di-bresso-diventa-deccellenza-e-finanzia-due-nuovi-parcheggi-pubblici-in-centro/",
-      "excerpt": "Il Distretto del Commercio di Bresso diventa d’Eccellenza e finanzia due nuovi parcheggi pubblici in centro Il Distretto del...",
-      "publishedAt": "2026-11-28T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Cesate, tre ladri incappucciati entrano in casa con un piede di porco",
-      "url": "https://www.ilnotiziario.net/cesate-tre-ladri-incappucciati-entrano-in-casa-con-un-piede-di-porco/",
-      "excerpt": "Cesate, tre ladri incappucciati entrano in casa con un piede di porco. Tre individui incappucciati, uno dei quali con quello che...",
-      "publishedAt": "2026-11-28T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Giulia Tramontano, il papà Franco in tv a Quarto Grado: “il 25 novembre è tutti i giorni”",
-      "url": "https://www.ilnotiziario.net/giulia-tramontano-il-papa-franco-in-tv-a-quarto-grado-il-25-novembre-e-tutti-i-giorni/",
-      "excerpt": "Giulia Tramontano, in tv parla il papà. Venerdì sera Franco Tramontano, padre di Giulia Tramontano, è intervenuto in collegamento...",
-      "publishedAt": "2026-11-28T00:00:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.64
+  "durationSeconds": 1.58
 }
