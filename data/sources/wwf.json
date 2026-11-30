@@ -4,12 +4,55 @@
   "sourceId": "wwf",
   "originUrl": "https://www.wwf.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-30T00:52:20.003596Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
+  "collectedAt": "2026-11-30T12:23:31.056890Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "trafilatura",
   "feedUrl": null,
-  "items": [],
+  "items": [
+    {
+      "title": "Avvelenamenti: continua la strage silenziosa di lupi, rapaci e altre specie",
+      "url": "https://www.wwf.it/pandanews/animali/avvelenamenti-continua-la-strage-silenziosa-di-lupi-rapaci-e-altre-specie/",
+      "excerpt": "WWF: rafforzare prevenzione, vigilanza e attività investigative. Non solo bocconi avvelenati, anche il piombo minaccia gli ecosistemi",
+      "publishedAt": "2026-11-30T11:12:08Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "28 novembre, Giornata del Mediterraneo",
+      "url": "https://www.wwf.it/pandanews/animali/28-novembre-giornata-del-mediterraneo/",
+      "excerpt": "WWF italia e Gruppo foca monaca celebrano la rete che svela la presenza della foca monaca nel mare italiano",
+      "publishedAt": "2026-11-28T08:30:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Effetto farfalla dei combustibili fossili sugli impollinatori",
+      "url": "https://www.wwf.it/pandanews/ambiente/effetto-farfalla-combustibili-fossili/",
+      "excerpt": "Gli impollinatori, api selvatiche, farfalle e sirfidi, dipendono fortemente dalla sincronicità dei loro cicli vitali e dalla fioritura",
+      "publishedAt": "2026-11-28T07:55:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Allarmi richiami vivi, si indebolisce lotta a bracconaggio e traffici illegali",
+      "url": "https://www.wwf.it/pandanews/animali/allarmi-richiami-vivi-si-indebolisce-lotta-a-bracconaggio-e-traffici-illegali/",
+      "excerpt": "Il WWF avverte che le nuove norme contenute nella Pdl Caccia rischiano di portare l'Italia verso una nuova procedura di infrazione con l'UE",
+      "publishedAt": "2026-11-27T14:48:36Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Legge sulla caccia, clamorosa bocciatura della Commissione Politiche dell’Ue",
+      "url": "https://www.wwf.it/pandanews/animali/legge-sulla-caccia-clamorosa-bocciatura-della-commissione-politiche-dellue/",
+      "excerpt": "Le associazioni: \"Il cuore della proposta di legge salta. Impossibile che Governo e Parlamento non ne tengano conto\"",
+      "publishedAt": "2026-11-27T10:16:23Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Caccia: centinaia di cittadini in piazza a Roma contro la legge Sparatutto",
+      "url": "https://www.wwf.it/pandanews/animali/caccia-centinaia-di-cittadini-in-piazza-a-roma-contro-la-legge-sparatutto/",
+      "excerpt": "Le associazioni: “Fermare subito le norme che attaccano fauna, biodiversità e aree protette\"",
+      "publishedAt": "2026-11-26T16:02:20Z",
+      "dateEvidence": "jsonld:datePublished"
+    }
+  ],
   "attempts": [
     {
       "url": "https://www.wwf.it/robots.txt",
@@ -17,11 +60,37 @@
     },
     {
       "url": "https://www.wwf.it/",
-      "status": 403
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/animali/avvelenamenti-continua-la-strage-silenziosa-di-lupi-rapaci-e-altre-specie/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/animali/28-novembre-giornata-del-mediterraneo/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/ambiente/effetto-farfalla-combustibili-fossili/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/animali/allarmi-richiami-vivi-si-indebolisce-lotta-a-bracconaggio-e-traffici-illegali/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/animali/legge-sulla-caccia-clamorosa-bocciatura-della-commissione-politiche-dellue/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/animali/caccia-centinaia-di-cittadini-in-piazza-a-roma-contro-la-legge-sparatutto/",
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://www.wwf.it/",
-  "durationSeconds": 1.22
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
+  "candidateSamples": [],
+  "candidateCount": 12,
+  "datedCount": 6,
+  "listingUrl": "https://www.wwf.it/",
+  "durationSeconds": 5.19
 }

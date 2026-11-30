@@ -4,81 +4,53 @@
   "sourceId": "istat",
   "originUrl": "https://www.istat.it/",
   "configuredFeedUrl": "https://www.istat.it/feed/",
-  "collectedAt": "2026-11-30T00:51:46.751681Z",
+  "collectedAt": "2026-11-30T12:22:54.383704Z",
   "status": "ok",
   "diagnosticCode": null,
-  "method": "rss",
-  "feedUrl": "https://www.istat.it/feed/",
+  "method": "trafilatura",
+  "feedUrl": null,
   "items": [
     {
-      "title": "Sedicesima Conferenza Nazionale di Statistica",
-      "url": "https://www.istat.it/evento/sedicesima-conferenza-nazionale-di-statistica/",
-      "excerpt": "Un’occasione di confronto tra produttori e utilizzatori di dati per dialogare sul ruolo strategico e le prospettive di sviluppo della statistica ufficiale",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "dateEvidence": "feed:published"
+      "title": "Prezzi alla produzione dell’industria e delle costruzioni – Ottobre 2026",
+      "url": "https://www.istat.it/comunicato-stampa/prezzi-alla-produzione-dellindustria-e-delle-costruzioni-ottobre-2026/",
+      "excerpt": "A ottobre 2026, i prezzi alla produzione dell'industria crescono dell’1,6% su base mensile e del 16,0% su base annua. Prezzi alla produzione delle costruzioni per Edifici +0,4% su base mensile e +3,3% sull'anno",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "meta:datepublished"
     },
     {
-      "title": "Concorso pubblico a 46 posti di tecnologo di III livello professionale a tempo indeterminato (cod",
-      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
-      "excerpt": "Online su InPA l'esito della prova orale del concorso pubblico per Tecnologo di III livello area F",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "dateEvidence": "feed:published"
+      "title": "Prezzi al consumo (dati provvisori) – Novembre 2026",
+      "url": "https://www.istat.it/comunicato-stampa/prezzi-al-consumo-dati-provvisori-novembre-2026/",
+      "excerpt": "Secondo le stime preliminari, nel mese di novembre 2026 l’indice nazionale dei prezzi al consumo per l’intera collettività (NIC), al lordo dei tabacchi, registra una variazione pari a -0,3% su base mensile e a +5,5% su base annua",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "meta:datepublished"
+    },
+    {
+      "title": "Fiducia dei consumatori e delle imprese – Novembre 2026",
+      "url": "https://www.istat.it/comunicato-stampa/fiducia-dei-consumatori-e-delle-imprese-novembre-2026/",
+      "excerpt": "A novembre 2026 il clima di fiducia dei consumatori sale da 90,3 a 91,3 mentre l’indicatore composito del clima di fiducia delle imprese diminuisce da 96,5 a 93,9",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "meta:datepublished"
     },
     {
       "title": "Commercio estero extra UE – Ottobre 2026",
       "url": "https://www.istat.it/comunicato-stampa/commercio-estero-extra-ue-ottobre-2026/",
       "excerpt": "A ottobre 2026 si stima una riduzione congiunturale per le esportazioni (-1,8%) e un marcato aumento per le importazioni (+10,7%). Il saldo commerciale con i paesi extra Ue27 è pari a +2.337 milioni di euro",
       "publishedAt": "2026-11-27T00:00:00Z",
-      "dateEvidence": "feed:published"
+      "dateEvidence": "meta:datepublished"
     },
     {
       "title": "Fatturato dell’industria e dei servizi – Settembre 2026",
       "url": "https://www.istat.it/comunicato-stampa/fatturato-dellindustria-e-dei-servizi-settembre-2026/",
       "excerpt": "A settembre 2026, il fatturato dell’industria, corretto per gli effetti di calendario, registra un aumento in valore del 5,6% su settembre 2025. Per il settore dei servizi si registra un incremento del 5,3%",
       "publishedAt": "2026-11-27T00:00:00Z",
-      "dateEvidence": "feed:published"
+      "dateEvidence": "meta:datepublished"
     },
     {
-      "title": "Flussi fisici di energia (Pefa) – Anni 2008-2024",
-      "url": "https://www.istat.it/sistema-informativo-6/flussi-fisici-di-energia-pefa-anni-2008-2024-2/",
-      "excerpt": "Aggiornata la serie storica 2008-2024 dei Conti dei flussi fisici di energia (Pefa)",
-      "publishedAt": "2026-11-26T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Esposizione digitale immersiva",
-      "url": "https://www.istat.it/evento/esposizione-digitale-immersiva/",
-      "excerpt": "Il patrimonio di dati dell’Istat come vera e propria testimonianza della memoria comune: un percorso attraverso cento anni di storia",
-      "publishedAt": "2026-11-26T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Profili economici e finanziari dei piccoli comuni",
-      "url": "https://www.istat.it/produzione-editoriale/profili-economici-e-finanziari-dei-piccoli-comuni/",
-      "excerpt": "Disponibile un’analisi esplorativa multivariata dei principali indicatori statistici",
-      "publishedAt": "2026-11-26T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "CIG BCEE5AB889 – Fornitura quadriennale di prodotti di reintegro per cassette di pronto soccorso",
-      "url": "https://www.istat.it/bando-di-gara/cig-bcee5ab889-fornitura-quadriennale-di-prodotti-di-reintegro-per-cassette-di-pronto-soccorso/",
-      "excerpt": "Online la delibera di affidamento",
-      "publishedAt": "2026-11-26T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Conti fisici dell’ambiente – I conti delle emissioni atmosferiche (AEA) – Anni 2008-2025",
-      "url": "https://www.istat.it/sistema-informativo-6/conti-fisici-dellambiente-i-conti-delle-emissioni-atmosferiche-aea-anni-2008-2025/",
-      "excerpt": "Disponibili l’aggiornamento al 2024 della serie storica dei Conti delle emissioni atmosferiche (AEA) e la prima stima delle emissioni di gas climalteranti per attività economica per l’anno 2025",
-      "publishedAt": "2026-11-26T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il numero di pubblica utilità 1522: chi chiama, perché e cosa racconta. Primi tre trimestri 2026",
-      "url": "https://www.istat.it/tavole-di-dati/il-numero-di-pubblica-utilita-1522-chi-chiama-perche-e-cosa-racconta-primi-tre-trimestri-2026/",
-      "excerpt": "Nei primi tre trimestri del 2026 le vittime che si rivolgono al 1522 sono 16.809. Diminuiscono ulteriormente le chiamate non valide, che scendono al 5% del totale.",
-      "publishedAt": "2026-11-26T00:00:00Z",
-      "dateEvidence": "feed:published"
+      "title": "La violenza contro le donne dentro e fuori la famiglia – Anno 2025",
+      "url": "https://www.istat.it/comunicato-stampa/la-violenza-contro-le-donne-dentro-e-fuori-la-famiglia-2025/",
+      "excerpt": "Sono circa 7 milioni (il 31,5%) le donne dai 16 ai 75 anni che hanno subìto almeno una violenza fisica o sessuale nel corso della vita (a partire dai 16 anni)",
+      "publishedAt": "2026-11-25T00:00:00Z",
+      "dateEvidence": "meta:datepublished"
     }
   ],
   "attempts": [
@@ -87,10 +59,44 @@
       "status": 200
     },
     {
-      "url": "https://www.istat.it/feed/",
+      "url": "https://www.istat.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.istat.it/comunicato-stampa/prezzi-alla-produzione-dellindustria-e-delle-costruzioni-ottobre-2026/",
+      "status": 200
+    },
+    {
+      "url": "https://www.istat.it/comunicato-stampa/prezzi-al-consumo-dati-provvisori-novembre-2026/",
+      "status": 200
+    },
+    {
+      "url": "https://www.istat.it/comunicato-stampa/fiducia-dei-consumatori-e-delle-imprese-novembre-2026/",
+      "status": 200
+    },
+    {
+      "url": "https://www.istat.it/comunicato-stampa/commercio-estero-extra-ue-ottobre-2026/",
+      "status": 200
+    },
+    {
+      "url": "https://www.istat.it/comunicato-stampa/fatturato-dellindustria-e-dei-servizi-settembre-2026/",
+      "status": 200
+    },
+    {
+      "url": "https://www.istat.it/comunicato-stampa/la-violenza-contro-le-donne-dentro-e-fuori-la-famiglia-2025/",
       "status": 200
     }
   ],
-  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 2.89
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
+  "candidateSamples": [],
+  "candidateCount": 12,
+  "datedCount": 6,
+  "listingUrl": "https://www.istat.it/",
+  "durationSeconds": 20.5,
+  "attemptErrors": [
+    {
+      "url": "https://www.istat.it/feed/",
+      "code": "timeout"
+    }
+  ]
 }

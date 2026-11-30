@@ -4,31 +4,31 @@
   "sourceId": "istituto-bruno-leoni",
   "originUrl": "https://www.brunoleoni.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-30T00:51:48.924838Z",
+  "collectedAt": "2026-11-30T12:22:56.671781Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "Il paradosso della Consulta: chiamata a decidere e poi accusata di far politica",
+      "url": "https://www.brunoleoni.it/il-paradosso-della-consulta-chiamata-a-decidere-e-poi-accusata-di-far-politica/",
+      "excerpt": "Le decisioni vengono demandate alla Corte costituzionale, che poi viene accusata di eccessivo interventismo",
+      "publishedAt": "2026-11-30T10:43:40Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Premio letterario Città di Como Svelati i vincitori",
+      "url": "https://www.brunoleoni.it/premio-letterario-citta-di-como-svelati-i-vincitori/",
+      "excerpt": "Tra i premiati Alberto Mingardi per il suo libro sul referendum del 1995 sulla televisione",
+      "publishedAt": "2026-11-30T10:03:07Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
       "title": "Payback sui farmaci, il governo doveva osare di più",
       "url": "https://www.brunoleoni.it/payback-sui-farmaci-il-governo-doveva-osare-di-piu/",
       "excerpt": "Una vicenda che spiega bene che cosa si intende quando si parla di incertezza regolatoria e di freno alla crescita",
       "publishedAt": "2026-11-27T11:14:00Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Debenedetti: “Più tasse ai ricchi non assicurano una società equa”",
-      "url": "https://www.brunoleoni.it/debenedetti-piu-tasse-ai-ricchi-non-assicurano-una-societa-equa/",
-      "excerpt": "La patrimoniale è come il mostro di Loch Ness: ogni tanto riemerge",
-      "publishedAt": "2026-11-27T11:13:38Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Guido Piovene, il conservatore che non aveva niente da conservare",
-      "url": "https://www.brunoleoni.it/guido-piovene-il-conservatore-che-non-aveva-niente-da-conservare/",
-      "excerpt": "Torna «Idoli e ragione», un manuale contro i dogmi di ieri che sembra scritto per quelli di oggi",
-      "publishedAt": "2026-11-26T09:13:50Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
@@ -68,15 +68,15 @@
       "status": 200
     },
     {
+      "url": "https://www.brunoleoni.it/il-paradosso-della-consulta-chiamata-a-decidere-e-poi-accusata-di-far-politica/",
+      "status": 200
+    },
+    {
+      "url": "https://www.brunoleoni.it/premio-letterario-citta-di-como-svelati-i-vincitori/",
+      "status": 200
+    },
+    {
       "url": "https://www.brunoleoni.it/payback-sui-farmaci-il-governo-doveva-osare-di-piu/",
-      "status": 200
-    },
-    {
-      "url": "https://www.brunoleoni.it/debenedetti-piu-tasse-ai-ricchi-non-assicurano-una-societa-equa/",
-      "status": 200
-    },
-    {
-      "url": "https://www.brunoleoni.it/guido-piovene-il-conservatore-che-non-aveva-niente-da-conservare/",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.brunoleoni.it/",
-  "durationSeconds": 6.05
+  "durationSeconds": 7.05
 }

@@ -4,17 +4,17 @@
   "sourceId": "breaking-italy",
   "originUrl": "https://breakingitaly.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-30T00:51:09.400345Z",
+  "collectedAt": "2026-11-30T12:22:20.754909Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "L’Italia viene coinvolta nell’attacco con droni in Kuwait",
-      "url": "https://breakingitaly.it/newsletter/litalia-viene-coinvolta-nellattacco-con-droni-in-kuwait",
-      "excerpt": "L’Italia viene coinvolta nell’attacco con droni in Kuwait",
-      "publishedAt": "2026-11-27T00:00:00Z",
+      "title": "In Spagna vince la destra, finisce l’era Sánchez",
+      "url": "https://breakingitaly.it/newsletter/in-spagna-vince-la-destra-finisce-lera-sanchez",
+      "excerpt": "In Spagna vince la destra, finisce l’era Sánchez",
+      "publishedAt": "2026-11-30T00:00:00Z",
       "dateEvidence": "html:newsletter-publication"
     }
   ],
@@ -32,7 +32,7 @@
       "status": 200
     },
     {
-      "url": "https://breakingitaly.it/newsletter/litalia-viene-coinvolta-nellattacco-con-droni-in-kuwait",
+      "url": "https://breakingitaly.it/newsletter/in-spagna-vince-la-destra-finisce-lera-sanchez",
       "status": 200
     },
     {
@@ -96,5 +96,5 @@
   "candidateCount": 12,
   "datedCount": 1,
   "listingUrl": "https://breakingitaly.it/",
-  "durationSeconds": 5.36
+  "durationSeconds": 5.28
 }

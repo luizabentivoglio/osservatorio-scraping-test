@@ -4,15 +4,52 @@
   "sourceId": "coraggio-italia",
   "originUrl": "https://www.coraggioitalia.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-30T00:51:22.744149Z",
-  "status": "error",
-  "diagnosticCode": "timeout",
-  "method": "html",
+  "collectedAt": "2026-11-30T12:22:33.063071Z",
+  "status": "no_feed",
+  "diagnosticCode": "parsing_error",
+  "method": "crawl4ai",
   "feedUrl": null,
   "items": [],
-  "attempts": [],
-  "message": "Timeout della fonte",
-  "httpStatus": null,
-  "failedUrl": "https://www.coraggioitalia.it/robots.txt",
-  "durationSeconds": 15.76
+  "attempts": [
+    {
+      "url": "https://www.coraggioitalia.it/robots.txt",
+      "status": 200
+    },
+    {
+      "url": "https://www.coraggioitalia.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.coraggioitalia.it/politiche-2022/candidati/",
+      "status": 301
+    },
+    {
+      "url": "https://www.coraggioitalia.it/piattaforma/candidati/",
+      "status": 404
+    },
+    {
+      "url": "https://www.coraggioitalia.it/cookie-policy/",
+      "status": 200
+    },
+    {
+      "url": "https://www.coraggioitalia.it/politiche-2022/candidati/",
+      "status": 301
+    },
+    {
+      "url": "https://www.coraggioitalia.it/piattaforma/candidati/",
+      "status": 404
+    }
+  ],
+  "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
+  "candidateSamples": [],
+  "candidateCount": 2,
+  "datedCount": 0,
+  "listingUrl": "https://www.coraggioitalia.it/",
+  "durationSeconds": 5.07,
+  "attemptErrors": [
+    {
+      "url": "https://www.coraggioitalia.it/politiche-2022/candidati/",
+      "code": "invalid_url"
+    }
+  ]
 }

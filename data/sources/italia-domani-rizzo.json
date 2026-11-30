@@ -4,17 +4,17 @@
   "sourceId": "italia-domani-rizzo",
   "originUrl": "https://www.italiadomanirizzo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-30T00:51:49.643325Z",
+  "collectedAt": "2026-11-30T12:22:58.469820Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Caro bollette: oltre 2,4 milioni di famiglie colpite da povertà energetica - Italia Domani",
-      "url": "https://www.italiadomanirizzo.it/caro-bollette-oltre-2-4-milioni-di-famiglie-colpite-da-pover/",
-      "excerpt": "Nel 2026 quasi 2,4 milioni di nuclei familiari non riescono a pagare riscaldamento e luce a causa dei pesanti rincari. L'allarme dello studio della CGIA di Mestre.",
-      "publishedAt": "2026-11-27T00:00:00Z",
+      "title": "Bari – Il Sociale è una priorità: dall'ascolto ai fatti - Italia Domani",
+      "url": "https://www.italiadomanirizzo.it/bari-il-sociale-e-una-priorita-dallascolto-ai-fatti/",
+      "excerpt": "Il Sociale è una priorità: dall'ascolto ai fatti» arriva in Puglia. Sabato 5 dicembre 2026, alle ore 9:00, presso la Sala Conferenze dell'Hotel &",
+      "publishedAt": "2026-11-30T12:17:37Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
@@ -30,6 +30,13 @@
       "excerpt": "Grande fermento a Torino per Italia Domani: accolti due consiglieri circoscrizionali, inaugurata la sede a Borgo Vittoria e presentate le proposte del candidato sindaco Salvatore Ippolito.",
       "publishedAt": "2026-11-27T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Caro bollette: oltre 2,4 milioni di famiglie colpite da povertà energetica - Italia Domani",
+      "url": "https://www.italiadomanirizzo.it/caro-bollette-oltre-2-4-milioni-di-famiglie-colpite-da-pover/",
+      "excerpt": "Nel 2026 quasi 2,4 milioni di nuclei familiari non riescono a pagare riscaldamento e luce a causa dei pesanti rincari. L'allarme dello studio della CGIA di Mestre.",
+      "publishedAt": "2026-11-27T00:00:00Z",
+      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -42,7 +49,7 @@
       "status": 200
     },
     {
-      "url": "https://www.italiadomanirizzo.it/caro-bollette-oltre-2-4-milioni-di-famiglie-colpite-da-pover/",
+      "url": "https://www.italiadomanirizzo.it/bari-il-sociale-e-una-priorita-dallascolto-ai-fatti/",
       "status": 200
     },
     {
@@ -51,6 +58,10 @@
     },
     {
       "url": "https://www.italiadomanirizzo.it/italia-domani-cresce-a-torino-nuovi-ingressi-sede-a-borgo-vi/",
+      "status": 200
+    },
+    {
+      "url": "https://www.italiadomanirizzo.it/caro-bollette-oltre-2-4-milioni-di-famiglie-colpite-da-pover/",
       "status": 200
     },
     {
@@ -64,13 +75,9 @@
     {
       "url": "https://www.italiadomanirizzo.it/il-partito/",
       "status": 200
-    },
-    {
-      "url": "https://www.italiadomanirizzo.it/diventa-tesserato/",
-      "status": 200
     }
   ],
-  "message": "3 notizie recenti con data verificata; copertura parziale.",
+  "message": "4 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.italiadomanirizzo.it/congresso/",
@@ -83,16 +90,10 @@
       "title": "Vai alla pagina \"Il partito\"",
       "h1": "Il partito",
       "dates": []
-    },
-    {
-      "url": "https://www.italiadomanirizzo.it/diventa-tesserato/",
-      "title": "Diventa un tesserato",
-      "h1": "Diventa tesserato",
-      "dates": []
     }
   ],
-  "candidateCount": 8,
-  "datedCount": 3,
+  "candidateCount": 9,
+  "datedCount": 4,
   "listingUrl": "https://www.italiadomanirizzo.it/",
-  "durationSeconds": 6.35
+  "durationSeconds": 6.0
 }

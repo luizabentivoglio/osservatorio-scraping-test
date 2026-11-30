@@ -4,12 +4,118 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-11-30T00:51:47.687226Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
+  "collectedAt": "2026-11-30T12:22:54.928650Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://www.ilnotiziario.net/feed/",
+  "items": [
+    {
+      "title": "Fermati 5 ladri d’appartamento: la base a Uboldo",
+      "url": "https://www.ilnotiziario.net/fermati-5-ladri-dappartamento-la-base-a-uboldo/",
+      "excerpt": "Avevano scelto un di Uboldo come punto di ritrovo e da lì, secondo quanto ricostruito dagli investigatori, partivano per mettere...",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Saronno, scontro tra due vetture nella mattinata, ferita una 36enne",
+      "url": "https://www.ilnotiziario.net/saronno-scontro-tra-due-vetture-nella-mattinata-ferita-una-36enne/",
+      "excerpt": "Saronno, scontro tra due vetture nella mattinata, ferita una 36enne Un incidente stradale ha coinvolto due automobili nella...",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Milano e hinterland, venerdì nero per i trasporti a causa sciopero di treni, metro e bus il 4 dicembre",
+      "url": "https://www.ilnotiziario.net/milano-e-hinterland-venerdi-nero-per-i-trasporti-a-causa-sciopero-di-treni-metro-e-bus-il-4-dicembre/",
+      "excerpt": "Milano e hinterland, venerdì nero per i trasporti a causa sciopero di treni, metro e bus il 4 dicembre Due giorni di possibili...",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Gerenzano, a Valentina il premio Anemos per la lotta al bullismo",
+      "url": "https://www.ilnotiziario.net/gerenzano-a-valentina-il-premio-anemos-per-la-lotta-al-bullismo/",
+      "excerpt": "Un riconoscimento per l’impegno sociale e il messaggio di sensibilizzazione che porta avanti da anni attraverso la personale...",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Gioielli d’epoca tra il foliage delle Groane: la prima “Monza Classica” conquista Lazzate, Misinto, Cogliate e Lentate",
+      "url": "https://www.ilnotiziario.net/gioielli-depoca-tra-il-foliage-delle-groane-la-prima-monza-classica-conquista-lazzate-misinto-cogliate-e-lentate/",
+      "excerpt": "Un museo a cielo aperto che ha attraversato borghi, piazze e i sentieri dorati dall’autunno. Si è chiusa tra gli applausi e...",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "LOG Lot Of Games Rescaldina: 3.000 visitatori all’inaugurazione del nuovo centro divertimenti",
+      "url": "https://www.ilnotiziario.net/log-lot-of-games-rescaldina-3-000-visitatori-allinaugurazione-del-nuovo-centro-divertimenti/",
+      "excerpt": "Grande partecipazione all’apertura della sesta sede italiana di LOG Lot Of Games, inaugurata venerdì 27 novembre al Centro...",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Massiccio taglio di piante nel Parco delle Groane a Cogliate, per l’ente è tutto regolare",
+      "url": "https://www.ilnotiziario.net/massiccio-taglio-di-piante-nel-parco-delle-groane-a-cogliate-per-lente-e-tutto-regolare/",
+      "excerpt": "Taglio massiccio di alberi nel Parco delle Groane, “scempio” o “manutenzione”? Sta facendo discutere in questi giorni un...",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Positivo al narcotest e coltello in auto: indagato 28enne di Vanzago",
+      "url": "https://www.ilnotiziario.net/positivo-al-narcotest-e-coltello-in-auto-indagato-28enne-di-vanzago/",
+      "excerpt": "Fermano un’auto per un normale controllo e all’interno trovano un ragazzo e una ragazzo che stavano consumando due...",
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Baranzate, Federica: dalla salvezza all’impegno anti-bulli",
+      "url": "https://www.ilnotiziario.net/baranzate-federica-dalla-salvezza-allimpegno-anti-bulli/",
+      "excerpt": "Baranzate, Federica: dalla salvezza all’impegno anti-bulli. Lo sport come educazione e valorizzazione di se stessi, per essere...",
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Finto carabiniere e gioielli d’oro, arrestato un 24enne dopo una truffa a Milano",
+      "url": "https://www.ilnotiziario.net/finto-carabiniere-e-gioielli-doro-arrestato-un-24enne-dopo-una-truffa-a-milano/",
+      "excerpt": "Finto carabiniere e gioielli d’oro, arrestato un 24enne dopo una truffa a Milano Un falso controllo legato a una rapina in...",
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Da Novate a Milano, regalo speciale per gli 80 anni di Shiro del Poporoya",
+      "url": "https://www.ilnotiziario.net/da-novate-a-milano-regalo-speciale-per-gli-80-anni-di-shiro-del-poporoya/",
+      "excerpt": "Da Novate a Milano, regalo speciale per gli 80 anni di Shiro del Poporoya. Un regalo originale, realizzato con pazienza e...",
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Baranzate, tre associazioni in corsa per il bene confiscato alla criminalità",
+      "url": "https://www.ilnotiziario.net/baranzate-tre-associazioni-in-corsa-per-il-bene-confiscato-alla-criminalita/",
+      "excerpt": "Baranzate, tre associazioni in corsa per il bene confiscato alla criminalità in via Montecassino. Sono tre i soggetti ammessi...",
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Bollate, ancora auto depredate di pezzi",
+      "url": "https://www.ilnotiziario.net/bollate-ancora-auto-depredate-di-pezzi/",
+      "excerpt": "Bollate, ancora auto depredate di pezzi: l’ultimo caso in via Italo Svevo. Un nuovo colpo dei ladri depredatori di auto lussuose...",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Solaro, blitz antidroga nella zona boschiva: i carabinieri arrestano uno spacciatore",
+      "url": "https://www.ilnotiziario.net/solaro-blitz-antidroga-nella-zona-boschiva-i-carabinieri-arrestano-uno-spacciatore/",
+      "excerpt": "Solaro, blitz antidroga nella zona boschiva: i carabinieri arrestano uno spacciatore Operazione dei militari della Stazione di...",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Boxe: Francesco Paparo, 25enne di Rho conquista l’Europeo Silver",
+      "url": "https://www.ilnotiziario.net/boxe-francesco-paparo-25enne-di-rho-conquista-leuropeo-silver/",
+      "excerpt": "Boxe: vero trionfo per Francesco Paparo, il 25enne di Rho conquista l’Europeo Silver. Una serata indimenticabile, una notte che...",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
   "attempts": [
     {
       "url": "https://www.ilnotiziario.net/robots.txt",
@@ -17,11 +123,9 @@
     },
     {
       "url": "https://www.ilnotiziario.net/feed/",
-      "status": 403
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://www.ilnotiziario.net/feed/",
-  "durationSeconds": 1.25
+  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+  "durationSeconds": 1.74
 }

@@ -4,12 +4,19 @@
   "sourceId": "pagella-politica",
   "originUrl": "https://pagellapolitica.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-30T00:52:00.016377Z",
+  "collectedAt": "2026-11-30T12:23:13.347504Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Manca ancora un accordo sul bilancio europeo",
+      "url": "https://pagellapolitica.it/articoli/manca-accordo-bilancio-europeo",
+      "excerpt": "Il Consiglio propone 204 miliardi di tagli rispetto al piano della Commissione e una “digital tax” sulle big tech...",
+      "publishedAt": "2026-11-26T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
     {
       "title": "Ponti, piazze e campi da tennis: i deputati usano la manovra come un regolamento comunale",
       "url": "https://pagellapolitica.it/articoli/legge-di-bilancio-emendamenti-deputati",
@@ -44,13 +51,6 @@
       "excerpt": "È stata avanzata con due emendamenti, uno alla legge di Bilancio e uno al decreto “Cortei”, tra le proteste delle...",
       "publishedAt": "2026-11-24T00:00:00Z",
       "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Perché il fallimento della COP31 potrebbe essere una buona notizia",
-      "url": "https://pagellapolitica.it/articoli/cop31-fallimento-buona-notizia",
-      "excerpt": "I governi non sono riusciti a trovare un’intesa, ma non è necessariamente un passo indietro nella lotta al...",
-      "publishedAt": "2026-11-24T00:00:00Z",
-      "dateEvidence": "html:post-date"
     }
   ],
   "attempts": [
@@ -60,6 +60,10 @@
     },
     {
       "url": "https://pagellapolitica.it/articoli",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/manca-accordo-bilancio-europeo",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://pagellapolitica.it/articoli/fratelli-di-italia-manifestanti-coloranti",
       "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/cop31-fallimento-buona-notizia",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 6,
   "datedCount": 6,
   "listingUrl": "https://pagellapolitica.it/articoli",
-  "durationSeconds": 6.29
+  "durationSeconds": 9.8
 }

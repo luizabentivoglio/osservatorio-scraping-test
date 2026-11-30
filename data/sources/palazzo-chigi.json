@@ -4,12 +4,26 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-30T00:52:01.440212Z",
+  "collectedAt": "2026-11-30T12:23:14.196474Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.governo.it/feed/rss",
   "items": [
+    {
+      "title": "PNRR, via libera all’ultima rata da 28,4 miliardi",
+      "url": "https://www.governo.it/it/articolo/pnrr-libera-all-ultima-rata-da-284-miliardi-l-italia-centra-tutti-gli-obiettivi-e-incassa",
+      "excerpt": "PNRR, via libera all’ultima rata da 28,4 miliardi: l’Italia centra tutti gli obiettivi e incassa 194,4 miliardi. Meloni: \"Sfida vinta, orgogliosi dell’Italia\" [...]",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Incontro con il Cancelliere della Repubblica Federale di Germania",
+      "url": "https://www.governo.it/it/articolo/incontro-con-il-cancelliere-della-repubblica-federale-di-germania/33211",
+      "excerpt": "In corso l'incontro del Presidente del Consiglio, Giorgia Meloni, con il Cancelliere della Repubblica Federale di Germania, Friedrich Merz, a Palazzo Chigi.",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Telefonata del Presidente Meloni con il Presidente Zelensky",
       "url": "https://www.governo.it/it/articolo/telefonata-del-presidente-meloni-con-il-presidente-zelensky/33209",
@@ -65,20 +79,6 @@
       "excerpt": "Si è svolta, a Palazzo Chigi, la riunione del Consiglio dei Ministri. Nel comunicato stampa i provvedimenti approvati.",
       "publishedAt": "2026-11-25T00:00:00Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Convocazione del Consiglio dei Ministri n. 200",
-      "url": "https://www.governo.it/it/articolo/convocazione-del-consiglio-dei-ministri-n-200/33182",
-      "excerpt": "Il Consiglio dei Ministri è convocato oggi, mercoledì 25 novembre 2026, alle ore 15.30 a Palazzo Chigi, per l'esame del seguente ordine del giorno:",
-      "publishedAt": "2026-11-25T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Giornata internazionale per l'eliminazione della violenza contro le donne, dichiarazione del Presidente Meloni",
-      "url": "https://www.governo.it/it/articolo/giornata-internazionale-leliminazione-della-violenza-contro-le-donne-dichiarazione-del-0",
-      "excerpt": "Il 25 novembre ci richiama a una responsabilità precisa: contrastare la violenza contro le donne e fare in modo che nessuna vittima resti sola. Dietro ogni caso di cronaca ci sono storie di sopraffazione, minacce e paura, ed è per questo che la sensibilizzazione, pur fondamentale, da sola non basta: deve accompagnarsi ",
-      "publishedAt": "2026-11-25T00:00:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.18
+  "durationSeconds": 30.24
 }
