@@ -4,7 +4,7 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-29T15:53:58.839563Z",
+  "collectedAt": "2026-11-30T00:51:10.466948Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -18,14 +18,7 @@
       "dateEvidence": "html:publication-label"
     },
     {
-      "title": "Giornata Mondiale della lotta contro l'AIDS - Martedì Montecitorio si illumina di rosso",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64570",
-      "excerpt": "La Camera dei deputati aderisce alla Giornata Mondiale della lotta contro l'AIDS prevista per il 1...",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Italia - Romania 2026 - Economia e investimenti: un rapporto che cresce - Lunedì alle 9.30 diretta webtv - Saluto di Rampelli",
+      "title": "Italia - Romania 2026 - Economia e investimenti: un rapporto che cresce - Lunedì alle 9.30 diretta webtv - Saluto di Trancassini",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64568",
       "excerpt": "Lunedì 30 novembre, alle ore 9.30, presso la Sala della Regina di Montecitorio si svolge il convegn...",
       "publishedAt": "2026-11-27T00:00:00Z",
@@ -51,6 +44,13 @@
       "excerpt": "Martedì 1° dicembre, alle ore 12.30, le Commissione riunite Affari costituzionali di Camera e Sen...",
       "publishedAt": "2026-11-27T00:00:00Z",
       "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Violenza di genere nello sport, audizione Buonfiglio - Martedì alle 13.15 diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64596",
+      "excerpt": "Martedì 1 dicembre, alle ore 13.15, presso l'Aula del IV piano di Palazzo San Macuto, la Commission...",
+      "publishedAt": "2026-11-27T00:00:00Z",
+      "dateEvidence": "html:publication-label"
     }
   ],
   "attempts": [
@@ -64,10 +64,6 @@
     },
     {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64584",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64570",
       "status": 200
     },
     {
@@ -85,6 +81,10 @@
     {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64603",
       "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64596",
+      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
-  "durationSeconds": 4.25
+  "durationSeconds": 4.21
 }

@@ -4,55 +4,12 @@
   "sourceId": "wwf",
   "originUrl": "https://www.wwf.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-29T15:55:09.729849Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "trafilatura",
+  "collectedAt": "2026-11-30T00:52:20.003596Z",
+  "status": "blocked",
+  "diagnosticCode": "access_restricted",
+  "method": "html",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "28 novembre, Giornata del Mediterraneo",
-      "url": "https://www.wwf.it/pandanews/animali/28-novembre-giornata-del-mediterraneo/",
-      "excerpt": "WWF italia e Gruppo foca monaca celebrano la rete che svela la presenza della foca monaca nel mare italiano",
-      "publishedAt": "2026-11-28T08:30:00Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Effetto farfalla dei combustibili fossili sugli impollinatori",
-      "url": "https://www.wwf.it/pandanews/ambiente/effetto-farfalla-combustibili-fossili/",
-      "excerpt": "Gli impollinatori, api selvatiche, farfalle e sirfidi, dipendono fortemente dalla sincronicità dei loro cicli vitali e dalla fioritura",
-      "publishedAt": "2026-11-28T07:55:00Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Allarmi richiami vivi, si indebolisce lotta a bracconaggio e traffici illegali",
-      "url": "https://www.wwf.it/pandanews/animali/allarmi-richiami-vivi-si-indebolisce-lotta-a-bracconaggio-e-traffici-illegali/",
-      "excerpt": "Il WWF avverte che le nuove norme contenute nella Pdl Caccia rischiano di portare l'Italia verso una nuova procedura di infrazione con l'UE",
-      "publishedAt": "2026-11-27T14:48:36Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Legge sulla caccia, clamorosa bocciatura della Commissione Politiche dell’Ue",
-      "url": "https://www.wwf.it/pandanews/animali/legge-sulla-caccia-clamorosa-bocciatura-della-commissione-politiche-dellue/",
-      "excerpt": "Le associazioni: \"Il cuore della proposta di legge salta. Impossibile che Governo e Parlamento non ne tengano conto\"",
-      "publishedAt": "2026-11-27T10:16:23Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Caccia: centinaia di cittadini in piazza a Roma contro la legge Sparatutto",
-      "url": "https://www.wwf.it/pandanews/animali/caccia-centinaia-di-cittadini-in-piazza-a-roma-contro-la-legge-sparatutto/",
-      "excerpt": "Le associazioni: “Fermare subito le norme che attaccano fauna, biodiversità e aree protette\"",
-      "publishedAt": "2026-11-26T16:02:20Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Accordo fra WWF e dipartimento One Health del Ministero della Salute",
-      "url": "https://www.wwf.it/pandanews/ambiente/accordo-fra-wwf-e-dipartimento-one-health-del-ministero-della-salute/",
-      "excerpt": "Un'intesa triennale per promuovere la conoscenza del legame tra biodiversità e salute, informare e favorire scelte alimentari consapevoli",
-      "publishedAt": "2026-11-26T08:53:26Z",
-      "dateEvidence": "jsonld:datePublished"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://www.wwf.it/robots.txt",
@@ -60,37 +17,11 @@
     },
     {
       "url": "https://www.wwf.it/",
-      "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/28-novembre-giornata-del-mediterraneo/",
-      "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/ambiente/effetto-farfalla-combustibili-fossili/",
-      "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/allarmi-richiami-vivi-si-indebolisce-lotta-a-bracconaggio-e-traffici-illegali/",
-      "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/legge-sulla-caccia-clamorosa-bocciatura-della-commissione-politiche-dellue/",
-      "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/caccia-centinaia-di-cittadini-in-piazza-a-roma-contro-la-legge-sparatutto/",
-      "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/ambiente/accordo-fra-wwf-e-dipartimento-one-health-del-ministero-della-salute/",
-      "status": 200
+      "status": 403
     }
   ],
-  "message": "6 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [],
-  "candidateCount": 12,
-  "datedCount": 6,
-  "listingUrl": "https://www.wwf.it/",
-  "durationSeconds": 6.42
+  "message": "HTTP 403: accesso limitato dalla fonte",
+  "httpStatus": 403,
+  "failedUrl": "https://www.wwf.it/",
+  "durationSeconds": 1.22
 }

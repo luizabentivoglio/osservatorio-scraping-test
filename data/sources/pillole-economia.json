@@ -4,20 +4,30 @@
   "sourceId": "pillole-economia",
   "originUrl": "https://pilloledieconomia.substack.com/",
   "configuredFeedUrl": "https://pilloledieconomia.substack.com/feed",
-  "collectedAt": "2026-11-29T15:54:54.604227Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
+  "collectedAt": "2026-11-30T00:52:06.311440Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://pilloledieconomia.substack.com/feed",
+  "items": [
+    {
+      "title": "💸 Le Big Tech devono pagare",
+      "url": "https://pilloledieconomia.substack.com/p/le-big-tech-devono-pagare",
+      "excerpt": "Bruxelles cerca 5 miliardi l’anno, la BCE prepara il dopo Lagarde e a Novara prende forma una fabbrica di chip.",
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
   "attempts": [
     {
       "url": "https://pilloledieconomia.substack.com/robots.txt",
-      "status": 403
+      "status": 200
+    },
+    {
+      "url": "https://pilloledieconomia.substack.com/feed",
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://pilloledieconomia.substack.com/robots.txt",
-  "durationSeconds": 0.07
+  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+  "durationSeconds": 0.96
 }

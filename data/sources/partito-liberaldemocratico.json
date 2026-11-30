@@ -4,10 +4,10 @@
   "sourceId": "partito-liberaldemocratico",
   "originUrl": "https://partitoliberaldemocratico.com/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-29T15:54:50.094763Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "trafilatura",
+  "collectedAt": "2026-11-30T00:52:02.402565Z",
+  "status": "blocked",
+  "diagnosticCode": "access_restricted",
+  "method": "html",
   "feedUrl": null,
   "items": [],
   "attempts": [
@@ -20,47 +20,13 @@
       "status": 200
     },
     {
-      "url": "https://partitoliberaldemocratico.com/non-ci-farete-cambiare-idea-e-non-ci-farete-tacere-domani-luigi-marattin-sara-a/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/il-problema-dei-redditi-bassi-in-italia-non-dipende-dallevasione-fiscale-ma-da/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/4-novembre-giornata-dellunita-e-delle-forze-armate-la-liberta-e-la-democrazia/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/25-miliardi-per-anticipare-le-e-se-li-investissimo-nel-futuro-meno-sprechi/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/proposte/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/tesseramento/",
-      "status": 200
+      "url": "https://partitoliberaldemocratico.com/il-partito_liberaldemocratico-ha-depositato-alcuni-emendamenti-alla-legge-di-bilancio/",
+      "status": 403
     }
   ],
-  "message": "0 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [
-    {
-      "url": "https://partitoliberaldemocratico.com/proposte/",
-      "title": "Le Nostre Campagne",
-      "h1": "Proposte concrete",
-      "dates": []
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/tesseramento/",
-      "title": "Tesseramento",
-      "h1": "T e s s e r a m e n t o",
-      "dates": []
-    }
-  ],
-  "candidateCount": 9,
-  "datedCount": 4,
-  "listingUrl": "https://partitoliberaldemocratico.com/",
-  "durationSeconds": 3.6
+  "message": "HTTP 403: accesso limitato dalla fonte",
+  "candidateSamples": [],
+  "httpStatus": 403,
+  "failedUrl": "https://partitoliberaldemocratico.com/il-partito_liberaldemocratico-ha-depositato-alcuni-emendamenti-alla-legge-di-bilancio/",
+  "durationSeconds": 1.44
 }
