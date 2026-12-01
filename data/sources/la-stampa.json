@@ -4,12 +4,215 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-11-30T12:23:00.228312Z",
+  "collectedAt": "2026-12-01T05:10:52.079163Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
+    {
+      "title": "Bonus mamme e salvadanaio Inps: in manovra le novità per i nuovi nati",
+      "url": "https://www.lastampa.it/economia/2026/12/01/news/bonus_mamme_senza_tetto_di_reddito_e_sostegno_alla_fertilita-15814267/",
+      "excerpt": "Nel pacchetto degli emendamenti prioritari della maggioranza le proposte per la natalità. Via il tetto al reddito per il sostegno alle mamme lavoratrici",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Manovra, la Bce frena sul Superbonus e avverte sui rischi per prestiti a famiglie e imprese",
+      "url": "https://www.lastampa.it/economia/2026/12/01/news/manovra_bce_superbonus_credito_banche-15814476/",
+      "excerpt": "Francoforte raccomanda al governo più prudenza nelle misure ad hoc sulle banche per non peggiorare il credito in una congiuntura economica complicata dalle tensioni internazionali",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Filippo Volandri: “Energia e coraggio nelle scelte. Questa squadra è una famiglia”",
+      "url": "https://www.lastampa.it/sport/2026/12/01/news/filippo_volandri_energia_e_coraggio_nelle_scelte_questa_squadra_e_una_famiglia-15814455/",
+      "excerpt": "Il capitano di Coppa Davis racconta il trionfo: «La coesione è la nostra àncora da sei anni»",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Juve a nervi tesi, ma il patto con Spalletti regge",
+      "url": "https://www.lastampa.it/sport/2026/12/01/news/juve_a_nervi_tesi-15814463/",
+      "excerpt": "Duro confronto nell’intervallo di Como. E la società conferma la fiducia al tecnico",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dalle “manomissioni” dei Ris ai test sui tappetini: le novità per riscrivere il caso Garlasco",
+      "url": "https://www.lastampa.it/cronaca/2026/12/01/news/dalle_manomissioni_dei_ris_ai_test_sui_tappetini_le_novita_per_riscrivere_il_caso_garlasco-15814582/",
+      "excerpt": "Alla base della richiesta di revisione della condanna di Alberto Stasi anche i documenti forniti ai pm dove sarebbero state cancellate analisi a favore della difesa",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Caso Garlasco, carabiniere indagato con gli ex legali: “Soldi dai Sempio in ansia per l’inchiesta”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/01/news/caso_garlasco_carabiniere_indagato_con_gli_ex_legali_soldi_dai_sempio_in_ansia_per_l_inchiesta-15814590/",
+      "excerpt": "Il fascicolo sull’archiviazione del 2017: coinvolti anche il 38enne sotto inchiesta per il femminicidio di Chiara Poggi e suo padre. Il caso della trascrizione delle intercettazioni",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Garlasco, Luigi Patronaggio: “Assolvere se mancano prove non è sconfitta, ma civiltà”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/01/news/patronaggio_assolvere_se_mancano_prove_non_e_sconfitta_ma_civilta_spesso_la_scienza_non_basta-15814576/",
+      "excerpt": "Il magistrato: «La revisione non è amata, ma è un rimedio rigoroso»",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Sánchez lascia tutto e Abascal va all’assalto sulla remigrazione",
+      "url": "https://www.lastampa.it/esteri/2026/12/01/news/governo_spagna_alleanza_destra_vox-15814568/",
+      "excerpt": "Il premier sconfitto rinuncia al suo seggio e alla guida del Psoe. Il leader sovranista preme su Ppe: governo di coalizione, via i migranti",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dalla Galizia alla Moncloa, l’ascesa del “grigio” Feijóo che ora dovrà domare Vox",
+      "url": "https://www.lastampa.it/esteri/2026/12/01/news/feijoo_origini_genitori_galizia-15814425/",
+      "excerpt": "Di origini umili, vicino ai socialisti in gioventù, è il più anziano primo ministro",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Corral: “Il partito resterà in mezzo al guado e la vecchia guardia fa sabotaggio”",
+      "url": "https://www.lastampa.it/esteri/2026/12/01/news/corral_il_partito_restera_in_mezzo_al_guado_e_la_vecchia_guardia_fa_sabotaggio-15814556/",
+      "excerpt": "Il politologo: «Il segretario uscente si era imposto contro l’establishment»",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Fernando Aramburu: “Il ritorno delle frontiere è una minaccia per l’Europa”",
+      "url": "https://www.lastampa.it/esteri/2026/12/01/news/fernando_aramburu_il_ritorno_delle_frontiere_e_una_minaccia_per_l_europa-15814472/",
+      "excerpt": "Lo scrittore spagnolo oggi vive in Germania: «I nazionalismi mi preoccupano»",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Le nevicate rilanciano la stagione dello sci, boom di presenze grazie ai turisti stranieri",
+      "url": "https://www.lastampa.it/cronaca/2026/12/01/news/le_nevicate_rilanciano_la_stagione_dello_sci_boom_di_presenze_grazie_ai_turisti_stranieri-15814506/",
+      "excerpt": "Dopo le partenze anticipate dello scorso fine settimana, aprono tutti gli impianti dell’arco alpino",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Quanto è difficile perdonare a Buckingham Palace",
+      "url": "https://www.lastampa.it/plus/rubriche/society/2026/12/01/news/quanto_e_difficile_perdonare_a_buckingham_palace-15814018/",
+      "excerpt": "Il principe William non riesce proprio a superare le ruggini con Harry. Almeno re Carlo sembra provarci",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La Luna è troppo luminosa, la frutta è marcia: mettiamo un limite alle lamentele",
+      "url": "https://www.lastampa.it/plus/rubriche/polemicamente/2026/12/01/news/cina_numero_pubblico_12345_reclami_assurdi-15813967/",
+      "excerpt": "Polemica in Cina per il numero pubblico 12345: nato per raccogliere reclami e segnalazioni dei cittadini, si ritrova a gestire situazioni surreali",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Heysel 85, un incubo senza fine",
+      "url": "https://www.lastampa.it/speciale/torino/torino-film-festival/2026/12/01/news/heysel_85_un_incubo_senza_fine-15814449/",
+      "excerpt": "La regista Teodora Ana Mihai ricostruisce la tragedia prima della finale di Coppa dei Campioni. Gli hooligans del Liverpool uccisero 39 tifosi della Juve",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Le parole nascono dove c’è la poesia",
+      "url": "https://www.lastampa.it/cultura/2026/12/01/news/le_parole_nascono_dove_c_e_la_poesia-15814494/",
+      "excerpt": "Tutta la poesia, in fondo, ha a che fare con una domanda essenziale: da dove arrivano le parole. Che è un po’ anche come chiedersi dove sono sepolte, prima di ...",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Lucia Annibali: “Il mio spirito combattivo per affrontare cure dolorose”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/01/news/lucia_annibali_il_mio_spirito_combattivo_per_affrontare_cure_dolorose-15814560/",
+      "excerpt": "L’avvocata sfregiata con l’acido dall’ex nel 2013: «La rabbia non ha prevalso»",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Mauro Glorioso: “Quando tocchi il fondo viene fuori questa forza”",
+      "url": "https://www.lastampa.it/esteri/2026/12/01/news/mauro_glorioso_quando_tocchi_il_fondo_viene_fuori_questa_forza-15814579/",
+      "excerpt": "Lo studente colpito da una bici elettrica a Torino: «C’è voluto tempo»",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Omicidio Casagrande, la svolta dopo 35 anni: il sangue sulla tenda è dell’ex meccanico",
+      "url": "https://www.lastampa.it/cronaca/2026/12/01/news/omicidio_casagrande_la_svolta_dopo_35_anni_il_sangue_sulla_tenda_e_dell_ex_meccanico-15814543/",
+      "excerpt": "La pasticciera di Treviso fu uccisa nel ’91. Il Ris conferma: il Dna coincide con quello dell’uomo arrestato per resistenza nel 2016",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Ferrero: “Le nostre radici sono ad Alba. Ora dobbiamo vincere con l’algoritmo”",
+      "url": "https://www.lastampa.it/economia/2026/12/01/news/ferrero_le_nostre_radici_sono_ad_alba_ora_vincere_con_l_algoritmo-15814479/",
+      "excerpt": "Il presidente della holding del colosso alimentare premiato con il Tartufo dell’Anno",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Inattuale, classico e moderno, il super potere di Pavese è stato restare fuori dal tempo",
+      "url": "https://www.lastampa.it/cultura/2026/12/01/news/il_super_potere_di_pavese_e_stato_restare_fuori_dal_tempo_credette_poco_all_impegno-15814434/",
+      "excerpt": "L’indagine letteraria di Lorenzo Marchese sullo scrittore piemontese che non voleva essere «prigioniero delle grinfie della storia»",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "“Piccolo mondo antico” torna grazie al restauro del Museo del Cinema",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/01/news/piccolo_mondo_antico_torna_grazie_al_restauro_del_museo_del_cinema-15814442/",
+      "excerpt": "Il film uscì nel 1941 con una Alida Valli forte e indimenticabile",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Genitori e figli",
+      "url": "https://www.lastampa.it/speciale/cultura/fuoriclasse/2026/12/01/news/genitori_e_figli-15813718/",
+      "excerpt": "C’è un momento preciso, di solito verso i 13 o 14 anni, in cui guardi tua madre o tuo padre e ti chiedi: «Ma chi sono questi due?». Fino al giorno prima erano dei veri punti di ...",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il futuro di noi giovani e il peso sempre più grande delle spese per crescerci",
+      "url": "https://www.lastampa.it/speciale/cultura/fuoriclasse/2026/12/01/news/il_futuro_di_noi_giovani_e_il_peso_sempre_piu_grande_delle_spese_per_crescerci-15813910/",
+      "excerpt": "Le famiglie che oggi hanno più di un figlio stanno diventando rare, non solo per volontà dei genitori, ma soprattutto perché spesso non si ha la possibilità economica di mantenere due o ...",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "A sedici anni ho scelto di cambiare il mio menù per rispettare ogni vita",
+      "url": "https://www.lastampa.it/speciale/cultura/fuoriclasse/2026/12/01/news/a_sedici_anni_ho_scelto_di_cambiare_il_mio_menu_per_rispettare_ogni_vita-15813721/",
+      "excerpt": "Dicevo di amare gli animali. Di amarli tutti, senza differenze. Eppure alcuni li mangiavo. Quando per pranzo c’era la cotoletta pensavo «che buono», e all’idea ...",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Ogni mattina l’incubo dei ritardi e il diritto di arrivare in classe",
+      "url": "https://www.lastampa.it/speciale/cultura/fuoriclasse/2026/12/01/news/ogni_mattina_l_incubo_dei_ritardi_e_il_diritto_di_arrivare_in_classe-15813810/",
+      "excerpt": "Arriverò a scuola? Tornerò a casa? La dura vita di una studentessa pendolare. Ogni giorno è una scommessa: arriverò a scuola? Tornerò a casa? Tra andata e ritorno, mai un treno in ...",
+      "publishedAt": "2026-12-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Bollette della luce, da oggi il cambio di fornitore in 24 ore: come funziona e a cosa fare attenzione",
+      "url": "https://www.lastampa.it/energie/2026/12/01/news/bollette_della_luce_da_oggi_il_cambio_di_fornitore_in_24_ore_come_funziona_e_a_cosa_fare_attenzione-15814570/",
+      "excerpt": "Scattano le nuove regole Arera per le utenze domestiche. Il passaggio tecnico dura un giorno lavorativo, ma dalla firma del contratto possono servirne almeno quattro o cinque. La guida ai tempi effettivi, alle offerte da confrontare e al diritto di ripensamento.",
+      "publishedAt": "2026-11-30T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Zaia dice no a Salvini. Fuori dalla segreteria i big della fronda nordista",
+      "url": "https://www.lastampa.it/politica/2026/12/01/news/zaia_dice_no_a_salvini_fuori_dalla_segreteria_i_big_della_fronda_nordista-15814546/",
+      "excerpt": "L’unico governatore a entrare sarà il veneto Stefani",
+      "publishedAt": "2026-11-30T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Al Milan basta un gol di Rabiot: vittoria sul Cagliari e quarto posto Champions davanti al Como",
+      "url": "https://www.lastampa.it/sport/calcio/2026/11/30/news/al_milan_basta_un_gol_di_rabiot_vittoria_sul_cagliari_e_quarto_posto_champions_davanti_al_como-15814562/",
+      "excerpt": "Il francese sfrutta un errore del portiere Caprile e timbra la rete che vale il successo",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Garlasco, la procura generale chiede la revisione della condanna di Stasi: “Elementi nuovi possono portare all'assoluzione”",
       "url": "https://www.lastampa.it/cronaca/2026/11/30/news/ultime_notizie_garlasco_stasi_istanza_revisione_condanna-15813814/",
@@ -18,30 +221,58 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "La difesa di Stasi: “Sui pedali della bici solo dna maschile, i dati manomessi prima di essere inviati alla Procura”",
-      "url": "https://www.lastampa.it/cronaca/2026/11/30/news/alberto_stasi_difesa_pedali_bici_solo_dna_maschile_dati_manomessi-15813878/",
-      "excerpt": "Anche gli avvocati Giada Bocellari e Antonio De Rensis presentano istanza di revisione: “Condotte gravissime che riscrivono la storia dell’omicidio”",
+      "title": "San Lazzaro di Savena, monossido in un ristorante: morto uno dei titolari e 12 intossicati",
+      "url": "https://www.lastampa.it/cronaca/2026/11/30/news/san_lazzaro_di_savena_monossido_in_un_ristorante_1_morto_e_11_feriti_anche_quattro_soccorritori-15814587/",
+      "excerpt": "Tra i feriti, non in pericolo di vita, anche quattro soccorritori",
       "publishedAt": "2026-11-30T00:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Garlasco: che cos’è la revisione del processo, come funziona e cosa può succedere a Stasi",
-      "url": "https://www.lastampa.it/cronaca/2026/11/30/news/garlasco-revisione-processo-stasi-cos-e-come-funziona-15813889/",
-      "excerpt": "La richiesta della procura generale di Milano non cancella i sedici anni inflitti ad Alberto Stasi per l’omicidio di Chiara Poggi. Apre invece una procedura straordinaria",
+      "title": "“Sono pronto a spararle”, l’Ai intuisce il pericolo e fa scattare l’allarme: salvata una donna",
+      "url": "https://www.lastampa.it/esteri/2026/11/30/news/sono_pronto_a_spararle_l_ai_intuisce_il_pericolo_e_fa_scattare_l_allarme_salvata_una_donna-15814436/",
+      "excerpt": "Il caso in Israele: arrestato un 41enne che aveva interrogato una chat per avere consigli su come privare la moglie della libertà",
       "publishedAt": "2026-11-30T00:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Garlasco, perquisiti gli ex legali di Sempio. Sei indagati per la “compravendita” delle indagini",
-      "url": "https://www.lastampa.it/cronaca/2026/11/30/news/garlasco_perquisizioni_a_casa_degli_ex_avvocati_di_sempio-15813563/",
-      "excerpt": "Il blitz dei carabinieri negli studi di Grassi e Soldani",
+      "title": "Sarkozy condannato a 5 anni per associazione a delinquere, ma per ora non andrà in carcere",
+      "url": "https://www.lastampa.it/esteri/2026/11/30/news/sarkozy_condanna_fondi_libici_cassazione-15814117/",
+      "excerpt": "La Corte d'appello conferma la condanna a cinque anni per l'ex presidente francese, accusato di aver finanziato illegalmente la campagna elettorale del 2007 con fondi libici. È la sua terza condanna, farà ricorso in Cassazione",
       "publishedAt": "2026-11-30T00:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Bonifici istantanei, da gennaio la rivoluzione: ecco cosa cambia e come tutelarsi",
-      "url": "https://www.lastampa.it/tuttosoldi/2026/11/30/news/bonifici_istantanei_gennaio_nuove_regole_truffe-15811648/",
-      "excerpt": "Da gennaio al via le nuove regole per i bonifici istantanei estesi in Europa, ma il rischio di truffe resta dietro l’angolo. Prevista una stretta per sventarle con più responsabilità per banche e piattaforme. Gli analisti: “Servono verifiche”",
+      "title": "Donna trovata morta a Prima Porta, i carabinieri diffondono due foto dei calzini per identificarla",
+      "url": "https://www.lastampa.it/cronaca/2026/11/30/news/donna_trovata_morta_a_prima_porta_i_carabinieri_diffondono_due_foto_per_identificarla-15814282/",
+      "excerpt": "La giovane, di un'età apparente compresa tra i 22 e i 27 anni, è stata trovata nuda e senza vita alla periferia della Capitale il 28 novembre",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Meloni-Merz, divisi su bilancio e migranti. Il cancelliere: “Aumenteremo i trasferimenti in Italia”",
+      "url": "https://www.lastampa.it/politica/2026/11/30/news/incontro_meloni_merz_palazzo_chigi_migranti_bilancio_ue-15814104/",
+      "excerpt": "L’incontro a Palazzo Chigi. I leader ammettono le distanze sulle priorità del budget Ue. Sui “dublinanti” il tedesco gela la premier",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La Russa “ammonisce” il giornalista Berizzi: l'opposizione insorge, scoppia il caso",
+      "url": "https://www.lastampa.it/politica/2026/11/30/news/la_russa_ammonisce_il_giornalista_berizzi_l_opposizione_insorge_scoppia_il_caso-15814515/",
+      "excerpt": "Il cronista sotto scorta per minacce da estremisti di destra. Il cdr di Repubblica: «Ironie inquietanti». La replica del portavoce: «Vada al Var a rivedere»",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "A Milano il centrodestra continua a far polemica sugli alberi di Natale (e li porta in aula)",
+      "url": "https://www.lastampa.it/milano/2026/11/30/news/milano_centrodestra_polemica_albero_natale_dono-15814289/",
+      "excerpt": "Fratelli d’Italia e Lega hanno addobbato un albero in piazza della Scala: «Il Natale non si tocca»",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "L’avvocato della famiglia Genini: “Pamela poteva essere salvata, servivano protocolli di tutela”",
+      "url": "https://www.lastampa.it/cronaca/2026/11/30/news/femminicidio_pamela_genini_legale_famiglia_protocolli_tutela-15814163/",
+      "excerpt": "Nella quinta udienza del processo per l’omicidio della 29enne di Strozza (Bergamo) i testimoni hanno ripercorso le violenze subite dalla giovane per mano dell’imputato, il suo ex fidanzato Gianluca Soncin",
       "publishedAt": "2026-11-30T00:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -53,241 +284,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Spagna, Sánchez si dimette da segretario del Psoe e lascia il Parlamento. Pp + Vox hanno la maggioranza assoluta",
-      "url": "https://www.lastampa.it/esteri/2026/11/30/diretta/risultati_elezioni_spagna_vincitori_estrema_destra_popolari-15813609/",
-      "excerpt": "Il Pp si conferma il vincitore delle elezioni spagnole con 132 seggi, Vox in crescita se ne aggiudica 52. Affluenza al 78%, record dal 1982. Feijóo: «Abbiamo abbattuto il muro»",
+      "title": "La luce dei libri e il buio del mondo: al Salone di Torino “Ogni cosa è illuminata”",
+      "url": "https://www.lastampa.it/torino/2026/11/30/news/salone_libro_ogni_cosa_e_illuminata-15814398/",
+      "excerpt": "Svelato il tema dell’edizione 2027 della buchmesse",
       "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Borsa di Madrid in positivo dopo la vittoria della destra. In Europa occhi sul tech",
-      "url": "https://www.lastampa.it/economia/2026/11/30/news/borsa_madrid_elezioni_spagna_2026_rialzo_banche-15813746/",
-      "excerpt": "Gli analisti non disdegnano la vittoria dei Popolari. Pesa l’incognita Vox. Vola il settore bancario. I listini del Vecchio Continente guardano ai tecnologici",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Catalogna, il voto disarma i separatisti",
-      "url": "https://www.lastampa.it/esteri/2026/11/30/news/spagna_catalogna_elezioni_separatisti_puigdemont_vox-15813704/",
-      "excerpt": "Il partito di Puigdemont arretra e viene scavalcato da Vox nei consensi. Avanza la sinistra repubblicana, ma gli indipendentisti non sono più decisivi a Madrid",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Da esperimento a rivoluzione: come ChatGPT ha cambiato le nostre vite in quattro anni",
-      "url": "https://www.lastampa.it/tech/2026/11/30/news/chatgpt_anniversario_quattro_vite_cambiate-15813847/",
-      "excerpt": "Lanciato il 30 novembre 2022, oggi è usato da più di 1,2 miliardi di persone. Dietro il successo ci sono però perdite miliardarie, cause legali, un mercato del lavoro che si restringe per i più giovani e un complesso rapporto tra ciò che è vero e verosimile",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Avvocato italiano spara alla moglie e un altro uomo e poi si suicida a Miami: i due sono gravi",
-      "url": "https://www.lastampa.it/cronaca/2026/11/30/news/miami_sparatoria_south_beach_avvocato_italiano_valerio_migliorini-15813731/",
-      "excerpt": "Valerio Migliorini era originario di Adria, provincia di Rovigo",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Allergica al latte, muore a quattordici anni dopo un trancio di pizza",
-      "url": "https://www.lastampa.it/cronaca/2026/11/30/news/allergica_al_lattosio_muore_a_quattordici_anni_dopo_un_trancio_di_pizza-15813580/",
-      "excerpt": "Napoli, la ragazzina aveva tolto il formaggio dalla margherita. Lo shock anafilattico è stato causato dai residui di mozzarella",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Sei mesi e centinaia di provini per trovare la nuova Raffaella Carrà. Ma il nome è ancora top secret",
-      "url": "https://www.lastampa.it/spettacoli/2026/11/30/news/raffaella_carra_musical_teatro_nazionale_milano_chi_e-15813382/",
-      "excerpt": "A Roma e Milano l’anno prossimo adrà in scena il primo biographical musical dedicato alla vita e alla carriera dell’artista",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il caso Cottolengo, l’ospedale dove i pazienti non sono numeri",
-      "url": "https://www.lastampa.it/torino/rubriche/un-mondo-di-salute/2026/11/28/news/cottolengo_divina_provvidenza_salute-15812451/",
-      "excerpt": "Una struttura, nel cuore di Torino, in cui il privato è davvero a supporto del pubblico",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "“Vorrei un vino da 30 euro per una cena di pesce…”. Ci pensa l’Ai e in un giorno arriva a casa",
-      "url": "https://www.lastampa.it/sapore/2026/11/30/news/vino_ecommerce_enoteca_on_line_sommelier_virtuale_intelligenza_artificiale-15813195/",
-      "excerpt": "Dalla scelta della bottiglia all’abbinamento con il cibo, fino al budget: Vinalto.it lancia un enotecario virtuale mentre l’avatar racconta i vini. Il patron Luca Carraresi: «Vogliamo trasferire nel digitale il valore umano della consulenza»",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "I pugni di Spalletti: sta sfasciando tutto (e tutti)?",
-      "url": "https://www.lastampa.it/sport/2026/11/30/news/i_pugni_di_spalletti_sta_sfasciando_tutto_e_tutti-15813883/",
-      "excerpt": "Il duro attacco a Kolo Muani, proprio mentre Bremer sottolinea che non è utile cercare colpevoli, rischia di essere il segnale di quanto la situazione possa diventare irrecuperabile",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Vavassori, quando il doppio vuol dire fiducia",
-      "url": "https://www.lastampa.it/sport/2026/11/30/news/andrea_vavassori_doppio_coppa_davis_chi_e-15813872/",
-      "excerpt": "Protagonista del trionfo in Davis, Andrea è cresciuto nel campo costruito dal nonno ed è allenato dal papà. Cambiano i compagni in campo, ma lui si conferma Mr affidabilità",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Gattuso e Gasperini in versione U2, per l’uragano Kolo Muani si scomoda Dylan",
-      "url": "https://www.lastampa.it/sport/2026/11/30/news/pagellone_serie_a_gattuso_gasperini_kolo_muani-15813682/",
-      "excerpt": "Lo juventino rifila un pugno in stile Carter, lo attendono pene severe. Lautaro è un Toro Loco. Provedel e Mandas cantano Ligabue. D’Aversa meglio degli ZZ Top: cheap sunglasses. Ecco i voti, i protagonisti e la playlist del 13° turno di campionato",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Ticket per Milano, a Torino sale Marrone: Meloni ora stringe sui candidati sindaco",
-      "url": "https://www.lastampa.it/politica/2026/11/30/news/ticket_per_milano_a_torino_sale_marrone_meloni_ora_stringe_sui_candidati_sindaco-15813484/",
-      "excerpt": "Mercoledì possibile vertice dei leader, ma aumentano le fibrillazioni. Lupi: “Chiediamo pari dignità”",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il partito trasversale degli under 35: “Il 20% dei candidati alle elezioni sia nato dopo il 1992”",
-      "url": "https://www.lastampa.it/politica/2026/11/30/news/giovani_dentro_elezioni_politiche_2027_candidati_under_35-15813652/",
-      "excerpt": "Nasce la rete Giovani Dentro. Dal primo dicembre il confronto con i leader in vista delle elezioni politiche 2027. Il promotore Yari Russo: “Posti eleggibili alla Camera. Monitoreremo percentuali e posizioni nelle liste”",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Sindaci pronti a disertare la cerimonia: i tornanti del Tenda diventano un caso tra Italia e Francia",
-      "url": "https://www.lastampa.it/cuneo/2026/11/30/news/sindaci_disertano_la_francia-15813284/",
-      "excerpt": "L’inaugurazione prevista sabato alla presenza del ministro dei Trasporti di Parigi Tabarot e del viceministro Rixi. L’iniziativa di protesta degli amministratori locali decisa anche dopo la bocciatura della proposta avanzata dall’Italia dell’apertura del tunnel 24 ore",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Albania, la polizia lancia lacrimogeni dai droni sulla folla: le immagini da Tirana",
-      "url": "https://www.lastampa.it/esteri/2026/11/30/video/tirana_albania_polizia_lacrimogeni_droni_video-15813636/",
-      "excerpt": "Lacrimogeni dal cielo. Durante le proteste antigovernative a Tirana, la polizia albanese ha utilizzato anche droni per disperdere la folla in piazza Skanderbeg, come documentano le emittenti locali. Le manifestazioni per chiedere le dimissioni del premier Edi Rama sono proseguite domenica 29 novembre. Secondo il minist",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La crisi di Nvidia scuote i titoli tecnologici: comprare sui ribassi o vendere?",
-      "url": "https://www.lastampa.it/tuttosoldi/2026/11/30/news/la_crisi_di_nvidia_scuote_i_titoli_tecnologici_comprare_sui_ribassi_o_vendere-15813639/",
-      "excerpt": "Gli analisti si dividono sulle prospettive dell’intelligenza artificiale. Dai rischi di indebitamento alla redditività delle aziende, i segnali da valutare prima di investire",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Isabelle Huppert a Torino, dalla contessa sanguinaria al nuovo film con Dario Argento",
-      "url": "https://www.lastampa.it/spettacoli/2026/11/30/video/isabelle_huppert_torino_film_festival_contessa_sanguinaria_nuovo_film_dario_argento-15813559/",
-      "excerpt": "Dalla contessa vampira al maestro dell’horror. Isabelle Huppert, ospite il 29 novembre della 44ª edizione del Torino Film Festival, ha ricevuto la Stella della Mole e presentato fuori concorso The Blood Countess, il film di Ulrike Ottinger ispirato alla leggenda della contessa ungherese Erzsébet Báthory. L’attrice fran",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Josh Safdie e Abel Ferrara: due generazioni, la stessa febbre",
-      "url": "https://www.lastampa.it/torino/speciali/torino-film-festival/2026/11/30/news/josh_safdie_e_abel_ferrara_due_generazioni_la_stessa_febbre-15813441/",
-      "excerpt": "Il regista premiato oggi con la Stella della Mole",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Andy Garcia: “Il mio detective nato aiutando la figlia a fare i compiti a casa”",
-      "url": "https://www.lastampa.it/torino/speciali/torino-film-festival/2026/11/30/news/andy_garcia_diamond_intervista-15813430/",
-      "excerpt": "L’attore ha presentato il noir “Diamond” di cui è regista",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il microfono non funziona, Papa Leone XIV scherza con i fedeli in romanesco",
-      "url": "https://www.lastampa.it/roma/2026/11/30/video/il_microfono_non_funziona_papa_leone_xiv_scherza_con_i_fedeli_in_romanesco-15813568/",
-      "excerpt": "Una battuta in romanesco. Durante la visita pastorale del 29 novembre alla parrocchia di San Carlo da Sezze, ad Acilia, nella periferia sud di Roma, Papa Leone XIV scherza per un problema con il microfono. Superato l’intoppo, il Pontefice coinvolge bambine e bambini del catechismo in un dialogo sulla prima domenica di ",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Littizzetto, la letterina alle donne afghane: il finale sul femminismo è da standing ovation",
-      "url": "https://www.lastampa.it/spettacoli/2026/11/30/video/luciana_littizzetto_letterina_donne_afghane_femminismo-15813919/",
-      "excerpt": "Dalle donne afghane a quelle che subiscono violenza in Italia. Nella puntata del 29 novembre di Che tempo che fa, sul Nove, Luciana Littizzetto dedica la sua letterina ai diritti negati. Lo spunto è la denuncia della cancellazione dei nomi delle donne dai documenti sanitari nella provincia afghana di Balkh, dove le aut",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Sanremo 2027, i Jalisse in gara dopo 29 no? La risposta di De Martino spiazza Fazio",
-      "url": "https://www.lastampa.it/spettacoli/speciali/festival-di-sanremo/2026/11/30/video/sanremo_2027_de_martino_arisa_esclusa_jalisse-15813742/",
-      "excerpt": "Il mistero dei Jalisse. Ospite di Che tempo che fa domenica 29 novembre, Stefano De Martino conferma l’assenza di Arisa a Sanremo 2027, ma non esclude il ritorno in gara dei Jalisse dopo 29 candidature respinte. Il direttore artistico scherza anche sulla partecipazione dei The Kolors e sulla reunion dei Måneskin. I nom",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Le falle del protocollo rosa. Dai giudici agli ospedali così le donne restano sole",
-      "url": "https://www.lastampa.it/inchieste-spotlight/2026/11/30/news/inchiesta_protocollo_rosa_case_protette_soroptimist-15813407/",
-      "excerpt": "Il calvario di Anna, trent’anni: dopo una notte choc se ne va dall’ospedale. Altro problema, i tempi: anche sette anni per una sentenza di primo grado",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Quando il porto sicuro di un adolescente è un piatto caldo in cucina",
-      "url": "https://www.lastampa.it/speciale/cultura/fuoriclasse/2026/11/30/news/quando_il_porto_sicuro_di_un_adolescente_e_un_piatto_caldo_in_cucina-15813572/",
-      "excerpt": "Domani in edicola con La Stampa l’inserto «Fuoriclasse»",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Patrimoniale, un italiano su due è favorevole. Elettori di centrodestra divisi",
-      "url": "https://www.lastampa.it/economia/2026/11/30/news/patrimoniale_un_italiano_su_due_e_favorevole_a_frenare_sono_gli_elettori_di_lega_e_fi-15813446/",
-      "excerpt": "Il 12% dei contribuenti ha paura di essere colpito dalla tassa. Il 24% teme la fuga dei capitali all’estero",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Investita sulle strisce a Desenzano del Garda, il dramma di Irina Arman morta a 15 anni",
-      "url": "https://www.lastampa.it/alessandria/2026/11/30/news/investita_ragazzi_quindici_anni_desenzano_garda-15813470/",
-      "excerpt": "La ragazza di Spinetta Marengo era stata ricoverata all’ospedale di Brescia",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Uccise la madre con la sparachiodi dopo la lite per la cascina: Paolo Ferri condannato a 18 anni",
-      "url": "https://www.lastampa.it/torino/2026/11/30/news/delitto_caselle_movente_omicidio_paolo_ferri-15813769/",
-      "excerpt": "La Corte d’Assise ha espresso il suo verdetto sul quarantenne di Caselle che ha ammazzato Luciana Cat Berro. Il conflitto sulle proprietà di famiglia e le conclusioni della perizia psichiatrica",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "“Siamo schiavi in casa nostra”: cresce l’esercito dei genitori maltrattati",
-      "url": "https://www.lastampa.it/torino/2026/11/30/news/genitori_maltrattati_figli_dipendenza_droga_crack_violenza_denunce-15813689/",
-      "excerpt": "In aumento estorsioni e aggressioni da parte dei figli dipendenti dal crack e altre sostanze",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Treni Cuneo- Ventimiglia, un’odissea. Arrivano le scuse di Trenitalia Piemonte",
-      "url": "https://www.lastampa.it/cuneo/2026/11/30/news/proteste_treni_cuneo_ventimiglia_limone_scuse_trenitalia-15813698/",
-      "excerpt": "Binari interrotti, bus sostitutivi, convogli cancellati e confusione per i passeggeri: colpa dei lavori tra Limone e Cuneo e la frana ad Airole",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Treccani, “coraggio” è la parola del 2026: “Uno stimolo davanti alle incertezze crescenti”",
-      "url": "https://www.lastampa.it/cronaca/2026/11/30/news/treccani-parola-anno-2026-coraggio-significato-15813892/",
-      "excerpt": "L’Istituto dell’Enciclopedia Italiana invita a considerarlo non soltanto come una forza a cui attingere nei momenti difficili, ma come una virtù da esercitare ogni giorno",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Dopo il Black Friday arrivano il Cyber Monday e il Travel Tuesday: è corsa alle nuove offerte",
-      "url": "https://www.lastampa.it/cronaca/2026/11/30/news/cyber_monday_travel_tuesday_2026_offerte_online_viaggi-15813772/",
-      "excerpt": "La stagione degli sconti si sposta sul web: dall’e-commerce al mondo dei viaggi. Tra le compagnie interessate anche EasyJet, ITA Airways e Italo",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Giappone, i ladri di rame prendono di mira templi e santuari",
-      "url": "https://www.lastampa.it/esteri/2026/11/30/news/giappone_ladri_di_rame_templi_buddisti_e_santuari-15813833/",
-      "excerpt": "Pannelli di copertura, lamine e cavi elettrici rubati dai luoghi sacri. Come succede nei cimiteri italiani",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Meloni, stoccata alla sinistra italiana: “Hanno perso il loro idolo. Felice per i nostri amici”",
-      "url": "https://www.lastampa.it/esteri/2026/11/30/news/elezioni-spagna-meloni-abascal-sconfitta-sanchez-equilibri-europa-15813525/",
-      "excerpt": "La premier festeggia Vox: “Pronti a lavorare insieme”. FdI ironizza su Sánchez",
-      "publishedAt": "2026-11-29T00:00:00Z",
       "dateEvidence": "feed:published"
     }
   ],
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.03
+  "durationSeconds": 1.05
 }

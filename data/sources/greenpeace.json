@@ -4,7 +4,7 @@
   "sourceId": "greenpeace",
   "originUrl": "https://www.greenpeace.org/italy/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-30T12:22:51.580859Z",
+  "collectedAt": "2026-12-01T05:10:42.884735Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -15,13 +15,6 @@
       "url": "https://www.greenpeace.org/italy/storia/32347/antibiotici-allevamenti-intensivi-italia/",
       "excerpt": "In Italia, la vendita di antibiotici negli allevamenti intensivi supera del 73% la media europea. E le conseguenze le pagano salute e ambiente.",
       "publishedAt": "2026-11-19T11:51:28Z",
-      "dateEvidence": "html:publication-time"
-    },
-    {
-      "title": "Plastica e pesca: le minacce invisibili che mettono in pericolo tartarughe, delfini e cetacei - Greenpeace Italia",
-      "url": "https://www.greenpeace.org/italy/storia/32432/plastica-e-pesca-minacce-tartarughe-delfini-e-cetacei/",
-      "excerpt": "I ricercatori del Dipartimento di Biomedicina Comparata e Alimentazione dell'Università di Padova ci hanno accompagnato alla scoperta di dati scientifici che raccontano una realtà spesso ignorata.",
-      "publishedAt": "2026-11-16T12:55:50Z",
       "dateEvidence": "html:publication-time"
     }
   ],
@@ -67,7 +60,7 @@
       "status": 200
     }
   ],
-  "message": "2 notizie recenti con data verificata; copertura parziale.",
+  "message": "1 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.greenpeace.org/italy/cosa-puoi-fare-tu/firma-le-petizioni/",
@@ -79,5 +72,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.greenpeace.org/italy/",
-  "durationSeconds": 4.6
+  "durationSeconds": 4.71
 }

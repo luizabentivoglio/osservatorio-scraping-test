@@ -4,92 +4,20 @@
   "sourceId": "partito-liberaldemocratico",
   "originUrl": "https://partitoliberaldemocratico.com/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-30T12:23:14.718169Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "trafilatura",
+  "collectedAt": "2026-12-01T05:11:03.557566Z",
+  "status": "blocked",
+  "diagnosticCode": "robots_disallowed",
+  "method": "html",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "Il partito_liberaldemocratico ha depositato alcuni emendamenti alla Legge di Bilancio",
-      "url": "https://partitoliberaldemocratico.com/il-partito_liberaldemocratico-ha-depositato-alcuni-emendamenti-alla-legge-di-bilancio/",
-      "excerpt": "Il partito_liberaldemocratico ha depositato alcuni emendamenti alla Legge di Bilancio Partito Liberaldemocratico",
-      "publishedAt": "2026-11-28T15:57:22Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "⚡ Il 24 novembre si è svolta la seconda asta MACSE, e il risultato è chiaro: qua",
-      "url": "https://partitoliberaldemocratico.com/%e2%9a%a1-il-24-novembre-si-e-svolta-la-seconda-asta-macse-e-il-risultato-e-chiaro-qua/",
-      "excerpt": "⚡ Il 24 novembre si è svolta la seconda asta MACSE, e il risultato è chiaro: qua Partito Liberaldemocratico",
-      "publishedAt": "2026-11-27T14:38:51Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Basta soldi buttati su misure inutili e populiste. Te lo spiegano i giovani del",
-      "url": "https://partitoliberaldemocratico.com/basta-soldi-buttati-su-misure-inutili-e-populiste-te-lo-spiegano-i-giovani-del/",
-      "excerpt": "Basta soldi buttati su misure inutili e populiste. Te lo spiegano i giovani del Partito Liberaldemocratico",
-      "publishedAt": "2026-11-25T14:07:17Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "25 novembre. La libertà delle donne non si difende a geografia variabile. Non es",
-      "url": "https://partitoliberaldemocratico.com/25-novembre-la-liberta-delle-donne-non-si-difende-a-geografia-variabile-non-es/",
-      "excerpt": "25 novembre. La libertà delle donne non si difende a geografia variabile. Non es Partito Liberaldemocratico",
-      "publishedAt": "2026-11-25T07:11:39Z",
-      "dateEvidence": "jsonld:datePublished"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://partitoliberaldemocratico.com/robots.txt",
       "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/il-partito_liberaldemocratico-ha-depositato-alcuni-emendamenti-alla-legge-di-bilancio/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/%e2%9a%a1-il-24-novembre-si-e-svolta-la-seconda-asta-macse-e-il-risultato-e-chiaro-qua/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/basta-soldi-buttati-su-misure-inutili-e-populiste-te-lo-spiegano-i-giovani-del/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/25-novembre-la-liberta-delle-donne-non-si-difende-a-geografia-variabile-non-es/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/proposte/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/tesseramento/",
-      "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [
-    {
-      "url": "https://partitoliberaldemocratico.com/proposte/",
-      "title": "Le Nostre Campagne",
-      "h1": "Proposte concrete",
-      "dates": []
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/tesseramento/",
-      "title": "Tesseramento",
-      "h1": "T e s s e r a m e n t o",
-      "dates": []
-    }
-  ],
-  "candidateCount": 9,
-  "datedCount": 4,
-  "listingUrl": "https://partitoliberaldemocratico.com/",
-  "durationSeconds": 3.73
+  "message": "Percorso escluso da robots.txt",
+  "httpStatus": null,
+  "failedUrl": "https://partitoliberaldemocratico.com/",
+  "durationSeconds": 0.33
 }

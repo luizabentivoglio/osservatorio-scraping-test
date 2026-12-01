@@ -4,23 +4,37 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-30T12:23:14.196474Z",
+  "collectedAt": "2026-12-01T05:11:01.277233Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.governo.it/feed/rss",
   "items": [
     {
+      "title": "Procedura di selezione per lo sviluppo economico all’interno delle categorie per il personale della Presidenza del Consiglio dei Ministri",
+      "url": "https://www.governo.it/it/articolo/procedura-di-selezione-lo-sviluppo-economico-all-interno-delle-categorie-il-personale-2",
+      "excerpt": "È indetta una procedura di selezione per gli sviluppi economici all’interno delle categorie funzionali A e B, riservata al personale dei ruoli della Presidenza del Consiglio dei Ministri, con decorrenza 1° gennaio 2026.",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dichiarazione congiunta Italia-Germania",
+      "url": "https://www.governo.it/it/articolo/dichiarazione-congiunta-italia-germania/33215",
+      "excerpt": "Dichiarazione congiunta Italia-Germania, adottata oggi in occasione dell’incontro bilaterale tra il Presidente del Consiglio Giorgia Meloni e il Cancelliere federale tedesco Friedrich Merz, sullo stato di attuazione del Piano d’Azione, rinnovato in occasione del XXXIII Vertice intergovernativo, svoltosi a Roma il 23 ge",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
       "title": "PNRR, via libera all’ultima rata da 28,4 miliardi",
       "url": "https://www.governo.it/it/articolo/pnrr-libera-all-ultima-rata-da-284-miliardi-l-italia-centra-tutti-gli-obiettivi-e-incassa",
-      "excerpt": "PNRR, via libera all’ultima rata da 28,4 miliardi: l’Italia centra tutti gli obiettivi e incassa 194,4 miliardi. Meloni: \"Sfida vinta, orgogliosi dell’Italia\" [...]",
+      "excerpt": "PNRR, via libera all’ultima rata da 28,4 miliardi: l’Italia centra tutti gli obiettivi e incassa 194,4 miliardi. Meloni: \"Sfida vinta, orgogliosi dell’Italia\"",
       "publishedAt": "2026-11-30T00:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
       "title": "Incontro con il Cancelliere della Repubblica Federale di Germania",
       "url": "https://www.governo.it/it/articolo/incontro-con-il-cancelliere-della-repubblica-federale-di-germania/33211",
-      "excerpt": "In corso l'incontro del Presidente del Consiglio, Giorgia Meloni, con il Cancelliere della Repubblica Federale di Germania, Friedrich Merz, a Palazzo Chigi.",
+      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, ha ricevuto oggi a Palazzo Chigi, il Cancelliere della Repubblica Federale di Germania, Friedrich Merz. Al termine dell'incontro i due Leader hanno rilasciato le dichiarazioni congiunte alla stampa.",
       "publishedAt": "2026-11-30T00:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -65,20 +79,6 @@
       "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, ha partecipato a Bruxelles alla riunione straordinaria del Consiglio europeo. Questa mattina, insieme al Presidente della Romania, Nicușor Dan, ha co-presieduto un incontro dei Leader del gruppo degli \"Amici della Coesione\". Successivamente, il Presidente Meloni ha tenuto un",
       "publishedAt": "2026-11-26T00:00:00Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Comunicato stampa del Consiglio dei Ministri n. 200",
-      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-200/33190",
-      "excerpt": "Il Consiglio dei Ministri si è riunito mercoledì 25 novembre 2026, alle ore 15.47 a Palazzo Chigi, sotto la presidenza del Presidente Giorgia Meloni. Segretario, il Sottosegretario alla Presidenza Alfredo Mantovano. ٠٠٠٠٠",
-      "publishedAt": "2026-11-25T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Consiglio dei Ministri n. 200",
-      "url": "https://www.governo.it/it/articolo/consiglio-dei-ministri-n-200/33184",
-      "excerpt": "Si è svolta, a Palazzo Chigi, la riunione del Consiglio dei Ministri. Nel comunicato stampa i provvedimenti approvati.",
-      "publishedAt": "2026-11-25T00:00:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.24
+  "durationSeconds": 30.12
 }

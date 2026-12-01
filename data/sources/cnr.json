@@ -4,21 +4,163 @@
   "sourceId": "cnr",
   "originUrl": "https://www.cnr.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-30T12:22:31.961320Z",
-  "status": "error",
-  "diagnosticCode": "connection_error",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
-  "attempts": [],
-  "message": "SSLError",
-  "httpStatus": null,
-  "failedUrl": "https://www.cnr.it/robots.txt",
-  "durationSeconds": 0.92,
-  "attemptErrors": [
+  "collectedAt": "2026-12-01T05:10:20.298758Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://www.cnr.it/it/news/rss",
+  "items": [
+    {
+      "title": "\"La scienza si fa bella. Mostre interattive e itineranti, Exhibit per esposizioni permanenti, Iniziative per la scuola\" edizione 2026",
+      "url": "https://www.cnr.it/it/news/14855/la-scienza-si-fa-bella-mostre-interattive-e-itineranti-exhibit-per-esposizioni-permanenti-iniziative-per-la-scuola-edizione-2026",
+      "excerpt": "30/11/2026 . Cnr Edizioni ha pubblicato la quarta edizione de “La scienza si fa bella” il catalogo dedicato al racconto di oltre venticinque anni di esperienza nella comunicazione e nella divulgazione scientifica attraverso mostre interattive disponibili per l’organizzazione di itineranze sul territorio nazionale e int",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "TeleNitro: tre anni di sperimentazione in pieno campo ad Acerra- prospettive scientifiche al centro del confronto con gli operatori del settore",
+      "url": "https://www.cnr.it/it/news/14837/telenitro-tre-anni-di-sperimentazione-in-pieno-campo-ad-acerra-prospettive-scientifiche-al-centro-del-confronto-con-gli-operatori-del-settore",
+      "excerpt": "30/11/2026 . Proseguono le attività di ricerca e divulgazione del progetto europeo TeleNitro , dedicato allo sviluppo di soluzioni innovative per ridurre l'impiego di fertilizzanti azotati e promuovere la sostenibilità ambientale ed economica delle produzioni agricole",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Le tavolette dell'Età del Bronzo diventano un libro digitale. Nasce al CNR la prima edizione scientifica di testi cuneiformi interamente digitale",
+      "url": "https://www.cnr.it/it/news/14858/le-tavolette-dell-eta-del-bronzo-diventano-un-libro-digitale-nasce-al-cnr-la-prima-edizione-scientifica-di-testi-cuneiformi-interamente-digitale",
+      "excerpt": "30/11/2026 . È online DAPCA, il Digital Atlas of Peripheral Cuneiform Archives , coordinato dall'Istituto di studi sul Mediterraneo del CNR ( CNR-ISMed ) insieme all'Universität Heidelberg, all'Universidad de Alcalá, all'Universität Tübingen e al CSIC di Madrid. Raccoglie i testi in accadico degli archivi della Siria d",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "CNR and FAO discuss areas of potential common interest",
+      "url": "https://www.cnr.it/it/news/14859/cnr-and-fao-discuss-areas-of-potential-common-interest",
+      "excerpt": "26/11/2026 . A meeting was held today at the headquarters of the National Research Council of Italy (CNR) between its President, Andrea Lenzi, and Charles Spillane, FAO Chief Scientist",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "CNR e FAO a confronto su temi di possibile interesse comune",
+      "url": "https://www.cnr.it/it/news/14857/cnr-e-fao-a-confronto-su-temi-di-possibile-interesse-comune",
+      "excerpt": "26/11/2026 . Presso la sede del Consiglio Nazionale delle Ricerche si è svolto un incontro tra il Presidente Andrea Lenzi e Charles Spillane, Chief Scientist della FAO",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Gemine Vivone nominato IEEE Fellow. Un prestigioso riconoscimento internazionale",
+      "url": "https://www.cnr.it/it/news/14849/gemine-vivone-nominato-ieee-fellow-un-prestigioso-riconoscimento-internazionale",
+      "excerpt": "25/11/2026 . Gemine Vivone, Primo Ricercatore presso il Consiglio Nazionale delle Ricerche - Istituto di Metodologie Integrate per l'Osservazione della Terra (CNR-IMIOT), è stato nominato IEEE Fellow. Il prestigioso riconoscimento conferito dall'Institute of Electrical and Electronics Engineers (IEEE) premia i suoi con",
+      "publishedAt": "2026-11-26T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Gemine Vivone named IEEE Fellow. A prestigious international recognition",
+      "url": "https://www.cnr.it/it/news/14851/gemine-vivone-named-ieee-fellow-a-prestigious-international-recognition",
+      "excerpt": "25/11/2026 . Gemine Vivone, Senior Researcher at the National Research Council of Italy – Institute of Integrated Methodologies for Earth Observation (CNR-IMIOT), has been elevated to the grade of IEEE Fellow. This prestigious recognition, awarded by the Institute of Electrical and Electronics Engineers (IEEE), acknowl",
+      "publishedAt": "2026-11-26T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "25° Congresso Nazionale Associazione italiana di telemedicina e informatica medica",
+      "url": "https://www.cnr.it/it/news/14847/25-congresso-nazionale-associazione-italiana-di-telemedicina-e-informatica-medica",
+      "excerpt": "27/11/2026 . Il 25° Congresso AITIM apre a Pisa il 27 novembre prossimo. Per due giorni si discuterà di IA e Robotica. Tecnologie, persone società per una sanità più umana. Si confronteranno ricercatori ed esperti sull’uso delle tecnologie innovative nella ricerca e nella pratica clinica in discipline quali la neurolog",
+      "publishedAt": "2026-11-25T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "In collaborazione con il CNR nasce la rete ISTALAMTU della Biblioteca Nazionale del Qatar per rafforzare la condivisione delle risorse nella regione MENA (Middle East and North Africa)",
+      "url": "https://www.cnr.it/it/news/14815/in-collaborazione-con-il-cnr-nasce-la-rete-istalamtu-della-biblioteca-nazionale-del-qatar-per-rafforzare-la-condivisione-delle-risorse-nella-regione-mena-middle-east-and-north-africa",
+      "excerpt": "25/11/2026 . Sostenuta dal Fondo per l’impatto e l’innovazione dell’IFLA, l’iniziativa mira a promuovere la collaborazione, sviluppare capacità professionali ed espandere l’accesso equo all’informazione accademica. Per raggiungere questo obiettivo, ISTALAMTU opera in stretta collaborazione con l'Area Territoriale di Ri",
+      "publishedAt": "2026-11-25T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Workshop Italia-Corea sui semiconduttori ad ampia banda proibita",
+      "url": "https://www.cnr.it/it/news/14842/workshop-italia-corea-sui-semiconduttori-ad-ampia-banda-proibita",
+      "excerpt": "25/11/2026 . Si è svolto il 24 novembre 2026, presso la Kwangwoon University di Seul (Corea del Sud), il First Italo-Korean Workshop on (U)WBG Semiconductors, organizzato in modalità ibrida con la partecipazione del CNR-Istituto di Microelettronica e Microsistemi (CNR-IMM) di Catania. L'iniziativa si inserisce nell'amb",
+      "publishedAt": "2026-11-25T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "IL CUG-CNR ricorda la Giornata internazionale per l'eliminazione della violenza contro le donne",
+      "url": "https://www.cnr.it/it/news/14848/il-cug-cnr-ricorda-la-giornata-internazionale-per-l-eliminazione-della-violenza-contro-le-donne",
+      "excerpt": "25/11/2026 . Il 25 novembre ricorre la Giornata internazionale per l’eliminazione della violenza contro le donne, istituita dalle Nazioni Unite nel 1999. La Convenzione di Istanbul riconosce questa violenza come una violazione dei diritti umani. Il Comitato Unico di Garanzia del CNR è impegnato nel promuovere un cambia",
+      "publishedAt": "2026-11-25T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il Presidente Andrea Lenzi al Convegno di presentazione del Rapporto SA-IA \"Salute & Sanità nell'era dell'Intelligenza Artificiale\"",
+      "url": "https://www.cnr.it/it/news/14845/il-presidente-andrea-lenzi-al-convegno-di-presentazione-del-rapporto-sa-ia-salute-sanita-nell-era-dell-intelligenza-artificiale",
+      "excerpt": "25/11/2026 . Il Presidente Andrea Lenzi è intervenuto con una Keynote Speech al Convegno di presentazione del Rapporto SA-IA – Salute & Sanità nell’era dell’Intelligenza Artificiale svolto mercoledì 25 novembre presso l’Auditorium del Ministero della Salute “Cosimo Piccinno” a Roma",
+      "publishedAt": "2026-11-25T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il contributo di CNR-IBBA per lo sviluppo di cibi più sicuri",
+      "url": "https://www.cnr.it/it/news/14825/il-contributo-di-cnr-ibba-per-lo-sviluppo-di-cibi-piu-sicuri",
+      "excerpt": "25/11/2026 . Nei prodotti alimentari a base di cereali, la concentrazione di asparagina libera nelle farine rappresenta il fattore chiave per la formazione di acrilammide durante la cottura. Una review coordinata da CNR-IBBA nell’ambito del consorzio internazionale ACRYRED riporta le strategie per selezionare genotipi ",
+      "publishedAt": "2026-11-25T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Al Cnr di Monterotondo il Council EMBL",
+      "url": "https://www.cnr.it/it/news/14844/al-cnr-di-monterotondo-il-council-embl",
+      "excerpt": "25/11/2026 . Nell'ambito dei lavori del Council EMBL -svolto quest'anno nella sede italiana dell'Infrastruttura istituita presso il Cnr di Monterotondo- è stata organizzata una visita al Campus e agli spazi EMBL attualmente in via di riqualificazione da parte dei 29 rappresentanti dei Paesi aderenti. Presente il Dirett",
+      "publishedAt": "2026-11-25T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Lanciata una Call for Chapters per l'edizione 2027 di Mediterranean Economies",
+      "url": "https://www.cnr.it/it/news/14843/lanciata-una-call-for-chapters-per-l-edizione-2027-di-mediterranean-economies",
+      "excerpt": "25/11/2026 .",
+      "publishedAt": "2026-11-25T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Bando AriSLA 2026: i progetti del CNR premiati",
+      "url": "https://www.cnr.it/it/news/14839/bando-arisla-2026-i-progetti-del-cnr-premiati",
+      "excerpt": "24/11/2026 . In occasione del convegno \"Eccellenza e sinergie nella ricerca sulla SLA’\", svolto a Milano lo scorso 19 e 20 novembre, Fondazione AriSLA ha annunciato i sei nuovi progetti selezionati per l'annualità 2026, finalizzati a sostenere la ricerca sulla Sclerosi Laterale Amiotrofica (SLA). Tra i progetti finanzi",
+      "publishedAt": "2026-11-24T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il presidente Lenzi riceve il \"Premio Roma Capitale della Chimica Italiana\"",
+      "url": "https://www.cnr.it/it/news/14838/il-presidente-lenzi-riceve-il-premio-roma-capitale-della-chimica-italiana",
+      "excerpt": "23/11/2026 . Il presidente Andrea Lenzi, nell’ambito dell’incontro ‘Roma Capitale della Chimica Italiana. La chimica che cura, nutre e innova il Paese’ ospitato nella sede centrale del CNR, ha ricevuto la medaglia “Premio Roma Capitale della Chimica Italiana”, assegnato a personalità e imprese distintesi per il contrib",
+      "publishedAt": "2026-11-23T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Conferenza annuale Istituto per i Sistemi Agricoli e Forestali del Mediterraneo - ISAFoM \"L'Innovazione nella Ricerca dei sistemi Agricoli e Forestali del Mediterraneo\"",
+      "url": "https://www.cnr.it/it/news/14832/conferenza-annuale-istituto-per-i-sistemi-agricoli-e-forestali-del-mediterraneo-isafom-l-innovazione-nella-ricerca-dei-sistemi-agricoli-e-forestali-del-mediterraneo",
+      "excerpt": "20/11/2026 . Si è svolta il 17 e 18 novembre 2026 presso la sala conferenze della Sede Centrale di Portici (NA) la Conferenza Annuale d'Istituto del CNR-ISAFoM, appuntamento che ha riunito i ricercatori delle quattro sedi di Portici, Rende, Catania e Perugia intorno a 25 relazioni scientifiche suddivise in cinque sessi",
+      "publishedAt": "2026-11-20T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Al via il progetto AURORA per studiare i misteri della circolazione abissale",
+      "url": "https://www.cnr.it/it/news/14829/al-via-il-progetto-aurora-per-studiare-i-misteri-della-circolazione-abissale",
+      "excerpt": "20/11/2026 . Il Cnr-Ismar è partner dell’iniziativa internazionale per indagare le complesse dinamiche di risalita delle acque profonde. Guidato dall’OGS e finanziato dal MUR, il progetto AURORA parte dagli abissi del Mar Ionio per osservare fenomeni globali attraverso strumenti innovativi e metodi all’avanguardia",
+      "publishedAt": "2026-11-20T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Giorgio Rossi Co-Chair del 10-Member-Group delle Nazioni Unite per la Scienza, la Tecnologia e l'Innovazione",
+      "url": "https://www.cnr.it/it/news/14827/giorgio-rossi-co-chair-del-10-member-group-delle-nazioni-unite-per-la-scienza-la-tecnologia-e-l-innovazione",
+      "excerpt": "19/11/2026 . Il Prof. Giorgio Rossi, professore presso il Dipartimento di Fisica dell’Università degli Studi di Milano, associato dell’Istituto Officina dei Materiali del CNR, Vice Presidente di Elettra Sincrotrone Trieste, e Coordinatore dell’infrastruttura di ricerca NFFA2050 (ESFRI Roadmap 2026), è stato nominato Co",
+      "publishedAt": "2026-11-19T00:00:00Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://www.cnr.it/robots.txt",
+      "status": 200
+    },
     {
       "url": "https://www.cnr.it/it/news/rss",
-      "code": "connection_error"
+      "status": 200
     }
-  ]
+  ],
+  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+  "durationSeconds": 10.22
 }

@@ -4,12 +4,26 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-30T12:22:21.774416Z",
+  "collectedAt": "2026-12-01T05:10:10.792170Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Le 21 Madri costituenti, la lettura scenica del Teatro Nazionale di Genova - Mercoledì alle 15 diretta webtv con lis",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64654",
+      "excerpt": "Mercoledì 2 dicembre, alle 15, la Sala della Regina di Montecitorio ospita «21», lettura scenica ...",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Sicurezza e salute nei luoghi di lavoro, audizione Calderone – Mercoledì alle 8.30 diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64645",
+      "excerpt": "Mercoledì 2 dicembre, alle ore 8.30, presso l’aula del IV piano di Palazzo San Macuto, la Commiss...",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
     {
       "title": "35° anniversario Associazione italiana armatori trasporto passeggeri - Martedì alle 9.30 diretta webtv - Messaggio di Fontana",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64609",
@@ -25,7 +39,7 @@
       "dateEvidence": "html:publication-label"
     },
     {
-      "title": "1981 - 2026: 45 anni di storia dell'Hiv - Martedì alle 11 diretta webtv - Saluto di Mulè",
+      "title": "1981 - 2026: 45 anni di storia dell'Hiv - Martedì alle 11 diretta webtv e canale satellitare - Saluto di Mulè",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64611",
       "excerpt": "Martedì 1 dicembre, alle ore 11, presso la Sala della Regina di Montecitorio si svolge il convegno ...",
       "publishedAt": "2026-11-30T00:00:00Z",
@@ -37,20 +51,6 @@
       "excerpt": "Martedì 1 dicembre, alle ore 12, presso l’aula del I piano di Palazzo San Macuto, la Commissione ...",
       "publishedAt": "2026-11-30T00:00:00Z",
       "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Audizioni su nuovo codice della strada – Martedì e mercoledì diretta webtv",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64613",
-      "excerpt": "La Commissione Trasporti svolge le seguenti audizioni nell’ambito dell’esame dello schema di d...",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Martedì audizioni su livelli essenziali assistenza, mercoledì su servizio civile persone anziane - Diretta webtv",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64614",
-      "excerpt": "Martedì 1 dicembre, la Commissione Affari sociali, in merito all'indagine conoscitiva sull’attua...",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "html:publication-label"
     }
   ],
   "attempts": [
@@ -60,6 +60,14 @@
     },
     {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64654",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64645",
       "status": 200
     },
     {
@@ -77,14 +85,6 @@
     {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64612",
       "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64613",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64614",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
-  "durationSeconds": 6.06
+  "durationSeconds": 4.34
 }

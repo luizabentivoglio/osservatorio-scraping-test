@@ -4,12 +4,19 @@
   "sourceId": "msf",
   "originUrl": "https://www.medicisenzafrontiere.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-30T12:23:04.476215Z",
+  "collectedAt": "2026-12-01T05:10:55.663875Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "HIV/MSF: “L’accesso al lenacapavir non può dipendere dalle decisioni di Gilead”",
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/hiv-msf-laccesso-al-lenacapavir-non-puo-dipendere-dalle-decisioni-di-gilead/",
+      "excerpt": "In occasione della Giornata mondiale contro l’AIDS, che ricorre domani, 1° dicembre, Medici Senza Frontiere torna a chiedere che il lenacapavir, un farmaco altamente efficace per la prevenzione dell’HIV, sia reso accessibile a un numero maggiore di persone in tutto il mondo. Un'innovazione ostacolata da prezzi inaccess",
+      "publishedAt": "2026-11-30T16:21:55Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Gaza, MSF: “Attacco mirato contro una nostra clinica, chiediamo indagini indipendenti”",
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/gaza-msf-attacco-mirato-contro-nostra-clinica-chiediamo-indagini-indipendenti/",
@@ -44,13 +51,6 @@
       "excerpt": "In Sud Sudan, MSF sospende temporaneamente le attività nella contea di Yei River, nello stato dell’Equatoria Centrale, per almeno tre mesi dopo che uomini armati hanno rapito un membro del team di MSF e un’ostetrica del ministero della Salute, poi rilasciati illesi il 14 novembre, due giorni dopo il sequestro. L’episod",
       "publishedAt": "2026-11-23T15:26:11Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Mali, colpita una struttura sanitaria a Niono: ucciso un operatore sanitario. MSF: “Le strutture sanitarie non sono bersagli”",
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/mali-colpita-struttura-sanitaria-niono-ucciso-operatore-sanitario-msf-strutture-sanitarie-non-sono-bersagli/",
-      "excerpt": "Due attacchi hanno colpito il villaggio di Arabebe, vicino a Niafounké, nel nord del Mali, e Niono, nella regione di Ségou, nel centro del paese, il 21 novembre. 2 persone hanno perso la vita, tra cui un operatore sanitario. All'interno dell'ospedale di Niono sono rimasti feriti anche 2 operatori sanitari, 2 persone ch",
-      "publishedAt": "2026-11-23T13:45:19Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -60,6 +60,10 @@
     },
     {
       "url": "https://www.medicisenzafrontiere.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/hiv-msf-laccesso-al-lenacapavir-non-puo-dipendere-dalle-decisioni-di-gilead/",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/sud-sudan-msf-sospende-attivita-yei-river-dopo-rapimento-2-operatori-sanitari-ora-rilasciati/",
       "status": 200
-    },
-    {
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/mali-colpita-struttura-sanitaria-niono-ucciso-operatore-sanitario-msf-strutture-sanitarie-non-sono-bersagli/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.medicisenzafrontiere.it/",
-  "durationSeconds": 3.74
+  "durationSeconds": 3.62
 }

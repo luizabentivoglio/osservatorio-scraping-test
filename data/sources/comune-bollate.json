@@ -4,17 +4,24 @@
   "sourceId": "comune-bollate",
   "originUrl": "https://comune.bollate.mi.it/it/news",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-30T12:22:28.203494Z",
+  "collectedAt": "2026-12-01T05:10:15.686109Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Convocazione Consiglio comunale",
-      "url": "https://comune.bollate.mi.it/it/news/convocazione-consiglio-comunale-2090449",
+      "title": "Voto fuori sede: nasce l’elenco comunale per gli elettori",
+      "url": "https://comune.bollate.mi.it/it/news/elezioni-2058484",
       "excerpt": "Sito ufficiale Comune di Bollate",
-      "publishedAt": "2026-11-25T00:00:00Z",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "html:news-date-label"
+    },
+    {
+      "title": "Benessere animale, le indicazioni del Comune per una convivenza rispettosa",
+      "url": "https://comune.bollate.mi.it/it/news/animali-2092383",
+      "excerpt": "Sito ufficiale Comune di Bollate",
+      "publishedAt": "2026-11-30T00:00:00Z",
       "dateEvidence": "html:news-date-label"
     },
     {
@@ -49,7 +56,11 @@
       "status": 200
     },
     {
-      "url": "https://comune.bollate.mi.it/it/news/convocazione-consiglio-comunale-2090449",
+      "url": "https://comune.bollate.mi.it/it/news/elezioni-2058484",
+      "status": 200
+    },
+    {
+      "url": "https://comune.bollate.mi.it/it/news/animali-2092383",
       "status": 200
     },
     {
@@ -67,16 +78,12 @@
     {
       "url": "https://comune.bollate.mi.it/it/news/inverso",
       "status": 200
-    },
-    {
-      "url": "https://comune.bollate.mi.it/it/news/tari-2026-promemoria-scadenza",
-      "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "message": "5 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comune.bollate.mi.it/it/news",
-  "durationSeconds": 4.36
+  "durationSeconds": 4.61
 }

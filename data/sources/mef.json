@@ -4,12 +4,19 @@
   "sourceId": "mef",
   "originUrl": "https://www.mef.gov.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-11-30T12:23:06.951975Z",
+  "collectedAt": "2026-12-01T05:10:56.118870Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Giorgetti nominato “Cadetto ad honorem” dell’Accademia GdF",
+      "url": "https://www.mef.gov.it/inevidenza/Giorgetti-nominato-Cadetto-ad-honorem-dellAccademia-GdF/",
+      "excerpt": "Il ministro a Bergamo per l’inaugurazione dell’Anno accademico riceve per la prima volta nella storia il titolo onorifico",
+      "publishedAt": "2026-11-28T17:06:00Z",
+      "dateEvidence": "meta:datepublished"
+    },
     {
       "title": "Giornata della legalità finanziaria, il ministro Giorgetti a Siena per la terza edizione",
       "url": "https://www.mef.gov.it/inevidenza/Giornata-della-legalita-finanziaria-il-ministro-Giorgetti-a-Siena-per-la-terza-edizione/",
@@ -32,15 +39,15 @@
       "status": 200
     },
     {
+      "url": "https://www.mef.gov.it/inevidenza/Giorgetti-nominato-Cadetto-ad-honorem-dellAccademia-GdF/",
+      "status": 200
+    },
+    {
       "url": "https://www.mef.gov.it/inevidenza/Giornata-della-legalita-finanziaria-il-ministro-Giorgetti-a-Siena-per-la-terza-edizione/",
       "status": 200
     },
     {
       "url": "https://www.mef.gov.it/inevidenza/SP-Giorgetti-in-tempi-difficili-una-conferma-e-un-successo/",
-      "status": 200
-    },
-    {
-      "url": "https://www.mef.gov.it/inevidenza/Giorgetti-rivendico-approccio-asburgico-manovra-investe-sui-giovani-sostiene-lavoro-famiglie-e-imprese/",
       "status": 200
     },
     {
@@ -56,10 +63,10 @@
       "status": 200
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "2 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 11,
   "datedCount": 6,
   "listingUrl": "https://www.mef.gov.it/",
-  "durationSeconds": 4.91
+  "durationSeconds": 4.85
 }
