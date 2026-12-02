@@ -4,12 +4,20 @@
   "sourceId": "forza-italia",
   "originUrl": "https://forzaitalia.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-01T05:10:38.274860Z",
+  "collectedAt": "2026-12-02T03:39:41.497769Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
-  "items": [],
+  "items": [
+    {
+      "title": "IL POPOLARISMO È IL FUTURO DELL’EUROPA E DELL’ITALIA",
+      "url": "https://forzaitalia.it/il-popolarismo-e-il-futuro-delleuropa-e-dellitalia/",
+      "excerpt": "Il Popolarismo è il Futuro dell’Europa e dell’Italia (pdf)",
+      "publishedAt": "2026-12-01T16:01:55Z",
+      "dateEvidence": "jsonld:datePublished"
+    }
+  ],
   "attempts": [
     {
       "url": "https://forzaitalia.it/robots.txt",
@@ -20,7 +28,7 @@
       "status": 200
     },
     {
-      "url": "https://forzaitalia.it/il-22-e-23-marzo-votiamo-si-al-referendum-sulla-giustizia-votiamo-si-per-cambiare-litalia/",
+      "url": "https://forzaitalia.it/il-popolarismo-e-il-futuro-delleuropa-e-dellitalia/",
       "status": 200
     },
     {
@@ -28,14 +36,14 @@
       "status": 200
     },
     {
-      "url": "https://forzaitalia.it/io-voto-si/",
+      "url": "https://forzaitalia.it/procedura-voto-referendum-italiani-allestero/",
       "status": 200
     }
   ],
-  "message": "0 notizie recenti con data verificata; copertura parziale.",
+  "message": "1 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 3,
   "datedCount": 3,
   "listingUrl": "https://forzaitalia.it/",
-  "durationSeconds": 2.61
+  "durationSeconds": 2.37
 }

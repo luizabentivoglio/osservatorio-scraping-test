@@ -4,20 +4,92 @@
   "sourceId": "partito-liberaldemocratico",
   "originUrl": "https://partitoliberaldemocratico.com/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-01T05:11:03.557566Z",
-  "status": "blocked",
-  "diagnosticCode": "robots_disallowed",
-  "method": "html",
+  "collectedAt": "2026-12-02T03:40:04.488956Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "trafilatura",
   "feedUrl": null,
-  "items": [],
+  "items": [
+    {
+      "title": "Come hanno già fatto il Italiano e le nostre istituzioni , ma anche con parole d",
+      "url": "https://partitoliberaldemocratico.com/come-hanno-gia-fatto-il-italiano-e-le-nostre-istituzioni-ma-anche-con-parole-d/",
+      "excerpt": "Come hanno già fatto il Italiano e le nostre istituzioni , ma anche con parole d Partito Liberaldemocratico",
+      "publishedAt": "2026-12-01T17:26:53Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Oggi si apre il tesseramento 2027 al Partito Liberaldemocratico Puoi farlo al li",
+      "url": "https://partitoliberaldemocratico.com/oggi-si-apre-il-tesseramento-2027-al-partito-liberaldemocratico-puoi-farlo-al-li/",
+      "excerpt": "Oggi si apre il tesseramento 2027 al Partito Liberaldemocratico Puoi farlo al li Partito Liberaldemocratico",
+      "publishedAt": "2026-12-01T11:34:22Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Il partito_liberaldemocratico ha depositato alcuni emendamenti alla Legge di Bilancio",
+      "url": "https://partitoliberaldemocratico.com/il-partito_liberaldemocratico-ha-depositato-alcuni-emendamenti-alla-legge-di-bilancio/",
+      "excerpt": "Il partito_liberaldemocratico ha depositato alcuni emendamenti alla Legge di Bilancio Partito Liberaldemocratico",
+      "publishedAt": "2026-11-28T15:57:22Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "⚡ Il 24 novembre si è svolta la seconda asta MACSE, e il risultato è chiaro: qua",
+      "url": "https://partitoliberaldemocratico.com/%e2%9a%a1-il-24-novembre-si-e-svolta-la-seconda-asta-macse-e-il-risultato-e-chiaro-qua/",
+      "excerpt": "⚡ Il 24 novembre si è svolta la seconda asta MACSE, e il risultato è chiaro: qua Partito Liberaldemocratico",
+      "publishedAt": "2026-11-27T14:38:51Z",
+      "dateEvidence": "jsonld:datePublished"
+    }
+  ],
   "attempts": [
     {
       "url": "https://partitoliberaldemocratico.com/robots.txt",
       "status": 200
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/",
+      "status": 200
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/come-hanno-gia-fatto-il-italiano-e-le-nostre-istituzioni-ma-anche-con-parole-d/",
+      "status": 200
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/oggi-si-apre-il-tesseramento-2027-al-partito-liberaldemocratico-puoi-farlo-al-li/",
+      "status": 200
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/il-partito_liberaldemocratico-ha-depositato-alcuni-emendamenti-alla-legge-di-bilancio/",
+      "status": 200
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/%e2%9a%a1-il-24-novembre-si-e-svolta-la-seconda-asta-macse-e-il-risultato-e-chiaro-qua/",
+      "status": 200
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/proposte/",
+      "status": 200
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/tesseramento/",
+      "status": 200
     }
   ],
-  "message": "Percorso escluso da robots.txt",
-  "httpStatus": null,
-  "failedUrl": "https://partitoliberaldemocratico.com/",
-  "durationSeconds": 0.33
+  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "candidateSamples": [
+    {
+      "url": "https://partitoliberaldemocratico.com/proposte/",
+      "title": "Le Nostre Campagne",
+      "h1": "Proposte concrete",
+      "dates": []
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/tesseramento/",
+      "title": "Tesseramento",
+      "h1": "T e s s e r a m e n t o",
+      "dates": []
+    }
+  ],
+  "candidateCount": 9,
+  "datedCount": 4,
+  "listingUrl": "https://partitoliberaldemocratico.com/",
+  "durationSeconds": 5.39
 }

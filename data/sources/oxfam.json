@@ -4,7 +4,7 @@
   "sourceId": "oxfam",
   "originUrl": "https://www.oxfamitalia.org/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-01T05:10:59.038023Z",
+  "collectedAt": "2026-12-02T03:39:59.222553Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -44,13 +44,6 @@
       "excerpt": "Una società è più sicura quando riduce le disuguaglianze e garantisce i diritti fondamentali. Leggi l'articolo completo.",
       "publishedAt": "2026-11-18T09:42:43Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Bambini soldato: perché i gruppi armati reclutano i minori e cosa si può fare",
-      "url": "https://www.oxfamitalia.org/bambini-soldato/",
-      "excerpt": "Nel 2025 l'ONU ha verificato 6.607 casi di reclutamento di minori nei conflitti. Chi sono i bambini soldato, dove e perché.",
-      "publishedAt": "2026-11-17T07:00:04Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -87,10 +80,10 @@
       "status": 200
     }
   ],
-  "message": "6 notizie recenti con data verificata; copertura parziale.",
+  "message": "5 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 8,
   "datedCount": 6,
   "listingUrl": "https://www.oxfamitalia.org/news/",
-  "durationSeconds": 3.98
+  "durationSeconds": 3.93
 }

@@ -4,7 +4,7 @@
   "sourceId": "confindustria",
   "originUrl": "https://www.confindustria.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-01T05:10:19.026132Z",
+  "collectedAt": "2026-12-02T03:39:26.712860Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -15,13 +15,6 @@
       "url": "https://www.confindustria.it/comunicati-stampa/pmi-day-2026-la-crescita-del-paese-parte-dai-giovani",
       "excerpt": "Roma, 20 novembre 2026 – La crescita delle imprese italiane passa dalla capacità di attrarre nuovi talenti, valorizzare le competenze e avvicinare le giovani generazioni al mondo produttivo. È questo il messaggio della 17ª edizione del PMI Day, la Giornata Nazionale delle Piccole e Medie Imprese promossa da Piccola Ind",
       "publishedAt": "2026-11-20T00:00:00Z",
-      "dateEvidence": "html:press-release-header"
-    },
-    {
-      "title": "DL SCUOLA, SOMMA (CONFINDUSTRIA): DIFENDERE LA LETTURA E GLI INVESTIMENTI DELL’EDITORIA ITALIANA",
-      "url": "https://www.confindustria.it/comunicati-stampa/dl-scuola-somma-confindustria-difendere-la-lettura-e-gli-investimenti-delleditoria-italiana",
-      "excerpt": "Roma, 18 novembre 2026 – “C’è una contraddizione profonda, prima ancora che economica, nell’emendamento sui libri di testo scolastici e universitari. Da una parte cerchiamo, giustamente, di proteggere i minori dall’uso eccessivo dei social e dall’esposizione continua agli schermi. Dall’altra introduciamo una misura che",
-      "publishedAt": "2026-11-18T00:00:00Z",
       "dateEvidence": "html:press-release-header"
     }
   ],
@@ -59,10 +52,10 @@
       "status": 200
     }
   ],
-  "message": "2 notizie recenti con data verificata; copertura parziale.",
+  "message": "1 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.confindustria.it/comunicati-stampa",
-  "durationSeconds": 4.13
+  "durationSeconds": 3.75
 }

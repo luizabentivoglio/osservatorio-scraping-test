@@ -4,111 +4,20 @@
   "sourceId": "corte-conti",
   "originUrl": "https://www.corteconti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-01T05:10:25.258997Z",
-  "status": "no_feed",
-  "diagnosticCode": "parsing_error",
-  "method": "crawl4ai",
+  "collectedAt": "2026-12-02T03:39:30.468902Z",
+  "status": "blocked",
+  "diagnosticCode": "access_restricted",
+  "method": "html",
   "feedUrl": null,
   "items": [],
   "attempts": [
     {
       "url": "https://www.corteconti.it/robots.txt",
-      "status": 200
-    },
-    {
-      "url": "https://www.corteconti.it/",
-      "status": 200
-    },
-    {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=81f5aa11-7ab4-4445-9814-adbd299ee8ef",
-      "status": 200
-    },
-    {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=a4974ef1-efc3-423a-bdd7-72f7c2478465",
-      "status": 200
-    },
-    {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=daa7cb63-077d-4596-9642-43b34fb52ff1",
-      "status": 200
-    },
-    {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=89692fb9-8dee-4121-b796-288cd3767608",
-      "status": 200
-    },
-    {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=04a4b7cd-d77f-49e7-b9b7-e24fe8edac7f",
-      "status": 200
-    },
-    {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=559d4104-7243-4544-9fac-5ccf88f2c9dd",
-      "status": 200
-    },
-    {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=81f5aa11-7ab4-4445-9814-adbd299ee8ef",
-      "status": 200
-    },
-    {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=a4974ef1-efc3-423a-bdd7-72f7c2478465",
-      "status": 200
-    },
-    {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=daa7cb63-077d-4596-9642-43b34fb52ff1",
-      "status": 200
-    },
-    {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=89692fb9-8dee-4121-b796-288cd3767608",
-      "status": 200
-    },
-    {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=04a4b7cd-d77f-49e7-b9b7-e24fe8edac7f",
-      "status": 200
-    },
-    {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=559d4104-7243-4544-9fac-5ccf88f2c9dd",
-      "status": 200
+      "status": 403
     }
   ],
-  "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
-  "candidateSamples": [
-    {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=81f5aa11-7ab4-4445-9814-adbd299ee8ef",
-      "title": "11-13/11 CONVEGNO DI STUDI “GIUSTIZIA AL SERVIZIO DEL PAESE - STATO COSTITUZIONALE E ISTITUZIONI DI GARANZIA” Leggi di più",
-      "h1": "Corte dei conti",
-      "dates": []
-    },
-    {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=a4974ef1-efc3-423a-bdd7-72f7c2478465",
-      "title": "09/11 AUDIZIONE DELLA CORTE DEI CONTI NELL’AMBITO DELL’ATTIVITÀ CONOSCITIVA PRELIMINARE ALL’ESAME DEL DISEGNO DI LEGGE DI BILANCIO 2027 Leggi di più",
-      "h1": "Corte dei conti",
-      "dates": []
-    },
-    {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=daa7cb63-077d-4596-9642-43b34fb52ff1",
-      "title": "12/10 AUDIZIONE PARLAMENTARE DELLA CORTE DEI CONTI NELL’AMBITO DELL’ATTIVITÀ CONOSCITIVA PRELIMINARE ALL’ESAME DEL DOCUMENTO PROGRAMMATICO DI FINANZA PUBBLICA 2026 Leggi di più",
-      "h1": "Corte dei conti",
-      "dates": []
-    },
-    {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=89692fb9-8dee-4121-b796-288cd3767608",
-      "title": "24/06 GIUDIZIO DI PARIFICAZIONE DEL RENDICONTO GENERALE DELLO STATO PER L’ESERCIZIO FINANZIARIO 2025 Leggi di più",
-      "h1": "Corte dei conti",
-      "dates": []
-    },
-    {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=04a4b7cd-d77f-49e7-b9b7-e24fe8edac7f",
-      "title": "PNRR, CORTE CONTI: LO STATO DI ATTUAZIONE AL II SEMESTRE 2025 Leggi di più",
-      "h1": "Corte dei conti",
-      "dates": []
-    },
-    {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=559d4104-7243-4544-9fac-5ccf88f2c9dd",
-      "title": "CORTE CONTI: IL PRESIDENTE ANTONIO ATTANASIO È IL NUOVO SEGRETARIO GENERALE Leggi di più",
-      "h1": "Corte dei conti",
-      "dates": []
-    }
-  ],
-  "candidateCount": 12,
-  "datedCount": 0,
-  "listingUrl": "https://www.corteconti.it/",
-  "durationSeconds": 4.76
+  "message": "HTTP 403: accesso limitato dalla fonte",
+  "httpStatus": 403,
+  "failedUrl": "https://www.corteconti.it/robots.txt",
+  "durationSeconds": 0.62
 }

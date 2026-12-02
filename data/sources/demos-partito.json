@@ -4,34 +4,15 @@
   "sourceId": "demos-partito",
   "originUrl": "https://www.democraziasolidale.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-01T05:10:35.114680Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "rss",
-  "feedUrl": "https://www.democraziasolidale.it/feed/",
-  "items": [
-    {
-      "title": "VOTO FUORISEDE 2027: scopri come fare!",
-      "url": "https://www.democraziasolidale.it/voto-fuorisede-2027-scopri-come-fare/",
-      "excerpt": "Chi studia, lavora o si cura in un’altra regione potrà votare alle elezioni politiche del 2027 nella città in cui vive. Il diritto però non scatta da solo: va chiesto con una domanda al Comune entro il 31 dicembre 2026, anche se la data delle elezioni non è ancora stata fissata. In questo articolo spieghiamo […] L'arti",
-      "publishedAt": "2026-11-19T00:00:00Z",
-      "dateEvidence": "feed:published"
-    }
-  ],
-  "attempts": [
-    {
-      "url": "https://www.democraziasolidale.it/robots.txt",
-      "status": 200
-    },
-    {
-      "url": "https://www.democraziasolidale.it/",
-      "status": 200
-    },
-    {
-      "url": "https://www.democraziasolidale.it/feed/",
-      "status": 200
-    }
-  ],
-  "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 2.14
+  "collectedAt": "2026-12-02T03:39:33.268245Z",
+  "status": "error",
+  "diagnosticCode": "connection_error",
+  "method": "html",
+  "feedUrl": null,
+  "items": [],
+  "attempts": [],
+  "message": "ConnectionError",
+  "httpStatus": null,
+  "failedUrl": "https://www.democraziasolidale.it/robots.txt",
+  "durationSeconds": 6.41
 }

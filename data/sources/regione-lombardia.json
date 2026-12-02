@@ -4,20 +4,307 @@
   "sourceId": "regione-lombardia",
   "originUrl": "https://www.regione.lombardia.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-01T05:11:14.216759Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
+  "collectedAt": "2026-12-02T03:40:14.914896Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://www.lombardianotizie.online/feed/",
+  "items": [
+    {
+      "title": "Torna a Bormio sulla Stelvio la Coppa del Mondo di sci alpino",
+      "url": "https://www.lombardianotizie.online/stelvio-bormio-coppa-del-mondo/",
+      "excerpt": "Presentato l'evento mondiale di sci alpino maschile, tra libera e superG The post Torna a Bormio sulla Stelvio la Coppa del Mondo di sci alpino appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T18:25:47Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Lombardia modello in Europa per le politiche di sviluppo sostenibile",
+      "url": "https://www.lombardianotizie.online/sviluppo-sostenibile-lombardia-modello-europa/",
+      "excerpt": "Maione: legge clima strumento chiave per le politiche di sostenibilità The post Lombardia modello in Europa per le politiche di sviluppo sostenibile appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T17:58:07Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "A Palazzo Lombardia premiate 34 eccellenze paralimpiche sportive",
+      "url": "https://www.lombardianotizie.online/stelle-merito-cip-lombardia/",
+      "excerpt": "Picchi ha consegnato i riconoscimenti ad atleti, dirigenti e alle società sportive. In campo anche progetti per favorire inclusione e accessibilità The post A Palazzo Lombardia premiate 34 eccellenze paralimpiche sportive appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T17:42:35Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Tavolo riso in Lombardia per individuare soluzioni concrete",
+      "url": "https://www.lombardianotizie.online/tavolo-riso-lombardia/",
+      "excerpt": "Regione incontra filiera per dare risposte, a partire da innovazione e ricerca Assessore: i temi aumento costi, rese in flessione e cambiamenti climatici The post Tavolo riso in Lombardia per individuare soluzioni concrete appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T16:18:11Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "28 milioni a Progetti Parco Nazionale dello Stelvio e Alta Valtellina",
+      "url": "https://www.lombardianotizie.online/parco-stelvio-alta-valtellina/",
+      "excerpt": "Sertori: interventi strategici, risorse dal Fondo Comuni Confinanti The post 28 milioni a Progetti Parco Nazionale dello Stelvio e Alta Valtellina appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T15:34:44Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Hiv, in Lombardia 390 nuovi casi nel 2026: l’andamento è stabile",
+      "url": "https://www.lombardianotizie.online/hiv-lombardia-2026/",
+      "excerpt": "Bertolaso: fondamentali diagnosi precoce, cure e prevenzione The post Hiv, in Lombardia 390 nuovi casi nel 2026: l’andamento è stabile appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T15:33:01Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Aeroporti del Nord-Ovest: tutti insieme per una strategia comune",
+      "url": "https://www.lombardianotizie.online/aeroporti-nord-ovest/",
+      "excerpt": "Integrazione dei tre scali in un incontro con presidenti di regioni e sindaci The post Aeroporti del Nord-Ovest: tutti insieme per una strategia comune appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T15:16:20Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Via libera all’accordo per la manutenzione della Ciclovia del Garda",
+      "url": "https://www.lombardianotizie.online/ciclovia-garda-manutenzione/",
+      "excerpt": "Sono 8 i Comuni responsabili del tratto compreso tra Sirmione e Salò The post Via libera all’accordo per la manutenzione della Ciclovia del Garda appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T14:48:25Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Al San Matteo di Pavia la chirurgia ortopedica sfrutta tecnologia 3D",
+      "url": "https://www.lombardianotizie.online/san-matteo-ginocchio-3d/",
+      "excerpt": "Tecnica innovativa che aumenta precisione e ottimizza tempi intervento The post Al San Matteo di Pavia la chirurgia ortopedica sfrutta tecnologia 3D appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T14:13:01Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Tre milioni per promuovere il turismo nei territori lombardi",
+      "url": "https://www.lombardianotizie.online/itinerari-eventi-lombardia/",
+      "excerpt": "Massari: unione di più Comuni proposta turistica più completa The post Tre milioni per promuovere il turismo nei territori lombardi appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T13:09:45Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Regione Lombardia finanzia 17 nuovi interventi sulla rete stradale",
+      "url": "https://www.lombardianotizie.online/piano-lombardia-rete-stradale/",
+      "excerpt": "Terzi: investiti 8,2 milioni di euro per rispondere alle esigenze dei territori The post Regione Lombardia finanzia 17 nuovi interventi sulla rete stradale appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T12:52:07Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "A Cesole Regione finanzia migliorie acque a impianto idrovoro",
+      "url": "https://www.lombardianotizie.online/progetto-impianto-idrovoro-cesole/",
+      "excerpt": "Beduschi: azioni per aumentare resilienza e contrasto a cambiamenti clima The post A Cesole Regione finanzia migliorie acque a impianto idrovoro appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T12:07:21Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Tavolo carne bovina, sostegno a filiera per progetti concreti",
+      "url": "https://www.lombardianotizie.online/tavolo-carne-bovina/",
+      "excerpt": "A Palazzo Lombardia confronto per il rilancio di zootecnia e consumi The post Tavolo carne bovina, sostegno a filiera per progetti concreti appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T10:29:17Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rifinanziata misura Nuova Impresa con fondi per chi avvia un’attività",
+      "url": "https://www.lombardianotizie.online/misura-nuova-impresa/",
+      "excerpt": "La dotazione 2026 sale a oltre 16 milioni, già 1.700 le domande presentate The post Rifinanziata misura Nuova Impresa con fondi per chi avvia un’attività appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T10:18:54Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Oncologici e affetti da alopecia, stanziati 1,3 milioni per parrucche",
+      "url": "https://www.lombardianotizie.online/oncologici-alopecia-parrucche/",
+      "excerpt": "Per la prima volta, già dal 2026, un contributo anche per alopecia universalis. Lucchini: questo è un aiuto concreto per il benessere e la qualità della vita. The post Oncologici e affetti da alopecia, stanziati 1,3 milioni per parrucche appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T10:14:06Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Con Aqst Sondrio oltre 103 milioni di investimenti per il territorio",
+      "url": "https://www.lombardianotizie.online/aqst-sondrio-investimenti-territorio/",
+      "excerpt": "Sertori: le risorse dell'acqua restano alla montagna e diventano investimenti Assessore: questo è un vero esempio di federalismo attuato in Lombardia The post Con Aqst Sondrio oltre 103 milioni di investimenti per il territorio appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Sicurezza stradale: 12.000 veicoli controllati, 1.500 agenti coinvolti",
+      "url": "https://www.lombardianotizie.online/sicurezza-stradale-operazione-smart/",
+      "excerpt": "La Russa: particolare attenzione a monopattini (172 controlli) e movida (314) The post Sicurezza stradale: 12.000 veicoli controllati, 1.500 agenti coinvolti appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Regione stanzia 50 milioni per la riqualificazione di Milano Cadorna",
+      "url": "https://www.lombardianotizie.online/riqualificazione-milano-cadorna/",
+      "excerpt": "Terzi: snodo intermodale e una delle principali porte di accesso alla città The post Regione stanzia 50 milioni per la riqualificazione di Milano Cadorna appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "A enti pubblici 30 milioni per potenziare la rete di piste ciclabili",
+      "url": "https://www.lombardianotizie.online/bando-mobilita-ciclistica-2027/",
+      "excerpt": "Lucente: obiettivo è prevedere integrazione percorsi locali e provinciali The post A enti pubblici 30 milioni per potenziare la rete di piste ciclabili appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Fondi per acquisto e-cargobike, ciclomotori e motoveicoli elettrici",
+      "url": "https://www.lombardianotizie.online/acquisto-motoveicoli-elettrici/",
+      "excerpt": "Maione: stanziati 2,3 milioni peri cittadini che scelgono veicoli green The post Fondi per acquisto e-cargobike, ciclomotori e motoveicoli elettrici appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La Lombardia verso il bicentenario della morte di Alessandro Volta",
+      "url": "https://www.lombardianotizie.online/bicentenario-alessandro-volta/",
+      "excerpt": "Risorse per restauri e installazioni artistiche nei territori di Como e Pavia The post La Lombardia verso il bicentenario della morte di Alessandro Volta appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Investimenti per 3,6 milioni nelle Università di Brescia e Bergamo",
+      "url": "https://www.lombardianotizie.online/universita-investimenti-brescia-bergamo/",
+      "excerpt": "Saranno riqualificati la Residenza Triumplina e gli spazi di via Caniana The post Investimenti per 3,6 milioni nelle Università di Brescia e Bergamo appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Regione rifinanzia la misura ‘Accanto’ per la famiglia",
+      "url": "https://www.lombardianotizie.online/famiglia-accanto/",
+      "excerpt": "La misura rende disponibili 1,6 milioni per genitori separati, divorziati e vedovi. Lucchini: al centro persone e famiglie nei momenti di maggiore difficoltà The post Regione rifinanzia la misura ‘Accanto’ per la famiglia appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Linea ferroviaria Brescia-Iseo-Edolo, 300.000 euro per la sicurezza",
+      "url": "https://www.lombardianotizie.online/linea-ferroviaria-brescia-iseo-edolo/",
+      "excerpt": "Comazzi: la prevenzione del dissesto idrogeologico è una tutela per i cittadini. Lucente: è una infrastruttura strategica per la mobilità della Valle Camonica. Terzi: questo è un collegamento fondamentale per tutta l'area del Sebino. The post Linea ferroviaria Brescia-Iseo-Edolo, 300.000 euro per la sicurezza appeared ",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Beni Culturali, 53,6 milioni dal Ministero per interventi di restauro",
+      "url": "https://www.lombardianotizie.online/beni-culturali-lombardia/",
+      "excerpt": "Lombardia prima per risorse assegnate: progetti a Varese, Brescia, Milano. The post Beni Culturali, 53,6 milioni dal Ministero per interventi di restauro appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dai canoni idrici oltre 36 milioni per la Provincia di Brescia",
+      "url": "https://www.lombardianotizie.online/canoni-idrici-brescia/",
+      "excerpt": "Assessore Sertori: approvata l'intesa con il territorio The post Dai canoni idrici oltre 36 milioni per la Provincia di Brescia appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Data center, Fontana: qui in Lombardia la prima regolamentazione",
+      "url": "https://www.lombardianotizie.online/regolamentazione-data-center-lombardia/",
+      "excerpt": "\"L'assessore Sertori ha chiarito la sua posizione inequivocabilmente\" The post Data center, Fontana: qui in Lombardia la prima regolamentazione appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Nuova intesa tra Regione Lombardia e Camera Commercio Italo-Germanica",
+      "url": "https://www.lombardianotizie.online/lombardia-camera-commercio-italo-germanica/",
+      "excerpt": "Rinnovato il Protocollo per favorire investimenti e scambi commerciali The post Nuova intesa tra Regione Lombardia e Camera Commercio Italo-Germanica appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Regione investe nei campioni del futuro con ‘Talenti Lombardia’",
+      "url": "https://www.lombardianotizie.online/talenti-lombardia/",
+      "excerpt": "Il progetto coinvolge cinque federazioni sportive e l’Università Bocconi The post Regione investe nei campioni del futuro con ‘Talenti Lombardia’ appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Elisoccorso: la terapia intensiva di Areu in volo sulla Lombardia",
+      "url": "https://www.lombardianotizie.online/elisoccorso-lombardia/",
+      "excerpt": "Nella quarta puntata di 'Eccellenti per tutti' focus su attività di emergenza Storie di medici, infermieri, tecnici e piloti delle basi coordinate da Areu The post Elisoccorso: la terapia intensiva di Areu in volo sulla Lombardia appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Al Buzzi un padiglione di emergenza-urgenza pediatrica all’avanguardia",
+      "url": "https://www.lombardianotizie.online/ospedale-buzzi-milano-padiglione/",
+      "excerpt": "Fontana: questa è struttura d'eccellenza che amplia risposte per i bambini Bertolaso: uno degli investimenti più significativi per la sanità pediatrica The post Al Buzzi un padiglione di emergenza-urgenza pediatrica all’avanguardia appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-27T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Online la ventitreesima puntata di ‘Lombardia in Primo Piano’",
+      "url": "https://www.lombardianotizie.online/lombardia-in-primo-piano-27-novembre/",
+      "excerpt": "Lo speciale di venerdì 27 novembre The post Online la ventitreesima puntata di ‘Lombardia in Primo Piano’ appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-27T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dop Economy lombarda oltre 3 miliardi in Rapporto Ismea Qualivita",
+      "url": "https://www.lombardianotizie.online/rapporto-ismea-qualivita-2025/",
+      "excerpt": "Beduschi: nostra Regione cresce per il quinto anno consecutivo The post Dop Economy lombarda oltre 3 miliardi in Rapporto Ismea Qualivita appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-27T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Da Regione 4,6 milioni di euro per promozione prodotti di qualità",
+      "url": "https://www.lombardianotizie.online/promozione-prodotti-di-qualita/",
+      "excerpt": "Beduschi: da Consorzi progetti sostegno filiere che 'tirano' Made in Italy The post Da Regione 4,6 milioni di euro per promozione prodotti di qualità appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-27T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Guidesi: per la Lombardia serve l’Autonomia sul modello catalano",
+      "url": "https://www.lombardianotizie.online/autonomia-lombardia-catalogna/",
+      "excerpt": "Intesa Lombardia-Catalogna: l'assessore torna sul tema dell'Autonomia The post Guidesi: per la Lombardia serve l’Autonomia sul modello catalano appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-27T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Lombardia e Catalogna siglano un’alleanza sui temi economici",
+      "url": "https://www.lombardianotizie.online/lombardia-catalogna-alleanza/",
+      "excerpt": "L'assessore Guidesi e il ministro Sàmper firmano la dichiarazione congiunta The post Lombardia e Catalogna siglano un’alleanza sui temi economici appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-27T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Adesioni di 1.354 giovani a concorso ‘Raccontami la Tua Montagna’",
+      "url": "https://www.lombardianotizie.online/raccontami-la-tua-montagna-adesioni/",
+      "excerpt": "Assessore Sertori: domanda è stata inviata da ben 70 classi di nove province Video forma più scelta e Instagram canale preferito per raggiungere coetanei The post Adesioni di 1.354 giovani a concorso ‘Raccontami la Tua Montagna’ appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-27T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Consorzio agrario Cremona ‘università di agricoltura e zootecnia’",
+      "url": "https://www.lombardianotizie.online/consorzio-cremona-universita-agricoltura/",
+      "excerpt": "Assessore a 130° dell'azienda: struttura che sostiene sistema territoriale The post Consorzio agrario Cremona ‘università di agricoltura e zootecnia’ appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-27T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Skipass in promozione a 10 euro per gli under 23 lombardi",
+      "url": "https://www.lombardianotizie.online/skipass-10-euro-lombardia/",
+      "excerpt": "Iniziativa valida dal 9 al 23 dicembre nei comprensori sciistici aderenti The post Skipass in promozione a 10 euro per gli under 23 lombardi appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-27T00:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Comunitari senza copertura sanitaria: cure erano già garantite",
+      "url": "https://www.lombardianotizie.online/cittadini-comunitari-copertura-sanitaria/",
+      "excerpt": "La Direzione generale Welfare chiarisce: assistenza prevista dal codice CSCS The post Comunitari senza copertura sanitaria: cure erano già garantite appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-11-26T00:00:00Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
   "attempts": [
     {
       "url": "https://www.lombardianotizie.online/robots.txt",
-      "status": 403
+      "status": 200
+    },
+    {
+      "url": "https://www.lombardianotizie.online/",
+      "status": 200
+    },
+    {
+      "url": "https://www.lombardianotizie.online/feed/",
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://www.lombardianotizie.online/robots.txt",
-  "durationSeconds": 0.26
+  "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
+  "durationSeconds": 6.62
 }

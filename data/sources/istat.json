@@ -4,12 +4,61 @@
   "sourceId": "istat",
   "originUrl": "https://www.istat.it/",
   "configuredFeedUrl": "https://www.istat.it/feed/",
-  "collectedAt": "2026-12-01T05:10:47.993237Z",
+  "collectedAt": "2026-12-02T03:39:47.078440Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.istat.it/feed/",
   "items": [
+    {
+      "title": "Bambini e ragazzi con certificazione di disabilità – Anno 2024",
+      "url": "https://www.istat.it/comunicato-stampa/bambini-e-ragazzi-con-certificazione-di-disabilita-anno-2024/",
+      "excerpt": "Nel 2024 i bambini e i ragazzi di età compresa tra 3 e 17 anni con una certificazione di disabilità sono più di 380mila (il 5% della popolazione residente di pari età) con una decisa prevalenza maschile (200 maschi per 100 femmine)",
+      "publishedAt": "2026-12-01T11:54:25Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Prezzi alla produzione dei servizi – III trimestre 2026",
+      "url": "https://www.istat.it/comunicato-stampa/prezzi-alla-produzione-dei-servizi-iii-trimestre-2026/",
+      "excerpt": "Nel III trimestre 2026 i prezzi alla produzione dei servizi per il mercato business (BtoB) aumentano dell’1,0% sul II trimestre e del 5,0% su base annua",
+      "publishedAt": "2026-12-01T10:00:45Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Secular changes in the Italian economy and society",
+      "url": "https://www.istat.it/produzione-editoriale/secular-changes-in-the-italian-economy-and-society/",
+      "excerpt": "Il volume in inglese raccoglie le 16 storie di dati sulle trasformazioni di lungo periodo dell’economia e della società italiane pubblicate dall’Istat nel corso del 2026",
+      "publishedAt": "2026-12-01T09:11:14Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Indagine sulle spese delle famiglie: file per la ricerca",
+      "url": "https://www.istat.it/microdati/indagine-sulle-spese-delle-famiglie-file-ricerca/",
+      "excerpt": "Online i metadati 2025 e i metadati 2021-2014 ricostruiti secondo Coicop 2018",
+      "publishedAt": "2026-12-01T09:10:41Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Un secolo di Statistica ufficiale italiana",
+      "url": "https://www.istat.it/produzione-editoriale/un-secolo-di-statistica-ufficiale-italiana-1926-2026/",
+      "excerpt": "In occasione delle celebrazioni del Centenario della fondazione, l’Istituto ha realizzato un volume che racconta l’evoluzione dell’offerta di informazione statistica ufficiale tra il 1926 e […]",
+      "publishedAt": "2026-12-01T09:07:52Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Conti economici trimestrali – III trimestre 2026",
+      "url": "https://www.istat.it/comunicato-stampa/conti-economici-trimestrali-iii-trimestre-2026/",
+      "excerpt": "Nel III trimestre 2026 il Pil è cresciuto dello 0,1% sul II trimestre e dello 0,9% su base annua.",
+      "publishedAt": "2026-12-01T09:02:43Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Poster scientifici della Sedicesima Conferenza Nazionale di Statistica",
+      "url": "https://www.istat.it/notizia/poster-scientifici-della-sedicesima-conferenza-nazionale-di-statistica/",
+      "excerpt": "Le proposte di poster scientifici devono essere inviate entro il 26 agosto 2026",
+      "publishedAt": "2026-12-01T08:57:49Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "L’Istat vince il Public Sector Tech Watch Best Cases Award 2026 con il progetto SIS",
       "url": "https://www.istat.it/notizia/listat-vince-il-public-sector-tech-watch-best-cases-award-2026-con-il-progetto-sis/",
@@ -30,55 +79,6 @@
       "excerpt": "Nel Centenario dell’Istat, l’edizione 2026 dell’Annuario statistico italiano in un formato completamente nuovo che integra sistemi diversi di diffusione in un ambiente informativo unitario e interconnesso",
       "publishedAt": "2026-11-30T00:00:00Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Prezzi alla produzione dell’industria e delle costruzioni – Ottobre 2026",
-      "url": "https://www.istat.it/comunicato-stampa/prezzi-alla-produzione-dellindustria-e-delle-costruzioni-ottobre-2026/",
-      "excerpt": "A ottobre 2026, i prezzi alla produzione dell'industria crescono dell’1,6% su base mensile e del 16,0% su base annua. Prezzi alla produzione delle costruzioni per Edifici +0,4% su base mensile e +3,3% sull'anno",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "#IstatNewsletter",
-      "url": "https://www.istat.it/newsletter/online-istatnewsletter-la-newsletter-dellistat/",
-      "excerpt": "Online il numero 44 del 2026. Lascia la tua email e riceverai ogni lunedì tutti gli aggiornamenti del sito Istat",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Prezzi al consumo (dati provvisori) – Novembre 2026",
-      "url": "https://www.istat.it/comunicato-stampa/prezzi-al-consumo-dati-provvisori-novembre-2026/",
-      "excerpt": "Secondo le stime preliminari, nel mese di novembre 2026 l’indice nazionale dei prezzi al consumo per l’intera collettività (NIC), al lordo dei tabacchi, registra una variazione pari a -0,3% su base mensile e a +5,5% su base annua",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Fiducia dei consumatori e delle imprese – Novembre 2026",
-      "url": "https://www.istat.it/comunicato-stampa/fiducia-dei-consumatori-e-delle-imprese-novembre-2026/",
-      "excerpt": "A novembre 2026 il clima di fiducia dei consumatori sale da 90,3 a 91,3 mentre l’indicatore composito del clima di fiducia delle imprese diminuisce da 96,5 a 93,9",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Sedicesima Conferenza Nazionale di Statistica",
-      "url": "https://www.istat.it/evento/sedicesima-conferenza-nazionale-di-statistica/",
-      "excerpt": "Un’occasione di confronto tra produttori e utilizzatori di dati per dialogare sul ruolo strategico e le prospettive di sviluppo della statistica ufficiale",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Concorso pubblico a 46 posti di tecnologo di III livello professionale a tempo indeterminato (cod",
-      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
-      "excerpt": "Online su InPA l'esito della prova orale del concorso pubblico per Tecnologo di III livello area F",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Commercio estero extra UE – Ottobre 2026",
-      "url": "https://www.istat.it/comunicato-stampa/commercio-estero-extra-ue-ottobre-2026/",
-      "excerpt": "A ottobre 2026 si stima una riduzione congiunturale per le esportazioni (-1,8%) e un marcato aumento per le importazioni (+10,7%). Il saldo commerciale con i paesi extra Ue27 è pari a +2.337 milioni di euro",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -92,5 +92,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 3.56
+  "durationSeconds": 10.53
 }

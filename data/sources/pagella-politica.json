@@ -4,12 +4,33 @@
   "sourceId": "pagella-politica",
   "originUrl": "https://pagellapolitica.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-01T05:11:01.250409Z",
+  "collectedAt": "2026-12-02T03:40:02.782851Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Salvini esulta per aver vinto elezioni in cui i cittadini non votano",
+      "url": "https://pagellapolitica.it/articoli/salvini-elezioni-provinciali",
+      "excerpt": "Da Lecce a Bergamo, il leader della Lega sta celebrando i risultati del suo partito alle elezioni provinciali...",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
+      "title": "Il campo largo sta cercando le parole per mettersi d’accordo",
+      "url": "https://pagellapolitica.it/articoli/campo-largo-parole-accordo",
+      "excerpt": "Che si tratti di patrimoniale, reddito di cittadinanza o armi all’Ucraina, per trovare un compromesso il...",
+      "publishedAt": "2026-11-27T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
+      "title": "Il governo vuole rinviare per la quarta volta la riforma dello spettacolo",
+      "url": "https://pagellapolitica.it/articoli/governo-rinvia-riforma-spettacolo",
+      "excerpt": "Approvata a luglio 2022, dovevano bastare nove mesi per attuarla, ma ora il ministro della Cultura Giuli ha...",
+      "publishedAt": "2026-11-27T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
     {
       "title": "La scienza conta sempre meno nelle decisioni sulla caccia",
       "url": "https://pagellapolitica.it/articoli/scienza-peso-decisioni-caccia",
@@ -30,27 +51,6 @@
       "excerpt": "Il Consiglio propone 204 miliardi di tagli rispetto al piano della Commissione e una “digital tax” sulle big tech...",
       "publishedAt": "2026-11-26T00:00:00Z",
       "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Ponti, piazze e campi da tennis: i deputati usano la manovra come un regolamento comunale",
-      "url": "https://pagellapolitica.it/articoli/legge-di-bilancio-emendamenti-deputati",
-      "excerpt": "Almeno 300 emendamenti alla legge di Bilancio chiedono di assegnare milioni di euro per interventi nei territori di...",
-      "publishedAt": "2026-11-25T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Per l’ultimo pacchetto di aiuti militari all’Ucraina c’è voluto un anno",
-      "url": "https://pagellapolitica.it/articoli/ultimo-pacchetto-aiuti-militari-ucraina",
-      "excerpt": "È l’intervallo più lungo dall’inizio dell’invasione russa nel 2022. Abbiamo ricostruito come è cambiata la...",
-      "publishedAt": "2026-11-25T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "La riforma del reato di violenza sessuale è finita nel nulla",
-      "url": "https://pagellapolitica.it/articoli/ddl-reato-violenza-sessuale",
-      "excerpt": "Un anno fa era stata approvata dalla Camera grazie a un accordo tra Schlein e Meloni, ma poi si è bloccata al...",
-      "publishedAt": "2026-11-24T00:00:00Z",
-      "dateEvidence": "html:post-date"
     }
   ],
   "attempts": [
@@ -60,6 +60,18 @@
     },
     {
       "url": "https://pagellapolitica.it/articoli",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/salvini-elezioni-provinciali",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/campo-largo-parole-accordo",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/governo-rinvia-riforma-spettacolo",
       "status": 200
     },
     {
@@ -73,18 +85,6 @@
     {
       "url": "https://pagellapolitica.it/articoli/manca-accordo-bilancio-europeo",
       "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/legge-di-bilancio-emendamenti-deputati",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/ultimo-pacchetto-aiuti-militari-ucraina",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/ddl-reato-violenza-sessuale",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 6,
   "datedCount": 6,
   "listingUrl": "https://pagellapolitica.it/articoli",
-  "durationSeconds": 5.68
+  "durationSeconds": 5.11
 }

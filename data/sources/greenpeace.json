@@ -4,18 +4,39 @@
   "sourceId": "greenpeace",
   "originUrl": "https://www.greenpeace.org/italy/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-01T05:10:42.884735Z",
+  "collectedAt": "2026-12-02T03:39:42.665019Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "L’Italia è il 3° Paese in Europa per vendita di antibiotici negli allevamenti intensivi - Greenpeace Italia",
+      "title": "Plastica e pesca: le minacce invisibili che mettono in pericolo tartarughe, delfini e cetacei",
+      "url": "https://www.greenpeace.org/italy/storia/32432/plastica-e-pesca-minacce-tartarughe-delfini-e-cetacei/",
+      "excerpt": "I ricercatori del Dipartimento di Biomedicina Comparata e Alimentazione dell'Università di Padova ci hanno accompagnato alla scoperta di una realtà spesso ignorata.",
+      "publishedAt": "2026-11-27T16:08:29Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "“Gli allevamenti intensivi sono una merda!”. In azione alla Fiera Internazionale Zootecnica di Cremona",
+      "url": "https://www.greenpeace.org/italy/storia/32383/gli-allevamenti-intensivi-sono-una-merda-in-azione/",
+      "excerpt": "Questa mattina siamo entrati in azione portando una montagna di letame e un messaggio.",
+      "publishedAt": "2026-11-26T12:15:11Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "L’Italia è il 3° Paese in Europa per vendita di antibiotici negli allevamenti intensivi",
       "url": "https://www.greenpeace.org/italy/storia/32347/antibiotici-allevamenti-intensivi-italia/",
-      "excerpt": "In Italia, la vendita di antibiotici negli allevamenti intensivi supera del 73% la media europea. E le conseguenze le pagano salute e ambiente.",
-      "publishedAt": "2026-11-19T11:51:28Z",
-      "dateEvidence": "html:publication-time"
+      "excerpt": "Peggio di noi, in Europa, solo Cipro e Spagna.",
+      "publishedAt": "2026-11-23T16:23:39Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Non tutti i regali si accettano. Questo Natale, restituisci al mittente i disastri ambientali.",
+      "url": "https://www.greenpeace.org/italy/storia/32231/non-tutti-i-regali-si-accettano-questo-natale-restituisci-al-mittente-i-disastri-ambientali/",
+      "excerpt": "Ci hanno insegnato che i regali si accettano sempre. Ma esistono doni che non vorremmo mai ricevere.",
+      "publishedAt": "2026-11-23T08:41:52Z",
+      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -60,7 +81,7 @@
       "status": 200
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "4 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.greenpeace.org/italy/cosa-puoi-fare-tu/firma-le-petizioni/",
@@ -72,5 +93,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.greenpeace.org/italy/",
-  "durationSeconds": 4.71
+  "durationSeconds": 4.76
 }

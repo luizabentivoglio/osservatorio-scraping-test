@@ -4,69 +4,20 @@
   "sourceId": "mef",
   "originUrl": "https://www.mef.gov.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-01T05:10:56.118870Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "trafilatura",
+  "collectedAt": "2026-12-02T03:39:57.610131Z",
+  "status": "blocked",
+  "diagnosticCode": "access_restricted",
+  "method": "html",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "Giorgetti nominato “Cadetto ad honorem” dell’Accademia GdF",
-      "url": "https://www.mef.gov.it/inevidenza/Giorgetti-nominato-Cadetto-ad-honorem-dellAccademia-GdF/",
-      "excerpt": "Il ministro a Bergamo per l’inaugurazione dell’Anno accademico riceve per la prima volta nella storia il titolo onorifico",
-      "publishedAt": "2026-11-28T17:06:00Z",
-      "dateEvidence": "meta:datepublished"
-    },
-    {
-      "title": "Giornata della legalità finanziaria, il ministro Giorgetti a Siena per la terza edizione",
-      "url": "https://www.mef.gov.it/inevidenza/Giornata-della-legalita-finanziaria-il-ministro-Giorgetti-a-Siena-per-la-terza-edizione/",
-      "excerpt": "All’evento premiati i progetti di tre istituti superiori",
-      "publishedAt": "2026-11-24T20:21:08Z",
-      "dateEvidence": "meta:datepublished"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://www.mef.gov.it/robots.txt",
-      "status": 302
-    },
-    {
-      "url": "https://www.mef.gov.it/export/sites/MEF/robots.txt",
-      "status": 200
-    },
-    {
-      "url": "https://www.mef.gov.it/",
-      "status": 200
-    },
-    {
-      "url": "https://www.mef.gov.it/inevidenza/Giorgetti-nominato-Cadetto-ad-honorem-dellAccademia-GdF/",
-      "status": 200
-    },
-    {
-      "url": "https://www.mef.gov.it/inevidenza/Giornata-della-legalita-finanziaria-il-ministro-Giorgetti-a-Siena-per-la-terza-edizione/",
-      "status": 200
-    },
-    {
-      "url": "https://www.mef.gov.it/inevidenza/SP-Giorgetti-in-tempi-difficili-una-conferma-e-un-successo/",
-      "status": 200
-    },
-    {
-      "url": "https://www.mef.gov.it/focus/BTP-Valore-doppio-dal-19-al-23-ottobre/",
-      "status": 200
-    },
-    {
-      "url": "https://www.mef.gov.it/focus/2022-2026-quattro-anni-di-governo-le-principali-misure-adottate/",
-      "status": 200
-    },
-    {
-      "url": "https://www.mef.gov.it/focus/TrovaTU-il-motore-di-ricerca-dei-nuovi-Testi-Unici/",
-      "status": 200
+      "status": 403
     }
   ],
-  "message": "2 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [],
-  "candidateCount": 11,
-  "datedCount": 6,
-  "listingUrl": "https://www.mef.gov.it/",
-  "durationSeconds": 4.85
+  "message": "HTTP 403: accesso limitato dalla fonte",
+  "httpStatus": 403,
+  "failedUrl": "https://www.mef.gov.it/robots.txt",
+  "durationSeconds": 0.6
 }

@@ -4,12 +4,26 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-01T05:11:01.277233Z",
+  "collectedAt": "2026-12-02T03:40:03.151948Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.governo.it/feed/rss",
   "items": [
+    {
+      "title": "PCM 130 Specialisti – Codici DTD1 - DTD2 - Avviso caricamento documentazione titoli di preferenza",
+      "url": "https://www.governo.it/it/articolo/pcm-130-specialisti-codici-dtd1-dtd2-avviso-caricamento-documentazione-titoli-di-preferenza",
+      "excerpt": "Tenuto conto di quanto previsto dall’articolo 9, commi 2 e 3, del bando di concorso , i candidati che hanno superato la prova orale e che alla data di scadenza del termine previsto per la presentazione delle domande di partecipazione, fissata al 27 giugno 2026, hanno dichiarato il possesso di titoli di preferenza devon",
+      "publishedAt": "2026-12-01T19:10:59Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Attacchi contro i luoghi di culto cristiani in Cisgiordania, nota di Palazzo Chigi",
+      "url": "https://www.governo.it/it/articolo/attacchi-contro-i-luoghi-di-culto-cristiani-cisgiordania-nota-di-palazzo-chigi/33224",
+      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, esprime la più ferma condanna per i gravissimi attacchi incendiari e gli atti vandalici perpetrati nella notte contro tre luoghi di culto cristiani in Cisgiordania e rivolge la piena vicinanza e solidarietà del Governo italiano alle comunità cristiane colpite.",
+      "publishedAt": "2026-12-01T13:35:08Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Procedura di selezione per lo sviluppo economico all’interno delle categorie per il personale della Presidenza del Consiglio dei Ministri",
       "url": "https://www.governo.it/it/articolo/procedura-di-selezione-lo-sviluppo-economico-all-interno-delle-categorie-il-personale-2",
@@ -65,20 +79,6 @@
       "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, ha appreso nel corso dei lavori del Consiglio europeo la notizia della tragica morte dei due cittadini italiani nell’attacco avvenuto in Kuwait. Esprime, a nome proprio e del Governo, profondo cordoglio e rivolge le più sentite condoglianze ai familiari delle vittime, manife",
       "publishedAt": "2026-11-26T00:00:00Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Riunione dei Leader del gruppo “Amici della Coesione”",
-      "url": "https://www.governo.it/it/articolo/riunione-dei-leader-del-gruppo-amici-della-coesione-nota-di-palazzo-chigi/33193",
-      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, e il Presidente della Romania, Nicușor Dan, hanno co-presieduto questa mattina a Bruxelles, prima dell’avvio dei lavori del Consiglio europeo straordinario, una nuova riunione dei Leader del gruppo “Amici della Coesione”, dedicata al negoziato sul Quadro finanziario plurienn",
-      "publishedAt": "2026-11-26T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Riunione straordinaria del Consiglio europeo",
-      "url": "https://www.governo.it/it/articolo/riunione-straordinaria-del-consiglio-europeo/33191",
-      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, ha partecipato a Bruxelles alla riunione straordinaria del Consiglio europeo. Questa mattina, insieme al Presidente della Romania, Nicușor Dan, ha co-presieduto un incontro dei Leader del gruppo degli \"Amici della Coesione\". Successivamente, il Presidente Meloni ha tenuto un",
-      "publishedAt": "2026-11-26T00:00:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.12
+  "durationSeconds": 30.09
 }

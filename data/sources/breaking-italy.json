@@ -4,17 +4,17 @@
   "sourceId": "breaking-italy",
   "originUrl": "https://breakingitaly.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-01T05:10:09.773437Z",
+  "collectedAt": "2026-12-02T03:39:14.463339Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "In Spagna vince la destra, finisce l’era Sánchez",
-      "url": "https://breakingitaly.it/newsletter/in-spagna-vince-la-destra-finisce-lera-sanchez",
-      "excerpt": "In Spagna vince la destra, finisce l’era Sánchez",
-      "publishedAt": "2026-11-30T00:00:00Z",
+      "title": "L’Estonia ha chiuso il confine con la Russia",
+      "url": "https://breakingitaly.it/newsletter/lestonia-ha-chiuso-il-confine-con-la-russia",
+      "excerpt": "L’Estonia ha chiuso il confine con la Russia",
+      "publishedAt": "2026-12-01T00:00:00Z",
       "dateEvidence": "html:newsletter-publication"
     }
   ],
@@ -32,7 +32,7 @@
       "status": 200
     },
     {
-      "url": "https://breakingitaly.it/newsletter/in-spagna-vince-la-destra-finisce-lera-sanchez",
+      "url": "https://breakingitaly.it/newsletter/lestonia-ha-chiuso-il-confine-con-la-russia",
       "status": 200
     },
     {
@@ -96,5 +96,5 @@
   "candidateCount": 12,
   "datedCount": 1,
   "listingUrl": "https://breakingitaly.it/",
-  "durationSeconds": 5.32
+  "durationSeconds": 4.75
 }

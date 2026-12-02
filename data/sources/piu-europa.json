@@ -4,10 +4,10 @@
   "sourceId": "piu-europa",
   "originUrl": "https://www.piueuropa.eu/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-01T05:10:09.254227Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
+  "collectedAt": "2026-12-02T03:39:13.863787Z",
+  "status": "no_feed",
+  "diagnosticCode": "parsing_error",
+  "method": "crawl4ai",
   "feedUrl": null,
   "items": [],
   "attempts": [
@@ -17,11 +17,98 @@
     },
     {
       "url": "https://www.piueuropa.eu/",
-      "status": 403
+      "status": 200
+    },
+    {
+      "url": "https://www.piueuropa.eu/manovra_magi_fdi_vuole_vernice_su_manifestanti_torsione_di_chi_non_tollera_dissenso",
+      "status": 200
+    },
+    {
+      "url": "https://www.piueuropa.eu/centrosinistra_magi_priorit_fiscale_governo_progressista_sia_taglio_tasse",
+      "status": 200
+    },
+    {
+      "url": "https://www.piueuropa.eu/manovra_magi_obiettivo_centrosinistra_sia_abbassare_tasse_sul_lavoro",
+      "status": 200
+    },
+    {
+      "url": "https://www.piueuropa.eu/per_gli_stati_uniti_d_europa",
+      "status": 200
+    },
+    {
+      "url": "https://www.piueuropa.eu/iscrizioni-2026",
+      "status": 200
+    },
+    {
+      "url": "https://www.piueuropa.eu/eureka2026",
+      "status": 200
+    },
+    {
+      "url": "https://www.piueuropa.eu/manovra_magi_fdi_vuole_vernice_su_manifestanti_torsione_di_chi_non_tollera_dissenso",
+      "status": 200
+    },
+    {
+      "url": "https://www.piueuropa.eu/centrosinistra_magi_priorit_fiscale_governo_progressista_sia_taglio_tasse",
+      "status": 200
+    },
+    {
+      "url": "https://www.piueuropa.eu/manovra_magi_obiettivo_centrosinistra_sia_abbassare_tasse_sul_lavoro",
+      "status": 200
+    },
+    {
+      "url": "https://www.piueuropa.eu/per_gli_stati_uniti_d_europa",
+      "status": 200
+    },
+    {
+      "url": "https://www.piueuropa.eu/iscrizioni-2026",
+      "status": 200
+    },
+    {
+      "url": "https://www.piueuropa.eu/eureka2026",
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://www.piueuropa.eu/",
-  "durationSeconds": 0.52
+  "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
+  "candidateSamples": [
+    {
+      "url": "https://www.piueuropa.eu/manovra_magi_fdi_vuole_vernice_su_manifestanti_torsione_di_chi_non_tollera_dissenso",
+      "title": "Manovra: Magi, Fdi vuole vernice su manifestanti? Torsione di chi non tollera dissenso",
+      "h1": "",
+      "dates": []
+    },
+    {
+      "url": "https://www.piueuropa.eu/centrosinistra_magi_priorit_fiscale_governo_progressista_sia_taglio_tasse",
+      "title": "Centrosinistra: Magi, priorità fiscale governo progressista sia taglio tasse",
+      "h1": "",
+      "dates": []
+    },
+    {
+      "url": "https://www.piueuropa.eu/manovra_magi_obiettivo_centrosinistra_sia_abbassare_tasse_sul_lavoro",
+      "title": "Manovra: Magi, obiettivo centrosinistra sia abbassare tasse sul lavoro",
+      "h1": "",
+      "dates": []
+    },
+    {
+      "url": "https://www.piueuropa.eu/per_gli_stati_uniti_d_europa",
+      "title": "Appello Stati Uniti d'Europa con Emma",
+      "h1": "Con Emma per gli Stati Uniti d’Europa: firma l’appello di +Europa",
+      "dates": []
+    },
+    {
+      "url": "https://www.piueuropa.eu/iscrizioni-2026",
+      "title": "Tesseramento 2026 Facciamo tutta l'Europa che manca Iscriviti ora →",
+      "h1": "Iscriviti a +Europa!",
+      "dates": []
+    },
+    {
+      "url": "https://www.piueuropa.eu/eureka2026",
+      "title": "Eureka 2026 · Roma, 11–13 dicembre POWHER – Per un altro genere di potere Candidati entro il 6 dicembre →",
+      "h1": "",
+      "dates": []
+    }
+  ],
+  "candidateCount": 12,
+  "datedCount": 0,
+  "listingUrl": "https://www.piueuropa.eu/",
+  "durationSeconds": 4.89
 }
