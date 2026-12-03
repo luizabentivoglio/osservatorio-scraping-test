@@ -4,12 +4,19 @@
   "sourceId": "msf",
   "originUrl": "https://www.medicisenzafrontiere.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-02T03:39:57.605536Z",
+  "collectedAt": "2026-12-03T08:20:37.805716Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Inverno a Gaza, MSF: “Già curati 8.000 pazienti per infezioni respiratorie, revocare il blocco agli aiuti”",
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/inverno-gaza-msf-curati-8-000-pazienti-infezioni-respiratorie-revocare-blocco-aiuti/",
+      "excerpt": "A Gaza, migliaia di palestinesi affrontano il quarto inverno consecutivo in rifugi sovraffollati e danneggiati, senza adeguata protezione dal freddo e dalla pioggia. Le conseguenze del blocco israeliano Denunciamo il protrarsi del blocco israeliano, che espone la popolazione a condizioni di vita catastrofiche e aumenta",
+      "publishedAt": "2026-12-02T16:42:23Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "HIV/MSF: “L’accesso al lenacapavir non può dipendere dalle decisioni di Gilead”",
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/hiv-msf-laccesso-al-lenacapavir-non-puo-dipendere-dalle-decisioni-di-gilead/",
@@ -44,13 +51,6 @@
       "excerpt": "Medici Senza Frontiere aderisce alle manifestazioni che si terranno in occasione della Giornata internazionale per l’eliminazione della violenza contro le donne, per condannare ogni forma di violenza e ribadire che alle sopravvissute devono essere garantiti protezione, ascolto e accesso alle cure. La violenza di genere",
       "publishedAt": "2026-11-25T11:29:59Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Sud Sudan: MSF sospende attività a Yei River dopo il rapimento di 2 operatori sanitari ora rilasciati",
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/sud-sudan-msf-sospende-attivita-yei-river-dopo-rapimento-2-operatori-sanitari-ora-rilasciati/",
-      "excerpt": "In Sud Sudan, MSF sospende temporaneamente le attività nella contea di Yei River, nello stato dell’Equatoria Centrale, per almeno tre mesi dopo che uomini armati hanno rapito un membro del team di MSF e un’ostetrica del ministero della Salute, poi rilasciati illesi il 14 novembre, due giorni dopo il sequestro. L’episod",
-      "publishedAt": "2026-11-23T15:26:11Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -60,6 +60,10 @@
     },
     {
       "url": "https://www.medicisenzafrontiere.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/inverno-gaza-msf-curati-8-000-pazienti-infezioni-respiratorie-revocare-blocco-aiuti/",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/msf-aderisce-manifestazioni-giornata-contro-violenza-donne/",
       "status": 200
-    },
-    {
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/sud-sudan-msf-sospende-attivita-yei-river-dopo-rapimento-2-operatori-sanitari-ora-rilasciati/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.medicisenzafrontiere.it/",
-  "durationSeconds": 3.61
+  "durationSeconds": 4.38
 }

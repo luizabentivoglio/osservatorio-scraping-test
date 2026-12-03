@@ -4,12 +4,19 @@
   "sourceId": "oxfam",
   "originUrl": "https://www.oxfamitalia.org/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-02T03:39:59.222553Z",
+  "collectedAt": "2026-12-03T08:20:39.189460Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "LA TERRA CI CHIAMA: IL 5 DICEMBRE SCENDIAMO IN PIAZZA",
+      "url": "https://www.oxfamitalia.org/la-terra-ci-chiama-il-5-dicembre-scendiamo-in-piazza/",
+      "excerpt": "Il 5 dicembre siamo in Piazza del Popolo a Roma per “La Terra chiamò”, per chiedere giustizia climatica",
+      "publishedAt": "2026-12-02T07:00:03Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Violenza di genere: perché è una questione globale",
       "url": "https://www.oxfamitalia.org/violenza-di-genere/",
@@ -37,13 +44,6 @@
       "excerpt": "A Gaza la distruzione non finisce quando cessano i bombardamenti. Resta nell’acqua che si beve, nella terra da coltivare, nell’aria che si respira e nelle",
       "publishedAt": "2026-11-20T10:01:03Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "20 NOVEMBRE, IN PIAZZA A FIRENZE CONTRO IL RIARMO",
-      "url": "https://www.oxfamitalia.org/20-novembre-in-piazza-a-firenze-contro-il-riarmo/",
-      "excerpt": "Una società è più sicura quando riduce le disuguaglianze e garantisce i diritti fondamentali. Leggi l'articolo completo.",
-      "publishedAt": "2026-11-18T09:42:43Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -53,6 +53,10 @@
     },
     {
       "url": "https://www.oxfamitalia.org/news/",
+      "status": 200
+    },
+    {
+      "url": "https://www.oxfamitalia.org/la-terra-ci-chiama-il-5-dicembre-scendiamo-in-piazza/",
       "status": 200
     },
     {
@@ -74,10 +78,6 @@
     {
       "url": "https://www.oxfamitalia.org/20-novembre-in-piazza-a-firenze-contro-il-riarmo/",
       "status": 200
-    },
-    {
-      "url": "https://www.oxfamitalia.org/bambini-soldato/",
-      "status": 200
     }
   ],
   "message": "5 notizie recenti con data verificata; copertura parziale.",
@@ -85,5 +85,5 @@
   "candidateCount": 8,
   "datedCount": 6,
   "listingUrl": "https://www.oxfamitalia.org/news/",
-  "durationSeconds": 3.93
+  "durationSeconds": 4.2
 }

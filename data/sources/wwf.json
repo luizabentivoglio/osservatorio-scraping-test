@@ -4,12 +4,26 @@
   "sourceId": "wwf",
   "originUrl": "https://www.wwf.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-02T03:40:21.532486Z",
+  "collectedAt": "2026-12-03T08:21:04.253029Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Meno oggetti, più festa: il Decalbero WWF per un natale che pensa alla natura",
+      "url": "https://www.wwf.it/pandanews/ambiente/meno-oggetti-piu-festa-il-decalbero-wwf-per-un-natale-che-pensa-alla-natura/",
+      "excerpt": "Dall’albero al brindisi di Capodanno, torna il Decalbero del WWF: 10 consigli per una festa più leggera per la natura, ma non meno speciale",
+      "publishedAt": "2026-12-02T15:45:17Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Dopo i cacciatori il governo impegnato a fare regali ai pescatori ricreativi",
+      "url": "https://www.wwf.it/pandanews/animali/dopo-i-cacciatori-il-governo-impegnato-a-fare-regali-ai-pescatori-ricreativi/",
+      "excerpt": "No del WWF Italia alla norma che consentirebbe l’introduzione di trote alloctone nelle acque dolci italiane",
+      "publishedAt": "2026-12-02T09:32:10Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Allevamenti intensivi: Milano dice basta, ora gli altri Comuni e il Parlamento seguano",
       "url": "https://www.wwf.it/pandanews/societa/politica/allevamenti-intensivi-milano-dice-basta-ora-gli-altri-comuni-e-il-parlamento-seguano/",
@@ -37,20 +51,6 @@
       "excerpt": "WWF italia e Gruppo foca monaca celebrano la rete che svela la presenza della foca monaca nel mare italiano",
       "publishedAt": "2026-11-28T08:30:00Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Effetto farfalla dei combustibili fossili sugli impollinatori",
-      "url": "https://www.wwf.it/pandanews/ambiente/effetto-farfalla-combustibili-fossili/",
-      "excerpt": "Gli impollinatori, api selvatiche, farfalle e sirfidi, dipendono fortemente dalla sincronicità dei loro cicli vitali e dalla fioritura",
-      "publishedAt": "2026-11-28T07:55:00Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Allarmi richiami vivi, si indebolisce lotta a bracconaggio e traffici illegali",
-      "url": "https://www.wwf.it/pandanews/animali/allarmi-richiami-vivi-si-indebolisce-lotta-a-bracconaggio-e-traffici-illegali/",
-      "excerpt": "Il WWF avverte che le nuove norme contenute nella Pdl Caccia rischiano di portare l'Italia verso una nuova procedura di infrazione con l'UE",
-      "publishedAt": "2026-11-27T14:48:36Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -60,6 +60,14 @@
     },
     {
       "url": "https://www.wwf.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/ambiente/meno-oggetti-piu-festa-il-decalbero-wwf-per-un-natale-che-pensa-alla-natura/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/animali/dopo-i-cacciatori-il-governo-impegnato-a-fare-regali-ai-pescatori-ricreativi/",
       "status": 200
     },
     {
@@ -77,14 +85,6 @@
     {
       "url": "https://www.wwf.it/pandanews/animali/28-novembre-giornata-del-mediterraneo/",
       "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/ambiente/effetto-farfalla-combustibili-fossili/",
-      "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/allarmi-richiami-vivi-si-indebolisce-lotta-a-bracconaggio-e-traffici-illegali/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.wwf.it/",
-  "durationSeconds": 7.68
+  "durationSeconds": 5.99
 }

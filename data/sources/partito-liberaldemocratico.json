@@ -4,12 +4,19 @@
   "sourceId": "partito-liberaldemocratico",
   "originUrl": "https://partitoliberaldemocratico.com/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-02T03:40:04.488956Z",
+  "collectedAt": "2026-12-03T08:20:44.728494Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Domenica 29 novembre, a Milano, abbiamo discusso come si fa (o si dovrebbe fare)",
+      "url": "https://partitoliberaldemocratico.com/domenica-29-novembre-a-milano-abbiamo-discusso-come-si-fa-o-si-dovrebbe-fare/",
+      "excerpt": "Domenica 29 novembre, a Milano, abbiamo discusso come si fa (o si dovrebbe fare) Partito Liberaldemocratico",
+      "publishedAt": "2026-12-02T15:38:39Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Come hanno già fatto il Italiano e le nostre istituzioni , ma anche con parole d",
       "url": "https://partitoliberaldemocratico.com/come-hanno-gia-fatto-il-italiano-e-le-nostre-istituzioni-ma-anche-con-parole-d/",
@@ -30,13 +37,6 @@
       "excerpt": "Il partito_liberaldemocratico ha depositato alcuni emendamenti alla Legge di Bilancio Partito Liberaldemocratico",
       "publishedAt": "2026-11-28T15:57:22Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "⚡ Il 24 novembre si è svolta la seconda asta MACSE, e il risultato è chiaro: qua",
-      "url": "https://partitoliberaldemocratico.com/%e2%9a%a1-il-24-novembre-si-e-svolta-la-seconda-asta-macse-e-il-risultato-e-chiaro-qua/",
-      "excerpt": "⚡ Il 24 novembre si è svolta la seconda asta MACSE, e il risultato è chiaro: qua Partito Liberaldemocratico",
-      "publishedAt": "2026-11-27T14:38:51Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -49,6 +49,10 @@
       "status": 200
     },
     {
+      "url": "https://partitoliberaldemocratico.com/domenica-29-novembre-a-milano-abbiamo-discusso-come-si-fa-o-si-dovrebbe-fare/",
+      "status": 200
+    },
+    {
       "url": "https://partitoliberaldemocratico.com/come-hanno-gia-fatto-il-italiano-e-le-nostre-istituzioni-ma-anche-con-parole-d/",
       "status": 200
     },
@@ -58,10 +62,6 @@
     },
     {
       "url": "https://partitoliberaldemocratico.com/il-partito_liberaldemocratico-ha-depositato-alcuni-emendamenti-alla-legge-di-bilancio/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/%e2%9a%a1-il-24-novembre-si-e-svolta-la-seconda-asta-macse-e-il-risultato-e-chiaro-qua/",
       "status": 200
     },
     {
@@ -91,5 +91,5 @@
   "candidateCount": 9,
   "datedCount": 4,
   "listingUrl": "https://partitoliberaldemocratico.com/",
-  "durationSeconds": 5.39
+  "durationSeconds": 3.62
 }

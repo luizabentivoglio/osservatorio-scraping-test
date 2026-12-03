@@ -4,12 +4,19 @@
   "sourceId": "pagella-politica",
   "originUrl": "https://pagellapolitica.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-02T03:40:02.782851Z",
+  "collectedAt": "2026-12-03T08:20:43.286558Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Come cambiano gli equilibri in Europa dopo le elezioni spagnole",
+      "url": "https://pagellapolitica.it/articoli/equilibri-europa-elezioni-spagnole",
+      "excerpt": "La vittoria del Partito Popolare e l’avanzata di Vox potrebbero mettere in discussione la storica alleanza tra...",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
     {
       "title": "Salvini esulta per aver vinto elezioni in cui i cittadini non votano",
       "url": "https://pagellapolitica.it/articoli/salvini-elezioni-provinciali",
@@ -18,38 +25,31 @@
       "dateEvidence": "html:post-date"
     },
     {
+      "title": "No, “l’Albero del Dono” di Milano non si chiama così per cancellare i riferimenti al Natale",
+      "url": "https://pagellapolitica.it/articoli/albero-natale-milano",
+      "excerpt": "La destra ha criticato la scelta del comune, ma il nome era già stato utilizzato ed è legato alle iniziative di...",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
+      "title": "Come hanno reagito i partiti italiani ai risultati delle elezioni spagnole",
+      "url": "https://pagellapolitica.it/articoli/elezioni-spagnole-sanchez-reazioni-partiti-italiani",
+      "excerpt": "Tra le forze di sinistra al momento solo il PD ha commentato la sconfitta di Sánchez, mentre la destra ha celebrato...",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
+      "title": "Nell’Unione europea sono rimasti solo quattro governi di centrosinistra",
+      "url": "https://pagellapolitica.it/articoli/ue-quattro-governi-centrosinistra",
+      "excerpt": "Dopo la sconfitta di Sánchez in Spagna solo Danimarca, Romania, Bulgaria e Malta hanno governi progressisti, mentre...",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
       "title": "Il campo largo sta cercando le parole per mettersi d’accordo",
       "url": "https://pagellapolitica.it/articoli/campo-largo-parole-accordo",
       "excerpt": "Che si tratti di patrimoniale, reddito di cittadinanza o armi all’Ucraina, per trovare un compromesso il...",
       "publishedAt": "2026-11-27T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Il governo vuole rinviare per la quarta volta la riforma dello spettacolo",
-      "url": "https://pagellapolitica.it/articoli/governo-rinvia-riforma-spettacolo",
-      "excerpt": "Approvata a luglio 2022, dovevano bastare nove mesi per attuarla, ma ora il ministro della Cultura Giuli ha...",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "La scienza conta sempre meno nelle decisioni sulla caccia",
-      "url": "https://pagellapolitica.it/articoli/scienza-peso-decisioni-caccia",
-      "excerpt": "Il nuovo “ddl Caccia” è l’ultima tappa di un percorso iniziato quattro anni fa, che ha ridotto il peso delle...",
-      "publishedAt": "2026-11-26T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Come il governo vuole ripristinare l’elezione dei presidenti di provincia",
-      "url": "https://pagellapolitica.it/articoli/riforma-elezione-presidenti-provincia",
-      "excerpt": "Il Consiglio dei ministri ha dato il via libera alla riforma degli enti locali, che ora dovrà essere approvata dal...",
-      "publishedAt": "2026-11-26T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Manca ancora un accordo sul bilancio europeo",
-      "url": "https://pagellapolitica.it/articoli/manca-accordo-bilancio-europeo",
-      "excerpt": "Il Consiglio propone 204 miliardi di tagli rispetto al piano della Commissione e una “digital tax” sulle big tech...",
-      "publishedAt": "2026-11-26T00:00:00Z",
       "dateEvidence": "html:post-date"
     }
   ],
@@ -63,27 +63,27 @@
       "status": 200
     },
     {
+      "url": "https://pagellapolitica.it/articoli/equilibri-europa-elezioni-spagnole",
+      "status": 200
+    },
+    {
       "url": "https://pagellapolitica.it/articoli/salvini-elezioni-provinciali",
       "status": 200
     },
     {
+      "url": "https://pagellapolitica.it/articoli/albero-natale-milano",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/elezioni-spagnole-sanchez-reazioni-partiti-italiani",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/ue-quattro-governi-centrosinistra",
+      "status": 200
+    },
+    {
       "url": "https://pagellapolitica.it/articoli/campo-largo-parole-accordo",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/governo-rinvia-riforma-spettacolo",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/scienza-peso-decisioni-caccia",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/riforma-elezione-presidenti-provincia",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/manca-accordo-bilancio-europeo",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 6,
   "datedCount": 6,
   "listingUrl": "https://pagellapolitica.it/articoli",
-  "durationSeconds": 5.11
+  "durationSeconds": 6.12
 }

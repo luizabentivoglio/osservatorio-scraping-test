@@ -4,17 +4,17 @@
   "sourceId": "breaking-italy",
   "originUrl": "https://breakingitaly.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-02T03:39:14.463339Z",
+  "collectedAt": "2026-12-03T08:19:52.830066Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "L’Estonia ha chiuso il confine con la Russia",
-      "url": "https://breakingitaly.it/newsletter/lestonia-ha-chiuso-il-confine-con-la-russia",
-      "excerpt": "L’Estonia ha chiuso il confine con la Russia",
-      "publishedAt": "2026-12-01T00:00:00Z",
+      "title": "Kyiv è stata bombardata in pieno giorno",
+      "url": "https://breakingitaly.it/newsletter/kyiv-e-stata-bombardata-in-pieno-giorno",
+      "excerpt": "Kyiv è stata bombardata in pieno giorno",
+      "publishedAt": "2026-12-02T00:00:00Z",
       "dateEvidence": "html:newsletter-publication"
     }
   ],
@@ -32,7 +32,7 @@
       "status": 200
     },
     {
-      "url": "https://breakingitaly.it/newsletter/lestonia-ha-chiuso-il-confine-con-la-russia",
+      "url": "https://breakingitaly.it/newsletter/kyiv-e-stata-bombardata-in-pieno-giorno",
       "status": 200
     },
     {
@@ -96,5 +96,5 @@
   "candidateCount": 12,
   "datedCount": 1,
   "listingUrl": "https://breakingitaly.it/",
-  "durationSeconds": 4.75
+  "durationSeconds": 5.34
 }

@@ -4,12 +4,26 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-02T03:40:03.151948Z",
+  "collectedAt": "2026-12-03T08:20:43.388787Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.governo.it/feed/rss",
   "items": [
+    {
+      "title": "Consiglio dei Ministri n. 201",
+      "url": "https://www.governo.it/it/articolo/consiglio-dei-ministri-n-201/33233",
+      "excerpt": "Il Consiglio dei Ministri è convocato per giovedì 3 dicembre 2026, alle ore 12.00, a Palazzo Chigi.",
+      "publishedAt": "2026-12-02T20:17:53Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Convocazione del Consiglio dei Ministri n. 201",
+      "url": "https://www.governo.it/it/articolo/convocazione-del-consiglio-dei-ministri-n-201/33231",
+      "excerpt": "Il Consiglio dei Ministri è convocato per giovedì 3 dicembre 2026, alle ore 12.00 a Palazzo Chigi, per l'esame del seguente ordine del giorno:",
+      "publishedAt": "2026-12-02T20:13:07Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "PCM 130 Specialisti – Codici DTD1 - DTD2 - Avviso caricamento documentazione titoli di preferenza",
       "url": "https://www.governo.it/it/articolo/pcm-130-specialisti-codici-dtd1-dtd2-avviso-caricamento-documentazione-titoli-di-preferenza",
@@ -65,20 +79,6 @@
       "excerpt": "Modifica delle graduatorie definitive della procedura di selezione per lo sviluppo economico all’interno della Categoria A per il personale appartenente ai ruoli della Presidenza del Consiglio dei ministri, indetta con decreto del Capo del Dipartimento per il personale 26 novembre 2025. Attribuzione parametri retributi",
       "publishedAt": "2026-11-27T00:00:00Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Recupero dei detenuti tossicodipendenti, insediata a Palazzo Chigi la Commissione centrale per le linee guida",
-      "url": "https://www.governo.it/it/articolo/recupero-dei-detenuti-tossicodipendenti-insediata-palazzo-chigi-la-commissione-centrale-le",
-      "excerpt": "Si è svolta questa mattina a Palazzo Chigi, alla presenza del Sottosegretario alla Presidenza del Consiglio Alfredo Mantovano, la riunione di insediamento della Commissione centrale per l’elaborazione delle linee guida in materia di accertamento dei presupposti per accedere alla detenzione domiciliare, prevista dalla l",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Kuwait, il cordoglio del Presidente Meloni per i due cittadini italiani vittime dell'attacco",
-      "url": "https://www.governo.it/it/articolo/kuwait-il-cordoglio-del-presidente-meloni-i-due-cittadini-italiani-vittime-dellattacco",
-      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, ha appreso nel corso dei lavori del Consiglio europeo la notizia della tragica morte dei due cittadini italiani nell’attacco avvenuto in Kuwait. Esprime, a nome proprio e del Governo, profondo cordoglio e rivolge le più sentite condoglianze ai familiari delle vittime, manife",
-      "publishedAt": "2026-11-26T00:00:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.09
+  "durationSeconds": 30.16
 }

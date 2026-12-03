@@ -4,7 +4,7 @@
   "sourceId": "ingv",
   "originUrl": "https://www.ingv.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-02T03:39:45.559648Z",
+  "collectedAt": "2026-12-03T08:20:25.745157Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
@@ -37,13 +37,6 @@
       "excerpt": "",
       "publishedAt": "2026-11-23T00:00:00Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il traffico di Firenze “scritto” sulle foglie degli alberi: le piante come sentinelle dell'inquinamento urbano",
-      "url": "https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa/il-traffico-di-firenze-scritto-sulle-foglie-degli-alberi-le-piante-come-sentinelle-dellinquinamento-urbano",
-      "excerpt": "",
-      "publishedAt": "2026-11-19T00:00:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -61,5 +54,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 1.16
+  "durationSeconds": 1.6
 }

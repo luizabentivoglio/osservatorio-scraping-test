@@ -4,7 +4,7 @@
   "sourceId": "italia-domani-rizzo",
   "originUrl": "https://www.italiadomanirizzo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-02T03:39:49.237974Z",
+  "collectedAt": "2026-12-03T08:20:32.888308Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -18,16 +18,16 @@
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "Italia Domani cresce a Torino: nuovi ingressi, sede a Borgo Vittoria e corsa a sindaco - Italia Domani",
-      "url": "https://www.italiadomanirizzo.it/italia-domani-cresce-a-torino-nuovi-ingressi-sede-a-borgo-vi/",
-      "excerpt": "Grande fermento a Torino per Italia Domani: accolti due consiglieri circoscrizionali, inaugurata la sede a Borgo Vittoria e presentate le proposte del candidato sindaco Salvatore Ippolito.",
+      "title": "Scafati allagata: Italia Domani di Marco Rizzo contro l'incuria dell'amministrazione - Italia Domani",
+      "url": "https://www.italiadomanirizzo.it/scafati-sott-acqua-italia-domani-denuncia-l-incuria-dell-amm/",
+      "excerpt": "Italia Domani di Marco Rizzo al fianco dei cittadini di Scafati: Sorrentino denuncia l'incuria delle infrastrutture e l'inefficacia dell'amministrazione locale dopo i gravi allagamenti.",
       "publishedAt": "2026-11-27T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "Caro bollette: oltre 2,4 milioni di famiglie colpite da povertà energetica - Italia Domani",
-      "url": "https://www.italiadomanirizzo.it/caro-bollette-oltre-2-4-milioni-di-famiglie-colpite-da-pover/",
-      "excerpt": "Nel 2026 quasi 2,4 milioni di nuclei familiari non riescono a pagare riscaldamento e luce a causa dei pesanti rincari. L'allarme dello studio della CGIA di Mestre.",
+      "title": "Italia Domani cresce a Torino: nuovi ingressi, sede a Borgo Vittoria e corsa a sindaco - Italia Domani",
+      "url": "https://www.italiadomanirizzo.it/italia-domani-cresce-a-torino-nuovi-ingressi-sede-a-borgo-vi/",
+      "excerpt": "Grande fermento a Torino per Italia Domani: accolti due consiglieri circoscrizionali, inaugurata la sede a Borgo Vittoria e presentate le proposte del candidato sindaco Salvatore Ippolito.",
       "publishedAt": "2026-11-27T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     }
@@ -46,11 +46,11 @@
       "status": 200
     },
     {
-      "url": "https://www.italiadomanirizzo.it/italia-domani-cresce-a-torino-nuovi-ingressi-sede-a-borgo-vi/",
+      "url": "https://www.italiadomanirizzo.it/scafati-sott-acqua-italia-domani-denuncia-l-incuria-dell-amm/",
       "status": 200
     },
     {
-      "url": "https://www.italiadomanirizzo.it/caro-bollette-oltre-2-4-milioni-di-famiglie-colpite-da-pover/",
+      "url": "https://www.italiadomanirizzo.it/italia-domani-cresce-a-torino-nuovi-ingressi-sede-a-borgo-vi/",
       "status": 200
     },
     {
@@ -94,5 +94,5 @@
   "candidateCount": 8,
   "datedCount": 3,
   "listingUrl": "https://www.italiadomanirizzo.it/",
-  "durationSeconds": 6.3
+  "durationSeconds": 6.28
 }

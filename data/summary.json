@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T03:40:33.246257+00:00",
+  "generatedAt": "2026-12-03T08:21:13.547951+00:00",
   "sourceCount": 67,
   "ok": 36,
-  "items": 192,
+  "items": 156,
   "results": [
     {
       "sourceId": "amnesty",
@@ -57,13 +57,13 @@
     },
     {
       "sourceId": "camera",
-      "status": "error",
-      "method": "html",
-      "diagnosticCode": "http_error",
-      "message": "HTTP 503",
-      "candidateCount": null,
-      "datedCount": null,
-      "itemCount": 0
+      "status": "ok",
+      "method": "trafilatura",
+      "diagnosticCode": null,
+      "message": "6 notizie recenti con data verificata; copertura parziale.",
+      "candidateCount": 12,
+      "datedCount": 6,
+      "itemCount": 6
     },
     {
       "sourceId": "cisl",
@@ -90,10 +90,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "1 notizie recenti con data verificata; copertura parziale.",
+      "message": "0 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 6,
-      "itemCount": 1
+      "itemCount": 0
     },
     {
       "sourceId": "commissione-europea",
@@ -161,18 +161,18 @@
       "method": "crawl4ai",
       "diagnosticCode": "parsing_error",
       "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
-      "candidateCount": 2,
+      "candidateCount": 1,
       "datedCount": 0,
       "itemCount": 0
     },
     {
       "sourceId": "corte-conti",
-      "status": "blocked",
-      "method": "html",
-      "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
-      "candidateCount": null,
-      "datedCount": null,
+      "status": "no_feed",
+      "method": "crawl4ai",
+      "diagnosticCode": "parsing_error",
+      "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
+      "candidateCount": 12,
+      "datedCount": 0,
       "itemCount": 0
     },
     {
@@ -197,10 +197,10 @@
     },
     {
       "sourceId": "demos-partito",
-      "status": "error",
-      "method": "html",
-      "diagnosticCode": "connection_error",
-      "message": "ConnectionError",
+      "status": "ok",
+      "method": "rss",
+      "diagnosticCode": null,
+      "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -227,13 +227,13 @@
     },
     {
       "sourceId": "factanza",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "access_restricted",
+      "message": "HTTP 403: accesso limitato dalla fonte",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 2
+      "itemCount": 0
     },
     {
       "sourceId": "fanpage",
@@ -257,23 +257,23 @@
     },
     {
       "sourceId": "futuro-nazionale",
-      "status": "error",
-      "method": "html",
-      "diagnosticCode": "robots_unavailable",
-      "message": "robots.txt non verificabile",
+      "status": "ok",
+      "method": "rss",
+      "diagnosticCode": null,
+      "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
     },
     {
       "sourceId": "good-morning-italia",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "access_restricted",
+      "message": "HTTP 403: accesso limitato dalla fonte",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 2
+      "itemCount": 0
     },
     {
       "sourceId": "greenpeace",
@@ -317,23 +317,23 @@
     },
     {
       "sourceId": "il-notiziario",
-      "status": "blocked",
-      "method": "html",
-      "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "status": "ok",
+      "method": "rss",
+      "diagnosticCode": null,
+      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 0
+      "itemCount": 15
     },
     {
       "sourceId": "il-post",
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "6 notizie recenti con data verificata; copertura parziale.",
+      "message": "5 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 6,
-      "itemCount": 6
+      "itemCount": 5
     },
     {
       "sourceId": "ingv",
@@ -343,7 +343,7 @@
       "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 5
+      "itemCount": 4
     },
     {
       "sourceId": "ispi",
@@ -407,12 +407,12 @@
     },
     {
       "sourceId": "italia-viva",
-      "status": "no_feed",
-      "method": "crawl4ai",
-      "diagnosticCode": "parsing_error",
-      "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
-      "candidateCount": 12,
-      "datedCount": 0,
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "access_restricted",
+      "message": "HTTP 403: accesso limitato dalla fonte",
+      "candidateCount": null,
+      "datedCount": null,
       "itemCount": 0
     },
     {
@@ -447,13 +447,13 @@
     },
     {
       "sourceId": "mef",
-      "status": "blocked",
-      "method": "html",
-      "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
-      "candidateCount": null,
-      "datedCount": null,
-      "itemCount": 0
+      "status": "ok",
+      "method": "trafilatura",
+      "diagnosticCode": null,
+      "message": "2 notizie recenti con data verificata; copertura parziale.",
+      "candidateCount": 11,
+      "datedCount": 6,
+      "itemCount": 2
     },
     {
       "sourceId": "msf",
@@ -541,28 +541,28 @@
       "method": "crawl4ai",
       "diagnosticCode": "parsing_error",
       "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
-      "candidateCount": 11,
+      "candidateCount": 12,
       "datedCount": 0,
       "itemCount": 0
     },
     {
       "sourceId": "pillole-economia",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "access_restricted",
+      "message": "HTTP 403: accesso limitato dalla fonte",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 1
+      "itemCount": 0
     },
     {
       "sourceId": "piu-europa",
-      "status": "no_feed",
-      "method": "crawl4ai",
-      "diagnosticCode": "parsing_error",
-      "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
-      "candidateCount": 12,
-      "datedCount": 0,
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "access_restricted",
+      "message": "HTTP 403: accesso limitato dalla fonte",
+      "candidateCount": null,
+      "datedCount": null,
       "itemCount": 0
     },
     {
@@ -590,30 +590,30 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
+      "message": "Browser HTTP 403",
+      "candidateCount": 11,
+      "datedCount": 0,
+      "itemCount": 0
+    },
+    {
+      "sourceId": "rassegnally",
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "access_restricted",
       "message": "HTTP 403: accesso limitato dalla fonte",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
     },
     {
-      "sourceId": "rassegnally",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-      "candidateCount": null,
-      "datedCount": null,
-      "itemCount": 11
-    },
-    {
       "sourceId": "regione-lombardia",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "access_restricted",
+      "message": "HTTP 403: accesso limitato dalla fonte",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 40
+      "itemCount": 0
     },
     {
       "sourceId": "reuters",

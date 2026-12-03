@@ -4,7 +4,7 @@
   "sourceId": "emergency",
   "originUrl": "https://www.emergency.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-02T03:39:39.674519Z",
+  "collectedAt": "2026-12-03T08:20:16.715391Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -82,7 +82,7 @@
           "class": [
             "entry-date"
           ],
-          "text": "26 Novembre 2026",
+          "text": "2 Dicembre 2026",
           "datetime": null
         },
         {
@@ -115,5 +115,5 @@
   "candidateCount": 8,
   "datedCount": 2,
   "listingUrl": "https://www.emergency.it/",
-  "durationSeconds": 5.88
+  "durationSeconds": 7.58
 }

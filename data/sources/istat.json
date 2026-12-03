@@ -4,12 +4,40 @@
   "sourceId": "istat",
   "originUrl": "https://www.istat.it/",
   "configuredFeedUrl": "https://www.istat.it/feed/",
-  "collectedAt": "2026-12-02T03:39:47.078440Z",
+  "collectedAt": "2026-12-03T08:20:27.902114Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.istat.it/feed/",
   "items": [
+    {
+      "title": "Infografiche: Giornata internazionale delle persone con disabilità – 2026",
+      "url": "https://www.istat.it/infografiche/infografiche-giornata-delle-persone-con-disabilita-2026/",
+      "excerpt": "Online le infografiche per la Giornata delle persone con disabilità 2026",
+      "publishedAt": "2026-12-03T07:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "CIG BDA1C4F600 – Servizio di rassegna stampa informatizzata",
+      "url": "https://www.istat.it/bando-di-gara/cig-bda1c4f600-servizio-di-rassegna-stampa-informatizzata/",
+      "excerpt": "Online la delibera di affidamento",
+      "publishedAt": "2026-12-02T09:34:02Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Occupati e disoccupati (dati provvisori)- Ottobre 2026",
+      "url": "https://www.istat.it/comunicato-stampa/occupati-e-disoccupati-dati-provvisori-ottobre-2026/",
+      "excerpt": "A ottobre 2026 livello dell’occupazione in aumento (+0,1%). Il tasso di disoccupazione sale al 6,5% (+0,1 p.p.).",
+      "publishedAt": "2026-12-02T08:59:48Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Programma e Relatori 16a Conferenza nazionale di statistica",
+      "url": "https://www.istat.it/notizia/programma-e-relatori-cns16/",
+      "excerpt": "Online il Programma navigabile",
+      "publishedAt": "2026-12-02T08:40:42Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Bambini e ragazzi con certificazione di disabilità – Anno 2024",
       "url": "https://www.istat.it/comunicato-stampa/bambini-e-ragazzi-con-certificazione-di-disabilita-anno-2024/",
@@ -41,7 +69,7 @@
     {
       "title": "Un secolo di Statistica ufficiale italiana",
       "url": "https://www.istat.it/produzione-editoriale/un-secolo-di-statistica-ufficiale-italiana-1926-2026/",
-      "excerpt": "In occasione delle celebrazioni del Centenario della fondazione, l’Istituto ha realizzato un volume che racconta l’evoluzione dell’offerta di informazione statistica ufficiale tra il 1926 e […]",
+      "excerpt": "Un volume che racconta l’evoluzione dell’offerta di informazione statistica ufficiale tra il 1926 e il 2026, in relazione alle trasformazioni dell’economia, della società e dell’ambiente",
       "publishedAt": "2026-12-01T09:07:52Z",
       "dateEvidence": "feed:published"
     },
@@ -50,34 +78,6 @@
       "url": "https://www.istat.it/comunicato-stampa/conti-economici-trimestrali-iii-trimestre-2026/",
       "excerpt": "Nel III trimestre 2026 il Pil è cresciuto dello 0,1% sul II trimestre e dello 0,9% su base annua.",
       "publishedAt": "2026-12-01T09:02:43Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Poster scientifici della Sedicesima Conferenza Nazionale di Statistica",
-      "url": "https://www.istat.it/notizia/poster-scientifici-della-sedicesima-conferenza-nazionale-di-statistica/",
-      "excerpt": "Le proposte di poster scientifici devono essere inviate entro il 26 agosto 2026",
-      "publishedAt": "2026-12-01T08:57:49Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "L’Istat vince il Public Sector Tech Watch Best Cases Award 2026 con il progetto SIS",
-      "url": "https://www.istat.it/notizia/listat-vince-il-public-sector-tech-watch-best-cases-award-2026-con-il-progetto-sis/",
-      "excerpt": "Il progetto pilota vincitore nella categoria Administrative Innovation è stato selezionato tra 65 candidature provenienti da tutta Europa",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Annuario statistico italiano dinamico",
-      "url": "https://www.istat.it/produzione-editoriale/annuario-statistico-italiano-dinamico/",
-      "excerpt": "Disponibile la versione con le tavole in continuo aggiornamento",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Annuario statistico italiano 2026",
-      "url": "https://www.istat.it/produzione-editoriale/annuario-statistico-italiano-2026/",
-      "excerpt": "Nel Centenario dell’Istat, l’edizione 2026 dell’Annuario statistico italiano in un formato completamente nuovo che integra sistemi diversi di diffusione in un ambiente informativo unitario e interconnesso",
-      "publishedAt": "2026-11-30T00:00:00Z",
       "dateEvidence": "feed:published"
     }
   ],
@@ -92,5 +92,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 10.53
+  "durationSeconds": 5.36
 }

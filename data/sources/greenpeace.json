@@ -4,12 +4,19 @@
   "sourceId": "greenpeace",
   "originUrl": "https://www.greenpeace.org/italy/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-02T03:39:42.665019Z",
+  "collectedAt": "2026-12-03T08:20:24.086707Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Regali solidali di Natale per un futuro sostenibile",
+      "url": "https://www.greenpeace.org/italy/storia/25276/regali-solidali-natale/",
+      "excerpt": "Sei alla ricerca di prodotti che abbiano un impatto positivo sul pianeta? Lo shop di Greenpeace è il posto giusto.",
+      "publishedAt": "2026-12-02T15:37:40Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Plastica e pesca: le minacce invisibili che mettono in pericolo tartarughe, delfini e cetacei",
       "url": "https://www.greenpeace.org/italy/storia/32432/plastica-e-pesca-minacce-tartarughe-delfini-e-cetacei/",
@@ -30,13 +37,6 @@
       "excerpt": "Peggio di noi, in Europa, solo Cipro e Spagna.",
       "publishedAt": "2026-11-23T16:23:39Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Non tutti i regali si accettano. Questo Natale, restituisci al mittente i disastri ambientali.",
-      "url": "https://www.greenpeace.org/italy/storia/32231/non-tutti-i-regali-si-accettano-questo-natale-restituisci-al-mittente-i-disastri-ambientali/",
-      "excerpt": "Ci hanno insegnato che i regali si accettano sempre. Ma esistono doni che non vorremmo mai ricevere.",
-      "publishedAt": "2026-11-23T08:41:52Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -49,6 +49,10 @@
       "status": 200
     },
     {
+      "url": "https://www.greenpeace.org/italy/storia/25276/regali-solidali-natale/",
+      "status": 200
+    },
+    {
       "url": "https://www.greenpeace.org/italy/storia/32432/plastica-e-pesca-minacce-tartarughe-delfini-e-cetacei/",
       "status": 200
     },
@@ -58,10 +62,6 @@
     },
     {
       "url": "https://www.greenpeace.org/italy/storia/32347/antibiotici-allevamenti-intensivi-italia/",
-      "status": 200
-    },
-    {
-      "url": "https://www.greenpeace.org/italy/storia/32231/non-tutti-i-regali-si-accettano-questo-natale-restituisci-al-mittente-i-disastri-ambientali/",
       "status": 200
     },
     {
@@ -93,5 +93,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.greenpeace.org/italy/",
-  "durationSeconds": 4.76
+  "durationSeconds": 4.84
 }
