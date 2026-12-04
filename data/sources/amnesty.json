@@ -4,7 +4,7 @@
   "sourceId": "amnesty",
   "originUrl": "https://www.amnesty.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-04T07:16:43.113414Z",
+  "collectedAt": "2026-12-04T19:28:36.988979Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -23,13 +23,6 @@
       "excerpt": "La Cop31 è stata un colossale fallimento, ma respingere la pericolosa ‘decisione quadro’ è stato un importante atto di resistenza.",
       "publishedAt": "2026-11-22T19:18:01Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Tunisia: cinque anni di carcere per Sihem Ben Sedrine",
-      "url": "https://www.amnesty.it/tunisia-cinque-anni-di-carcere-per-sihem-ben-sedrine/",
-      "excerpt": "La condanna di Sihem Ben Sedrine rappresenta un evidente tentativo di screditare le conclusioni della Commissione per la verità e la dignità.",
-      "publishedAt": "2026-11-20T12:01:53Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -42,11 +35,11 @@
       "status": 200
     },
     {
-      "url": "https://www.amnesty.it/appelli/chiediamo-i-codici-identificativi-per-le-forze-di-polizia/",
+      "url": "https://www.amnesty.it/appelli/marocco-liberta-per-attivista-saharawi/",
       "status": 200
     },
     {
-      "url": "https://www.amnesty.it/appelli/il-sesso-senza-consenso-e-stupro/",
+      "url": "https://www.amnesty.it/appelli/chiediamo-i-codici-identificativi-per-le-forze-di-polizia/",
       "status": 200
     },
     {
@@ -66,18 +59,18 @@
       "status": 200
     }
   ],
-  "message": "3 notizie recenti con data verificata; copertura parziale.",
+  "message": "2 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
+    {
+      "url": "https://www.amnesty.it/appelli/marocco-liberta-per-attivista-saharawi/",
+      "title": "Marocco/Sahara Occidentale: libertà per attivista Saharawi Firma ora",
+      "h1": "Marocco/Sahara Occidentale: libertà per attivista Saharawi",
+      "dates": []
+    },
     {
       "url": "https://www.amnesty.it/appelli/chiediamo-i-codici-identificativi-per-le-forze-di-polizia/",
       "title": "Chiediamo i codici identificativi per le forze di polizia Firma ora",
       "h1": "Chiediamo i codici identificativi per le forze di polizia",
-      "dates": []
-    },
-    {
-      "url": "https://www.amnesty.it/appelli/il-sesso-senza-consenso-e-stupro/",
-      "title": "Il sesso senza consenso è stupro! Firma ora",
-      "h1": "Il sesso senza consenso è stupro!",
       "dates": []
     },
     {
@@ -90,5 +83,5 @@
   "candidateCount": 12,
   "datedCount": 3,
   "listingUrl": "https://www.amnesty.it/",
-  "durationSeconds": 6.68
+  "durationSeconds": 6.15
 }

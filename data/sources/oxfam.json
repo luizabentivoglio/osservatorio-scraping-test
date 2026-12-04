@@ -4,7 +4,7 @@
   "sourceId": "oxfam",
   "originUrl": "https://www.oxfamitalia.org/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-04T07:17:33.622537Z",
+  "collectedAt": "2026-12-04T19:29:20.877891Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -36,13 +36,6 @@
       "url": "https://www.oxfamitalia.org/alluvioni-a-gaza-migliaia-di-famiglie-senza-riparo/",
       "excerpt": "Le forti piogge e gli allagamenti a Gaza hanno colpito migliaia di famiglie palestinesi sfollate, già costrette a vivere in tende e rifugi di fortuna.",
       "publishedAt": "2026-11-24T11:43:20Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "GAZA AVVELENATA: LA GUERRA HA CONTAMINATO IL 99% DEL TERRITORIO",
-      "url": "https://www.oxfamitalia.org/gaza-avvelenata-la-guerra-ha-contaminato-il-99-del-territorio/",
-      "excerpt": "A Gaza la distruzione non finisce quando cessano i bombardamenti. Resta nell’acqua che si beve, nella terra da coltivare, nell’aria che si respira e nelle",
-      "publishedAt": "2026-11-20T10:01:03Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -80,10 +73,10 @@
       "status": 200
     }
   ],
-  "message": "5 notizie recenti con data verificata; copertura parziale.",
+  "message": "4 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 8,
   "datedCount": 6,
   "listingUrl": "https://www.oxfamitalia.org/news/",
-  "durationSeconds": 4.09
+  "durationSeconds": 4.12
 }

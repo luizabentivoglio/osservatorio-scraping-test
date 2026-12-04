@@ -4,12 +4,27 @@
   "sourceId": "coldiretti",
   "originUrl": "https://www.coldiretti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-04T07:16:48.884528Z",
+  "collectedAt": "2026-12-04T19:28:42.336857Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
-  "items": [],
+  "items": [
+    {
+      "title": "Immacolata, in 650mila scelgono l'agriturismo per il ponte",
+      "url": "https://www.coldiretti.it/economia/immacolata-650mila-scelgono-lagriturismo-per-il-ponte",
+      "excerpt": "Vince la vacanza di prossimità. Toscana in testa alle preferenze, cresce il turismo esperienziale legato alle produzioni agricole",
+      "publishedAt": "2026-12-04T09:00:49Z",
+      "dateEvidence": "meta:article:published_time"
+    },
+    {
+      "title": "Giornata disabilità: dalla cura degli alpaca ai laboratori di cucina, crescono i percorsi di agricoltura sociale",
+      "url": "https://www.coldiretti.it/economia/giornata-disabilita-dalla-cura-degli-alpaca-ai-laboratori-di-cucina-crescono-i-percorsi-di-agricoltura-sociale",
+      "excerpt": "Le persone disabili sono la categoria più coinvolta nelle esperienze di welfare rurale, inserimento socio-lavorativo al primo posto",
+      "publishedAt": "2026-12-02T14:18:14Z",
+      "dateEvidence": "meta:article:published_time"
+    }
+  ],
   "attempts": [
     {
       "url": "https://www.coldiretti.it/robots.txt",
@@ -20,19 +35,15 @@
       "status": 200
     },
     {
+      "url": "https://www.coldiretti.it/economia/immacolata-650mila-scelgono-lagriturismo-per-il-ponte",
+      "status": 200
+    },
+    {
       "url": "https://www.coldiretti.it/economia/ue-da-mercati-contadini-e-fattorie-sociali-multifunzionalita-vale-14-miliardi",
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/giornata-dieta-mediterranea-cibo-sano-negli-ospedali-con-nuovi-mercati-contadini-da-nord-a-sud",
-      "status": 200
-    },
-    {
       "url": "https://www.coldiretti.it/economia/made-in-italy-gesmundo-trump-e-ursula-giu-le-mani-dal-nostro-cibo-leuropa-difenda-gli-agricoltori-non-le-multinazionali",
-      "status": 200
-    },
-    {
-      "url": "https://www.coldiretti.it/economia/coltivaitalia-ok-senato-e-passo-avanti-per-sovranita-alimentare-filiere-semplificazione-e-salute-cittadini",
       "status": 200
     },
     {
@@ -42,12 +53,16 @@
     {
       "url": "https://www.coldiretti.it/economia/salute-non-fermare-i-cibi-ultraformulati-e-un-crimine-contro-lumanita",
       "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/giornata-disabilita-dalla-cura-degli-alpaca-ai-laboratori-di-cucina-crescono-i-percorsi-di-agricoltura-sociale",
+      "status": 200
     }
   ],
-  "message": "0 notizie recenti con data verificata; copertura parziale.",
+  "message": "2 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.coldiretti.it/",
-  "durationSeconds": 9.2
+  "durationSeconds": 9.67
 }

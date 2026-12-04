@@ -4,12 +4,26 @@
   "sourceId": "istituto-bruno-leoni",
   "originUrl": "https://www.brunoleoni.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-04T07:17:25.096104Z",
+  "collectedAt": "2026-12-04T19:29:13.658517Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Piovene, cambiare idea per raccontare la realtà",
+      "url": "https://www.brunoleoni.it/piovene-cambiare-idea-per-raccontare-la-realta/",
+      "excerpt": "Idoli e ragione, uscito postumo nel 1975 ripubblicato dall’Istituto Bruno Leoni",
+      "publishedAt": "2026-12-04T08:01:20Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "L’Italia di Visco e quella di Rossi. Quel bivio tra redistribuzione e crescita",
+      "url": "https://www.brunoleoni.it/litalia-di-visco-e-quella-di-rossi-quel-bivio-tra-redistribuzione-e-crescita/",
+      "excerpt": "Chi vuole più tasse e chi invece rilancia la ricetta del miracolo economico",
+      "publishedAt": "2026-12-04T07:49:10Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "«Patrimoniale? La pagherà anche stavolta il ceto medio»",
       "url": "https://www.brunoleoni.it/patrimoniale-la-paghera-anche-stavolta-il-ceto-medio/",
@@ -18,24 +32,10 @@
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "Sinistra maglia nera in sanità",
-      "url": "https://www.brunoleoni.it/sinistra-maglia-nera-in-sanita/",
-      "excerpt": "Non è raro che chi amministra peggio punti il dito contro gli altri",
-      "publishedAt": "2026-12-01T08:25:14Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
       "title": "Ai milionari che vogliono essere patriottici non serve una tassa: ecco le istruzioni",
       "url": "https://www.brunoleoni.it/ai-milionari-che-vogliono-essere-patriottici-non-serve-una-tassa/",
       "excerpt": "Riteniamo di fare cosa utile e gradita segnalando che donare una somma di denaro allo Stato italiano è relativamente semplice",
       "publishedAt": "2026-11-30T21:00:00Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Il paradosso della Consulta: chiamata a decidere e poi accusata di far politica",
-      "url": "https://www.brunoleoni.it/il-paradosso-della-consulta-chiamata-a-decidere-e-poi-accusata-di-far-politica/",
-      "excerpt": "Le decisioni vengono demandate alla Corte costituzionale, che poi viene accusata di eccessivo interventismo",
-      "publishedAt": "2026-11-30T10:43:40Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
@@ -68,15 +68,15 @@
       "status": 200
     },
     {
+      "url": "https://www.brunoleoni.it/piovene-cambiare-idea-per-raccontare-la-realta/",
+      "status": 200
+    },
+    {
+      "url": "https://www.brunoleoni.it/litalia-di-visco-e-quella-di-rossi-quel-bivio-tra-redistribuzione-e-crescita/",
+      "status": 200
+    },
+    {
       "url": "https://www.brunoleoni.it/patrimoniale-la-paghera-anche-stavolta-il-ceto-medio/",
-      "status": 200
-    },
-    {
-      "url": "https://www.brunoleoni.it/sinistra-maglia-nera-in-sanita/",
-      "status": 200
-    },
-    {
-      "url": "https://www.brunoleoni.it/il-paradosso-della-consulta-chiamata-a-decidere-e-poi-accusata-di-far-politica/",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.brunoleoni.it/",
-  "durationSeconds": 6.16
+  "durationSeconds": 5.74
 }

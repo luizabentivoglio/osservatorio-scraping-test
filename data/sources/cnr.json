@@ -4,163 +4,21 @@
   "sourceId": "cnr",
   "originUrl": "https://www.cnr.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-04T07:16:54.481469Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "rss",
-  "feedUrl": "https://www.cnr.it/it/news/rss",
-  "items": [
-    {
-      "title": "Biblioteca Centrale 'G. Marconi' del CNR: inaugurata una nuova Cartoteca",
-      "url": "https://www.cnr.it/it/news/14875/biblioteca-centrale-g-marconi-del-cnr-inaugurata-una-nuova-cartoteca",
-      "excerpt": "03/12/2026 . Uno spazio per la conservazione e la valorizzazione del patrimonio cartografico dell'Ente, nell'ambito delle iniziative per il Centenario della Biblioteca Centrale (1927-2027)",
-      "publishedAt": "2026-12-03T16:45:32Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Infezioni virali: individuati due meccanismi che possono danneggiare lo sviluppo del cervello",
-      "url": "https://www.cnr.it/it/news/14871/infezioni-virali-individuati-due-meccanismi-che-possono-danneggiare-lo-sviluppo-del-cervello",
-      "excerpt": "02/12/2026 . Uno studio dell’Università di Pisa, con Cnr e Università di Padova, pubblicato su Stem Cell Reports, aiuta a comprendere l’origine di anomalie come la microcefalia",
-      "publishedAt": "2026-12-03T14:20:42Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il Cnr-Irea ricorda il professor Giorgio Franceschetti",
-      "url": "https://www.cnr.it/it/news/14869/il-cnr-irea-ricorda-il-professor-giorgio-franceschetti",
-      "excerpt": "02/12/2026 . Si è spento il professor Giorgio Franceschetti, scienziato di fama internazionale nel campo dell'elettromagnetismo e del telerilevamento radar. Direttore dal 1982 al 1998 dell'Irece del Cnr di Napoli, ha contribuito alla nascita dell'attuale Istituto per il Rilevamento Elettromagnetico dell'Ambiente (Cnr-I",
-      "publishedAt": "2026-12-02T11:59:18Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Kick-off meeting del progetto europeo SIRENE: infrastrutture e servizi per studiare l'impatto dell'ambiente sulla salute",
-      "url": "https://www.cnr.it/it/news/14865/kick-off-meeting-del-progetto-europeo-sirene-infrastrutture-e-servizi-per-studiare-l-impatto-dell-ambiente-sulla-salute",
-      "excerpt": "01/12/2026 . Il 1° dicembre 2026, presso l’Aula Convegni della sede centrale del CNR di Roma, si è tenuto il Kick-off Meeting di SIRENE – Services for envIRonmental Exposure and health assessmeNt in Europe, progetto europeo finanziato nell’ambito di Horizon Europe e dedicato allo sviluppo di servizi e infrastrutture di",
-      "publishedAt": "2026-12-01T15:34:32Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "\"Introduzione alle Tecnologie Quantistiche - Fondamenti e Applicazioni\" di Carmine Granata pubblicato da Springer-Nature",
-      "url": "https://www.cnr.it/it/news/14867/introduzione-alle-tecnologie-quantistiche-fondamenti-e-applicazioni-di-carmine-granata-pubblicato-da-springer-nature",
-      "excerpt": "01/12/2026 . Le tecnologie quantistiche rappresentano una delle frontiere più promettenti della ricerca scientifica e dell'innovazione tecnologica contemporanea. Dalla computazione alle comunicazioni, fino alla sensoristica di precisione, la cosiddetta Seconda Rivoluzione Quantistica sta trasformando conoscenze fondame",
-      "publishedAt": "2026-12-01T12:57:57Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "\"Quantum Nexus\": un video reportage racconta la Seconda Rivoluzione Quantistica in Italia tra ricerca, innovazione e memoria",
-      "url": "https://www.cnr.it/it/news/14866/quantum-nexus-un-video-reportage-racconta-la-seconda-rivoluzione-quantistica-in-italia-tra-ricerca-innovazione-e-memoria",
-      "excerpt": "01/12/2026 . Raccontare come la Seconda Rivoluzione Quantistica stia ridisegnando il futuro tecnologico anche del nostro Paese, e come stia radicalmente ridefinendo il rapporto tra scienza e società, non è impresa semplice. L’Associazione Eudora – storica associazione per la divulgazione della scienza con sede a Napoli",
-      "publishedAt": "2026-12-01T11:20:12Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "L'evoluzione del CRB Biobanche per la medicina di precisione: dal biobancaggio tradizionale ai modelli 3D",
-      "url": "https://www.cnr.it/it/news/14864/l-evoluzione-del-crb-biobanche-per-la-medicina-di-precisione-dal-biobancaggio-tradizionale-ai-modelli-3d",
-      "excerpt": "01/12/2026 . Dalle storiche biobanche di popolazione alle più avanzate frontiere del biobanking di nuova generazione, con la realizzazione di modelli tridimensionali di malattia derivati da paziente. È il percorso di crescita del Centro di Risorse Biologiche Biobanche (CRB Biobanche) dell'Istituto di Genetica e Biofisi",
-      "publishedAt": "2026-12-01T11:11:08Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Le tavolette dell'Età del Bronzo diventano un libro digitale. Nasce al CNR la prima edizione scientifica di testi cuneiformi interamente digitale",
-      "url": "https://www.cnr.it/it/news/14858/le-tavolette-dell-eta-del-bronzo-diventano-un-libro-digitale-nasce-al-cnr-la-prima-edizione-scientifica-di-testi-cuneiformi-interamente-digitale",
-      "excerpt": "30/11/2026 . È online DAPCA, il Digital Atlas of Peripheral Cuneiform Archives , coordinato dall'Istituto di studi sul Mediterraneo del CNR ( CNR-ISMed ) insieme all'Universität Heidelberg, all'Universidad de Alcalá, all'Universität Tübingen e al CSIC di Madrid. Raccoglie i testi in accadico degli archivi della Siria d",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Pubblicata l'edizione aggiornata del catalogo \"La scienza si fa bella. Mostre interattive e itineranti, Exhibit per esposizioni permanenti, Iniziative per la scuola\", 2026",
-      "url": "https://www.cnr.it/it/news/14855/pubblicata-l-edizione-aggiornata-del-catalogo-la-scienza-si-fa-bella-mostre-interattive-e-itineranti-exhibit-per-esposizioni-permanenti-iniziative-per-la-scuola-2026",
-      "excerpt": "30/11/2026 . Cnr Edizioni ha pubblicato la quarta edizione de “La scienza si fa bella” il catalogo dedicato al racconto di oltre venticinque anni di esperienza nella comunicazione e nella divulgazione scientifica attraverso mostre interattive disponibili per l’organizzazione di itineranze sul territorio nazionale e int",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "TeleNitro: tre anni di sperimentazione in pieno campo ad Acerra- prospettive scientifiche al centro del confronto con gli operatori del settore",
-      "url": "https://www.cnr.it/it/news/14837/telenitro-tre-anni-di-sperimentazione-in-pieno-campo-ad-acerra-prospettive-scientifiche-al-centro-del-confronto-con-gli-operatori-del-settore",
-      "excerpt": "30/11/2026 . Proseguono le attività di ricerca e divulgazione del progetto europeo TeleNitro , dedicato allo sviluppo di soluzioni innovative per ridurre l'impiego di fertilizzanti azotati e promuovere la sostenibilità ambientale ed economica delle produzioni agricole",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "CNR e FAO a confronto su temi di possibile interesse comune",
-      "url": "https://www.cnr.it/it/news/14857/cnr-e-fao-a-confronto-su-temi-di-possibile-interesse-comune",
-      "excerpt": "26/11/2026 . Presso la sede del Consiglio Nazionale delle Ricerche si è svolto un incontro tra il Presidente Andrea Lenzi e Charles Spillane, Chief Scientist della FAO",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "CNR and FAO discuss areas of potential common interest",
-      "url": "https://www.cnr.it/it/news/14859/cnr-and-fao-discuss-areas-of-potential-common-interest",
-      "excerpt": "26/11/2026 . A meeting was held today at the headquarters of the National Research Council of Italy (CNR) between its President, Andrea Lenzi, and Charles Spillane, FAO Chief Scientist",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "25° Congresso Nazionale Associazione italiana di telemedicina e informatica medica",
-      "url": "https://www.cnr.it/it/news/14847/25-congresso-nazionale-associazione-italiana-di-telemedicina-e-informatica-medica",
-      "excerpt": "27/11/2026 . Il 25° Congresso AITIM apre a Pisa il 27 novembre prossimo. Per due giorni si discuterà di IA e Robotica. Tecnologie, persone società per una sanità più umana. Si confronteranno ricercatori ed esperti sull’uso delle tecnologie innovative nella ricerca e nella pratica clinica in discipline quali la neurolog",
-      "publishedAt": "2026-11-25T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Lanciata una Call for Chapters per l'edizione 2027 di Mediterranean Economies",
-      "url": "https://www.cnr.it/it/news/14843/lanciata-una-call-for-chapters-per-l-edizione-2027-di-mediterranean-economies",
-      "excerpt": "25/11/2026 .",
-      "publishedAt": "2026-11-25T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Al Cnr di Monterotondo il Council EMBL",
-      "url": "https://www.cnr.it/it/news/14844/al-cnr-di-monterotondo-il-council-embl",
-      "excerpt": "25/11/2026 . Nell'ambito dei lavori del Council EMBL -svolto quest'anno nella sede italiana dell'Infrastruttura istituita presso il Cnr di Monterotondo- è stata organizzata una visita al Campus e agli spazi EMBL attualmente in via di riqualificazione da parte dei 29 rappresentanti dei Paesi aderenti. Presente il Dirett",
-      "publishedAt": "2026-11-25T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "In collaborazione con il CNR nasce la rete ISTALAMTU della Biblioteca Nazionale del Qatar per rafforzare la condivisione delle risorse nella regione MENA (Middle East and North Africa)",
-      "url": "https://www.cnr.it/it/news/14815/in-collaborazione-con-il-cnr-nasce-la-rete-istalamtu-della-biblioteca-nazionale-del-qatar-per-rafforzare-la-condivisione-delle-risorse-nella-regione-mena-middle-east-and-north-africa",
-      "excerpt": "25/11/2026 . Sostenuta dal Fondo per l’impatto e l’innovazione dell’IFLA, l’iniziativa mira a promuovere la collaborazione, sviluppare capacità professionali ed espandere l’accesso equo all’informazione accademica. Per raggiungere questo obiettivo, ISTALAMTU opera in stretta collaborazione con l'Area Territoriale di Ri",
-      "publishedAt": "2026-11-25T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il Presidente Andrea Lenzi al Convegno di presentazione del Rapporto SA-IA \"Salute & Sanità nell'era dell'Intelligenza Artificiale\"",
-      "url": "https://www.cnr.it/it/news/14845/il-presidente-andrea-lenzi-al-convegno-di-presentazione-del-rapporto-sa-ia-salute-sanita-nell-era-dell-intelligenza-artificiale",
-      "excerpt": "25/11/2026 . Il Presidente Andrea Lenzi è intervenuto con una Keynote Speech al Convegno di presentazione del Rapporto SA-IA – Salute & Sanità nell’era dell’Intelligenza Artificiale svolto mercoledì 25 novembre presso l’Auditorium del Ministero della Salute “Cosimo Piccinno” a Roma",
-      "publishedAt": "2026-11-25T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il contributo di CNR-IBBA per lo sviluppo di cibi più sicuri",
-      "url": "https://www.cnr.it/it/news/14825/il-contributo-di-cnr-ibba-per-lo-sviluppo-di-cibi-piu-sicuri",
-      "excerpt": "25/11/2026 . Nei prodotti alimentari a base di cereali, la concentrazione di asparagina libera nelle farine rappresenta il fattore chiave per la formazione di acrilammide durante la cottura. Una review coordinata da CNR-IBBA nell’ambito del consorzio internazionale ACRYRED riporta le strategie per selezionare genotipi ",
-      "publishedAt": "2026-11-25T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Workshop Italia-Corea sui semiconduttori ad ampia banda proibita",
-      "url": "https://www.cnr.it/it/news/14842/workshop-italia-corea-sui-semiconduttori-ad-ampia-banda-proibita",
-      "excerpt": "25/11/2026 . Si è svolto il 24 novembre 2026, presso la Kwangwoon University di Seul (Corea del Sud), il First Italo-Korean Workshop on (U)WBG Semiconductors, organizzato in modalità ibrida con la partecipazione del CNR-Istituto di Microelettronica e Microsistemi (CNR-IMM) di Catania. L'iniziativa si inserisce nell'amb",
-      "publishedAt": "2026-11-25T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "IL CUG-CNR ricorda la Giornata internazionale per l'eliminazione della violenza contro le donne",
-      "url": "https://www.cnr.it/it/news/14848/il-cug-cnr-ricorda-la-giornata-internazionale-per-l-eliminazione-della-violenza-contro-le-donne",
-      "excerpt": "25/11/2026 . Il 25 novembre ricorre la Giornata internazionale per l’eliminazione della violenza contro le donne, istituita dalle Nazioni Unite nel 1999. La Convenzione di Istanbul riconosce questa violenza come una violazione dei diritti umani. Il Comitato Unico di Garanzia del CNR è impegnato nel promuovere un cambia",
-      "publishedAt": "2026-11-25T00:00:00Z",
-      "dateEvidence": "feed:published"
-    }
-  ],
-  "attempts": [
-    {
-      "url": "https://www.cnr.it/robots.txt",
-      "status": 200
-    },
+  "collectedAt": "2026-12-04T19:28:48.017797Z",
+  "status": "error",
+  "diagnosticCode": "connection_error",
+  "method": "html",
+  "feedUrl": null,
+  "items": [],
+  "attempts": [],
+  "message": "SSLError",
+  "httpStatus": null,
+  "failedUrl": "https://www.cnr.it/robots.txt",
+  "durationSeconds": 0.9,
+  "attemptErrors": [
     {
       "url": "https://www.cnr.it/it/news/rss",
-      "status": 200
+      "code": "connection_error"
     }
-  ],
-  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 10.31
+  ]
 }

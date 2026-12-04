@@ -4,17 +4,17 @@
   "sourceId": "breaking-italy",
   "originUrl": "https://breakingitaly.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-04T07:16:43.625778Z",
+  "collectedAt": "2026-12-04T19:28:37.502619Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Anche Washington teme che la guerra in Ucraina possa allargarsi",
-      "url": "https://breakingitaly.it/newsletter/anche-washington-teme-che-la-guerra-in-ucraina-possa-allargarsi",
-      "excerpt": "Anche Washington teme che la guerra in Ucraina possa allargarsi",
-      "publishedAt": "2026-12-03T00:00:00Z",
+      "title": "In Giappone è stato riconosciuto per la prima volta un matrimonio gay celebrato all'estero",
+      "url": "https://breakingitaly.it/newsletter/in-giappone-e-stato-riconosciuto-per-la-prima-volta-un-matrimonio-gay-celebrato-allestero",
+      "excerpt": "In Giappone è stato riconosciuto per la prima volta un matrimonio gay celebrato all'estero",
+      "publishedAt": "2026-12-04T00:00:00Z",
       "dateEvidence": "html:newsletter-publication"
     }
   ],
@@ -32,7 +32,7 @@
       "status": 200
     },
     {
-      "url": "https://breakingitaly.it/newsletter/anche-washington-teme-che-la-guerra-in-ucraina-possa-allargarsi",
+      "url": "https://breakingitaly.it/newsletter/in-giappone-e-stato-riconosciuto-per-la-prima-volta-un-matrimonio-gay-celebrato-allestero",
       "status": 200
     },
     {
@@ -96,5 +96,5 @@
   "candidateCount": 12,
   "datedCount": 1,
   "listingUrl": "https://breakingitaly.it/",
-  "durationSeconds": 5.26
+  "durationSeconds": 5.19
 }

@@ -4,12 +4,19 @@
   "sourceId": "greenpeace",
   "originUrl": "https://www.greenpeace.org/italy/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-04T07:17:19.006322Z",
+  "collectedAt": "2026-12-04T19:29:08.598250Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "I nostri maxi pacchi regalo con le immagini di incendi e alluvioni per il governo Meloni: «Chi inquina deve pagare!»",
+      "url": "https://www.greenpeace.org/italy/storia/32480/i-nostri-maxi-pacchi-regalo-con-le-immagini-di-incendi-e-alluvioni-per-il-governo-meloni-chi-inquina-deve-pagare/",
+      "excerpt": "Attiviste e attivisti hanno depositato due maxi pacchi regalo nei pressi di Palazzo Chigi e vicino il Palazzo del Senato con un messaggio per il governo.",
+      "publishedAt": "2026-12-04T11:49:51Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Regali solidali di Natale per un futuro sostenibile",
       "url": "https://www.greenpeace.org/italy/storia/25276/regali-solidali-natale/",
@@ -30,13 +37,6 @@
       "excerpt": "Questa mattina siamo entrati in azione portando una montagna di letame e un messaggio.",
       "publishedAt": "2026-11-26T12:15:11Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "L’Italia è il 3° Paese in Europa per vendita di antibiotici negli allevamenti intensivi",
-      "url": "https://www.greenpeace.org/italy/storia/32347/antibiotici-allevamenti-intensivi-italia/",
-      "excerpt": "Peggio di noi, in Europa, solo Cipro e Spagna.",
-      "publishedAt": "2026-11-23T16:23:39Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -49,6 +49,10 @@
       "status": 200
     },
     {
+      "url": "https://www.greenpeace.org/italy/storia/32480/i-nostri-maxi-pacchi-regalo-con-le-immagini-di-incendi-e-alluvioni-per-il-governo-meloni-chi-inquina-deve-pagare/",
+      "status": 200
+    },
+    {
       "url": "https://www.greenpeace.org/italy/storia/25276/regali-solidali-natale/",
       "status": 200
     },
@@ -58,10 +62,6 @@
     },
     {
       "url": "https://www.greenpeace.org/italy/storia/32383/gli-allevamenti-intensivi-sono-una-merda-in-azione/",
-      "status": 200
-    },
-    {
-      "url": "https://www.greenpeace.org/italy/storia/32347/antibiotici-allevamenti-intensivi-italia/",
       "status": 200
     },
     {
@@ -93,5 +93,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.greenpeace.org/italy/",
-  "durationSeconds": 4.78
+  "durationSeconds": 4.89
 }

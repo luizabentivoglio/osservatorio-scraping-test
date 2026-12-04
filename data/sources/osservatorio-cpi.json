@@ -4,12 +4,33 @@
   "sourceId": "osservatorio-cpi",
   "originUrl": "https://osservatoriocpi.unicatt.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-04T07:17:33.399793Z",
+  "collectedAt": "2026-12-04T19:29:19.948180Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Spesa sanitaria, finanziamento del SSN e disavanzi regionali",
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/spesa-sanitaria-finanziamento-del-ssn-e-disavanzi-regionali.html",
+      "excerpt": "Il dibattito sull’adeguatezza del finanziamento del Servizio sanitario nazionale (SSN) si è intensificato con la presentazione del disegno di legge di bilancio per il 2027. Il divario tra spesa sanitaria pubblica e finanziamento ordinario non misura i disavanzi regionali, la cui evoluzione merita un attento monitoraggi",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "dateEvidence": "html:article-header"
+    },
+    {
+      "title": "Europa in declino? Cosa ci dicono gli indicatori di benessere",
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/europa-in-declino-cosa-ci-dicono-gli-indicatori-di-benessere.html",
+      "excerpt": "Negli ultimi anni, la performance economica dell’Unione Europea, misurata attraverso il Pil, è stata debole nel confronto internazionale. Il quadro cambia considerando gli indicatori di benessere dei cittadini: rispetto agli Stati Uniti, l’UE registra risultati migliori in 9 dei 12 indicatori analizzati, con un vantagg",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "dateEvidence": "html:article-header"
+    },
+    {
+      "title": "I bassi salari: produttività, contratti pirata e ruolo dei sindacati",
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-bassi-salari-produttivita-contratti-pirata-e-ruolo-dei-sindacati.html",
+      "excerpt": "Gli interventi degli ultimi mesi sul lavoro, dal decreto 1° maggio all’accordo interconfederale del 12 novembre, puntano a contrastare i cosiddetti “contratti pirata” e a definire i criteri del “salario giusto”. Le cause dei bassi salari vanno però cercate altrove: nei ritardi nei rinnovi dei CCNL e nella difficoltà de",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "dateEvidence": "html:article-header"
+    },
     {
       "title": "Le novità della cedolare secca",
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/le-novita-della-cedolare-secca.html",
@@ -42,6 +63,18 @@
       "status": 200
     },
     {
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/spesa-sanitaria-finanziamento-del-ssn-e-disavanzi-regionali.html",
+      "status": 200
+    },
+    {
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/europa-in-declino-cosa-ci-dicono-gli-indicatori-di-benessere.html",
+      "status": 200
+    },
+    {
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-bassi-salari-produttivita-contratti-pirata-e-ruolo-dei-sindacati.html",
+      "status": 200
+    },
+    {
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/le-novita-della-cedolare-secca.html",
       "status": 200
     },
@@ -52,24 +85,12 @@
     {
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/zes-incentivi-terriitoriali-semplificazioni-per-tutti.html",
       "status": 200
-    },
-    {
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/il-reddito-dei-giovani-e-diminuito-del-17-per-cento-rispetto-agli-anni-80.html",
-      "status": 200
-    },
-    {
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/banca-mondiale-la-posizione-dell-italia-nel-nuovo-rapporto-b-ready-e-meno-positiva-di-quanto-sembri.html",
-      "status": 200
-    },
-    {
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/cosa-ha-causato-il-calo-tendenziale-nel-consumo-di-sigarette-tassazione-o-cambiamenti-di-comportamento.html",
-      "status": 200
     }
   ],
-  "message": "3 notizie recenti con data verificata; copertura parziale.",
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://osservatoriocpi.unicatt.it/pubblicazioni.html",
-  "durationSeconds": 5.84
+  "durationSeconds": 7.81
 }

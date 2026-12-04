@@ -4,12 +4,19 @@
   "sourceId": "wwf",
   "originUrl": "https://www.wwf.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-04T07:17:54.914373Z",
+  "collectedAt": "2026-12-04T19:29:46.469656Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "5 dicembre, Giornata Internazionale del volontariato",
+      "url": "https://www.wwf.it/pandanews/ambiente/5-dicembre-giornata-internazionale-volontariato/",
+      "excerpt": "Impegno, passione e competenze dei volontari continuano a rappresentare un valore aggiunto per il raggiungimento della mission WWF",
+      "publishedAt": "2026-12-04T14:03:09Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Cosa dicono i nuovi dati della IUCN sul leopardo delle nevi",
       "url": "https://www.wwf.it/pandanews/animali/cosa-dicono-i-nuovi-dati-della-iucn-sul-leopardo-delle-nevi/",
@@ -44,13 +51,6 @@
       "excerpt": "Approvata in Consiglio comunale la mozione che impegna il Comune a sostenere la proposta di legge nazionale anti allevamenti intensivi",
       "publishedAt": "2026-12-01T11:31:47Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Clima, sondaggio SWG-La Terra chiamò",
-      "url": "https://www.wwf.it/pandanews/ambiente/clima-sondaggio-swg/",
-      "excerpt": "Inviata una lettera ai segretari dei partiti per invitarli a partecipare alla manifestazione e ascoltare le richieste della piazza",
-      "publishedAt": "2026-12-01T09:49:47Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -60,6 +60,10 @@
     },
     {
       "url": "https://www.wwf.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/ambiente/5-dicembre-giornata-internazionale-volontariato/",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://www.wwf.it/pandanews/societa/politica/allevamenti-intensivi-milano-dice-basta-ora-gli-altri-comuni-e-il-parlamento-seguano/",
       "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/ambiente/clima-sondaggio-swg/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.wwf.it/",
-  "durationSeconds": 4.37
+  "durationSeconds": 5.19
 }

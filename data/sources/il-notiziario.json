@@ -4,12 +4,118 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-04T07:17:23.798197Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
+  "collectedAt": "2026-12-04T19:29:12.429301Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://www.ilnotiziario.net/feed/",
+  "items": [
+    {
+      "title": "Eventi week-end: “Il Natale degli Elfi” a Garbagnate e “Mercatini di Natale nel Borgo” a Lazzate",
+      "url": "https://www.ilnotiziario.net/eventi-week-end-il-natale-degli-elfi-a-garbagnate-e-mercatini-di-natale-nel-borgo-a-lazzate/",
+      "excerpt": "Per gli eventi week-end di questa settimana, dal 4 all’8 dicembre 2026, segnaliamo “Il Natale degli Elfi” a Garbagnate e i...",
+      "publishedAt": "2026-12-04T14:43:59Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Milano, primo intervento robotico in Italia per ricostruire la vescica, operato un bambino di 6 anni",
+      "url": "https://www.ilnotiziario.net/milano-primo-intervento-robotico-in-italia-per-ricostruire-la-vescica-operato-un-bambino-di-6-anni/",
+      "excerpt": "Milano, primo intervento robotico in Italia per ricostruire la vescica, operato un bambino di 6 anni Un intervento di chirurgia...",
+      "publishedAt": "2026-12-04T14:12:04Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Tragedia a Origgio, donna morta nell’incendio della propria abitazione",
+      "url": "https://www.ilnotiziario.net/tragedia-a-origgio-donna-morta-nellincendio-della-propria-abitazione/",
+      "excerpt": "Una donna di 80 anni è morta questo pomeriggio ad Origgio nell’incendio della sua abitazione. La tragedia si è consumata nel...",
+      "publishedAt": "2026-12-04T13:45:08Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Milano, furti nelle abitazioni, quattro indagati per diversi episodi in città",
+      "url": "https://www.ilnotiziario.net/milano-furti-nelle-abitazioni-quattro-indagati-per-diversi-episodi-in-citta/",
+      "excerpt": "Milano, furti nelle abitazioni, quattro indagati per diversi episodi in città Quattro persone sono state fermate dalla Polizia di...",
+      "publishedAt": "2026-12-04T13:44:21Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Incidente mortale sull’autostrada A8 tra Busto Arsizio e Gallarate, traffico in tilt",
+      "url": "https://www.ilnotiziario.net/incidente-mortale-sullautostrada-a8-tra-busto-arsizio-e-gallarate-traffico-in-tilt/",
+      "excerpt": "Incidente mortale sull’autostrada A8 tra Busto Arsizio e Gallarate, traffico in tilt Grave incidente in autostrada, un...",
+      "publishedAt": "2026-12-04T10:00:37Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Caronno Pertusella, incidente nella notte, donna in ospedale",
+      "url": "https://www.ilnotiziario.net/caronno-pertusella-incidente-nella-notte-donna-in-ospedale/",
+      "excerpt": "Intervento dei soccorsi nella tarda serata di ieri, giovedì 3 dicembre, per un incidente stradale avvenuto in via al Cimitero....",
+      "publishedAt": "2026-12-04T09:52:57Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Nonna e nipotino investiti da un’auto a Cusano Milanino",
+      "url": "https://www.ilnotiziario.net/incidente-a-cusano-milanino-due-persone-coinvolte-intervengono-i-soccorsi/",
+      "excerpt": "Incidente a Cusano Milanino, due persone coinvolte, intervengono i soccorsi Incidente nel tardo pomeriggio di ieri, giovedì 3...",
+      "publishedAt": "2026-12-04T09:22:56Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Grave malore sul lavoro a Origgio: atterra l’elicottero, 56enne in codice rosso",
+      "url": "https://www.ilnotiziario.net/grave-malore-sul-lavoro-a-origgio-atterra-lelicottero-56enne-in-codice-rosso/",
+      "excerpt": "Malore grave sul lavoro questa mattina ad Origgio, è atterrato l’elicottero di Areu per i soccorsi a un autotrasportatore...",
+      "publishedAt": "2026-12-04T09:20:24Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Garbagnate, assalto al bancomat nella notte",
+      "url": "https://www.ilnotiziario.net/garbagnate-assalto-al-bancomat-nella-notte/",
+      "excerpt": "Assalto al bancomat questa notte in pieno centro a Garbagnate. Qualcune minuto prima delle 3, due esplosioni a breve distanza...",
+      "publishedAt": "2026-12-04T09:04:29Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Assalto al market per un pacchetto di patatine e botte al commerciante: denunciati due studenti italiani minorenni",
+      "url": "https://www.ilnotiziario.net/assalto-al-market-per-un-pacchetto-di-patatine-e-botte-al-commerciante-denunciati-due-studenti-italiani-minorenni/",
+      "excerpt": "Rapina al market per un pacchetto di patatine e botte al commerciante, denunciati due minorenni italiani a Seregno Un colpo messo...",
+      "publishedAt": "2026-12-04T08:44:30Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Bollate abbatte le barriere architettoniche: nuovi marciapiedi e percorsi pedonali più accessibili",
+      "url": "https://www.ilnotiziario.net/bollate-abbatte-le-barriere-architettoniche-nuovi-marciapiedi-e-percorsi-pedonali-piu-accessibili/",
+      "excerpt": "A Bollate interventi per abbattere le barriere architettoniche. Un investimento da oltre 183 mila euro con interventi nelle vie...",
+      "publishedAt": "2026-12-04T08:07:30Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Mafia e ‘ndrangheta sotto casa, Rho, Uboldo, rivelazioni e indagini – A Saronno comitato per la sicurezza – ANTEPRIMA",
+      "url": "https://www.ilnotiziario.net/mafia-e-ndrangheta-sotto-casa-rho-uboldo-rivelazioni-e-indagini-a-saronno-comitato-per-la-sicurezza-anteprima/",
+      "excerpt": "IL NOTIZIARIO È IN EDICOLA E ONLINE! Torna oggi in edicola e online il nuovo numero del nostro settimanale con fatti, notizie di...",
+      "publishedAt": "2026-12-04T06:31:57Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Sesto San Giovanni, l’ospedale si veste a festa: acceso l’albero di Natale e inaugurato il presepe",
+      "url": "https://www.ilnotiziario.net/sesto-san-giovanni-lospedale-si-veste-a-festa-acceso-lalbero-di-natale-e-inaugurato-il-presepe/",
+      "excerpt": "Il Natale è arrivato anche all’Ospedale di Sesto San Giovanni, dove si è svolta la tradizionale cerimonia di accensione...",
+      "publishedAt": "2026-12-03T19:15:41Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Treni per Artigiano in Fiera, biglietti a prezzi ridotti e più corse nei weekend",
+      "url": "https://www.ilnotiziario.net/treni-per-artigiano-in-fiera-biglietti-a-prezzi-ridotti-e-piu-corse-nei-weekend/",
+      "excerpt": "Treni per Artigiano in Fiera, biglietti a prezzi ridotti e più corse nei weekend Raggiungere Artigiano in Fiera in treno con...",
+      "publishedAt": "2026-12-03T14:49:14Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La Cgil di Rho apre le porte di una nuova casa",
+      "url": "https://www.ilnotiziario.net/la-cgil-di-rho-apre-le-porte-di-una-nuova-casa/",
+      "excerpt": "Cambia indirizzo, non cambia la ragione per cui esiste. Dal 1° dicembre la Camera del Lavoro di Rho ha lasciato la sede di via...",
+      "publishedAt": "2026-12-03T14:42:57Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
   "attempts": [
     {
       "url": "https://www.ilnotiziario.net/robots.txt",
@@ -17,11 +123,9 @@
     },
     {
       "url": "https://www.ilnotiziario.net/feed/",
-      "status": 403
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://www.ilnotiziario.net/feed/",
-  "durationSeconds": 1.3
+  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+  "durationSeconds": 1.38
 }

@@ -4,12 +4,40 @@
   "sourceId": "istat",
   "originUrl": "https://www.istat.it/",
   "configuredFeedUrl": "https://www.istat.it/feed/",
-  "collectedAt": "2026-12-04T07:17:22.317254Z",
+  "collectedAt": "2026-12-04T19:29:11.260536Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.istat.it/feed/",
   "items": [
+    {
+      "title": "Concorso pubblico a 54 posti di ricercatore di III livello professionale a tempo indeterminato (cod",
+      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-54-posti-di-ricercatore-di-iii-livello-professionale-a-tempo-indeterminato-cod-ric-iii-2025/",
+      "excerpt": "Online l'esito delle prove orali del concorso pubblico per Ricercatore di III livello area C",
+      "publishedAt": "2026-12-04T13:50:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Fifth Workshop on Methodologies for Official Statistics",
+      "url": "https://www.istat.it/evento/fifth-workshop-on-methodologies-for-official-statistics/",
+      "excerpt": "La quinta edizione del workshop si concentra soprattutto sull'impatto che nuove fonti di dati e nuovi metodi hanno sulla produzione di statistiche ufficiali.",
+      "publishedAt": "2026-12-04T11:15:16Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Tv, radio e informazione – Anni 2024-2025",
+      "url": "https://www.istat.it/comunicato-stampa/tv-radio-e-informazione-anni-2024-2025/",
+      "excerpt": "2025: in 10 anni la fruizione quotidiana della TV passa dall’81,7% al 66,8%, quella della radio dal 32,1% al 28,2%. La lettura dei quotidiani diminuisce di 11,9 punti percentuali, quella dei settimanali o periodici di 23,8 punti",
+      "publishedAt": "2026-12-04T11:00:57Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Commercio al dettaglio – Ottobre 2026",
+      "url": "https://www.istat.it/comunicato-stampa/commercio-al-dettaglio-ottobre-2026/",
+      "excerpt": "A ottobre 2026 le vendite al dettaglio diminuiscono dello 0,2% su settembre e aumentano dello 0,9% su base annua",
+      "publishedAt": "2026-12-04T10:00:32Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Concorso pubblico a 46 posti di tecnologo di III livello professionale a tempo indeterminato (cod",
       "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
@@ -25,7 +53,7 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Sicurezza stradale e territori. Dati e strumenti per le decisioni",
+      "title": "Sicurezza stradale e territori",
       "url": "https://www.istat.it/evento/sicurezza-stradale-e-territori-dati-e-strumenti-per-le-decisioni/",
       "excerpt": "Il workshop approfondisce il tema dell’incidentalità stradale attraverso dati storici e recenti, divari territoriali e tutela dei dati a supporto delle politiche",
       "publishedAt": "2026-12-03T17:26:10Z",
@@ -51,34 +79,6 @@
       "excerpt": "Rinnovato il navigatore ATECO 2025",
       "publishedAt": "2026-12-03T12:12:52Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La nuova Rilevazione sulle forze di lavoro",
-      "url": "https://www.istat.it/produzione-editoriale/la-nuova-rilevazione-sulle-forze-di-lavoro/",
-      "excerpt": "L’ebook illustra le innovazioni della Rilevazione sulle forze di lavoro a seguito dell’adozione del Regolamento (UE) 2019/1700.",
-      "publishedAt": "2026-12-03T11:00:07Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "CIG BBB3DD1E38 – Servizio di vigilanza armata fissa sedi Istat di Roma",
-      "url": "https://www.istat.it/bando-di-gara/cig-bbb3dd1e38-avviso-di-indizione-gara-servizio-di-vigilanza-armata-fissa-da-remoto-delle-sedi-istat-situate-nel-territorio-di-roma/",
-      "excerpt": "Online i verbali di gara, le delibere e i documenti della commissione",
-      "publishedAt": "2026-12-03T08:46:35Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Fifth Workshop on Methodologies for Official Statistics",
-      "url": "https://www.istat.it/evento/fifth-workshop-on-methodologies-for-official-statistics/",
-      "excerpt": "La quinta edizione del workshop si concentra soprattutto sull'impatto che nuove fonti di dati e nuovi metodi hanno sulla produzione di statistiche ufficiali.",
-      "publishedAt": "2026-12-03T08:28:11Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Infografiche: Giornata internazionale delle persone con disabilità – 2026",
-      "url": "https://www.istat.it/infografiche/infografiche-giornata-delle-persone-con-disabilita-2026/",
-      "excerpt": "Online le infografiche per la Giornata delle persone con disabilità 2026",
-      "publishedAt": "2026-12-03T07:00:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -92,5 +92,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 4.02
+  "durationSeconds": 2.4
 }

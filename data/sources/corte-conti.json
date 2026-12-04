@@ -4,7 +4,7 @@
   "sourceId": "corte-conti",
   "originUrl": "https://www.corteconti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-04T07:17:02.706089Z",
+  "collectedAt": "2026-12-04T19:28:51.126922Z",
   "status": "no_feed",
   "diagnosticCode": "parsing_error",
   "method": "crawl4ai",
@@ -40,7 +40,7 @@
       "status": 200
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=78cbd68a-57f3-4fb8-8e60-a262d8131f1e",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=0bb468e3-5341-4156-8c42-5add01520a01",
       "status": 200
     },
     {
@@ -64,7 +64,7 @@
       "status": 200
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=78cbd68a-57f3-4fb8-8e60-a262d8131f1e",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=0bb468e3-5341-4156-8c42-5add01520a01",
       "status": 200
     }
   ],
@@ -101,8 +101,8 @@
       "dates": []
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=78cbd68a-57f3-4fb8-8e60-a262d8131f1e",
-      "title": "CORTE DEI CONTI: LE MISURE PER IL REINSERIMENTO SOCIO-LAVORATIVO DELLE PERSONE IN ESECUZIONE PENALE E IL RELATIVO MONITORAGGIO Leggi di più",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=0bb468e3-5341-4156-8c42-5add01520a01",
+      "title": "CONCORSO PUBBLICO, PER ESAMI, A N. 13 UNITÀ DI PERSONALE AMMINISTRATIVO APPARTENENTE ALL’AREA DEI FUNZIONARI - FAMIGLIA AMMINISTRATIVA E GIUSCONTABILE – CON ORIENTAMENTO GIURIDICO - DA INQUADRARE NEI RUOLI DEL PERSONALE DELLA CORTE DEI CONTI Leggi di più",
       "h1": "Corte dei conti",
       "dates": []
     }
@@ -110,5 +110,5 @@
   "candidateCount": 12,
   "datedCount": 0,
   "listingUrl": "https://www.corteconti.it/",
-  "durationSeconds": 5.06
+  "durationSeconds": 5.02
 }
