@@ -4,12 +4,19 @@
   "sourceId": "amnesty",
   "originUrl": "https://www.amnesty.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-03T08:19:52.314207Z",
+  "collectedAt": "2026-12-04T07:16:43.113414Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Lo spyware contro Giorgia Linardi è una grave violazione dei diritti umani",
+      "url": "https://www.amnesty.it/lo-spyware-contro-giorgia-linardi-e-una-grave-violazione-dei-diritti-umani/",
+      "excerpt": "Profonda preoccupazione per l'uso illegale di strumenti di sorveglianza contro persone e organizzazioni che difendono i diritti umani.",
+      "publishedAt": "2026-12-03T12:31:40Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Cop31, fermata la “carta degli inquinatori”",
       "url": "https://www.amnesty.it/cop31-fermata-la-carta-degli-inquinatori/",
@@ -22,13 +29,6 @@
       "url": "https://www.amnesty.it/tunisia-cinque-anni-di-carcere-per-sihem-ben-sedrine/",
       "excerpt": "La condanna di Sihem Ben Sedrine rappresenta un evidente tentativo di screditare le conclusioni della Commissione per la verità e la dignità.",
       "publishedAt": "2026-11-20T12:01:53Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Storico verdetto della Corte internazionale di giustizia sul genocidio contro i rohingya in Myanmar",
-      "url": "https://www.amnesty.it/storico-verdetto-della-corte-internazionale-di-giustizia-sul-genocidio-contro-i-rohingya-in-myanmar/",
-      "excerpt": "Una sentenza storica stabilisce che le autorità di Myanmar hanno commesso il crimine di genocidio contro la popolazione rohingya.",
-      "publishedAt": "2026-11-19T12:55:13Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -54,15 +54,15 @@
       "status": 200
     },
     {
+      "url": "https://www.amnesty.it/lo-spyware-contro-giorgia-linardi-e-una-grave-violazione-dei-diritti-umani/",
+      "status": 200
+    },
+    {
       "url": "https://www.amnesty.it/cop31-fermata-la-carta-degli-inquinatori/",
       "status": 200
     },
     {
       "url": "https://www.amnesty.it/tunisia-cinque-anni-di-carcere-per-sihem-ben-sedrine/",
-      "status": 200
-    },
-    {
-      "url": "https://www.amnesty.it/storico-verdetto-della-corte-internazionale-di-giustizia-sul-genocidio-contro-i-rohingya-in-myanmar/",
       "status": 200
     }
   ],
@@ -90,5 +90,5 @@
   "candidateCount": 12,
   "datedCount": 3,
   "listingUrl": "https://www.amnesty.it/",
-  "durationSeconds": 6.09
+  "durationSeconds": 6.68
 }

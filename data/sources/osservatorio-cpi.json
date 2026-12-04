@@ -4,7 +4,7 @@
   "sourceId": "osservatorio-cpi",
   "originUrl": "https://osservatoriocpi.unicatt.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-03T08:20:39.167726Z",
+  "collectedAt": "2026-12-04T07:17:33.399793Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -29,27 +29,6 @@
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/zes-incentivi-terriitoriali-semplificazioni-per-tutti.html",
       "excerpt": "A quasi tre anni dalla sua introduzione, il perimetro della ZES Unica si è notevolmente ampliato. Per valutarne l’efficacia occorre però stabilire quanti investimenti siano effettivamente aggiuntivi rispetto a quelli che sarebbero stati realizzati comunque e distinguere tra incentivi e semplificazioni.",
       "publishedAt": "2026-11-26T00:00:00Z",
-      "dateEvidence": "html:article-header"
-    },
-    {
-      "title": "Il reddito dei giovani è diminuito del 17% rispetto agli anni ’80",
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/il-reddito-dei-giovani-e-diminuito-del-17-per-cento-rispetto-agli-anni-80.html",
-      "excerpt": "Trovare un lavoro è meno difficile che negli anni ’80, ma è più probabile che questo sia precario e meno pagato di un tempo. I redditi da lavoro dipendente sono diminuiti, in termini reali e al netto dell’inflazione, per tutte le fasce d’età. Il calo è stato maggiore per i giovani fino a 30 anni, che hanno perso il 17%",
-      "publishedAt": "2026-11-20T00:00:00Z",
-      "dateEvidence": "html:article-header"
-    },
-    {
-      "title": "Banca Mondiale: la posizione dell’Italia nel nuovo rapporto B-Ready è meno positiva di quanto sembri",
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/banca-mondiale-la-posizione-dell-italia-nel-nuovo-rapporto-b-ready-e-meno-positiva-di-quanto-sembri.html",
-      "excerpt": "Il nuovo rapporto B-Ready della Banca Mondiale sembra dare un giudizio molto positivo sull’Italia, collocandola al secondo posto su 101 Paesi per la qualità e la disponibilità dei servizi pubblici a sostegno delle imprese. Tuttavia, questo risultato va interpretato con cautela.",
-      "publishedAt": "2026-11-20T00:00:00Z",
-      "dateEvidence": "html:article-header"
-    },
-    {
-      "title": "Cosa ha causato il calo tendenziale nel consumo di sigarette: tassazione o cambiamenti di comportamento?",
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/cosa-ha-causato-il-calo-tendenziale-nel-consumo-di-sigarette-tassazione-o-cambiamenti-di-comportamento.html",
-      "excerpt": "Il disegno di legge di bilancio 2027 anticipa gli aumenti delle imposte sulle sigarette previsti per il 2028. Nonostante l’aumento del peso del fisco sul prezzo delle sigarette del 13,8% tra il 2008 e il 2025, la contrazione dei consumi riflette principalmente le campagne antifumo, i cambiamenti nelle preferenze dei co",
-      "publishedAt": "2026-11-20T00:00:00Z",
       "dateEvidence": "html:article-header"
     }
   ],
@@ -87,10 +66,10 @@
       "status": 200
     }
   ],
-  "message": "6 notizie recenti con data verificata; copertura parziale.",
+  "message": "3 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://osservatoriocpi.unicatt.it/pubblicazioni.html",
-  "durationSeconds": 6.59
+  "durationSeconds": 5.84
 }

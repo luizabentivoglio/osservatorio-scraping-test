@@ -4,12 +4,26 @@
   "sourceId": "wwf",
   "originUrl": "https://www.wwf.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-03T08:21:04.253029Z",
+  "collectedAt": "2026-12-04T07:17:54.914373Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Cosa dicono i nuovi dati della IUCN sul leopardo delle nevi",
+      "url": "https://www.wwf.it/pandanews/animali/cosa-dicono-i-nuovi-dati-della-iucn-sul-leopardo-delle-nevi/",
+      "excerpt": "La nuova stima indica la presenza di circa 6.118 individui adulti nel mondo e conferma che la specie resta classificata come Vulnerabile",
+      "publishedAt": "2026-12-03T14:11:33Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Controfinanziaria 2027: 125 proposte per una Legge di Bilancio alternativa",
+      "url": "https://www.wwf.it/pandanews/societa/politica/controfinanziaria-2027-125-proposte-per-una-legge-di-bilancio-alternativa/",
+      "excerpt": "L'attuale Legge di Bilancio non dà risposte al Paese. La questione salariale e la questione ambientale sono completamente assenti",
+      "publishedAt": "2026-12-03T10:01:47Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Meno oggetti, più festa: il Decalbero WWF per un natale che pensa alla natura",
       "url": "https://www.wwf.it/pandanews/ambiente/meno-oggetti-piu-festa-il-decalbero-wwf-per-un-natale-che-pensa-alla-natura/",
@@ -37,20 +51,6 @@
       "excerpt": "Inviata una lettera ai segretari dei partiti per invitarli a partecipare alla manifestazione e ascoltare le richieste della piazza",
       "publishedAt": "2026-12-01T09:49:47Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Avvelenamenti: continua la strage silenziosa di lupi, rapaci e altre specie",
-      "url": "https://www.wwf.it/pandanews/animali/avvelenamenti-continua-la-strage-silenziosa-di-lupi-rapaci-e-altre-specie/",
-      "excerpt": "WWF: rafforzare prevenzione, vigilanza e attività investigative. Non solo bocconi avvelenati, anche il piombo minaccia gli ecosistemi",
-      "publishedAt": "2026-11-30T11:12:08Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "28 novembre, Giornata del Mediterraneo",
-      "url": "https://www.wwf.it/pandanews/animali/28-novembre-giornata-del-mediterraneo/",
-      "excerpt": "WWF italia e Gruppo foca monaca celebrano la rete che svela la presenza della foca monaca nel mare italiano",
-      "publishedAt": "2026-11-28T08:30:00Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -60,6 +60,14 @@
     },
     {
       "url": "https://www.wwf.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/animali/cosa-dicono-i-nuovi-dati-della-iucn-sul-leopardo-delle-nevi/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/societa/politica/controfinanziaria-2027-125-proposte-per-una-legge-di-bilancio-alternativa/",
       "status": 200
     },
     {
@@ -77,14 +85,6 @@
     {
       "url": "https://www.wwf.it/pandanews/ambiente/clima-sondaggio-swg/",
       "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/avvelenamenti-continua-la-strage-silenziosa-di-lupi-rapaci-e-altre-specie/",
-      "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/28-novembre-giornata-del-mediterraneo/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.wwf.it/",
-  "durationSeconds": 5.99
+  "durationSeconds": 4.37
 }

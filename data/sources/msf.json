@@ -4,12 +4,19 @@
   "sourceId": "msf",
   "originUrl": "https://www.medicisenzafrontiere.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-03T08:20:37.805716Z",
+  "collectedAt": "2026-12-04T07:17:30.602627Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "X Factor e Medici Senza Frontiere: la partnership edizione per edizione",
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/xfactor/",
+      "excerpt": "Dal 2024 MSF è Official Partner di X Factor: i brani del Peace Factor, gli appelli di Giorgia e i video di ogni edizione. Scopri come donare.",
+      "publishedAt": "2026-12-03T08:20:59Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Inverno a Gaza, MSF: “Già curati 8.000 pazienti per infezioni respiratorie, revocare il blocco agli aiuti”",
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/inverno-gaza-msf-curati-8-000-pazienti-infezioni-respiratorie-revocare-blocco-aiuti/",
@@ -44,13 +51,6 @@
       "excerpt": "Il numero di sopravvissute alla violenza sessuale che cercano assistenza nelle strutture di Medici Senza Frontiere a Port-au-Prince, Haiti, rimane allarmante anche nel 2026. Migliaia di sopravvissute cercano assistenza a Port-au-Prince Tra gennaio e ottobre 2026, 5.635 sopravvissute sono state assistite nelle nostre st",
       "publishedAt": "2026-11-26T13:57:40Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "MSF aderisce alle manifestazioni per la Giornata contro la violenza sulle donne",
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/msf-aderisce-manifestazioni-giornata-contro-violenza-donne/",
-      "excerpt": "Medici Senza Frontiere aderisce alle manifestazioni che si terranno in occasione della Giornata internazionale per l’eliminazione della violenza contro le donne, per condannare ogni forma di violenza e ribadire che alle sopravvissute devono essere garantiti protezione, ascolto e accesso alle cure. La violenza di genere",
-      "publishedAt": "2026-11-25T11:29:59Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -60,6 +60,10 @@
     },
     {
       "url": "https://www.medicisenzafrontiere.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/xfactor/",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/haiti-msf-livelli-allarmanti-violenza-sessuale-contro-donne/",
       "status": 200
-    },
-    {
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/msf-aderisce-manifestazioni-giornata-contro-violenza-donne/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.medicisenzafrontiere.it/",
-  "durationSeconds": 4.38
+  "durationSeconds": 3.93
 }

@@ -4,12 +4,19 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-03T08:19:54.144128Z",
+  "collectedAt": "2026-12-04T07:16:45.003888Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Premio d'eccellenza - Venerdì alle 16 diretta webtv - Messaggio di Fontana",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64765",
+      "excerpt": "Venerdì 4 dicembre, alle ore 16, presso la Sala della Regina di Montecitorio si svolge la cerimonia...",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
     {
       "title": "Camera, ok da Comitato di Vigilanza, adottate le linee guida per l'utilizzo dell'Intelligenza artificiale. Presidente Fontana: passo avanti per miglior uso delle nuove tecnologie. Ascani: innovazione nel segno della consapevolezza",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64739",
@@ -18,37 +25,30 @@
       "dateEvidence": "html:publication-label"
     },
     {
-      "title": "Giornata Internazionale delle persone con disabilità – Giovedì Montecitorio si illumina di viola",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64709",
-      "excerpt": "La Camera dei deputati aderisce alla Giornata Internazionale delle persone con disabilità prevista...",
-      "publishedAt": "2026-12-02T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Difesa, audizione Amm. di Squadra Giacinto – Giovedì alle 8.30 diretta webtv",
+      "title": "Difesa, audizione Amm. di Squadra Giacinto",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64714",
       "excerpt": "Giovedì 3 dicembre, alle ore 8.30, presso l’Aula Convegni del Senato, le Commissioni Difesa di Ca...",
       "publishedAt": "2026-12-02T00:00:00Z",
       "dateEvidence": "html:publication-label"
     },
     {
-      "title": "Assemblea nazionale Unione italiana ciechi e ipovedenti - Giovedì alle 9.15 diretta webtv - Messaggio di Fontana",
+      "title": "Assemblea nazionale Unione italiana ciechi e ipovedenti - Messaggio di Fontana",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64756",
-      "excerpt": "Giovedì 3 dicembre, alle ore 9.15, presso l'Aula dei Gruppi parlamentari si svolge la prima delle d...",
+      "excerpt": "Giovedì 3 dicembre, alle ore 9.15, presso l'Aula dei Gruppi parlamentari si è svolta la prima del...",
       "publishedAt": "2026-12-02T00:00:00Z",
       "dateEvidence": "html:publication-label"
     },
     {
-      "title": "Guerra e clima: l'ecocidio che distrugge la terra - Giovedì alle 11 diretta webtv - Saluto di Costa",
+      "title": "Guerra e clima: l'ecocidio che distrugge la terra - Saluto di Costa",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64716",
-      "excerpt": "Giovedì 3 dicembre, alle ore 11, presso la Sala del Refettorio di Palazzo San Macuto si svolge il c...",
+      "excerpt": "Giovedì 3 dicembre, alle ore 11, presso la Sala del Refettorio di Palazzo San Macuto si è svolto...",
       "publishedAt": "2026-12-02T00:00:00Z",
       "dateEvidence": "html:publication-label"
     },
     {
-      "title": "Nuovi scenari di inclusione scolastica - Giovedì alle 15 diretta webtv - Saluto di Trancassini",
+      "title": "Nuovi scenari di inclusione scolastica - Saluto di Trancassini",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64717",
-      "excerpt": "Giovedì 3 dicembre, alle ore 15, presso la Sala Matteotti di Palazzo Theodoli - Bianchelli si svolg...",
+      "excerpt": "Giovedì 3 dicembre, alle ore 15, presso la Sala Matteotti di Palazzo Theodoli - Bianchelli si è sv...",
       "publishedAt": "2026-12-02T00:00:00Z",
       "dateEvidence": "html:publication-label"
     }
@@ -63,11 +63,11 @@
       "status": 200
     },
     {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64739",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64765",
       "status": 200
     },
     {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64709",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64739",
       "status": 200
     },
     {
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
-  "durationSeconds": 4.46
+  "durationSeconds": 4.01
 }

@@ -4,17 +4,17 @@
   "sourceId": "breaking-italy",
   "originUrl": "https://breakingitaly.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-03T08:19:52.830066Z",
+  "collectedAt": "2026-12-04T07:16:43.625778Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Kyiv è stata bombardata in pieno giorno",
-      "url": "https://breakingitaly.it/newsletter/kyiv-e-stata-bombardata-in-pieno-giorno",
-      "excerpt": "Kyiv è stata bombardata in pieno giorno",
-      "publishedAt": "2026-12-02T00:00:00Z",
+      "title": "Anche Washington teme che la guerra in Ucraina possa allargarsi",
+      "url": "https://breakingitaly.it/newsletter/anche-washington-teme-che-la-guerra-in-ucraina-possa-allargarsi",
+      "excerpt": "Anche Washington teme che la guerra in Ucraina possa allargarsi",
+      "publishedAt": "2026-12-03T00:00:00Z",
       "dateEvidence": "html:newsletter-publication"
     }
   ],
@@ -32,7 +32,7 @@
       "status": 200
     },
     {
-      "url": "https://breakingitaly.it/newsletter/kyiv-e-stata-bombardata-in-pieno-giorno",
+      "url": "https://breakingitaly.it/newsletter/anche-washington-teme-che-la-guerra-in-ucraina-possa-allargarsi",
       "status": 200
     },
     {
@@ -96,5 +96,5 @@
   "candidateCount": 12,
   "datedCount": 1,
   "listingUrl": "https://breakingitaly.it/",
-  "durationSeconds": 5.34
+  "durationSeconds": 5.26
 }

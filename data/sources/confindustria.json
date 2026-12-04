@@ -4,20 +4,12 @@
   "sourceId": "confindustria",
   "originUrl": "https://www.confindustria.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-03T08:20:03.212352Z",
+  "collectedAt": "2026-12-04T07:16:53.459693Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "PMI DAY 2026: LA CRESCITA DEL PAESE PARTE DAI GIOVANI",
-      "url": "https://www.confindustria.it/comunicati-stampa/pmi-day-2026-la-crescita-del-paese-parte-dai-giovani",
-      "excerpt": "Roma, 20 novembre 2026 – La crescita delle imprese italiane passa dalla capacità di attrarre nuovi talenti, valorizzare le competenze e avvicinare le giovani generazioni al mondo produttivo. È questo il messaggio della 17ª edizione del PMI Day, la Giornata Nazionale delle Piccole e Medie Imprese promossa da Piccola Ind",
-      "publishedAt": "2026-11-20T00:00:00Z",
-      "dateEvidence": "html:press-release-header"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://www.confindustria.it/robots.txt",
@@ -29,6 +21,10 @@
     },
     {
       "url": "https://www.confindustria.it/comunicati-stampa/pmi-day-2026-la-crescita-del-paese-parte-dai-giovani",
+      "status": 200
+    },
+    {
+      "url": "https://www.confindustria.it/comunicati-stampa/underwater-confindustria-e-fondazione-polo-nazionale-della-dimensione-subacquea-firmano-intesa-per-rafforzare-la-filiera-italiana",
       "status": 200
     },
     {
@@ -46,16 +42,12 @@
     {
       "url": "https://www.confindustria.it/comunicati-stampa/artigianato-orsini-le-associazioni-di-categoria-non-difendano-i-propri-interessi-a-spese-dei-lavoratori-e-delle-imprese",
       "status": 200
-    },
-    {
-      "url": "https://www.confindustria.it/comunicati-stampa/innovazione-retimpresa-confindustria-fare-rete-e-la-leva-per-rafforzare-la-crescita-di-startup-e-pmi",
-      "status": 200
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "0 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.confindustria.it/comunicati-stampa",
-  "durationSeconds": 4.02
+  "durationSeconds": 9.24
 }

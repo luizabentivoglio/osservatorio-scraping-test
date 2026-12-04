@@ -4,17 +4,24 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-03T08:20:43.388787Z",
+  "collectedAt": "2026-12-04T07:17:36.508047Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.governo.it/feed/rss",
   "items": [
     {
+      "title": "Comunicato stampa del Consiglio dei Ministri n. 201",
+      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-201/33238",
+      "excerpt": "Il Consiglio dei Ministri si è riunito giovedì 3 dicembre 2026, alle ore 12.35 a Palazzo Chigi, sotto la presidenza del Presidente Giorgia Meloni. Segretario, il Sottosegretario alla Presidenza Alfredo Mantovano. ٠٠٠٠٠ CODICE TRIBUTARIO Il Consiglio dei Ministri, su proposta del Ministro dell’economia e delle finanze G",
+      "publishedAt": "2026-12-03T18:40:46Z",
+      "dateEvidence": "feed:published"
+    },
+    {
       "title": "Consiglio dei Ministri n. 201",
       "url": "https://www.governo.it/it/articolo/consiglio-dei-ministri-n-201/33233",
-      "excerpt": "Il Consiglio dei Ministri è convocato per giovedì 3 dicembre 2026, alle ore 12.00, a Palazzo Chigi.",
-      "publishedAt": "2026-12-02T20:17:53Z",
+      "excerpt": "Si è svolta, a Palazzo Chigi, la riunione del Consiglio dei Ministri. Al termine il Vice Ministro dell'Economia e delle Finanze, Maurizio Leo, ha illustrato in conferenza stampa i provvedimenti approvati.",
+      "publishedAt": "2026-12-03T10:17:53Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -72,13 +79,6 @@
       "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, ha avuto oggi un colloquio telefonico con il Presidente dell'Ucraina, Volodymyr Zelensky. Il Presidente Meloni ha espresso la preoccupazione del Governo italiano per l'operazione condotta dalle forze ucraine nel porto di Bengasi. L'operazione ha violato la sovranità della Li",
       "publishedAt": "2026-11-27T00:00:00Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Modifica delle graduatorie definitive della procedura di selezione per lo sviluppo economico all’interno della Categoria A per il personale della PCM indetta con decreto del Capo del Dipartimento per il personale 26 novembre 2025",
-      "url": "https://www.governo.it/it/articolo/modifica-delle-graduatorie-definitive-della-procedura-di-selezione-lo-sviluppo-economico",
-      "excerpt": "Modifica delle graduatorie definitive della procedura di selezione per lo sviluppo economico all’interno della Categoria A per il personale appartenente ai ruoli della Presidenza del Consiglio dei ministri, indetta con decreto del Capo del Dipartimento per il personale 26 novembre 2025. Attribuzione parametri retributi",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.16
+  "durationSeconds": 30.14
 }

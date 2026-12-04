@@ -4,38 +4,38 @@
   "sourceId": "partito-liberaldemocratico",
   "originUrl": "https://partitoliberaldemocratico.com/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-03T08:20:44.728494Z",
+  "collectedAt": "2026-12-04T07:17:38.253903Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "Benvenuto Claudio Mereghetti Preside di un liceo dopo una lunga carriera nella s",
+      "url": "https://partitoliberaldemocratico.com/benvenuto-claudio-mereghetti-preside-di-un-liceo-dopo-una-lunga-carriera-nella-s/",
+      "excerpt": "Benvenuto Claudio Mereghetti Preside di un liceo dopo una lunga carriera nella s Partito Liberaldemocratico",
+      "publishedAt": "2026-12-03T16:13:53Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Sondaggio di stamattina dell’Istituto Piepoli. Csx e cdx praticamente appaiati a",
+      "url": "https://partitoliberaldemocratico.com/sondaggio-di-stamattina-dellistituto-piepoli-csx-e-cdx-praticamente-appaiati-a/",
+      "excerpt": "Sondaggio di stamattina dell’Istituto Piepoli. Csx e cdx praticamente appaiati a Partito Liberaldemocratico",
+      "publishedAt": "2026-12-03T14:11:55Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "PROPOSTA 2 Il 2026 in cuffia. Il 2027 tutto da ascoltare. 🎧",
+      "url": "https://partitoliberaldemocratico.com/proposta-2-il-2026-in-cuffia-il-2027-tutto-da-ascoltare-%f0%9f%8e%a7/",
+      "excerpt": "PROPOSTA 2 Il 2026 in cuffia. Il 2027 tutto da ascoltare. 🎧 Partito Liberaldemocratico",
+      "publishedAt": "2026-12-03T10:47:25Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
       "title": "Domenica 29 novembre, a Milano, abbiamo discusso come si fa (o si dovrebbe fare)",
       "url": "https://partitoliberaldemocratico.com/domenica-29-novembre-a-milano-abbiamo-discusso-come-si-fa-o-si-dovrebbe-fare/",
       "excerpt": "Domenica 29 novembre, a Milano, abbiamo discusso come si fa (o si dovrebbe fare) Partito Liberaldemocratico",
       "publishedAt": "2026-12-02T15:38:39Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Come hanno già fatto il Italiano e le nostre istituzioni , ma anche con parole d",
-      "url": "https://partitoliberaldemocratico.com/come-hanno-gia-fatto-il-italiano-e-le-nostre-istituzioni-ma-anche-con-parole-d/",
-      "excerpt": "Come hanno già fatto il Italiano e le nostre istituzioni , ma anche con parole d Partito Liberaldemocratico",
-      "publishedAt": "2026-12-01T17:26:53Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Oggi si apre il tesseramento 2027 al Partito Liberaldemocratico Puoi farlo al li",
-      "url": "https://partitoliberaldemocratico.com/oggi-si-apre-il-tesseramento-2027-al-partito-liberaldemocratico-puoi-farlo-al-li/",
-      "excerpt": "Oggi si apre il tesseramento 2027 al Partito Liberaldemocratico Puoi farlo al li Partito Liberaldemocratico",
-      "publishedAt": "2026-12-01T11:34:22Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Il partito_liberaldemocratico ha depositato alcuni emendamenti alla Legge di Bilancio",
-      "url": "https://partitoliberaldemocratico.com/il-partito_liberaldemocratico-ha-depositato-alcuni-emendamenti-alla-legge-di-bilancio/",
-      "excerpt": "Il partito_liberaldemocratico ha depositato alcuni emendamenti alla Legge di Bilancio Partito Liberaldemocratico",
-      "publishedAt": "2026-11-28T15:57:22Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -49,19 +49,19 @@
       "status": 200
     },
     {
+      "url": "https://partitoliberaldemocratico.com/benvenuto-claudio-mereghetti-preside-di-un-liceo-dopo-una-lunga-carriera-nella-s/",
+      "status": 200
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/sondaggio-di-stamattina-dellistituto-piepoli-csx-e-cdx-praticamente-appaiati-a/",
+      "status": 200
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/proposta-2-il-2026-in-cuffia-il-2027-tutto-da-ascoltare-%f0%9f%8e%a7/",
+      "status": 200
+    },
+    {
       "url": "https://partitoliberaldemocratico.com/domenica-29-novembre-a-milano-abbiamo-discusso-come-si-fa-o-si-dovrebbe-fare/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/come-hanno-gia-fatto-il-italiano-e-le-nostre-istituzioni-ma-anche-con-parole-d/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/oggi-si-apre-il-tesseramento-2027-al-partito-liberaldemocratico-puoi-farlo-al-li/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/il-partito_liberaldemocratico-ha-depositato-alcuni-emendamenti-alla-legge-di-bilancio/",
       "status": 200
     },
     {
@@ -91,5 +91,5 @@
   "candidateCount": 9,
   "datedCount": 4,
   "listingUrl": "https://partitoliberaldemocratico.com/",
-  "durationSeconds": 3.62
+  "durationSeconds": 3.8
 }

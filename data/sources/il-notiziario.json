@@ -4,118 +4,12 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-03T08:20:28.923526Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "rss",
-  "feedUrl": "https://www.ilnotiziario.net/feed/",
-  "items": [
-    {
-      "title": "Le mance al ristorante",
-      "url": "https://www.ilnotiziario.net/le-mance-al-ristorante/",
-      "excerpt": "Quando vado al ristorante io lascio quasi sempre la mancia. Ma dovete sapere che dalle nostre parti non sono molte le persone che...",
-      "publishedAt": "2026-12-03T07:01:56Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Melania Rea, recensione: il femminicidio che sconvolse l’Italia",
-      "url": "https://www.ilnotiziario.net/melania-rea-recensione-il-femminicidio-che-sconvolse-l-italia/",
-      "excerpt": "di Stefano Di Maria C’era molta attesa per l’uscita di MELANIA REA su HBO Max, che affronta una dei fatti di cronaca che più...",
-      "publishedAt": "2026-12-02T22:22:46Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Confermata in appello la condanna a Stella Boggio di Limbiate per l’omicidio di Marco, di Arese",
-      "url": "https://www.ilnotiziario.net/confermata-in-appello-la-condanna-a-stella-di-limbiate-per-lomicidio-di-marco-di-arese/",
-      "excerpt": "Confermata anche in Appello la condanna a 21 anni di reclusione per Stella Ovidia Boggio, la 34enne interior designer di Limbiate...",
-      "publishedAt": "2026-12-02T16:45:23Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Bresso, truffa da quasi 400.000 euro ai danni di un’anziana, tre arresti",
-      "url": "https://www.ilnotiziario.net/bresso-truffa-da-quasi-400-000-euro-ai-danni-di-unanziana-tre-arresti/",
-      "excerpt": "Bresso, truffa da quasi 400.000 euro ai danni di un’anziana, tre arresti Avrebbe consegnato complessivamente 390mila euro a...",
-      "publishedAt": "2026-12-02T14:57:35Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Saronno rinnova la flotta degli autobus, investimento da oltre un milione di euro",
-      "url": "https://www.ilnotiziario.net/saronno-rinnova-la-flotta-degli-autobus-investimento-da-oltre-un-milione-di-euro/",
-      "excerpt": "Saronno rinnova la flotta degli autobus, investimento da oltre un milione di euro Quattro nuovi autobus per rinnovare il...",
-      "publishedAt": "2026-12-02T14:35:32Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Origgio, autoarticolato finisce nella scarpata",
-      "url": "https://www.ilnotiziario.net/origgio-autoarticolato-finisce-nella-scarpata/",
-      "excerpt": "Un mezzo pesante finito fuori dalla carreggiata ha causato pesanti disagi alla circolazione lungo la Sp 233 a Origgio:...",
-      "publishedAt": "2026-12-02T14:24:48Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Milano, maxi operazione antimafia, nel mirino il riciclaggio e le frodi sul bonus facciate",
-      "url": "https://www.ilnotiziario.net/milano-maxi-operazione-antimafia-nel-mirino-il-riciclaggio-e-le-frodi-sul-bonus-facciate/",
-      "excerpt": "Milano, maxi operazione antimafia, nel mirino il riciclaggio e le frodi sul bonus facciate Un sistema di frodi fiscali,...",
-      "publishedAt": "2026-12-02T13:09:57Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Milano, ricette illecite per ossicodone e farmaci dimagranti, sei indagati",
-      "url": "https://www.ilnotiziario.net/milano-ricette-illecite-per-ossicodone-e-farmaci-dimagranti-sei-indagati/",
-      "excerpt": "Milano, ricette illecite per ossicodone e farmaci dimagranti, sei indagati Sei persone sono finite al centro di un’indagine...",
-      "publishedAt": "2026-12-02T11:09:02Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Truffa del finto finanziere a un’anziana di 92 anni a Bresso: due arresti della Polizia",
-      "url": "https://www.ilnotiziario.net/truffa-del-finto-finanziere-a-unanziana-di-92-anni-a-bresso-due-arresti-della-polizia/",
-      "excerpt": "Si erano presentati alla sua porta con un falso verbale di perquisizione, riuscendo a farsi consegnare gioielli in oro per un...",
-      "publishedAt": "2026-12-02T10:16:13Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Tentato furto a Saronno, ma scatta l’allarme: un uomo arrestato",
-      "url": "https://www.ilnotiziario.net/tentato-furto-a-saronno-ma-scatta-lallarme-un-uomo-arrestato/",
-      "excerpt": "Tentato furto a Saronno, ma scatta l’allarme: un uomo arrestato A Saronno, un uomo di 39 anni è stato fermato dai...",
-      "publishedAt": "2026-12-02T09:35:14Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Ventiquattro sorprese fatte in casa, il calendario dell’Avvento si costruisce in famiglia",
-      "url": "https://www.ilnotiziario.net/ventiquattro-sorprese-fatte-in-casa-il-calendario-dellavvento-si-costruisce-in-famiglia/",
-      "excerpt": "La sera del 30 novembre, in molte case, il tavolo della cucina cambia funzione. Spariscono i piatti e compaiono forbici, colla,...",
-      "publishedAt": "2026-12-02T09:28:31Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Sesto San Giovanni, controlli straordinari, un arresto e sette indagati",
-      "url": "https://www.ilnotiziario.net/sesto-san-giovanni-controlli-straordinari-un-arresto-e-sette-indagati/",
-      "excerpt": "Sesto San Giovanni, controlli straordinari, un arresto e sette indagati Controlli straordinari delle forze dell’ordine a...",
-      "publishedAt": "2026-12-02T09:10:59Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Milano, controlli della Polizia, 19enne arrestato dopo il ritrovamento di droga e un’arma",
-      "url": "https://www.ilnotiziario.net/milano-controlli-della-polizia-19enne-arrestato-dopo-il-ritrovamento-di-droga-e-unarma/",
-      "excerpt": "Milano, controlli della Polizia: 19enne arrestato dopo il ritrovamento di droga e un’arma Un controllo della Polizia di...",
-      "publishedAt": "2026-12-02T08:45:47Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "In Svizzera un anno di autostrade a poco più di 20 euro con le promozioni, ecco come funziona",
-      "url": "https://www.ilnotiziario.net/in-svizzera-un-anno-di-autostrade-a-poco-piu-di-20-euro-con-le-promozioni-ecco-come-funziona/",
-      "excerpt": "Per gli automobilisti italiani, soprattutto per chi vive nelle province di confine come Como, Varese o nell’area milanese,...",
-      "publishedAt": "2026-12-02T07:41:28Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Sempre più italiani rinunciano a curarsi per i costi: oltre mezzo milione in povertà sanitaria",
-      "url": "https://www.ilnotiziario.net/sempre-piu-italiani-rinunciano-a-curarsi-per-i-costi-oltre-mezzo-milione-in-poverta-sanitaria/",
-      "excerpt": "Italiani che rinunciano a curarsi, cresce la povertà sanitaria Curarsi sta diventando un lusso per troppi cittadini, anche nei...",
-      "publishedAt": "2026-12-02T07:19:19Z",
-      "dateEvidence": "feed:published"
-    }
-  ],
+  "collectedAt": "2026-12-04T07:17:23.798197Z",
+  "status": "blocked",
+  "diagnosticCode": "access_restricted",
+  "method": "html",
+  "feedUrl": null,
+  "items": [],
   "attempts": [
     {
       "url": "https://www.ilnotiziario.net/robots.txt",
@@ -123,9 +17,11 @@
     },
     {
       "url": "https://www.ilnotiziario.net/feed/",
-      "status": 200
+      "status": 403
     }
   ],
-  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 2.4
+  "message": "HTTP 403: accesso limitato dalla fonte",
+  "httpStatus": 403,
+  "failedUrl": "https://www.ilnotiziario.net/feed/",
+  "durationSeconds": 1.3
 }

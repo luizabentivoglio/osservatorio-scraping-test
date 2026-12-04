@@ -4,12 +4,26 @@
   "sourceId": "iai",
   "originUrl": "https://www.iai.it/it",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-03T08:20:24.366599Z",
+  "collectedAt": "2026-12-04T07:17:19.261457Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Italy and Spain after Sánchez: The Limits of Rapprochement",
+      "url": "https://www.iai.it/it/pubblicazioni/c05/italy-and-spain-after-sanchez-limits-rapprochement",
+      "excerpt": "Spain’s electoral outcome opens up prospects for closer political relations with Italy, given the ideological convergence between Meloni and both Feijóo and Abascal.However, longstanding national priorities that led to tensions between Rome and Madrid in the past will not disappear.In the Med",
+      "publishedAt": "2026-12-03T12:00:00Z",
+      "dateEvidence": "html:publication-time"
+    },
+    {
+      "title": "Buying European in EU Public Procurement",
+      "url": "https://www.iai.it/it/pubblicazioni/c05/buying-european-eu-public-procurement",
+      "excerpt": "The Public Procurement Act and the Industrial Accelerator Act mark a welcome shift: the EU is starting to use public procurement and public funding as tools of industrial policy, with “made in Europe” criteria at their core.However, sector-specific rules survive alongside the new horizontal framework, undermining the c",
+      "publishedAt": "2026-12-03T12:00:00Z",
+      "dateEvidence": "html:publication-time"
+    },
     {
       "title": "A Tale of Two Shores: The EU-UK Reset between Brexit and Brejoin",
       "url": "https://www.iai.it/it/pubblicazioni/c05/tale-two-shores-eu-uk-reset-between-brexit-and-brejoin",
@@ -28,6 +42,14 @@
       "status": 200
     },
     {
+      "url": "https://www.iai.it/it/pubblicazioni/c05/italy-and-spain-after-sanchez-limits-rapprochement",
+      "status": 200
+    },
+    {
+      "url": "https://www.iai.it/it/pubblicazioni/c05/buying-european-eu-public-procurement",
+      "status": 200
+    },
+    {
       "url": "https://www.iai.it/it/pubblicazioni/c05/tale-two-shores-eu-uk-reset-between-brexit-and-brejoin",
       "status": 200
     },
@@ -42,20 +64,12 @@
     {
       "url": "https://www.iai.it/it/pubblicazioni/c05/la-germania-e-le-regole-del-mercato-europeo-della-difesa",
       "status": 200
-    },
-    {
-      "url": "https://www.iai.it/it/pubblicazioni/c05/why-economic-security-must-be-heart-eu-enlargement",
-      "status": 200
-    },
-    {
-      "url": "https://www.iai.it/it/pubblicazioni/c05/serbias-second-democratic-transition",
-      "status": 200
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "3 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.iai.it/it/pubblicazioni/lista/iai-commentaries",
-  "durationSeconds": 7.93
+  "durationSeconds": 6.06
 }
