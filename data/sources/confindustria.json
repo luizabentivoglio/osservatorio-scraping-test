@@ -4,12 +4,20 @@
   "sourceId": "confindustria",
   "originUrl": "https://www.confindustria.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-05T03:51:46.711582Z",
+  "collectedAt": "2026-12-05T15:58:11.121545Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
-  "items": [],
+  "items": [
+    {
+      "title": "AL VIA DA BARI IL ROADSHOW GSE-CONFINDUSTRIA PER LA TRANSIZIONE ENERGETICA E LA COMPETITIVITÀ DELLE IMPRESE",
+      "url": "https://www.confindustria.it/comunicati-stampa/al-via-da-bari-il-roadshow-gse-confindustria-per-la-transizione-energetica-e-la-competitivita-delle-imprese",
+      "excerpt": "Bari, 4 dicembre 2026 – Rafforzare la competitività del sistema produttivo italiano, favorire gli investimenti nelle fonti rinnovabili e nell’efficienza energetica e accompagnare le imprese nell’accesso agli strumenti per contrastare la volatilità dei costi dell’energia. Con questi obiettivi ha preso il via oggi, da Ba",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "dateEvidence": "html:press-release-header"
+    }
+  ],
   "attempts": [
     {
       "url": "https://www.confindustria.it/robots.txt",
@@ -17,6 +25,10 @@
     },
     {
       "url": "https://www.confindustria.it/comunicati-stampa",
+      "status": 200
+    },
+    {
+      "url": "https://www.confindustria.it/comunicati-stampa/al-via-da-bari-il-roadshow-gse-confindustria-per-la-transizione-energetica-e-la-competitivita-delle-imprese",
       "status": 200
     },
     {
@@ -38,16 +50,12 @@
     {
       "url": "https://www.confindustria.it/comunicati-stampa/al-via-oggi-la-xxv-settimana-della-cultura-dimpresa",
       "status": 200
-    },
-    {
-      "url": "https://www.confindustria.it/comunicati-stampa/artigianato-orsini-le-associazioni-di-categoria-non-difendano-i-propri-interessi-a-spese-dei-lavoratori-e-delle-imprese",
-      "status": 200
     }
   ],
-  "message": "0 notizie recenti con data verificata; copertura parziale.",
+  "message": "1 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.confindustria.it/comunicati-stampa",
-  "durationSeconds": 3.92
+  "durationSeconds": 4.52
 }

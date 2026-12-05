@@ -4,12 +4,19 @@
   "sourceId": "wwf",
   "originUrl": "https://www.wwf.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-05T03:52:46.494659Z",
+  "collectedAt": "2026-12-05T15:59:08.375162Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "La Terra chiamò: il 5 dicembre a Roma la manifestazione nazionale per il clima",
+      "url": "https://www.wwf.it/pandanews/ambiente/la-terra-chiamo-il-5-dicembre-a-roma-la-manifestazione-nazionale-per-il-clima/",
+      "excerpt": "A Piazza del Popolo una grande piazza nazionale per riportare la crisi climatica al centro del dibattito pubblico",
+      "publishedAt": "2026-12-05T12:00:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "5 dicembre, Giornata Internazionale del volontariato",
       "url": "https://www.wwf.it/pandanews/ambiente/5-dicembre-giornata-internazionale-volontariato/",
@@ -44,13 +51,6 @@
       "excerpt": "No del WWF Italia alla norma che consentirebbe l’introduzione di trote alloctone nelle acque dolci italiane",
       "publishedAt": "2026-12-02T09:32:10Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Allevamenti intensivi: Milano dice basta, ora gli altri Comuni e il Parlamento seguano",
-      "url": "https://www.wwf.it/pandanews/societa/politica/allevamenti-intensivi-milano-dice-basta-ora-gli-altri-comuni-e-il-parlamento-seguano/",
-      "excerpt": "Approvata in Consiglio comunale la mozione che impegna il Comune a sostenere la proposta di legge nazionale anti allevamenti intensivi",
-      "publishedAt": "2026-12-01T11:31:47Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -60,6 +60,10 @@
     },
     {
       "url": "https://www.wwf.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/ambiente/la-terra-chiamo-il-5-dicembre-a-roma-la-manifestazione-nazionale-per-il-clima/",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://www.wwf.it/pandanews/animali/dopo-i-cacciatori-il-governo-impegnato-a-fare-regali-ai-pescatori-ricreativi/",
       "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/societa/politica/allevamenti-intensivi-milano-dice-basta-ora-gli-altri-comuni-e-il-parlamento-seguano/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.wwf.it/",
-  "durationSeconds": 9.15
+  "durationSeconds": 4.24
 }

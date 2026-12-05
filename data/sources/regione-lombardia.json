@@ -4,20 +4,307 @@
   "sourceId": "regione-lombardia",
   "originUrl": "https://www.regione.lombardia.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-05T03:52:39.124955Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
+  "collectedAt": "2026-12-05T15:59:03.785955Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://www.lombardianotizie.online/feed/",
+  "items": [
+    {
+      "title": "Artigiano in Fiera 2026, il futuro è tra IA e intelligenza artigianale",
+      "url": "https://www.lombardianotizie.online/artigiano-in-fiera-2026/",
+      "excerpt": "Il presidente all'inaugurazione: giovani e mercati esteri le sfide per le imprese lombarde. Nello stand di Regione corsi salvavita, vaccini e l'invito a donare The post Artigiano in Fiera 2026, il futuro è tra IA e intelligenza artigianale appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-05T14:03:06Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Online la ventiquattresima puntata di ‘Lombardia in Primo Piano’",
+      "url": "https://www.lombardianotizie.online/lombardia-in-primo-piano-04-dicembre/",
+      "excerpt": "Lo speciale di venerdì 4 dicembre The post Online la ventiquattresima puntata di ‘Lombardia in Primo Piano’ appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-04T16:41:04Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Inaugurate le Case di Comunità Accursio e Aldini a Milano",
+      "url": "https://www.lombardianotizie.online/case-comunita-accursio-aldini/",
+      "excerpt": "Bertolaso: rafforziamo l'integrazione tra ospedale e territorio The post Inaugurate le Case di Comunità Accursio e Aldini a Milano appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-04T15:23:30Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Frontalieri, Regione Lombardia incontra delegazione Canton Ticino",
+      "url": "https://www.lombardianotizie.online/frontalieri-canton-ticino/",
+      "excerpt": "Condiviso l'impegno ad affrontare le problematiche aperte sul tema ristorni The post Frontalieri, Regione Lombardia incontra delegazione Canton Ticino appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-04T15:18:33Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Tre nuove candidature per le Zone di Innovazione e Sviluppo",
+      "url": "https://www.lombardianotizie.online/zone-innovazione-sviluppo-candidature/",
+      "excerpt": "Salgono a nove le progettualità in campo per la misura regionale The post Tre nuove candidature per le Zone di Innovazione e Sviluppo appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-04T15:06:08Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Premiate le 64 ‘nuove’ attività storiche della Città metropolitana",
+      "url": "https://www.lombardianotizie.online/attivita-storiche-di-milano/",
+      "excerpt": "Guidesi: valorizziamo la forza economica e sociale della Lombardia The post Premiate le 64 ‘nuove’ attività storiche della Città metropolitana appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-04T12:26:05Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il turismo lombardo supera 61 milioni di presenze nel 2026",
+      "url": "https://www.lombardianotizie.online/turismo-presenze-2026/",
+      "excerpt": "Incremento dell'8,8% nei primi mesi dell'anno, superiore al dato nazionale The post Il turismo lombardo supera 61 milioni di presenze nel 2026 appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-04T12:23:54Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Su disabilità e donne resi più accessibili i centri antiviolenza",
+      "url": "https://www.lombardianotizie.online/disabilita-e-donne/",
+      "excerpt": "Lucchini: nessuna sia lasciata sola o incontrare ostacoli nell'aiuto Investiti oltre 7,3 milioni di euro per il programma di azioni The post Su disabilità e donne resi più accessibili i centri antiviolenza appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-04T12:23:18Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Per riapertura centro sportivo Mattei in campo anche la Regione",
+      "url": "https://www.lombardianotizie.online/centro-sportivo-mattei-riapertura/",
+      "excerpt": "Dalla Lombardia 4,5 milioni di euro per l'AdP di San Donato Milanese/MI Fontana e Sertori: sosteniamo l'impegno del Comune per la struttura The post Per riapertura centro sportivo Mattei in campo anche la Regione appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-04T12:00:22Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Approvate linee guida per la progettazione delle fermate dei bus",
+      "url": "https://www.lombardianotizie.online/linee-guida-fermate-bus/",
+      "excerpt": "Lucente: un documento per assicurare uniformità, accessibilità e sicurezza The post Approvate linee guida per la progettazione delle fermate dei bus appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-04T11:57:30Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Famiglia, 15 milioni per ‘Sprint! Lombardia insieme’ 2027-2029",
+      "url": "https://www.lombardianotizie.online/sprint-lombardia-insieme-2027/",
+      "excerpt": "Lucchini: potenziamo i servizi socio-educativi per chi ha figli tra 3 e 18 anni. Assessore: così sono più protagonisti gli enti del Terzo settore e i territori The post Famiglia, 15 milioni per ‘Sprint! Lombardia insieme’ 2027-2029 appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-04T11:52:09Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Fontana: più risorse alla sanità e autonomia finanziaria alle Regioni",
+      "url": "https://www.lombardianotizie.online/fondamentale-autonomia-finanziaria/",
+      "excerpt": "I temi affrontati dal presidente al convegno promosso da Uil Lombardia The post Fontana: più risorse alla sanità e autonomia finanziaria alle Regioni appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-04T10:02:16Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Premio Ideale Sportivo: 27 riconoscimenti per volontari e società",
+      "url": "https://www.lombardianotizie.online/premio-ideale-sportivo-riconoscimenti/",
+      "excerpt": "Picchi: celebriamo chi fa dello sport uno strumento di crescita e inclusione The post Premio Ideale Sportivo: 27 riconoscimenti per volontari e società appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-03T16:52:18Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "In Lombardia nuove risorse per rafforzare la riabilitazione",
+      "url": "https://www.lombardianotizie.online/riabilitazione-lombardia-eccellenza-nazionale/",
+      "excerpt": "Fontana: garantiamo continuità assistenziale e qualità delle cure Bertolaso: 76 milioni di euro per sostenere strutture pubbliche e private The post In Lombardia nuove risorse per rafforzare la riabilitazione appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-03T16:27:29Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Completati i lavori di posa della fibra ottica in provincia di Lodi",
+      "url": "https://www.lombardianotizie.online/lodi-fibra-ottica/",
+      "excerpt": "Lucente: notevoli benefici per tutti i cittadini e le aziende del territorio The post Completati i lavori di posa della fibra ottica in provincia di Lodi appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-03T16:04:22Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Prevenzione cardiovascolare, il cinema per sensibilizzare i cittadini",
+      "url": "https://www.lombardianotizie.online/prevenzione-cardiovascolare-lombardia/",
+      "excerpt": "Bertolaso: fondamentale prendersi cura della propria salute The post Prevenzione cardiovascolare, il cinema per sensibilizzare i cittadini appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-03T15:13:32Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Volontariato, a Palazzo Lombardia la serata del ‘grazie’",
+      "url": "https://www.lombardianotizie.online/volontariato-lombardia-grazie/",
+      "excerpt": "Dall'assessore Lucchini i riconoscimenti alle associazioni che si sono distinte nei progetti dei Centri per la Famiglia The post Volontariato, a Palazzo Lombardia la serata del ‘grazie’ appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-03T15:00:40Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Primo intervento robotico in Italia per ricostruzione della vescica",
+      "url": "https://www.lombardianotizie.online/primo-intervento-robotico-in-italia/",
+      "excerpt": "L'équipe dell'ospedale Buzzi al Sacco di Milano per eseguire questa operazione Il paziente ha 6 anni, è tra i più giovani al mondo The post Primo intervento robotico in Italia per ricostruzione della vescica appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-03T14:52:29Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La Lombardia celebra i 35 anni di attività di Fondazione Cariplo",
+      "url": "https://www.lombardianotizie.online/fondazione-cariplo-35-anni/",
+      "excerpt": "Caruso: rafforziamo la collaborazione per ampliare l’offerta culturale The post La Lombardia celebra i 35 anni di attività di Fondazione Cariplo appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-03T12:26:36Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Festival Lombardo dell’Inclusione, successo per edizione 2026",
+      "url": "https://www.lombardianotizie.online/festival-lombardo-inclusione-2026/",
+      "excerpt": "Lucchini: valorizzare i talenti per garantire il diritto di essere protagonista. A Palazzo Lombardia spettacolo, musica, arte, sport e testimonianze. The post Festival Lombardo dell’Inclusione, successo per edizione 2026 appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-03T12:22:19Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Nuova intesa tra Lombardia e American Chamber of Commerce in Italy",
+      "url": "https://www.lombardianotizie.online/lombardia-american-chamber-of-commerce/",
+      "excerpt": "Rinnovato il Protocollo per favorire investimenti e scambi commerciali The post Nuova intesa tra Lombardia e American Chamber of Commerce in Italy appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-03T11:27:45Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Bertolaso: bene decisione Aifa su Daraxonrasib per tumore al pancreas",
+      "url": "https://www.lombardianotizie.online/daraxonrasib-tumore-pancreas/",
+      "excerpt": "In Italia circa 2.400 pazienti eleggibili al trattamento, circa 500 in Lombardia The post Bertolaso: bene decisione Aifa su Daraxonrasib per tumore al pancreas appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-03T11:04:17Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "In Lombardia il 61% dei Comuni oltre il 75% di raccolta differenziata",
+      "url": "https://www.lombardianotizie.online/raccolta-differenziata-2025-lombardia/",
+      "excerpt": "Maione: gestito e trattato il 98% dei rifiuti urbani nei confini regionali The post In Lombardia il 61% dei Comuni oltre il 75% di raccolta differenziata appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-03T10:18:15Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Natale si accende a Palazzo Lombardia, inaugurato villaggio Nativitas",
+      "url": "https://www.lombardianotizie.online/natale-palazzo-lombardia-nativitas/",
+      "excerpt": "Fontana: punto di riferimento per vivere l'atmosfera natalizia The post Natale si accende a Palazzo Lombardia, inaugurato villaggio Nativitas appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-02T18:42:36Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Malattia di Crohn, Sacco e Humanitas protagonisti dello studio ATTIC",
+      "url": "https://www.lombardianotizie.online/morbo-crohn-sacco-attic/",
+      "excerpt": "Ricerca di grandi prospettive terapeutiche The post Malattia di Crohn, Sacco e Humanitas protagonisti dello studio ATTIC appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-02T16:51:52Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Per benessere animale 7 milioni a allevatori di bovini e suini",
+      "url": "https://www.lombardianotizie.online/benessere-alimentare-allevatori/",
+      "excerpt": "Beduschi: già fatto molto nelle stalle, ora rafforzare situazione attuale The post Per benessere animale 7 milioni a allevatori di bovini e suini appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-02T16:20:22Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "In Lombardia è calato il numero delle vittime da incidenti stradali",
+      "url": "https://www.lombardianotizie.online/rapporto-incidentalita-2025-lombardia/",
+      "excerpt": "La Russa: continuiamo con prevenzione nei giovani e sostegno a Polizia locale The post In Lombardia è calato il numero delle vittime da incidenti stradali appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-02T14:34:50Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "A Saronno quattro nuovi autobus di ultima generazione",
+      "url": "https://www.lombardianotizie.online/quattro-autobus-saronno/",
+      "excerpt": "Lucente: così prosegue il percorso di rinnovamento green della flotta The post A Saronno quattro nuovi autobus di ultima generazione appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-02T12:50:06Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Con la Strenna 2026 una raccolta fondi per i piccoli pazienti del Pini",
+      "url": "https://www.lombardianotizie.online/strenna-2026-gaetano-pini/",
+      "excerpt": "Fontana alla Veneranda Biblioteca Ambrosiana a presentazione nuovo volume The post Con la Strenna 2026 una raccolta fondi per i piccoli pazienti del Pini appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-02T12:35:07Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Premiati i 4 vincitori del concorso ‘Talento giornalistico sportivo’",
+      "url": "https://www.lombardianotizie.online/premio-talento-giornalistico-sportivo/",
+      "excerpt": "Picchi: iniziativa unica che investe su giovani e futuro della professione The post Premiati i 4 vincitori del concorso ‘Talento giornalistico sportivo’ appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-02T12:25:32Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Manifattura lombarda in crescita: la produzione aumenta del 2,1%",
+      "url": "https://www.lombardianotizie.online/manifattura-lombarda/",
+      "excerpt": "Incremento registrato su base annua secondo i dati di Unioncamere The post Manifattura lombarda in crescita: la produzione aumenta del 2,1% appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-02T12:11:58Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Regione Lombardia investe 12,7 milioni nel ‘Dopo di Noi’",
+      "url": "https://www.lombardianotizie.online/dopo-di-noi-lombardia/",
+      "excerpt": "Lucchini: rafforziamo i percorsi di vita indipendente e sosteniamo le famiglie The post Regione Lombardia investe 12,7 milioni nel ‘Dopo di Noi’ appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-02T11:00:55Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Torna a Bormio sulla Stelvio la Coppa del Mondo di sci alpino",
+      "url": "https://www.lombardianotizie.online/stelvio-bormio-coppa-del-mondo/",
+      "excerpt": "Presentato l'evento mondiale di sci alpino maschile, tra libera e superG The post Torna a Bormio sulla Stelvio la Coppa del Mondo di sci alpino appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T18:25:47Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Lombardia modello in Europa per le politiche di sviluppo sostenibile",
+      "url": "https://www.lombardianotizie.online/sviluppo-sostenibile-lombardia-modello-europa/",
+      "excerpt": "Maione: legge clima strumento chiave per le politiche di sostenibilità The post Lombardia modello in Europa per le politiche di sviluppo sostenibile appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T17:58:07Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "A Palazzo Lombardia premiate 34 eccellenze paralimpiche sportive",
+      "url": "https://www.lombardianotizie.online/stelle-merito-cip-lombardia/",
+      "excerpt": "Picchi ha consegnato i riconoscimenti ad atleti, dirigenti e alle società sportive. In campo anche progetti per favorire inclusione e accessibilità The post A Palazzo Lombardia premiate 34 eccellenze paralimpiche sportive appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T17:42:35Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Tavolo riso in Lombardia per individuare soluzioni concrete",
+      "url": "https://www.lombardianotizie.online/tavolo-riso-lombardia/",
+      "excerpt": "Regione incontra filiera per dare risposte, a partire da innovazione e ricerca Assessore: i temi aumento costi, rese in flessione e cambiamenti climatici The post Tavolo riso in Lombardia per individuare soluzioni concrete appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T16:18:11Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "28 milioni a Progetti Parco Nazionale dello Stelvio e Alta Valtellina",
+      "url": "https://www.lombardianotizie.online/parco-stelvio-alta-valtellina/",
+      "excerpt": "Sertori: interventi strategici, risorse dal Fondo Comuni Confinanti The post 28 milioni a Progetti Parco Nazionale dello Stelvio e Alta Valtellina appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T15:34:44Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Hiv, in Lombardia 390 nuovi casi nel 2026: l’andamento è stabile",
+      "url": "https://www.lombardianotizie.online/hiv-lombardia-2026/",
+      "excerpt": "Bertolaso: fondamentali diagnosi precoce, cure e prevenzione The post Hiv, in Lombardia 390 nuovi casi nel 2026: l’andamento è stabile appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T15:33:01Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Aeroporti del Nord-Ovest: tutti insieme per una strategia comune",
+      "url": "https://www.lombardianotizie.online/aeroporti-nord-ovest/",
+      "excerpt": "Integrazione dei tre scali in un incontro con presidenti di regioni e sindaci The post Aeroporti del Nord-Ovest: tutti insieme per una strategia comune appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T15:16:20Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Via libera all’accordo per la manutenzione della Ciclovia del Garda",
+      "url": "https://www.lombardianotizie.online/ciclovia-garda-manutenzione/",
+      "excerpt": "Sono 8 i Comuni responsabili del tratto compreso tra Sirmione e Salò The post Via libera all’accordo per la manutenzione della Ciclovia del Garda appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-01T14:48:25Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
   "attempts": [
     {
       "url": "https://www.lombardianotizie.online/robots.txt",
-      "status": 403
+      "status": 200
+    },
+    {
+      "url": "https://www.lombardianotizie.online/",
+      "status": 200
+    },
+    {
+      "url": "https://www.lombardianotizie.online/feed/",
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://www.lombardianotizie.online/robots.txt",
-  "durationSeconds": 0.24
+  "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
+  "durationSeconds": 3.8
 }

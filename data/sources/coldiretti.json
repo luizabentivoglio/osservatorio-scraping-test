@@ -4,24 +4,24 @@
   "sourceId": "coldiretti",
   "originUrl": "https://www.coldiretti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-05T03:51:42.425077Z",
+  "collectedAt": "2026-12-05T15:58:04.231816Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "Immacolata, per 9 famiglie su 10 è tempo di albero di Natale",
+      "url": "https://www.coldiretti.it/economia/immacolata-per-9-famiglie-su-10-e-tempo-di-albero-di-natale",
+      "excerpt": "Spesa media di 45 euro, cresce la tendenza verso le decorazioni naturali, soprattutto tra i giovani, iniziative nei mercati di Campagna Amica",
+      "publishedAt": "2026-12-05T09:15:26Z",
+      "dateEvidence": "meta:article:published_time"
+    },
+    {
       "title": "Immacolata, in 650mila scelgono l'agriturismo per il ponte",
       "url": "https://www.coldiretti.it/economia/immacolata-650mila-scelgono-lagriturismo-per-il-ponte",
       "excerpt": "Vince la vacanza di prossimità. Toscana in testa alle preferenze, cresce il turismo esperienziale legato alle produzioni agricole",
       "publishedAt": "2026-12-04T09:00:49Z",
-      "dateEvidence": "meta:article:published_time"
-    },
-    {
-      "title": "Giornata disabilità: dalla cura degli alpaca ai laboratori di cucina, crescono i percorsi di agricoltura sociale",
-      "url": "https://www.coldiretti.it/economia/giornata-disabilita-dalla-cura-degli-alpaca-ai-laboratori-di-cucina-crescono-i-percorsi-di-agricoltura-sociale",
-      "excerpt": "Le persone disabili sono la categoria più coinvolta nelle esperienze di welfare rurale, inserimento socio-lavorativo al primo posto",
-      "publishedAt": "2026-12-02T14:18:14Z",
       "dateEvidence": "meta:article:published_time"
     }
   ],
@@ -55,7 +55,7 @@
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/giornata-disabilita-dalla-cura-degli-alpaca-ai-laboratori-di-cucina-crescono-i-percorsi-di-agricoltura-sociale",
+      "url": "https://www.coldiretti.it/economia/immacolata-per-9-famiglie-su-10-e-tempo-di-albero-di-natale",
       "status": 200
     }
   ],
@@ -64,5 +64,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.coldiretti.it/",
-  "durationSeconds": 8.52
+  "durationSeconds": 9.12
 }

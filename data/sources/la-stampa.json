@@ -4,24 +4,178 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-05T03:52:17.172240Z",
+  "collectedAt": "2026-12-05T15:58:40.747120Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
     {
-      "title": "Eisenkot rompe gli indugi: “Governo di minoranza”. Domani il vertice decisivo",
-      "url": "https://www.lastampa.it/esteri/2026/12/05/news/eisenkot_israele_governo_netanyahu_alleanze-15819095/",
-      "excerpt": "Israele, il generale rinuncia ad arabi e religiosi: ha solo 47 seggi. Ma punta sulle astensioni per arrivare all’intesa entro lunedì",
+      "title": "Gp Abu Dhabi: sorpresa Hadjar, super pole davanti ad Antonelli",
+      "url": "https://www.lastampa.it/sport/2026/12/05/news/gp_abu_dhabi_hadjar_pole_position-15819488/",
+      "excerpt": "Figlio di un fisico quantistico, pugile per hobby, il francese si chiama Isack in omaggio a Newton ed è il 110° pilota a partire in testa a un Gp: “Avevo tanta fame, funziona anche il lavoro fuori dalla pista per controllare le emozioni”. Ferrari mai in lotta: Hamilton 6°, Leclerc 8°",
+      "publishedAt": "2026-12-05T14:47:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Renato Zero: “Io chierichetto con mio zio prete e l’abbraccio di papa Francesco”",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/05/news/renato_zero_io_chierichetto_con_mio_zio_prete_e_l_abbraccio_di_papa_francesco-15819484/",
+      "excerpt": "Il cantautore romano racconta al settimanale mariano dei Paolini il suo rapporto con la fede",
+      "publishedAt": "2026-12-05T14:36:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "L’umanità rischia di estinguersi in pochi anni per colpa dell'intelligenza artificiale",
+      "url": "https://www.lastampa.it/esteri/2026/12/05/news/l_umanita_rischia_di_estinguersi_in_pochi_anni_la_profezia_di_jaan_tallinn_fondatore_di_skype-15819472/",
+      "excerpt": "«Occorre tenere sotto controllo umano l’Intelligenza artificiale. Serve una moratoria sull’addestramento dei modelli»",
+      "publishedAt": "2026-12-05T14:20:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La Cina raccoglie per la prima volta frammenti di un asteroide: le immagini dello storico prelievo",
+      "url": "https://www.lastampa.it/scienza/2026/12/05/video/la_cina_raccoglie_per_la_prima_volta_frammenti_di_un_asteroide_le_immagini_dello_storico_prelievo-15819464/",
+      "excerpt": "Un primato scientifico e tecnologico. La sonda cinese Tianwen-2 ha raccolto i primi campioni di Kamoʻoalewa, un asteroide di poche decine di metri di diametro che orbita attorno al Sole quasi in sincronia con la Terra. La sonda ha sincronizzato autonomamente i propri movimenti con la rapida rotazione del corpo celeste,",
+      "publishedAt": "2026-12-05T14:15:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Truffa informatica da 20 mila euro, vittima la madre della sindaca Salis",
+      "url": "https://www.lastampa.it/torino/2026/12/05/news/truffa_informatica_mamma_sindaca_salis_genova-15819453/",
+      "excerpt": "Individuati i presunti responsabili: si tratta di cinque giovani, tra i 22 e i 27 anni, residenti a Torino",
+      "publishedAt": "2026-12-05T13:56:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Clamorosa protesta dei tifosi del Manchester United: bloccato il bus della squadra, slitta la gara con il Coventry",
+      "url": "https://www.lastampa.it/sport/2026/12/05/news/manchester_united_proteste_tifosi-15819420/",
+      "excerpt": "La squadra dei Reds è penultima in classifica, a fine agosto l’ultima partita vinta",
+      "publishedAt": "2026-12-05T13:26:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Zaporizhzhia, l'esplosione squarcia la piazza addobbata per Natale: la fuga dei passanti",
+      "url": "https://www.lastampa.it/esteri/2026/12/05/video/zaporizhzhia_lesplosione_squarcia_la_piazza_addobbata_per_natale_la_fuga_dei_passanti-15819411/",
+      "excerpt": "Un'esplosione accanto all'albero di Natale, poi la fuga tra le nuvole di fumo. Le telecamere di sorveglianza hanno ripreso l'attacco del 5 dicembre nella piazza degli Artisti di Zaporizhzhia, nel sud-est dell'Ucraina. Secondo il presidente Volodymyr Zelensky, che ha diffuso il video denunciando un attacco russo deliber",
+      "publishedAt": "2026-12-05T13:09:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Garofano, da Cogne a Garlasco: la parabola del generale che portò il Ris in tv e ora è indagato",
+      "url": "https://www.lastampa.it/cronaca/2026/12/05/news/luciano-garofano-generale-ris-storia-cogne-garlasco-televisione-15819378/",
+      "excerpt": "I grandi delitti, la notorietà televisiva, le consulenze giudiziarie. L’ascesa dell’ex comandante del Ris di Parma, ora indagato per false dichiarazioni ai pm nell’inchiesta sull’omicidio di Chiara Poggi",
+      "publishedAt": "2026-12-05T12:09:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Garlasco, indagato anche l’ex generale Garofano: il mistero delle analisi mai trasmesse ai pm",
+      "url": "https://www.lastampa.it/cronaca/2026/12/05/news/garlasco-garofano-indagato-ris-analisi-dna-pedali-bici-stasi-15819372/",
+      "excerpt": "L’ex comandante: “Non ho ricevuto alcun avviso”. In una mail al suo comandante, il tenente colonnello Marino - ieri perquisito dai carabinieri - ha rivendicato la “manomissione” delle tabelle trasmesse alla procura di Pavia",
+      "publishedAt": "2026-12-05T11:59:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "I municipi di Gaza dichiarano lo stato di disastro dopo le forti piogge: “Crisi senza precedenti”",
+      "url": "https://www.lastampa.it/esteri/2026/12/05/news/gaza_crisi_piogge-15819355/",
+      "excerpt": "Appello all'Onu: «Soccorsi dai Paesi confinanti, aprire i valichi»",
+      "publishedAt": "2026-12-05T11:34:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Curtis argento nella staffetta 4x100 mista e domani la sfida nella finale 50 stile libero",
+      "url": "https://www.lastampa.it/cuneo/2026/12/05/news/sara_curtis_conquista_anche_l_accesso_alla_finale_50_stile_libero-15819352/",
+      "excerpt": "Un’altra finale conquistata da Sara Curtis. Nel penultimo giorno dei Mondiali di nuoto a Pechino, obiettivo centrato per la nuotatrice saviglianese oggi nella semifinale della 50 stile libero. ...",
+      "publishedAt": "2026-12-05T11:18:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Esplosione a Sarov, allarme radioattività: il Piemonte aumenta i controlli",
+      "url": "https://www.lastampa.it/torino/2026/12/05/news/esplosione_a_sarov_con_allarme_radioattivita_il_piemonte_alza_l_attenzione_e_aumenta_i_controlli-15819350/",
+      "excerpt": "I tecnici Arpa impegnati ad individuare eventuali concentrazioni di sostanze provenienti dal sito nucleare in Russia",
+      "publishedAt": "2026-12-05T11:10:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Comete, draghi e visioni dell'Apocalisse: il manoscritto ritrovato racconta le paure di 500 anni fa",
+      "url": "https://www.lastampa.it/cultura/2026/12/05/video/libro_dei_miracoli_manoscritto_cinquecento_comete_draghi_apocalisse_asta_christies-15819326/",
+      "excerpt": "Lune color sangue, draghi volanti, comete infuocate e diluvi interpretati come presagi della fine del mondo. Nelle 167 miniature del Libro dei miracoli prende forma l’immaginario dell’Europa del Rinascimento, sospeso tra osservazione della natura e credenze religiose. Realizzato ad Augusta, in Germania, intorno al 1552",
+      "publishedAt": "2026-12-05T10:47:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La tragedia di Francesco Matà, morto a 18 anni dopo lo schianto: l'automobilista era ubriaco",
+      "url": "https://www.lastampa.it/savona/2026/12/05/news/la_tragedia_di_francesco_mata_morto_a_18_anni_dopo_lo_schianto_a_savona-15819317/",
+      "excerpt": "L’auto che ha causato lo scontro viaggiava a 100 km/h. I genitori del ragazzo hanno autorizzato l’espianto degli organi",
+      "publishedAt": "2026-12-05T10:22:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Avvolto dalle fiamme continua a combattere l'incendio: l'eroico gesto del vigile del fuoco",
+      "url": "https://www.lastampa.it/esteri/2026/12/05/video/avvolto_dalle_fiamme_continua_a_combattere_lincendio_leroico_gesto_del_vigile_del_fuoco-15819308/",
+      "excerpt": "La tuta protettiva prende fuoco, ma lui continua a combattere le fiamme. Il video di Dauren Tungatov, vigile del fuoco di 28 anni, è diventato virale sui social. Il 4 dicembre ad Astana, capitale del Kazakistan, un incendio è divampato in un appartamento al terzo piano di un complesso residenziale. La sua squadra ha po",
+      "publishedAt": "2026-12-05T10:08:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Google, come mantenere la cronologia senza usarla per addestrare l’AI",
+      "url": "https://www.lastampa.it/tech/2026/12/05/news/google_come_mantenere_la_cronologia_senza_usarla_per_addestrare_l_ai-15819295/",
+      "excerpt": "La nuova opzione riguarda Ricerca, Maps e Shopping ed è in distribuzione graduale. Disattivarla non cancella le attività già salvate né i dati già selezionati per l’addestramento",
+      "publishedAt": "2026-12-05T09:22:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Onde e vento bloccano i soccorsi sul cargo: marinai salvati con un'imbracatura sospesa sul mare",
+      "url": "https://www.lastampa.it/esteri/2026/12/05/video/turchia_cargo_incagliato_salvataggio_marinai_funi_mare_tempesta-15819278/",
+      "excerpt": "Sospesi sopra le onde, uno alla volta, dalla nave alla spiaggia. È il salvataggio dei dieci membri dell’equipaggio dell’Alya Beren, il cargo incagliatosi il 2 dicembre a 350 metri dalla costa di Kilyos, vicino a Istanbul, mentre trasportava oltre 2.800 tonnellate di grano dall’Ucraina verso Oristano. Il maltempo ha imp",
+      "publishedAt": "2026-12-05T08:52:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Morto Charles O’Rear, l’autore della foto più vista di tutti i tempi",
+      "url": "https://www.lastampa.it/esteri/2026/12/05/news/morto_l_autore_della_foto_piu_vista_di_tutti_i_tempi-15819266/",
+      "excerpt": "La sua immagine fu scelta da Microsoft come sfondo predefinito del sistema operativo",
+      "publishedAt": "2026-12-05T08:39:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La Pina, il talent al contrario: quando a finire fuori gioco sono i pregiudizi sulla disabilità",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/05/video/la_pina_il_talent_al_contrario_quando_a_finire_fuori_gioco_sono_i_pregiudizi_sulla_disabilita-15819256/",
+      "excerpt": "Audizioni surreali e giudizi paradossali. La Pina, storica voce di Radio Deejay, veste i panni di una severa esaminatrice musicale in «Fuori Classe. Tutta un’altra musica», il cortometraggio promosso da Bosch Italia e Fondazione Sequeri Esagramma per contrastare i pregiudizi sulla disabilità. Presentato alla Milano Mus",
+      "publishedAt": "2026-12-05T08:24:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Ai, l’allarme dell’Agenzia per la cybersicurezza: “Cambiare subito i sistemi di protezione”",
+      "url": "https://www.lastampa.it/politica/2026/12/05/news/cybersicurezza_crittografia-15819240/",
+      "excerpt": "Pa ed imprese si attivino contro insidie IA e computer quantistici",
+      "publishedAt": "2026-12-05T07:31:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Vivarium Novum, l’Accademia degli orrori: festini, riti sessuali e schiavitù, i prof si difendono",
+      "url": "https://www.lastampa.it/cronaca/2026/12/05/news/vivarium_novum_accademia_abusi_sessuali_schiavitu_festini_docenti-15819178/",
+      "excerpt": "Studenti anche minorenni, presunte violenze sessuali e minacce di revoca delle borse di studio. Cinque indagati al Vivarium Novum. Il legale: «Dimostreremo l’infondatezza dell’80 per cento delle accuse»",
+      "publishedAt": "2026-12-05T05:36:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Atreju, la festa diventa il Gambero Nero. FdI preferisce l’egemonia culinaria",
+      "url": "https://www.lastampa.it/politica/2026/12/05/news/la_festa_diventa_il_gambero_nero_fdi_preferisce_l_egemonia_culinaria-15819043/",
+      "excerpt": "Tra Abascal e la leader del Rassemblement National spuntano chef stellati e piste di pattinaggio",
       "publishedAt": "2026-12-05T03:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Russia, mistero nucleare. L’Oreshnik e tutti i buchi neri dell’esplosione a Sarov",
-      "url": "https://www.lastampa.it/esteri/2026/12/05/news/russia_mistero_nucleare_l_oreshnik_e_tutti_i_buchi_neri_dell_esplosione_a_sarov-15818983/",
-      "excerpt": "Mosca non dà i dati all’Aiea. Tra i morti ci sarebbe lo sviluppatore dei missili “Oreshnik”. Ora l’Ucraina teme che il Cremlino possa accusarla di essere coinvolta vista l’importanza militare del sito",
-      "publishedAt": "2026-12-04T23:00:00Z",
+      "title": "Perché sono tutti contro Spalletti: il tecnico deve riprendersi la Juventus",
+      "url": "https://www.lastampa.it/sport/2026/12/05/news/tutti_contro_spalletti_il_tecnico_deve_riprendersi_la_juventus-15819051/",
+      "excerpt": "Tifosi bianconeri all’attacco, l’allenatore è passato in poco più di un anno da garanzia di successo a sopportato di lusso",
+      "publishedAt": "2026-12-05T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Alex Fontana: “Da Napoli a X Factor per conquistare l’Europa. A Secondigliano è già festa”",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/05/news/alex_fontana_da_napoli_a_x_factor_per_conquistare_l_europa_a_secondigliano_e_gia_festa-15819000/",
+      "excerpt": "Il trionfatore del talent: “Non pensavo neppure di entrare”",
+      "publishedAt": "2026-12-05T03:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -32,143 +186,17 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Fermiamo la censura, quando si apre un libro non si controllano i passaporti",
-      "url": "https://www.lastampa.it/esteri/2026/12/05/news/roy_chen_censura_libri_romanzi_letteratura-15819090/",
-      "excerpt": "Israeliani e palestinesi non sono due gruppi omogenei contrapposti. Alcuni di loro credono ancora in una vecchia parola logora, pace",
+      "title": "Russia, mistero nucleare. L’Oreshnik e tutti i buchi neri dell’esplosione a Sarov",
+      "url": "https://www.lastampa.it/esteri/2026/12/05/news/russia_mistero_nucleare_l_oreshnik_e_tutti_i_buchi_neri_dell_esplosione_a_sarov-15818983/",
+      "excerpt": "Mosca non dà i dati all’Aiea. Tra i morti ci sarebbe lo sviluppatore dei missili “Oreshnik”. Ora l’Ucraina teme che il Cremlino possa accusarla di essere coinvolta vista l’importanza militare del sito",
       "publishedAt": "2026-12-04T23:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Ancora raid russi su Kiev, danneggiata anche la sede della pubblica",
-      "url": "https://www.lastampa.it/esteri/2026/12/05/diretta/guerra_russia_ucraina_news_oggi-15819114/",
-      "excerpt": "La Commissione europea ha erogato 1,79 miliardi di euro a Kiev per droni, munizioni e sistemi di difesa aerea e antimissile",
-      "publishedAt": "2026-12-04T22:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Platini fa causa alla Fifa e chiede oltre 50 milioni di euro per i danni subiti",
-      "url": "https://www.lastampa.it/sport/2026/12/04/news/michel_platini_causa_fifa_50_milioni-15819108/",
-      "excerpt": "L’ex presidente della Uefa era stato sospeso nel dicembre 2015 e perciò non aveva potuto candidarsi alla presidenza a gennaio 2016",
-      "publishedAt": "2026-12-04T21:18:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Malen sbaglia dal dischetto, la Roma cade a Bologna: è il primo ko in campionato",
-      "url": "https://www.lastampa.it/sport/2026/12/04/news/bologna_roma_gol_highlights-15819100/",
-      "excerpt": "Decidono il gol di Pogeba e la parata di Skorupski che ha neutralizzato il rigore calciato dall’attaccante olandese",
-      "publishedAt": "2026-12-04T20:41:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "L’ex consigliere alla sicurezza John Bolton condannato a 6 mesi. Trump: individuo spregevole",
-      "url": "https://www.lastampa.it/esteri/2026/12/04/news/l_ex_consigliere_alla_sicurezza_di_trump_john_bolton_condannato_a_6_mesi_di_carcere-15818933/",
-      "excerpt": "Accusato di aver trattenuto informazioni riservate sulla difesa nazionale per il libro che ha scritto nel 2020.Il presidente americano felice: «Dovrà anche pagare una multa di 2,25 milioni di dollari e subire la confisca di tutti i suoi benefici pensionistici»",
-      "publishedAt": "2026-12-04T18:04:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Italiani morti in Kuwait. Vittime collaterali casuali o attacco mirato a installazioni strategiche?",
-      "url": "https://www.lastampa.it/cronaca/2026/12/04/news/italiani_morti_in_kuwait_vittime_collaterali_casuali_o_attacco_mirato_a_installazioni_strategiche-15818877/",
-      "excerpt": "La procura di Roma indaga sulle mansioni dei due radaristi uccisi in Medio Oriente durante un attacco di droni. Acquisiti cellulari e computer.",
-      "publishedAt": "2026-12-04T17:20:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "È morta Camilla, la 14enne malata di tumore che era entrata in campo con Sinner agli Internazionali",
-      "url": "https://www.lastampa.it/cronaca/2026/12/04/news/morta_camilla_14enne_malata_di_tumore_sinner_roma-15818876/",
-      "excerpt": "La storia della giovane fan aveva commosso l’Italia",
-      "publishedAt": "2026-12-04T17:19:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "“Transatlantico” con Molinari e De Angelis: da Sanchez a Orban, quella rabbia che fa cadere i governi",
-      "url": "https://www.lastampa.it/plus/2026/12/04/video/transatlantico_da_sanchez_a_orban_quella_rabbia_che_fa_cadere_i_governi-15818821/",
-      "excerpt": "Alessandro De Angelis e Maurizio Molinari raccontano la politica da Roma a New York. Si parte dai Palazzi della politica italiana, con le decisioni e il clima di una lunga campagna elettorale, e si arriva alle scelte di Washington, che dall'altra parte dell'Atlantico ridisegnano gli equilibri europei. Mettendo a confro",
-      "publishedAt": "2026-12-04T16:49:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Calci e pugni all’arbitro dopo la partita, per il calciatore daspo di 12 mesi",
-      "url": "https://www.lastampa.it/cuneo/2026/12/04/news/arbitro_aggredito_calci_pugni_monregale_daspo-15818815/",
-      "excerpt": "Lo ha aspettato fuori dallo spogliatoio e ha iniziato a picchiarlo. Dovrà stare un anno lontano dagli impianti sportivi",
-      "publishedAt": "2026-12-04T16:48:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Tari, scadenza in arrivo: tutti i consigli per avere lo sconto sul saldo",
-      "url": "https://www.lastampa.it/torino/2026/12/04/news/tari_come_pagare_meno_sconti_riduzioni_call_center-15818810/",
-      "excerpt": "Tempo di attesa fino a 2 ore a Torino. Se un figlio è andato a vivere altrove o il nonno è nella Rsa si può avere lo sconto. Cosa fare se la casa è vuota o in ristrutturazione",
-      "publishedAt": "2026-12-04T16:44:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Baseball americano, è polemica sul tetto salariale. Si rischia lo stop del campionato",
-      "url": "https://www.lastampa.it/sport/2026/12/04/news/baseball_mlb_salary_cap_tetto_salariale_club_sindacato-15818626/",
-      "excerpt": "L'ultima proposta dei proprietari prevede un tetto salariale di 258,2 milioni di dollari e un salary floor (soglia minima salariale) di 180 milioni di dollari per ciascuna squadra",
-      "publishedAt": "2026-12-04T14:20:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il grande ritorno di Tiger Woods al Hero World Challenge: non scendeva sul green da due anni",
-      "url": "https://www.lastampa.it/sport/2026/12/04/news/tiger_woods_ritorno_golf_hero_world_challenge-15818591/",
-      "excerpt": "Il campione, quasi 51enne, ha dovuto fare i conti con il lungo periodo di inattività, con l'età e i numerosi infortuni fisici",
-      "publishedAt": "2026-12-04T13:44:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Sembra un dipinto ma una 'culla' di stelle: Webb mostra come nascono gli astri nella nebulosa Carena",
-      "url": "https://www.lastampa.it/tech/2026/12/04/video/telescopio_webb_nebulosa_carena_nascita_stelle-15818575/",
-      "excerpt": "Nubi dorate, stelle blu e piccoli punti arancioni nascosti fra colonne di gas: sembra un dipinto, ma è una regione della nebulosa della Carena, a circa 7.500 anni luce dalla Terra. Le immagini del telescopio spaziale James Webb appena pubblicate, sono presentate in due sequenze: uno zoom che conduce dal cielo alla nebu",
-      "publishedAt": "2026-12-04T13:19:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Lega, Romeo: \"\"Remigrazione? Solo per chi non ha diritto di restare in Italia\"\"",
-      "url": "https://www.lastampa.it/politica/2026/12/04/video/lega_romeo_remigrazione_imprese_nord_immigrati-15818562/",
-      "excerpt": "Dalla remigrazione al rischio di favorire elettoralmente Roberto Vannacci, fino al ruolo dei lavoratori stranieri nelle imprese del Nord. Il senatore della Lega Massimiliano Romeo, intervistato a Myrta Confidential (in onda venerdì 4 dicembre alle 21 su San Marino RTV, canale 550), prende le distanze da alcuni dei mess",
-      "publishedAt": "2026-12-04T13:06:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Ticket a Natale per entrare a Locorotondo, il sindaco: “Scremare la feccia”. Scoppia la bufera",
-      "url": "https://www.lastampa.it/cronaca/2026/12/04/news/locorotondo_ticket_natale_polemica_sindaco-15818527/",
-      "excerpt": "La decisione ha provocato fratture anche sul piano politico. Il consigliere dell’opposizione: «Siamo una comunità ospitante, continuate a venire»",
-      "publishedAt": "2026-12-04T12:15:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Quando il Natale sfugge di mano: una coppia tedesca addobba 650 alberi in casa. Ed è record",
-      "url": "https://www.lastampa.it/video/socialnews/2026/12/04/video/germania_coppia_record_650_alberi_di_natale_in_casa-15818497/",
-      "excerpt": "C'è chi fatica a trovare spazio per un solo albero di Natale e chi riesce a farne entrare in casa ben 650. È il caso di Susanne e Thomas Jeromin, una coppia di Rinteln, in Germania, che ha battuto ancora una volta il proprio record mondiale per il maggior numero di alberi di Natale addobbati in un unico luogo. Il prima",
-      "publishedAt": "2026-12-04T11:52:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Sì ai Patrioti, no ad Afd e Vannacci: così il cordone sanitario Ue si sposta sempre più a destra",
-      "url": "https://www.lastampa.it/rubriche/condominio-europa/2026/12/04/news/si_ai_patrioti_no_ad_afd_e_vannacci_cosi_il_cordone_sanitario_ue_si_sposta_sempre_piu_a_destra-15818484/",
-      "excerpt": "Dopo il voto in Spagna, i Patrioti chiedono due vicepresidenze del Parlamento europeo. La partita per le nomine di gennaio può cambiare gli equilibri a Strasburgo",
-      "publishedAt": "2026-12-04T11:29:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Garlasco, indagato il tenente colonnello Marino: “False dichiarazioni al pm”. Perquisita la casa",
-      "url": "https://www.lastampa.it/cronaca/2026/12/04/news/garlasco_perquisizione_comandante_sezione_biologia_ris_parma-15818472/",
-      "excerpt": "Disposta la perquisizione anche nel suo ufficio al Ris di Parma. A lui vengono contestate alcune omissioni e manomissioni nell’analisi che aveva effettuato 19 anni fa sui reperti prelevati a casa Poggi",
-      "publishedAt": "2026-12-04T11:20:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Sara Curtis straordinaria: è campionessa del mondo nei 50 dorso in vasca corta",
-      "url": "https://www.lastampa.it/cuneo/2026/12/04/news/sara_curtis_e_campionessa_del_mondo_sui_50_dorso_in_vasca_corta-15818421/",
-      "excerpt": "Battuta per 2 centesimi l’amica rivale Claire Curzan",
-      "publishedAt": "2026-12-04T10:42:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La famiglia speciale di \"Club Kid\" e un ottimo Travolta in \"Novembre 1963- L'assassinio di JFK\"",
-      "url": "https://www.lastampa.it/rubriche/cinesettimana/2026/12/04/video/club_kid_novembre_1963_jfk_john_travolta_recensioni-15818416/",
-      "excerpt": "Due ottime pellicole per questo Cinesettimana: da una parte il colorato e struggente Club Kid di Jordan Firstman, regista, autore ed attore protagonista, in cui Peter, omosessuale e promoter di feste che conduce uno stile di vita edonistico, si ritrova padre di un ragazzo di 10 anni. Ovviamente tutto ciò gli cambia com",
-      "publishedAt": "2026-12-04T10:31:00Z",
+      "title": "Caso Eskhol Nevo, fermiamo la censura: quando si apre un libro non si controllano i passaporti",
+      "url": "https://www.lastampa.it/esteri/2026/12/05/news/roy_chen_censura_libri_romanzi_letteratura-15819090/",
+      "excerpt": "Israeliani e palestinesi non sono due gruppi omogenei contrapposti. Alcuni di loro credono ancora in una vecchia parola logora, pace",
+      "publishedAt": "2026-12-04T23:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -179,34 +207,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Il Mossad cerca sarti: 007 israeliani, licenza di cucire",
-      "url": "https://www.lastampa.it/esteri/2026/12/04/news/mossad_cerca_sarti_tessuti_pellami_progettazione_3d-15818252/",
-      "excerpt": "L’intelligence dello Stato ebraico apre una ricerca per esperti nella lavorazione di tessuti e pellami, nella fabbricazione di borse e nella progettazione 3D",
-      "publishedAt": "2026-12-04T08:07:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La Finlandia lancia l'allarme: ecco cosa sta costruendo la Russia vicino ai confini della Nato",
-      "url": "https://www.lastampa.it/esteri/2026/12/04/video/finlandia_russia_costruzioni_confine_nato-15818231/",
-      "excerpt": "La Russia sta potenziando le proprie infrastrutture militari lungo il fianco nordorientale della Nato, mentre crescono le tensioni tra Mosca e l'Europa. A documentarlo sono le immagini satellitari, che mostrano le trasformazioni avvenute tra il 2025 e il 2026 in cinque siti militari nella Russia nordoccidentale. Il con",
-      "publishedAt": "2026-12-04T07:51:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Alex Fontana, il rock non è nostalgia: dagli Arctic Monkeys agli Oasis",
-      "url": "https://www.lastampa.it/spettacoli/2026/12/04/news/alex_fontana_x_factor_rock_arctic_monkeys_oasis-15818166/",
-      "excerpt": "Un immaginario musicale ben preciso, costruito tra le sonorità che hanno attraversato gli anni Novanta e Duemila",
-      "publishedAt": "2026-12-04T06:58:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Cesare Cremonini: \"Con il sax esorcizzo i pensieri negativi\"",
-      "url": "https://www.lastampa.it/torinosette/2026/12/04/video/cesare_cremonini_concerti_tokyo_ballet-15818153/",
-      "excerpt": "Tre concerti con Cesare Cremonini, il cantautore bolognese che porta all'Inalpi Arena il suo ultimo disco, Amateur. Nel mondo della danza, appuntamento al Teatro Regio con il Tokyo Ballet e la prima italiana del prologo e del primo atto di Kaguyahime, del coreografo Jo Kanamori: «Al centro del palco una ragazza innocen",
-      "publishedAt": "2026-12-04T06:25:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Roberto Bolle, la stella sulla Walk of Fame e quella mail che non aveva aperto",
       "url": "https://www.lastampa.it/spettacoli/2026/12/04/video/roberto_bolle_stella_walk_of_fame_mail-15818135/",
       "excerpt": "Una mail arrivata da Hollywood, una telefonata dell'ufficio stampa e una notizia destinata a segnare la sua carriera. Roberto Bolle, intervistato da Daniela Lanni per La Stampa, racconta il curioso retroscena di come ha scoperto che avrebbe ricevuto una stella sulla Walk of Fame di Los Angeles. Il prossimo anno, Bolle ",
@@ -214,80 +214,17 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Manifestazione contro lo sgombero di Askatasuna, 14 misure cautelari per militanti antagonisti",
-      "url": "https://www.lastampa.it/torino/2026/12/04/news/manifestazione_contro_lo_sgombero_di_askatasuna_misure_cautelari_per_militanti_antagonisti-15818038/",
-      "excerpt": "Operazione della Digos: 14 provvedimenti di custodia in carcere, divieto di dimora a Torino e obbligo di presentazione alla polizia giudiziaria. Il gip: “Assalto militarmente organizzato”. Gli attivisti: “Continuiamo a lottare per la libertà”",
-      "publishedAt": "2026-12-04T05:33:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Terrore a Trecate: rapina in villa e famiglia sequestrata per ore. Così ha agito il commando",
-      "url": "https://www.lastampa.it/novara/2026/12/04/news/rapina_in_villa_a_trecate_famiglia_sequestrata_e_minacciata_con_le_armi-15817601/",
-      "excerpt": "Rubati contanti, rolex e gioielli d’oro",
-      "publishedAt": "2026-12-04T05:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Emanuele Orsini: “L’Europa sostenga l’industria. A rischio la coesione sociale”",
-      "url": "https://www.lastampa.it/economia/2026/12/04/news/orsini_l_europa_sostenga_l_industria_a_rischio_la_coesione_sociale-15817787/",
-      "excerpt": "Il presidente di Confindustria ai partiti: un patto per tenere le imprese del nostro Paese",
-      "publishedAt": "2026-12-04T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Dalla Thailandia alla Cambogia, l’invasione del riso asiatico mette in crisi i nostri coltivatori",
-      "url": "https://www.lastampa.it/economia/2026/12/04/news/dalla_thailandia_alla_cambogia_l_invasione_del_riso_asiatico_mette_in_crisi_i_coltivatori-15817748/",
-      "excerpt": "Nell’ultimo mese è aumentato del 66% il cereale in arrivo dall’estero. Ora i produttori italiani accumulano scorte e faticano a vendere",
-      "publishedAt": "2026-12-04T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Terrorismo o criminalità organizzata: le indagini sulle 46 pistole rubate a Rivoli da falsi militari",
-      "url": "https://www.lastampa.it/torino/2026/12/04/news/si_fingono_carabinieri_e_razziano_l_armeria_il_mistero_delle_46_pistole_rubate_nel_torinese-15817783/",
-      "excerpt": "Il colpo nell’armeria del Torinese ha modalità simili a quello di pochi giorni fa a Frosinone, dove sono state prese altre 50 pistole: in questo caso in azione un finto carabiniere, nell’altro un finto finanziere",
-      "publishedAt": "2026-12-04T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Dai pagamenti digitali all’Iban personale, ora Satispay pensa al debutto in Borsa",
-      "url": "https://www.lastampa.it/cuneo/2026/12/04/news/dai_pagamenti_digitali_all_iban_personale_ora_satispay_pensa_al_debutto_in_borsa-15817652/",
-      "excerpt": "Il 2026 sarà ricordato come uno spartiacque nella vita di Satispay, la fintech fondata nel 2013 dai cuneesi Alberto Dalmasso, Dario Brignone e Samuele Pinta. L’anno che passerà alla storia come ...",
-      "publishedAt": "2026-12-04T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Fast&Furious, ma col camion: fugge dalla polizia con un tir tra semafori rossi e schianti",
-      "url": "https://www.lastampa.it/video/socialnews/2026/12/03/video/tir_fuga_polizia_inseguimento_semafori_rossi-15817370/",
-      "excerpt": "Un tir in fuga attraversa incroci con il rosso, urta pali e cartelli e sterza verso le auto e le pattuglie che lo inseguono. È quanto documentano le immagini delle telecamere di bordo diffuse dall’Oklahoma Highway Patrol. L’inseguimento è avvenuto nell’area di Oklahoma City: secondo la polizia, tutto è iniziato a Newca",
-      "publishedAt": "2026-12-03T14:01:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Spostano edificio di 510 tonnellate: il timelapse del 'trasloco' che lo salva dalla demolizione",
-      "url": "https://www.lastampa.it/video/socialnews/2026/12/03/video/edificio_510_tonnellate_trasloco_timelapse-15817217/",
-      "excerpt": "L’intero edificio avanza lentamente sulle piattaforme idrauliche, viene ruotato e sistemato nella nuova posizione: il timelapse mostra lo spettacolare trasloco di una struttura di 510 tonnellate a Berna, in Svizzera. Il 27 novembre, la sala dell’ex caserma dei vigili del fuoco Feuerwehr Viktoria è stata spostata di cir",
-      "publishedAt": "2026-12-03T12:02:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Cinquanta mezzi coinvolti in una serie di incidenti: le immagini dal maxi tamponamento nel Veronese",
-      "url": "https://www.lastampa.it/cronaca/2026/12/03/video/verona_maxi_tamponamento_transpolesana_legnago-15817200/",
-      "excerpt": "Dodici persone sono rimaste ferite, di cui una in gravi condizioni, in una serie di incidenti che ha coinvolto circa 50 veicoli sulla strada statale 434 Transpolesana, all'altezza di Legnago, nel Veronese. Secondo quanto spiegato dal sindaco Paolo Longhi, il primo incidente si è verificato all'altezza dello svincolo di",
-      "publishedAt": "2026-12-03T11:37:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Dalmasso: \"Da app per i pagamenti quotidiani a conto corrente, così Satispay ha cambiato pelle\"",
-      "url": "https://www.lastampa.it/economia/speciali/tuttosoldi/2026/12/03/video/satispay_conto_corrente_dalmasso-15817058/",
-      "excerpt": "Ospite a TuttoSoldi, il festival dell'educazione finanziaria organizzato da La Stampa in collaborazione con la Fondazione Collegio Carlo Alberto, Alberto Dalmasso co-fondatore di Satispay, ha raccontato la svolta avvenuta nel 2026 da parte del gruppo aziendale italiano di tecnologia finanziaria.",
-      "publishedAt": "2026-12-03T09:29:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Mistero nei cieli della Siberia, due palle di fuoco squarciano la notte: l'ipotesi degli scienziati",
       "url": "https://www.lastampa.it/esteri/2026/12/02/video/siberia_palla_di_fuoco_ipotesi_scienziati-15815873/",
       "excerpt": "Due palle di fuoco attraversano il cielo della Siberia, lasciando dietro di sé una lunga scia arancione e verde. Le spettacolari immagini sono state registrate poco dopo le 7 del mattino di martedì primo dicembre dalle telecamere del progetto astronomico Starvisor, nei pressi del villaggio di Bagdarin, nella Repubblica",
       "publishedAt": "2026-12-02T07:21:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La NASA colpisce un asteroide per difendere la Terra: quattro anni dopo si scopre cosa è successo",
+      "url": "https://www.lastampa.it/esteri/2026/11/28/video/asteroide_dimorphos_cratere_immagini_hera-15812378/",
+      "excerpt": "Le nuove immagini diffuse dall'Agenzia spaziale europea (ESA) mostrano per la prima volta con chiarezza le conseguenze dell'impatto della sonda DART della NASA contro l'asteroide Dimorphos, avvenuto il 26 settembre 2022. Le fotografie, scattate dalla sonda Hera a circa 29 chilometri di distanza, rivelano un enorme crat",
+      "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "feed:published"
     }
   ],
@@ -302,5 +239,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.99
+  "durationSeconds": 0.96
 }
