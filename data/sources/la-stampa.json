@@ -4,17 +4,185 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-05T15:58:40.747120Z",
+  "collectedAt": "2026-12-06T00:36:36.482961Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
     {
-      "title": "Gp Abu Dhabi: sorpresa Hadjar, super pole davanti ad Antonelli",
-      "url": "https://www.lastampa.it/sport/2026/12/05/news/gp_abu_dhabi_hadjar_pole_position-15819488/",
-      "excerpt": "Figlio di un fisico quantistico, pugile per hobby, il francese si chiama Isack in omaggio a Newton ed è il 110° pilota a partire in testa a un Gp: “Avevo tanta fame, funziona anche il lavoro fuori dalla pista per controllare le emozioni”. Ferrari mai in lotta: Hamilton 6°, Leclerc 8°",
-      "publishedAt": "2026-12-05T14:47:00Z",
+      "title": "Sala: “Sì al polo degli scali per il Nord Ovest, all’Italia serve il ministero dell’Energia”",
+      "url": "https://www.lastampa.it/economia/2026/12/06/news/milano_sala_si_al_polo_degli_scali_per_il_nord_ovest-15819811/",
+      "excerpt": "Il sindaco di Milano: la casa è un’emergenza ma del piano del governo si sono perse le tracce",
+      "publishedAt": "2026-12-06T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Zuncheddu:“In carcere da innocente, ora chiedo 16 milioni. La gente sappia che cosa fanno i giudici”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/06/news/zunchedduin_carcere_da_innocente_ora_chiedo_16_milioni_la_gente_sappia_che_cosa_fanno_i_giudici-15819814/",
+      "excerpt": "Libero dopo 33 anni: “Adesso mi basta stare all’aria aperta. Vorrei lavorare, ma sono vecchio. Chi mi prende?”",
+      "publishedAt": "2026-12-05T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Huang, l’ombra del ricatto di Pechino: “Con Alice ho fatto sesso anche in Cina”",
+      "url": "https://www.lastampa.it/esteri/2026/12/06/news/huang_usa_cina_pechino_nvidia_sesso-15819836/",
+      "excerpt": "Dalle audizioni del Ceo di Nvidia nuovi dubbi sulla sicurezza Usa e Ue: «I servizi del Dragone sorvegliano gli hotel»",
+      "publishedAt": "2026-12-05T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Tappeto rosso per “Stalin”. Così il putinismo riscrive la storia del leader sovietico",
+      "url": "https://www.lastampa.it/specchio/rubriche/il-reportage/2026/12/06/news/tappeto_rosso_per_stalin_cosi_il_putinismo_riscrive_la_storia_del_leader-15817500/",
+      "excerpt": "L’opera di Vladimir Bortko finanziata per compiacere il padrone del Cremlino",
+      "publishedAt": "2026-12-05T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il “Mistero Diabolich”, un delitto insoluto nella Torino degli Anni ’50",
+      "url": "https://www.lastampa.it/specchio/rubriche/i-grandi-gialli/2026/12/06/news/il_mistero_diabolich_un_delitto_insoluto_nella_torino_degli_anni__50-15816725/",
+      "excerpt": "Mario Giliberti venne ucciso con 18 coltellate. L’assassino chiamò La Stampa",
+      "publishedAt": "2026-12-05T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cara Maria, a 30 anni inizio a sentirmi la cara amica zitella",
+      "url": "https://www.lastampa.it/specchio/rubriche/amore-moderno/2026/12/06/news/l_amore_moderno-15816696/",
+      "excerpt": "Cara Maria,ho appena compiuto 30 anni, pochi ma nello stesso tempo moltissimi nella mia percezione, un traguardo oltre il quale c’è veramente l’età adulta e ho iniziato, anche se ...",
+      "publishedAt": "2026-12-05T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Di Agatha Christie ce n’è una sola",
+      "url": "https://www.lastampa.it/specchio/rubriche/cose-brutte/2026/12/06/news/di_agatha_christie_ce_n_e_una_sola-15816609/",
+      "excerpt": "Rubrica pretestuosa, che con la scusa di segnalare orrori e schifezze parla quasi di tutto, anche di cose belle",
+      "publishedAt": "2026-12-05T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Un secolo dopo l’altro senza invecchiare",
+      "url": "https://www.lastampa.it/specchio/rubriche/la-grande-vecchia/2026/12/06/news/un_secolo_dopo_l_altro_senza_invecchiare-15817486/",
+      "excerpt": "Tutti facciamo i conti con il tempo che passa. Noi donne di più",
+      "publishedAt": "2026-12-05T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La metamorfosi di Chiara e un sospetto: è maturata o si è arresa?",
+      "url": "https://www.lastampa.it/specchio/temi/2026/12/06/news/la_metamorfosi_di_chiara_e_un_sospetto_e_maturata_o_si_e_arresa-15817509/",
+      "excerpt": "Siccome è molto intelligente (lo dice il suo certificato), ha capito cosa vogliamo da lei e ha imparato a darcelo, su un vassoio d’argento",
+      "publishedAt": "2026-12-05T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Daniele Gattano: “A teatro attiro decine di psicologi, forse perché sul palco dico quello che penso”",
+      "url": "https://www.lastampa.it/specchio/rubriche/a-tu-per-tu/2026/12/06/news/a_teatro_attiro_decine_di_psicologi_forse_perche_sul_palco_dico_quello_che_penso-15816705/",
+      "excerpt": "Il comico: “Dieci anni fa ho raccontato in tv il mio coming out e l’ho fatto con molta serenità e tanta ironia. Ho rotto un tabù”",
+      "publishedAt": "2026-12-05T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Agnolotti gobbi o cima? I piatti della tradizione da riscoprire a Natale",
+      "url": "https://www.lastampa.it/specchio/rubriche/sapore/2026/12/06/news/agnolotti_gobbi_o_cima_i_piatti_della_tradizione_da_riscoprire_a_natale-15816625/",
+      "excerpt": "Nei ristoranti molti chef rispolverano preparazioni storiche di famiglia",
+      "publishedAt": "2026-12-05T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "L’Ai risolve l’enigma più famoso, i matematici sotto choc",
+      "url": "https://www.lastampa.it/specchio/rubriche/scienza-e-salute/2026/12/06/news/l_ai_risolve_l_enigma_piu_famoso_i_matematici_sotto_choc-15816740/",
+      "excerpt": "L’Ipotesi di Riemann relativa ai numeri primi resisteva da oltre 160 anni",
+      "publishedAt": "2026-12-05T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Affittare una scrivania e fingere di avere un lavoro (sperando di trovarne uno)",
+      "url": "https://www.lastampa.it/specchio/rubriche/societa/2026/12/06/news/affittare_una_scrivania_e_fingere_di_avere_un_lavoro_sperando_di_trovarne_uno-15816639/",
+      "excerpt": "In Cina il fenomeno è diffuso tra i giovani: escono di casa al mattino per far credere ai genitori di avere un’occupazione",
+      "publishedAt": "2026-12-05T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Tranelli da intervallo lungo",
+      "url": "https://www.lastampa.it/specchio/rubriche/scusi-prof/2026/12/06/news/tranelli_da_intervallo_lungo-15816648/",
+      "excerpt": "Cosa dicono le persone di ciò che fanno tutto il giorno, e cosa pensano mentre lo fanno",
+      "publishedAt": "2026-12-05T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il fascino discreto della differenziata",
+      "url": "https://www.lastampa.it/specchio/rubriche/futura/2026/12/06/news/il_fascino_discreto_della_differenziata-15816732/",
+      "excerpt": "Il cambiamento climatico è tra noi, tutto sta rendersene conto",
+      "publishedAt": "2026-12-05T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Drone russo su un albero di Natale a Zaporizhzhia, 5 feriti",
+      "url": "https://www.lastampa.it/esteri/2026/12/06/diretta/guerra_russia_ucraina_news_oggi-15819896/",
+      "excerpt": "Cessate il fuoco localizzato tra le forze russe e ucraine per ripristinare l’alimentazione elettrica esterna alla centrale nucleare colpita nella città ucraina. L’Ue evoca «crimini di guerra»",
+      "publishedAt": "2026-12-05T22:02:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Notte fonda per Allegri, il Lecce passa in casa del Napoli",
+      "url": "https://www.lastampa.it/sport/2026/12/05/news/napoli_lecce_risultato_tabellino_pagelle-15819865/",
+      "excerpt": "Nei primi dieci minuti McTominay sbaglia dal dischetto e segna Geubbels. Poi una prestazione scialba del Napoli",
+      "publishedAt": "2026-12-05T20:40:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Trump riporta Waltz alla Casa Bianca. Il nuovo portavoce è un falco su Cina e Iran",
+      "url": "https://www.lastampa.it/esteri/2026/12/05/news/trump_waltz_usa_cina_iran_casa_bianca-15819845/",
+      "excerpt": "L’ex ambasciatore all’Onu ha lavorato con Cheney. Cadde in disgrazia dopo il Signalgate",
+      "publishedAt": "2026-12-05T20:17:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il killer di Fort Hood è stato fucilato",
+      "url": "https://www.lastampa.it/esteri/2026/12/05/news/killer_fort_hood_nidal_hasan_fucilato-15819779/",
+      "excerpt": "È la prima volta di un plotone di esecuzione di militari dal 1961. Nidal Hasan è stato ucciso nella base militare che fu teatro della sua strage",
+      "publishedAt": "2026-12-05T18:35:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Reazione Inter: va sotto di 3 gol a Frosinone, ma la pareggia nel finale trascinata da Pio Esposito",
+      "url": "https://www.lastampa.it/sport/2026/12/05/news/frosinone_inter_gol_highlights-15819760/",
+      "excerpt": "Al 90’ i padroni di casa vincevano 4-2, è finita 4-4. Decisivo l’ingresso del giovane attaccante nerazzurro, autore di una doppietta",
+      "publishedAt": "2026-12-05T18:13:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Addio ad Ice One, uno dei pionieri del rap italiano. Aveva 60 anni",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/05/news/ice_one_morto-15819655/",
+      "excerpt": "Nato a Torino, fu tra i fondatori dei Colle der Fomento e autore della base di “Quelli che benpensano”",
+      "publishedAt": "2026-12-05T17:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Atreju, Meloni: “Presto altri 2,5 miliardi contro il caro bollette. Ius soli? Non si dà coi punti”",
+      "url": "https://www.lastampa.it/politica/2026/12/05/news/atreju_2026_roma_giorgia_meloni-15819556/",
+      "excerpt": "La presidente del Consiglio: «Abbiamo messo la faccia dando risposte serie. Gli avversari ti motivano e ti costringono a fare meglio». Sui giovani e le violenze in piazza: «Non avete il diritto di far pagare la vostra rabbia ai commercianti». Poi una stoccata al campo largo: «Finché ci siamo al governo noi l’Italia non",
+      "publishedAt": "2026-12-05T16:15:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Ai, l’allarme dei servizi segreti britannici: “Siamo in pericolo, serve un telefono rosso con la Cina”",
+      "url": "https://www.lastampa.it/esteri/2026/12/05/news/ai_mi6_doha_usa_cina_russia_ucraina-15819509/",
+      "excerpt": "La direttrice dell’MI6 Blaise Metreweli: «Nel 2027 vedo un mondo inquieto, complesso, conteso e in una fase di escalation»",
+      "publishedAt": "2026-12-05T15:11:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Torna il gelo sulle Alpi, ma in Europa c’è sempre meno neve: lo studio su sei secoli di inverni",
+      "url": "https://www.lastampa.it/rubriche/il-respiro-delle-alpi/2026/12/05/news/torna_il_gelo_sulle_alpi_ma_in_europa_c_e_sempre_meno_neve_lo_studio_su_sei_secoli_di_inverni-15819500/",
+      "excerpt": "Novembre vicino alla norma sulle Alpi e prime gelate diffuse a dicembre. Una ricerca ricostruisce la copertura nevosa europea dal 1421 e rileva cali fino al 20% in dicembre e gennaio e al 30% in primavera",
+      "publishedAt": "2026-12-05T15:04:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Varela e Mangas in gol, Monza-show contro il Como. Per Fabregas secondo ko in 4 giorni",
+      "url": "https://www.lastampa.it/sport/2026/12/05/news/monza_como_gol_highlights-15819498/",
+      "excerpt": "I lariani, eliminati mercoledì dalla Coppia Italia contro la Cremonese, cadono anche in campionato",
+      "publishedAt": "2026-12-05T14:59:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -25,7 +193,7 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "L’umanità rischia di estinguersi in pochi anni per colpa dell'intelligenza artificiale",
+      "title": "“L’umanità può estinguersi in pochi anni per colpa dell’Ai”: la profezia di Jaan Tallinn, fondatore di Skype",
       "url": "https://www.lastampa.it/esteri/2026/12/05/news/l_umanita_rischia_di_estinguersi_in_pochi_anni_la_profezia_di_jaan_tallinn_fondatore_di_skype-15819472/",
       "excerpt": "«Occorre tenere sotto controllo umano l’Intelligenza artificiale. Serve una moratoria sull’addestramento dei modelli»",
       "publishedAt": "2026-12-05T14:20:00Z",
@@ -39,16 +207,16 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Truffa informatica da 20 mila euro, vittima la madre della sindaca Salis",
+      "title": "Cinque giovani torinesi truffano la madre della sindaca Salis: via 20 mila euro",
       "url": "https://www.lastampa.it/torino/2026/12/05/news/truffa_informatica_mamma_sindaca_salis_genova-15819453/",
-      "excerpt": "Individuati i presunti responsabili: si tratta di cinque giovani, tra i 22 e i 27 anni, residenti a Torino",
+      "excerpt": "Individuati i presunti responsabili: hanno tra i 22 e i 27 anni",
       "publishedAt": "2026-12-05T13:56:00Z",
       "dateEvidence": "feed:published"
     },
     {
       "title": "Clamorosa protesta dei tifosi del Manchester United: bloccato il bus della squadra, slitta la gara con il Coventry",
       "url": "https://www.lastampa.it/sport/2026/12/05/news/manchester_united_proteste_tifosi-15819420/",
-      "excerpt": "La squadra dei Reds è penultima in classifica, a fine agosto l’ultima partita vinta",
+      "excerpt": "La squadra dei Reds è penultima in classifica, a fine agosto l’ultima partita vinta. Il fischio d’inizio dato con 95 minuti di ritardo",
       "publishedAt": "2026-12-05T13:26:00Z",
       "dateEvidence": "feed:published"
     },
@@ -60,13 +228,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Garofano, da Cogne a Garlasco: la parabola del generale che portò il Ris in tv e ora è indagato",
-      "url": "https://www.lastampa.it/cronaca/2026/12/05/news/luciano-garofano-generale-ris-storia-cogne-garlasco-televisione-15819378/",
-      "excerpt": "I grandi delitti, la notorietà televisiva, le consulenze giudiziarie. L’ascesa dell’ex comandante del Ris di Parma, ora indagato per false dichiarazioni ai pm nell’inchiesta sull’omicidio di Chiara Poggi",
-      "publishedAt": "2026-12-05T12:09:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Garlasco, indagato anche l’ex generale Garofano: il mistero delle analisi mai trasmesse ai pm",
       "url": "https://www.lastampa.it/cronaca/2026/12/05/news/garlasco-garofano-indagato-ris-analisi-dna-pedali-bici-stasi-15819372/",
       "excerpt": "L’ex comandante: “Non ho ricevuto alcun avviso”. In una mail al suo comandante, il tenente colonnello Marino - ieri perquisito dai carabinieri - ha rivendicato la “manomissione” delle tabelle trasmesse alla procura di Pavia",
@@ -74,24 +235,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "I municipi di Gaza dichiarano lo stato di disastro dopo le forti piogge: “Crisi senza precedenti”",
-      "url": "https://www.lastampa.it/esteri/2026/12/05/news/gaza_crisi_piogge-15819355/",
-      "excerpt": "Appello all'Onu: «Soccorsi dai Paesi confinanti, aprire i valichi»",
-      "publishedAt": "2026-12-05T11:34:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Curtis argento nella staffetta 4x100 mista e domani la sfida nella finale 50 stile libero",
-      "url": "https://www.lastampa.it/cuneo/2026/12/05/news/sara_curtis_conquista_anche_l_accesso_alla_finale_50_stile_libero-15819352/",
-      "excerpt": "Un’altra finale conquistata da Sara Curtis. Nel penultimo giorno dei Mondiali di nuoto a Pechino, obiettivo centrato per la nuotatrice saviglianese oggi nella semifinale della 50 stile libero. ...",
-      "publishedAt": "2026-12-05T11:18:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Esplosione a Sarov, allarme radioattività: il Piemonte aumenta i controlli",
-      "url": "https://www.lastampa.it/torino/2026/12/05/news/esplosione_a_sarov_con_allarme_radioattivita_il_piemonte_alza_l_attenzione_e_aumenta_i_controlli-15819350/",
-      "excerpt": "I tecnici Arpa impegnati ad individuare eventuali concentrazioni di sostanze provenienti dal sito nucleare in Russia",
-      "publishedAt": "2026-12-05T11:10:00Z",
+      "title": "“Via i fascisti”. Assalto al gazebo di Futuro Nazionale, arriva la polizia",
+      "url": "https://www.lastampa.it/asti/2026/12/05/news/assalto_asti_gazebo_futuro_nazionale_andiamo_avanti_non_facciamo_intimidire-15819366/",
+      "excerpt": "Terza aggressione consecutiva al presidio degli attivisti vannacciani: le forze dell’ordine evitano la rissa. «Andiamo avanti, non ci faremo intimidire»",
+      "publishedAt": "2026-12-05T11:51:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -116,10 +263,17 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Google, come mantenere la cronologia senza usarla per addestrare l’AI",
-      "url": "https://www.lastampa.it/tech/2026/12/05/news/google_come_mantenere_la_cronologia_senza_usarla_per_addestrare_l_ai-15819295/",
-      "excerpt": "La nuova opzione riguarda Ricerca, Maps e Shopping ed è in distribuzione graduale. Disattivarla non cancella le attività già salvate né i dati già selezionati per l’addestramento",
-      "publishedAt": "2026-12-05T09:22:00Z",
+      "title": "Cina, tre soli nel cielo: perché accade questo raro fenomeno atmosferico",
+      "url": "https://www.lastampa.it/video/socialnews/2026/12/05/video/cina_tre_soli_cielo_parelio_spiegazione_scientifica_fenomeno_atmosferico_mongolia_interna-15819302/",
+      "excerpt": "Tre soli all’orizzonte, alberi rivestiti di ghiaccio e cristalli che scintillano nell’aria. Nella zona umida di Ergun, nella Mongolia Interna, nel nord della Cina, si è verificata una rara combinazione di tre fenomeni atmosferici. Il più spettacolare è il parelio, un effetto ottico che dà l’illusione di vedere tre soli",
+      "publishedAt": "2026-12-05T09:38:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il marciapiede cede sotto i loro piedi: tre passanti precipitano nella voragine",
+      "url": "https://www.lastampa.it/esteri/2026/12/05/video/marciapiede_cede_di_colpo_e_si_apre_una_voragine_tre_passanti_ci_finiscono_dentro-15819293/",
+      "excerpt": "Il marciapiede cede all’improvviso e tre persone precipitano in una voragine profonda circa cinque metri. È accaduto venerdì 4 dicembre a Derince, nella provincia di Kocaeli, nel nord-ovest della Turchia. Le telecamere di sorveglianza riprendono il momento esatto del crollo. Un uomo e due donne sono stati estratti con ",
+      "publishedAt": "2026-12-05T09:20:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -130,101 +284,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Morto Charles O’Rear, l’autore della foto più vista di tutti i tempi",
-      "url": "https://www.lastampa.it/esteri/2026/12/05/news/morto_l_autore_della_foto_piu_vista_di_tutti_i_tempi-15819266/",
-      "excerpt": "La sua immagine fu scelta da Microsoft come sfondo predefinito del sistema operativo",
-      "publishedAt": "2026-12-05T08:39:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La Pina, il talent al contrario: quando a finire fuori gioco sono i pregiudizi sulla disabilità",
-      "url": "https://www.lastampa.it/spettacoli/2026/12/05/video/la_pina_il_talent_al_contrario_quando_a_finire_fuori_gioco_sono_i_pregiudizi_sulla_disabilita-15819256/",
-      "excerpt": "Audizioni surreali e giudizi paradossali. La Pina, storica voce di Radio Deejay, veste i panni di una severa esaminatrice musicale in «Fuori Classe. Tutta un’altra musica», il cortometraggio promosso da Bosch Italia e Fondazione Sequeri Esagramma per contrastare i pregiudizi sulla disabilità. Presentato alla Milano Mus",
-      "publishedAt": "2026-12-05T08:24:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Ai, l’allarme dell’Agenzia per la cybersicurezza: “Cambiare subito i sistemi di protezione”",
-      "url": "https://www.lastampa.it/politica/2026/12/05/news/cybersicurezza_crittografia-15819240/",
-      "excerpt": "Pa ed imprese si attivino contro insidie IA e computer quantistici",
-      "publishedAt": "2026-12-05T07:31:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Vivarium Novum, l’Accademia degli orrori: festini, riti sessuali e schiavitù, i prof si difendono",
-      "url": "https://www.lastampa.it/cronaca/2026/12/05/news/vivarium_novum_accademia_abusi_sessuali_schiavitu_festini_docenti-15819178/",
-      "excerpt": "Studenti anche minorenni, presunte violenze sessuali e minacce di revoca delle borse di studio. Cinque indagati al Vivarium Novum. Il legale: «Dimostreremo l’infondatezza dell’80 per cento delle accuse»",
-      "publishedAt": "2026-12-05T05:36:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Atreju, la festa diventa il Gambero Nero. FdI preferisce l’egemonia culinaria",
-      "url": "https://www.lastampa.it/politica/2026/12/05/news/la_festa_diventa_il_gambero_nero_fdi_preferisce_l_egemonia_culinaria-15819043/",
-      "excerpt": "Tra Abascal e la leader del Rassemblement National spuntano chef stellati e piste di pattinaggio",
-      "publishedAt": "2026-12-05T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Perché sono tutti contro Spalletti: il tecnico deve riprendersi la Juventus",
-      "url": "https://www.lastampa.it/sport/2026/12/05/news/tutti_contro_spalletti_il_tecnico_deve_riprendersi_la_juventus-15819051/",
-      "excerpt": "Tifosi bianconeri all’attacco, l’allenatore è passato in poco più di un anno da garanzia di successo a sopportato di lusso",
-      "publishedAt": "2026-12-05T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Alex Fontana: “Da Napoli a X Factor per conquistare l’Europa. A Secondigliano è già festa”",
-      "url": "https://www.lastampa.it/spettacoli/2026/12/05/news/alex_fontana_da_napoli_a_x_factor_per_conquistare_l_europa_a_secondigliano_e_gia_festa-15819000/",
-      "excerpt": "Il trionfatore del talent: “Non pensavo neppure di entrare”",
-      "publishedAt": "2026-12-05T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Sarov, la fabbrica dell’incubo atomico",
-      "url": "https://www.lastampa.it/esteri/2026/12/05/news/sarov_la_fabbrica_dell_incubo_atomico-15818965/",
-      "excerpt": "Quella città segreta sovietica costellata di incidenti e tragedie",
-      "publishedAt": "2026-12-04T23:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Russia, mistero nucleare. L’Oreshnik e tutti i buchi neri dell’esplosione a Sarov",
-      "url": "https://www.lastampa.it/esteri/2026/12/05/news/russia_mistero_nucleare_l_oreshnik_e_tutti_i_buchi_neri_dell_esplosione_a_sarov-15818983/",
-      "excerpt": "Mosca non dà i dati all’Aiea. Tra i morti ci sarebbe lo sviluppatore dei missili “Oreshnik”. Ora l’Ucraina teme che il Cremlino possa accusarla di essere coinvolta vista l’importanza militare del sito",
-      "publishedAt": "2026-12-04T23:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Caso Eskhol Nevo, fermiamo la censura: quando si apre un libro non si controllano i passaporti",
-      "url": "https://www.lastampa.it/esteri/2026/12/05/news/roy_chen_censura_libri_romanzi_letteratura-15819090/",
-      "excerpt": "Israeliani e palestinesi non sono due gruppi omogenei contrapposti. Alcuni di loro credono ancora in una vecchia parola logora, pace",
-      "publishedAt": "2026-12-04T23:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Salvataggio al cardiopalma: il treno sta per travolgerlo, un uomo lo afferra all'ultimo istante",
-      "url": "https://www.lastampa.it/esteri/2026/12/04/video/uomo_salvato_dal_treno_ultimo_istante_video-15818287/",
-      "excerpt": "Un salvataggio all'ultimo istante, immortalato dalle telecamere di sorveglianza. A Tam Anh, in Vietnam, un motociclista ha urtato la barriera di un passaggio a livello ed è stato sbalzato dalla moto, rimanendo immobile sui binari mentre sopraggiungeva un treno. Un altro motociclista, proveniente dalla direzione opposta",
-      "publishedAt": "2026-12-04T08:40:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Roberto Bolle, la stella sulla Walk of Fame e quella mail che non aveva aperto",
-      "url": "https://www.lastampa.it/spettacoli/2026/12/04/video/roberto_bolle_stella_walk_of_fame_mail-15818135/",
-      "excerpt": "Una mail arrivata da Hollywood, una telefonata dell'ufficio stampa e una notizia destinata a segnare la sua carriera. Roberto Bolle, intervistato da Daniela Lanni per La Stampa, racconta il curioso retroscena di come ha scoperto che avrebbe ricevuto una stella sulla Walk of Fame di Los Angeles. Il prossimo anno, Bolle ",
-      "publishedAt": "2026-12-04T06:11:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Mistero nei cieli della Siberia, due palle di fuoco squarciano la notte: l'ipotesi degli scienziati",
-      "url": "https://www.lastampa.it/esteri/2026/12/02/video/siberia_palla_di_fuoco_ipotesi_scienziati-15815873/",
-      "excerpt": "Due palle di fuoco attraversano il cielo della Siberia, lasciando dietro di sé una lunga scia arancione e verde. Le spettacolari immagini sono state registrate poco dopo le 7 del mattino di martedì primo dicembre dalle telecamere del progetto astronomico Starvisor, nei pressi del villaggio di Bagdarin, nella Repubblica",
-      "publishedAt": "2026-12-02T07:21:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La NASA colpisce un asteroide per difendere la Terra: quattro anni dopo si scopre cosa è successo",
-      "url": "https://www.lastampa.it/esteri/2026/11/28/video/asteroide_dimorphos_cratere_immagini_hera-15812378/",
-      "excerpt": "Le nuove immagini diffuse dall'Agenzia spaziale europea (ESA) mostrano per la prima volta con chiarezza le conseguenze dell'impatto della sonda DART della NASA contro l'asteroide Dimorphos, avvenuto il 26 settembre 2022. Le fotografie, scattate dalla sonda Hera a circa 29 chilometri di distanza, rivelano un enorme crat",
-      "publishedAt": "2026-11-28T00:00:00Z",
+      "title": "Torino, la scuola sfida i pregiudizi sulla disabilità: La Stampa premia le idee delle nuove generazioni",
+      "url": "https://www.lastampa.it/torino/2026/12/05/video/torino_la_scuola_sfida_i_pregiudizi_sulla_disabilita_la_stampa_premia_le_idee_delle_nuove_generazioni-15819258/",
+      "excerpt": "Dalla scuola parte il cambiamento. Venerdì 4 dicembre, all’Intesa Sanpaolo Innovation Center di Torino, alla presenza del direttore de La Stampa Antonio Di Rosa e dell’assessora comunale all’Istruzione Carlotta Salerno, si è svolta la cerimonia di premiazione dei due concorsi nazionali promossi nell’ambito del DisFesti",
+      "publishedAt": "2026-12-05T08:26:00Z",
       "dateEvidence": "feed:published"
     }
   ],
@@ -239,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.96
+  "durationSeconds": 0.84
 }

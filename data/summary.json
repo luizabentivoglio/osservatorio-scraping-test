@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:59:22.296174+00:00",
+  "generatedAt": "2026-12-06T00:37:16.629417+00:00",
   "sourceCount": 67,
-  "ok": 39,
-  "items": 200,
+  "ok": 41,
+  "items": 218,
   "results": [
     {
       "sourceId": "amnesty",
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "2 notizie recenti con data verificata; copertura parziale.",
+      "message": "3 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 3,
-      "itemCount": 2
+      "itemCount": 3
     },
     {
       "sourceId": "ap-news",
@@ -57,13 +57,13 @@
     },
     {
       "sourceId": "camera",
-      "status": "error",
-      "method": "html",
-      "diagnosticCode": "http_error",
-      "message": "HTTP 503",
-      "candidateCount": null,
-      "datedCount": null,
-      "itemCount": 0
+      "status": "ok",
+      "method": "trafilatura",
+      "diagnosticCode": null,
+      "message": "6 notizie recenti con data verificata; copertura parziale.",
+      "candidateCount": 12,
+      "datedCount": 6,
+      "itemCount": 6
     },
     {
       "sourceId": "cisl",
@@ -161,7 +161,7 @@
       "method": "crawl4ai",
       "diagnosticCode": "parsing_error",
       "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
-      "candidateCount": 1,
+      "candidateCount": 2,
       "datedCount": 0,
       "itemCount": 0
     },
@@ -183,7 +183,7 @@
       "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 4
+      "itemCount": 3
     },
     {
       "sourceId": "demos-media",
@@ -330,10 +330,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "6 notizie recenti con data verificata; copertura parziale.",
+      "message": "5 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 6,
-      "itemCount": 6
+      "itemCount": 5
     },
     {
       "sourceId": "ingv",
@@ -369,8 +369,8 @@
       "sourceId": "iss",
       "status": "error",
       "method": "html",
-      "diagnosticCode": "robots_unavailable",
-      "message": "robots.txt non verificabile",
+      "diagnosticCode": "connection_error",
+      "message": "ConnectionError",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -423,7 +423,7 @@
       "message": "Feed ufficiale letto; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 31
+      "itemCount": 40
     },
     {
       "sourceId": "legambiente",
@@ -517,13 +517,13 @@
     },
     {
       "sourceId": "partito-liberaldemocratico",
-      "status": "blocked",
-      "method": "html",
-      "diagnosticCode": "robots_disallowed",
-      "message": "Percorso escluso da robots.txt",
-      "candidateCount": null,
-      "datedCount": null,
-      "itemCount": 0
+      "status": "ok",
+      "method": "trafilatura",
+      "diagnosticCode": null,
+      "message": "4 notizie recenti con data verificata; copertura parziale.",
+      "candidateCount": 9,
+      "datedCount": 4,
+      "itemCount": 4
     },
     {
       "sourceId": "patt",

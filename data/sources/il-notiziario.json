@@ -4,12 +4,19 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-05T15:58:37.803812Z",
+  "collectedAt": "2026-12-06T00:36:32.670738Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "Treni rallentati a Milano Bovisa per accertamenti: ritardi fino a 20 minuti",
+      "url": "https://www.ilnotiziario.net/treni-rallentati-a-milano-bovisa-per-accertamenti-ritardi-fino-a-20-minuti/",
+      "excerpt": "Disagi nel pomeriggio di oggi, sabato 5 dicembre, lungo il passante ferroviario milanese. La circolazione dei treni è rallentata...",
+      "publishedAt": "2026-12-05T17:23:48Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Paderno, 7 nuovi cittadini benemeriti e anche una colonna di PizzAut",
       "url": "https://www.ilnotiziario.net/paderno-7-nuovi-cittadini-benemeriti-e-anche-una-colonna-di-pizzaut/",
@@ -107,13 +114,6 @@
       "excerpt": "Incidente a Cusano Milanino, due persone coinvolte, intervengono i soccorsi Incidente nel tardo pomeriggio di ieri, giovedì 3...",
       "publishedAt": "2026-12-04T09:22:56Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Grave malore sul lavoro a Origgio: atterra l’elicottero, 56enne in codice rosso",
-      "url": "https://www.ilnotiziario.net/grave-malore-sul-lavoro-a-origgio-atterra-lelicottero-56enne-in-codice-rosso/",
-      "excerpt": "Malore grave sul lavoro questa mattina ad Origgio, è atterrato l’elicottero di Areu per i soccorsi a un autotrasportatore...",
-      "publishedAt": "2026-12-04T09:20:24Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.62
+  "durationSeconds": 1.8
 }

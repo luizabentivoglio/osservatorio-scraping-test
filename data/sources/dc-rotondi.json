@@ -4,7 +4,7 @@
   "sourceId": "dc-rotondi",
   "originUrl": "https://dcconrotondi.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-05T15:58:18.071187Z",
+  "collectedAt": "2026-12-06T00:36:11.644910Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
@@ -30,13 +30,6 @@
       "excerpt": "Servizio del TG1 sulla contesa legale sul nome e sul simbolo storico della Democrazia Cristiana",
       "publishedAt": "2026-12-01T20:56:24Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "«La Seconda Repubblica è senza retroscena. Meloni? Non è democristiana, ma intercetta la nostra cultura». Parla Gianfranco Rotondi",
-      "url": "https://dcconrotondi.it/3486/news/la-seconda-repubblica-e-senza-retroscena-meloni-non-e-democristiana-ma-intercetta-la-nostra-cultura-parla-gianfranco-rotondi/",
-      "excerpt": "Dal sito secoloditalia.it – Leggi l’articolo originale di Guglielmo Pannullo Entrò in Parlamento nel 1994, Gaspari pronosticò che sarebbe durato poco e gli suggerì di «aprire un negozio di cravatte». Oltre 30 anni dopo, Rotondi è qui a raccontare la politica dall’interno: il suo ultimo libro è “Il partito italiano. Dal",
-      "publishedAt": "2026-11-22T00:00:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -54,5 +47,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 15.75
+  "durationSeconds": 14.75
 }

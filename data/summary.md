@@ -2,12 +2,12 @@
 
 | Fonte | Stato | Metodo | Notizie | Diagnosi |
 | --- | --- | --- | ---: | --- |
-| amnesty | ok | trafilatura | 2 | — |
+| amnesty | ok | trafilatura | 3 | — |
 | ap-news | blocked | html | 0 | access_restricted |
 | azione | blocked | html | 0 | access_restricted |
 | banca-italia | blocked | html | 0 | robots_disallowed |
 | breaking-italy | ok | trafilatura | 1 | — |
-| camera | error | html | 0 | http_error |
+| camera | ok | trafilatura | 6 | — |
 | cisl | blocked | html | 0 | robots_disallowed |
 | cnr | error | html | 0 | connection_error |
 | coldiretti | ok | trafilatura | 2 | — |
@@ -19,7 +19,7 @@
 | copernicus | no_feed | crawl4ai | 0 | parsing_error |
 | coraggio-italia | no_feed | crawl4ai | 0 | parsing_error |
 | corte-conti | no_feed | crawl4ai | 0 | parsing_error |
-| dc-rotondi | ok | rss | 4 | — |
+| dc-rotondi | ok | rss | 3 | — |
 | demos-media | ok | trafilatura | 0 | — |
 | demos-partito | ok | rss | 0 | — |
 | emergency | ok | trafilatura | 1 | — |
@@ -34,16 +34,16 @@
 | iai | ok | trafilatura | 3 | — |
 | il-fatto | blocked | html | 0 | robots_disallowed |
 | il-notiziario | ok | rss | 15 | — |
-| il-post | ok | trafilatura | 6 | — |
+| il-post | ok | trafilatura | 5 | — |
 | ingv | ok | rss | 4 | — |
 | ispi | blocked | html | 0 | robots_disallowed |
 | ispra | ok | rss | 0 | — |
-| iss | error | html | 0 | robots_unavailable |
+| iss | error | html | 0 | connection_error |
 | istat | ok | rss | 10 | — |
 | istituto-bruno-leoni | ok | trafilatura | 5 | — |
 | italia-domani-rizzo | ok | trafilatura | 3 | — |
 | italia-viva | blocked | html | 0 | access_restricted |
-| la-stampa | ok | rss | 31 | — |
+| la-stampa | ok | rss | 40 | — |
 | legambiente | ok | trafilatura | 0 | — |
 | libera | ok | html | 2 | — |
 | mef | ok | trafilatura | 2 | — |
@@ -53,7 +53,7 @@
 | pagella-politica | ok | trafilatura | 6 | — |
 | palazzo-chigi | ok | rss | 10 | — |
 | parlamento-europeo | blocked | html | 0 | access_restricted |
-| partito-liberaldemocratico | blocked | html | 0 | robots_disallowed |
+| partito-liberaldemocratico | ok | trafilatura | 4 | — |
 | patt | ok | rss | 0 | — |
 | patto-nord | no_feed | crawl4ai | 0 | parsing_error |
 | pillole-economia | ok | rss | 1 | — |

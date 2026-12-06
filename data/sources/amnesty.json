@@ -4,12 +4,19 @@
   "sourceId": "amnesty",
   "originUrl": "https://www.amnesty.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-05T15:58:01.364907Z",
+  "collectedAt": "2026-12-06T00:35:52.850903Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Usa: eseguita la condanna a morte di Nidal Hasan",
+      "url": "https://www.amnesty.it/usa-eseguita-la-condanna-a-morte-di-nidal-hasan/",
+      "excerpt": "A diciassette anni dalla strage di Fort Hood, gli Stati Uniti hanno eseguito la condanna a morte di Nidal Hasan tramite plotone d’esecuzione.",
+      "publishedAt": "2026-12-05T19:32:16Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Lo spyware contro Giorgia Linardi è una grave violazione dei diritti umani",
       "url": "https://www.amnesty.it/lo-spyware-contro-giorgia-linardi-e-una-grave-violazione-dei-diritti-umani/",
@@ -47,19 +54,19 @@
       "status": 200
     },
     {
+      "url": "https://www.amnesty.it/usa-eseguita-la-condanna-a-morte-di-nidal-hasan/",
+      "status": 200
+    },
+    {
       "url": "https://www.amnesty.it/lo-spyware-contro-giorgia-linardi-e-una-grave-violazione-dei-diritti-umani/",
       "status": 200
     },
     {
       "url": "https://www.amnesty.it/cop31-fermata-la-carta-degli-inquinatori/",
       "status": 200
-    },
-    {
-      "url": "https://www.amnesty.it/tunisia-cinque-anni-di-carcere-per-sihem-ben-sedrine/",
-      "status": 200
     }
   ],
-  "message": "2 notizie recenti con data verificata; copertura parziale.",
+  "message": "3 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.amnesty.it/appelli/marocco-liberta-per-attivista-saharawi/",
@@ -83,5 +90,5 @@
   "candidateCount": 12,
   "datedCount": 3,
   "listingUrl": "https://www.amnesty.it/",
-  "durationSeconds": 6.68
+  "durationSeconds": 5.63
 }

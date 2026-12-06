@@ -4,9 +4,9 @@
   "sourceId": "iss",
   "originUrl": "https://www.iss.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-05T15:58:39.428797Z",
+  "collectedAt": "2026-12-06T00:36:34.490083Z",
   "status": "error",
-  "diagnosticCode": "robots_unavailable",
+  "diagnosticCode": "connection_error",
   "method": "html",
   "feedUrl": null,
   "items": [],
@@ -16,8 +16,8 @@
       "status": 200
     }
   ],
-  "message": "robots.txt non verificabile",
+  "message": "ConnectionError",
   "httpStatus": null,
   "failedUrl": "https://www.iss.it/comunicati-stampa",
-  "durationSeconds": 0.8
+  "durationSeconds": 1.0
 }
