@@ -4,19 +4,12 @@
   "sourceId": "osservatorio-cpi",
   "originUrl": "https://osservatoriocpi.unicatt.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-06T10:57:14.336205Z",
+  "collectedAt": "2026-12-06T22:07:16.422061Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
-    {
-      "title": "Spesa sanitaria, finanziamento del SSN e disavanzi regionali",
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/spesa-sanitaria-finanziamento-del-ssn-e-disavanzi-regionali.html",
-      "excerpt": "Il dibattito sull’adeguatezza del finanziamento del Servizio sanitario nazionale (SSN) si è intensificato con la presentazione del disegno di legge di bilancio per il 2027. Il divario tra spesa sanitaria pubblica e finanziamento ordinario non misura i disavanzi regionali, la cui evoluzione merita un attento monitoraggi",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "dateEvidence": "html:article-header"
-    },
     {
       "title": "Europa in declino? Cosa ci dicono gli indicatori di benessere",
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/europa-in-declino-cosa-ci-dicono-gli-indicatori-di-benessere.html",
@@ -63,10 +56,6 @@
       "status": 200
     },
     {
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/spesa-sanitaria-finanziamento-del-ssn-e-disavanzi-regionali.html",
-      "status": 200
-    },
-    {
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/europa-in-declino-cosa-ci-dicono-gli-indicatori-di-benessere.html",
       "status": 200
     },
@@ -87,10 +76,16 @@
       "status": 200
     }
   ],
-  "message": "6 notizie recenti con data verificata; copertura parziale.",
+  "message": "5 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
-  "datedCount": 6,
+  "datedCount": 5,
   "listingUrl": "https://osservatoriocpi.unicatt.it/pubblicazioni.html",
-  "durationSeconds": 6.15
+  "durationSeconds": 5.4,
+  "attemptErrors": [
+    {
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/spesa-sanitaria-finanziamento-del-ssn-e-disavanzi-regionali.html",
+      "code": "connection_error"
+    }
+  ]
 }

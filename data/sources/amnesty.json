@@ -4,7 +4,7 @@
   "sourceId": "amnesty",
   "originUrl": "https://www.amnesty.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-06T10:56:22.381120Z",
+  "collectedAt": "2026-12-06T22:06:27.290144Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -22,13 +22,6 @@
       "url": "https://www.amnesty.it/lo-spyware-contro-giorgia-linardi-e-una-grave-violazione-dei-diritti-umani/",
       "excerpt": "Profonda preoccupazione per l'uso illegale di strumenti di sorveglianza contro persone e organizzazioni che difendono i diritti umani.",
       "publishedAt": "2026-12-03T12:31:40Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Cop31, fermata la “carta degli inquinatori”",
-      "url": "https://www.amnesty.it/cop31-fermata-la-carta-degli-inquinatori/",
-      "excerpt": "La Cop31 è stata un colossale fallimento, ma respingere la pericolosa ‘decisione quadro’ è stato un importante atto di resistenza.",
-      "publishedAt": "2026-11-22T19:18:01Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -66,7 +59,7 @@
       "status": 200
     }
   ],
-  "message": "3 notizie recenti con data verificata; copertura parziale.",
+  "message": "2 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.amnesty.it/appelli/marocco-liberta-per-attivista-saharawi/",
@@ -90,5 +83,5 @@
   "candidateCount": 12,
   "datedCount": 3,
   "listingUrl": "https://www.amnesty.it/",
-  "durationSeconds": 6.56
+  "durationSeconds": 5.42
 }

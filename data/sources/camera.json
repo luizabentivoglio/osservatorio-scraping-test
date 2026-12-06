@@ -4,7 +4,7 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-06T10:56:24.137480Z",
+  "collectedAt": "2026-12-06T22:06:32.744788Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -14,6 +14,41 @@
       "title": "Domenica 13 dicembre Montecitorio a porte aperte - Prenotazioni da lunedì 7",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64781",
       "excerpt": "Domenica 13 dicembre edizione di “Montecitorio a porte aperte”. Alle 10, in Piazza Montecitorio...",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Consiglio europeo, giovedì Comunicazioni Meloni - Alle 9 diretta con lis",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64788",
+      "excerpt": "Giovedì 10 dicembre, alle ore 9, nell'Aula di Montecitorio si svolgono le Comunicazioni di Giorgia ...",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Decreto sicurezza",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64785",
+      "excerpt": "La Camera è convocata mercoledì 9 dicembre alle ore 12 per il seguito della discussione del disegn...",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Antimafia, audizione Ciciliano",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64792",
+      "excerpt": "Mercoledì 9 dicembre, alle ore 11, presso l’aula del V piano di Palazzo San Macuto, la Commission...",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Copasir, audizioni Amm. Berna e Gen. Antoci – Mercoledì alle 14",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64795",
+      "excerpt": "Mercoledì 9 dicembre, alle ore 14, presso l’aula del VI piano di Palazzo San Macuto, il Comitato ...",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Interpellanze urgenti",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64780",
+      "excerpt": "Nella seduta di venerdì 4 dicembre ha avuto luogo lo svolgimento di interpellanze urgenti sui segue...",
       "publishedAt": "2026-12-04T00:00:00Z",
       "dateEvidence": "html:publication-label"
     }
@@ -33,51 +68,29 @@
     },
     {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64788",
-      "status": 500
+      "status": 200
     },
     {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64785",
-      "status": 500
+      "status": 200
     },
     {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64792",
-      "status": 500
+      "status": 200
     },
     {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64795",
-      "status": 500
+      "status": 200
     },
     {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64780",
-      "status": 500
+      "status": 200
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
-  "datedCount": 1,
+  "datedCount": 6,
   "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
-  "durationSeconds": 15.71,
-  "attemptErrors": [
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64788",
-      "code": "http_error"
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64785",
-      "code": "http_error"
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64792",
-      "code": "http_error"
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64795",
-      "code": "http_error"
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64780",
-      "code": "http_error"
-    }
-  ]
+  "durationSeconds": 3.74
 }
