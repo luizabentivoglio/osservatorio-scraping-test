@@ -4,45 +4,45 @@
   "sourceId": "il-post",
   "originUrl": "https://www.ilpost.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-06T00:36:32.943667Z",
+  "collectedAt": "2026-12-06T10:57:03.737885Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "I soldi del PNRR per gli studentati hanno aiutato i privati, più che gli studenti",
+      "url": "https://www.ilpost.it/2026/12/06/pnrr-studentati-privati/?homepagePosition=0",
+      "excerpt": "In molti casi le stanze hanno prezzi inaccessibili e a volte si trovano in posti dove non c'è neanche l'università",
+      "publishedAt": "2026-12-06T08:20:12Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "In Venezuela la leader dell’opposizione María Corina Machado è stata attaccata da sostenitori del regime a un evento",
+      "url": "https://www.ilpost.it/2026/12/06/venezuela-machado-attaccata-sostenitori-rodriguez/?bitPosition=1",
+      "excerpt": "In Venezuela la leader dell’opposizione María Corina Machado è stata attaccata da sostenitori del regime a un evento Sabato la leader dell’opposizione venezuelana María Corina Machado è stata attaccata da quelli che si presentavano come sostenitori del governo della presidente Delcy Rodríguez durante una visita al sant",
+      "publishedAt": "2026-12-06T08:19:13Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Domenica il Corriere della Sera non è uscito in edicola a causa dello sciopero della redazione",
+      "url": "https://www.ilpost.it/2026/12/06/corriere-della-sera-non-in-edicola-sciopero-giornalisti/?bitPosition=2",
+      "excerpt": "Domenica il Corriere della Sera non è uscito in edicola a causa dello sciopero della redazione Domenica 6 dicembre il Corriere della Sera non è uscito nelle edicole perché sabato i giornalisti e le giornaliste della redazione hanno scioperato contro la scelta del nuovo direttore, Stefano Barigelli, attuale direttore de",
+      "publishedAt": "2026-12-06T06:54:02Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
       "title": "È morto a 60 anni il rapper e produttore musicale Ice One, fondatore dei Colle der Fomento",
-      "url": "https://www.ilpost.it/2026/12/05/ice-one-colle-der-fomento-morto/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/05/ice-one-colle-der-fomento-morto/?bitPosition=3",
       "excerpt": "È morto a 60 anni il rapper e produttore musicale Ice One, fondatore dei Colle der Fomento È morto il rapper e produttore Ice One, che fu tra i fondatori del gruppo hip hop romano Colle der Fomento e produsse la base musicale di “Quelli che benpensano” di Frankie hi-nrg mc, una delle più riconoscibili dell’hip hop ital",
       "publishedAt": "2026-12-05T17:58:28Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "La Russia si sta prendendo anche le case dell’Ucraina occupata",
-      "url": "https://www.ilpost.it/2026/12/05/russia-espropri-case-ucraina-occupata/?homepagePosition=0",
-      "excerpt": "Sta espropriando decine di migliaia di immobili per darli a persone russe, nel tentativo di rendere irreversibile l'annessione",
-      "publishedAt": "2026-12-05T15:53:04Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "L’azienda proprietaria di Carrefour in Italia ha iniziato a sostituire le insegne con quelle di GS",
-      "url": "https://www.ilpost.it/2026/12/05/carrefour-insegne-gs/?bitPosition=2",
-      "excerpt": "L’azienda proprietaria di Carrefour in Italia ha iniziato a sostituire le insegne con quelle di GS Il gruppo italiano NewPrinces, che un anno fa acquistò i supermercati italiani della catena francese Carrefour, ha iniziato a sostituire le insegne dei negozi di Milano con quelle del marchio GS. Era previsto dai termini ",
-      "publishedAt": "2026-12-05T15:38:43Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "I tifosi del Manchester United hanno bloccato il bus della squadra per protesta ritardando l’inizio di una partita di campionato",
-      "url": "https://www.ilpost.it/2026/12/05/calcio-manchester-united-partita-ritardo-proteste-tifosi/?bitPosition=3",
-      "excerpt": "I tifosi del Manchester United hanno bloccato il bus della squadra per protesta ritardando l’inizio di una partita di campionato L’inizio della partita del campionato inglese di calcio tra Manchester United e Coventry City, in programma alle 16 allo stadio Old Trafford di Manchester, è stato posticipato perché alcuni t",
-      "publishedAt": "2026-12-05T14:39:49Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "L’Ucraina ha iniziato ad attaccare molto oltre la Russia",
-      "url": "https://www.ilpost.it/2026/11/29/attacchi-lungo-raggio-ucraina/?homepagePosition=0.2&referrerPost=3747095",
-      "excerpt": "Per colpire obiettivi russi un po' dappertutto: l'affondamento di una nave in Libia è soltanto un esempio",
-      "publishedAt": "2026-11-29T09:50:48Z",
+      "title": "Finito il PNRR, arrivano anni difficili per i sindaci",
+      "url": "https://www.ilpost.it/2026/11/22/conti-comuni-sindaci-pnrr/?homepagePosition=0.2&referrerPost=3750548",
+      "excerpt": "I comuni dovranno trovare i soldi per far funzionare quello che hanno costruito, come le scuole e gli asili nido",
+      "publishedAt": "2026-11-22T15:29:22Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -56,27 +56,27 @@
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/05/russia-espropri-case-ucraina-occupata/?homepagePosition=0",
+      "url": "https://www.ilpost.it/2026/12/06/pnrr-studentati-privati/?homepagePosition=0",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/10/20/kramatorsk-sloviansk-ucraina/?homepagePosition=0.1&referrerPost=3747095",
+      "url": "https://www.ilpost.it/2026/10/19/carovita-rincari-inflazione-spesa-case-proteste/?homepagePosition=0.1&referrerPost=3750548",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/11/29/attacchi-lungo-raggio-ucraina/?homepagePosition=0.2&referrerPost=3747095",
+      "url": "https://www.ilpost.it/2026/11/22/conti-comuni-sindaci-pnrr/?homepagePosition=0.2&referrerPost=3750548",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/05/ice-one-colle-der-fomento-morto/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/06/venezuela-machado-attaccata-sostenitori-rodriguez/?bitPosition=1",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/05/carrefour-insegne-gs/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/06/corriere-della-sera-non-in-edicola-sciopero-giornalisti/?bitPosition=2",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/05/calcio-manchester-united-partita-ritardo-proteste-tifosi/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/05/ice-one-colle-der-fomento-morto/?bitPosition=3",
       "status": 200
     }
   ],
@@ -85,5 +85,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.ilpost.it/",
-  "durationSeconds": 3.54
+  "durationSeconds": 3.82
 }

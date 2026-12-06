@@ -4,92 +4,20 @@
   "sourceId": "partito-liberaldemocratico",
   "originUrl": "https://partitoliberaldemocratico.com/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-06T00:36:48.057924Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "trafilatura",
+  "collectedAt": "2026-12-06T10:57:19.139645Z",
+  "status": "blocked",
+  "diagnosticCode": "robots_disallowed",
+  "method": "html",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "Il governo fissa i prezzi per vent’anni e lascia senza gara le concessioni scadu",
-      "url": "https://partitoliberaldemocratico.com/il-governo-fissa-i-prezzi-per-ventanni-e-lascia-senza-gara-le-concessioni-scadu/",
-      "excerpt": "Il governo fissa i prezzi per vent’anni e lascia senza gara le concessioni scadu Partito Liberaldemocratico",
-      "publishedAt": "2026-12-05T14:15:48Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Benvenuto Claudio Mereghetti Preside di un liceo dopo una lunga carriera nella s",
-      "url": "https://partitoliberaldemocratico.com/benvenuto-claudio-mereghetti-preside-di-un-liceo-dopo-una-lunga-carriera-nella-s/",
-      "excerpt": "Benvenuto Claudio Mereghetti Preside di un liceo dopo una lunga carriera nella s Partito Liberaldemocratico",
-      "publishedAt": "2026-12-03T16:13:53Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Sondaggio di stamattina dell’Istituto Piepoli. Csx e cdx praticamente appaiati a",
-      "url": "https://partitoliberaldemocratico.com/sondaggio-di-stamattina-dellistituto-piepoli-csx-e-cdx-praticamente-appaiati-a/",
-      "excerpt": "Sondaggio di stamattina dell’Istituto Piepoli. Csx e cdx praticamente appaiati a Partito Liberaldemocratico",
-      "publishedAt": "2026-12-03T14:11:55Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "PROPOSTA 2 Il 2026 in cuffia. Il 2027 tutto da ascoltare. 🎧",
-      "url": "https://partitoliberaldemocratico.com/proposta-2-il-2026-in-cuffia-il-2027-tutto-da-ascoltare-%f0%9f%8e%a7/",
-      "excerpt": "PROPOSTA 2 Il 2026 in cuffia. Il 2027 tutto da ascoltare. 🎧 Partito Liberaldemocratico",
-      "publishedAt": "2026-12-03T10:47:25Z",
-      "dateEvidence": "jsonld:datePublished"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://partitoliberaldemocratico.com/robots.txt",
       "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/il-governo-fissa-i-prezzi-per-ventanni-e-lascia-senza-gara-le-concessioni-scadu/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/benvenuto-claudio-mereghetti-preside-di-un-liceo-dopo-una-lunga-carriera-nella-s/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/sondaggio-di-stamattina-dellistituto-piepoli-csx-e-cdx-praticamente-appaiati-a/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/proposta-2-il-2026-in-cuffia-il-2027-tutto-da-ascoltare-%f0%9f%8e%a7/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/proposte/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/tesseramento/",
-      "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [
-    {
-      "url": "https://partitoliberaldemocratico.com/proposte/",
-      "title": "Le Nostre Campagne",
-      "h1": "Proposte concrete",
-      "dates": []
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/tesseramento/",
-      "title": "Tesseramento",
-      "h1": "T e s s e r a m e n t o",
-      "dates": []
-    }
-  ],
-  "candidateCount": 9,
-  "datedCount": 4,
-  "listingUrl": "https://partitoliberaldemocratico.com/",
-  "durationSeconds": 3.84
+  "message": "Percorso escluso da robots.txt",
+  "httpStatus": null,
+  "failedUrl": "https://partitoliberaldemocratico.com/",
+  "durationSeconds": 0.1
 }

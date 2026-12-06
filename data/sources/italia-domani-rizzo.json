@@ -4,7 +4,7 @@
   "sourceId": "italia-domani-rizzo",
   "originUrl": "https://www.italiadomanirizzo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-06T00:36:35.495990Z",
+  "collectedAt": "2026-12-06T10:57:06.306214Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -54,10 +54,6 @@
       "status": 200
     },
     {
-      "url": "https://www.italiadomanirizzo.it/congresso/",
-      "status": 200
-    },
-    {
       "url": "https://www.italiadomanirizzo.it/il-partito",
       "status": 301
     },
@@ -68,16 +64,18 @@
     {
       "url": "https://www.italiadomanirizzo.it/diventa-tesserato/",
       "status": 200
+    },
+    {
+      "url": "https://www.italiadomanirizzo.it/news",
+      "status": 301
+    },
+    {
+      "url": "https://www.italiadomanirizzo.it/news/",
+      "status": 200
     }
   ],
   "message": "3 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
-    {
-      "url": "https://www.italiadomanirizzo.it/congresso/",
-      "title": "Congresso fondativo 03 Ottobre",
-      "h1": "Congresso fondativo",
-      "dates": []
-    },
     {
       "url": "https://www.italiadomanirizzo.it/il-partito/",
       "title": "Vai alla pagina \"Il partito\"",
@@ -89,10 +87,113 @@
       "title": "Diventa un tesserato",
       "h1": "Diventa tesserato",
       "dates": []
+    },
+    {
+      "url": "https://www.italiadomanirizzo.it/news/",
+      "title": "Vai alla pagina \"News\"",
+      "h1": "News",
+      "dates": [
+        {
+          "tag": "div",
+          "class": [
+            "elementor-post__meta-data"
+          ],
+          "text": "1 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "elementor-post-date"
+          ],
+          "text": "1 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "div",
+          "class": [
+            "elementor-post__meta-data"
+          ],
+          "text": "27 Novembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "elementor-post-date"
+          ],
+          "text": "27 Novembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "div",
+          "class": [
+            "elementor-post__meta-data"
+          ],
+          "text": "27 Novembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "elementor-post-date"
+          ],
+          "text": "27 Novembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "div",
+          "class": [
+            "elementor-post__meta-data"
+          ],
+          "text": "27 Novembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "elementor-post-date"
+          ],
+          "text": "27 Novembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "div",
+          "class": [
+            "elementor-post__meta-data"
+          ],
+          "text": "24 Novembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "elementor-post-date"
+          ],
+          "text": "24 Novembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "div",
+          "class": [
+            "elementor-post__meta-data"
+          ],
+          "text": "19 Novembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "elementor-post-date"
+          ],
+          "text": "19 Novembre 2026",
+          "datetime": null
+        }
+      ]
     }
   ],
-  "candidateCount": 8,
+  "candidateCount": 7,
   "datedCount": 3,
   "listingUrl": "https://www.italiadomanirizzo.it/",
-  "durationSeconds": 6.42
+  "durationSeconds": 8.02
 }

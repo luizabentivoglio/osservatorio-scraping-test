@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T00:37:16.629417+00:00",
+  "generatedAt": "2026-12-06T10:57:47.236281+00:00",
   "sourceCount": 67,
-  "ok": 41,
-  "items": 218,
+  "ok": 35,
+  "items": 152,
   "results": [
     {
       "sourceId": "amnesty",
@@ -60,10 +60,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "6 notizie recenti con data verificata; copertura parziale.",
+      "message": "1 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
-      "datedCount": 6,
-      "itemCount": 6
+      "datedCount": 1,
+      "itemCount": 1
     },
     {
       "sourceId": "cisl",
@@ -227,13 +227,13 @@
     },
     {
       "sourceId": "factanza",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "access_restricted",
+      "message": "HTTP 403: accesso limitato dalla fonte",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 2
+      "itemCount": 0
     },
     {
       "sourceId": "fanpage",
@@ -267,13 +267,13 @@
     },
     {
       "sourceId": "good-morning-italia",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "access_restricted",
+      "message": "HTTP 403: accesso limitato dalla fonte",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 2
+      "itemCount": 0
     },
     {
       "sourceId": "greenpeace",
@@ -401,7 +401,7 @@
       "method": "trafilatura",
       "diagnosticCode": null,
       "message": "3 notizie recenti con data verificata; copertura parziale.",
-      "candidateCount": 8,
+      "candidateCount": 7,
       "datedCount": 3,
       "itemCount": 3
     },
@@ -517,13 +517,13 @@
     },
     {
       "sourceId": "partito-liberaldemocratico",
-      "status": "ok",
-      "method": "trafilatura",
-      "diagnosticCode": null,
-      "message": "4 notizie recenti con data verificata; copertura parziale.",
-      "candidateCount": 9,
-      "datedCount": 4,
-      "itemCount": 4
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "robots_disallowed",
+      "message": "Percorso escluso da robots.txt",
+      "candidateCount": null,
+      "datedCount": null,
+      "itemCount": 0
     },
     {
       "sourceId": "patt",
@@ -547,13 +547,13 @@
     },
     {
       "sourceId": "pillole-economia",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "access_restricted",
+      "message": "HTTP 403: accesso limitato dalla fonte",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 1
+      "itemCount": 0
     },
     {
       "sourceId": "piu-europa",
@@ -590,30 +590,30 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
+      "message": "Verifica interattiva richiesta",
+      "candidateCount": 11,
+      "datedCount": 0,
+      "itemCount": 0
+    },
+    {
+      "sourceId": "rassegnally",
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "access_restricted",
       "message": "HTTP 403: accesso limitato dalla fonte",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
     },
     {
-      "sourceId": "rassegnally",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-      "candidateCount": null,
-      "datedCount": null,
-      "itemCount": 12
-    },
-    {
       "sourceId": "regione-lombardia",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "access_restricted",
+      "message": "HTTP 403: accesso limitato dalla fonte",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 40
+      "itemCount": 0
     },
     {
       "sourceId": "reuters",

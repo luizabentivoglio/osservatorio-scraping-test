@@ -4,12 +4,40 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-06T00:36:32.670738Z",
+  "collectedAt": "2026-12-06T10:57:03.445008Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "Novate, azzardo: ogni novatese gioca in media 2500 euro all’anno",
+      "url": "https://www.ilnotiziario.net/novate-azzardo-ogni-novatese-gioca-in-media-2500-euro-allanno/",
+      "excerpt": "A Novate per il gioco d’azzardo si gioca in media 2500 euro all’anno a testa. 50 milioni di euro circa nel solo 2024 usciti...",
+      "publishedAt": "2026-12-06T08:35:29Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Bollate, addio a Pietro Minora, una vita di coraggio e generosità",
+      "url": "https://www.ilnotiziario.net/bollate-addio-a-pietro-minora-una-vita-di-coraggio-e-generosita/",
+      "excerpt": "Bollate, dice addio a Pietro Minora, scomparso all’età di 84 anni. Una persona conosciuta e benvoluta da tutti, che ha lasciato...",
+      "publishedAt": "2026-12-06T08:21:34Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Paderno, operazione Smart: trovati anche coltelli e documenti falsi",
+      "url": "https://www.ilnotiziario.net/paderno-operazione-smart-trovati-anche-coltelli-documenti-falsi/",
+      "excerpt": "Paderno, operazione Smart: 132 controlli, quattro denunce, trovati anche coltelli e documenti falsi. Due notti di controlli, otto...",
+      "publishedAt": "2026-12-06T07:45:03Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rho, basket in lutto per il prof Roberto “Sam” Bianchi",
+      "url": "https://www.ilnotiziario.net/rho-basket-in-lutto-per-il-prof-roberto-sam-bianchi/",
+      "excerpt": "Rho, il mondo del basket piange il prof Roberto “Sam” Bianchi. Un lutto improvviso ha colpito il mondo della pallacanestro e...",
+      "publishedAt": "2026-12-06T07:20:45Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Treni rallentati a Milano Bovisa per accertamenti: ritardi fino a 20 minuti",
       "url": "https://www.ilnotiziario.net/treni-rallentati-a-milano-bovisa-per-accertamenti-ritardi-fino-a-20-minuti/",
@@ -86,34 +114,6 @@
       "excerpt": "Una donna di 80 anni è morta questo pomeriggio ad Origgio nell’incendio della sua abitazione. La tragedia si è consumata nel...",
       "publishedAt": "2026-12-04T13:45:08Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Milano, furti nelle abitazioni, quattro indagati per diversi episodi in città",
-      "url": "https://www.ilnotiziario.net/milano-furti-nelle-abitazioni-quattro-indagati-per-diversi-episodi-in-citta/",
-      "excerpt": "Milano, furti nelle abitazioni, quattro indagati per diversi episodi in città Quattro persone sono state fermate dalla Polizia di...",
-      "publishedAt": "2026-12-04T13:44:21Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Incidente mortale sull’autostrada A8 tra Busto Arsizio e Gallarate, traffico in tilt",
-      "url": "https://www.ilnotiziario.net/incidente-mortale-sullautostrada-a8-tra-busto-arsizio-e-gallarate-traffico-in-tilt/",
-      "excerpt": "Incidente mortale sull’autostrada A8 tra Busto Arsizio e Gallarate, traffico in tilt Grave incidente in autostrada, un...",
-      "publishedAt": "2026-12-04T10:00:37Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Caronno Pertusella, incidente nella notte, donna in ospedale",
-      "url": "https://www.ilnotiziario.net/caronno-pertusella-incidente-nella-notte-donna-in-ospedale/",
-      "excerpt": "Intervento dei soccorsi nella tarda serata di ieri, giovedì 3 dicembre, per un incidente stradale avvenuto in via al Cimitero....",
-      "publishedAt": "2026-12-04T09:52:57Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Nonna e nipotino investiti da un’auto a Cusano Milanino",
-      "url": "https://www.ilnotiziario.net/incidente-a-cusano-milanino-due-persone-coinvolte-intervengono-i-soccorsi/",
-      "excerpt": "Incidente a Cusano Milanino, due persone coinvolte, intervengono i soccorsi Incidente nel tardo pomeriggio di ieri, giovedì 3...",
-      "publishedAt": "2026-12-04T09:22:56Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.8
+  "durationSeconds": 1.93
 }
