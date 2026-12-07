@@ -4,7 +4,7 @@
   "sourceId": "legambiente",
   "originUrl": "https://www.legambiente.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-07T03:51:06.699990Z",
+  "collectedAt": "2026-12-07T20:16:14.611623Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -48,7 +48,7 @@
   "candidateSamples": [
     {
       "url": "https://www.legambiente.it/campagne-e-progetti/la-terra-chiamo/",
-      "title": "Rispondi ora",
+      "title": "Scopri di più",
       "h1": "La Terra chiamò",
       "dates": []
     },
@@ -68,5 +68,5 @@
   "candidateCount": 12,
   "datedCount": 3,
   "listingUrl": "https://www.legambiente.it/",
-  "durationSeconds": 4.88
+  "durationSeconds": 8.51
 }

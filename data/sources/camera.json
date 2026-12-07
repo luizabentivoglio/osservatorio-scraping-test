@@ -4,20 +4,93 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-07T03:50:32.577418Z",
-  "status": "error",
-  "diagnosticCode": "http_error",
-  "method": "html",
+  "collectedAt": "2026-12-07T20:15:33.657968Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "trafilatura",
   "feedUrl": null,
-  "items": [],
+  "items": [
+    {
+      "title": "Human economic forum - Mercoledì alle 9.30 diretta webtv - Messaggio di Fontana",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64798",
+      "excerpt": "Mercoledì 9 dicembre, alle ore 9.30, presso la Sala della Regina si svolge la prima delle due giorn...",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "David Rossi, audizione del giornalista Pierangelo Maurizio - Mercoledì alle 10.30 diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64799",
+      "excerpt": "Mercoledì 9 dicembre, alle ore 10.30, presso l’aula del III piano di Palazzo San Macuto, la Commi...",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Audizioni su riordino Corte dei conti - Mercoledì dalle 10.30 diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64800",
+      "excerpt": "Mercoledì 9 dicembre, presso l'Aula della Commissione Giustizia, le Commissioni riunite Affari co...",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Audizione su diritti umani in Iran - Mercoledì alle 11 diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64801",
+      "excerpt": "Mercoledì 9 dicembre, alle ore 11, la Commissione Esteri svolge l'audizione di Aslan Eslami e Ha...",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Tre motivi per non odiare - Mercoledì alle 11 diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64802",
+      "excerpt": "Mercoledì 9 dicembre, alle ore 11, presso la Sala Matteotti di Palazzo Theodoli - Bianchelli si svo...",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Servizio civile per anziani, audizione Caritas e Movimento cristiano lavoratori - Mercoledì alle 11.10 diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64803",
+      "excerpt": "Mercoledì 9 dicembre, alle ore 11.10, la Commissione Affari sociali svolge l'audizione di rappre...",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    }
+  ],
   "attempts": [
     {
       "url": "https://comunicazione.camera.it/robots.txt",
-      "status": 503
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64798",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64799",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64800",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64801",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64802",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64803",
+      "status": 200
     }
   ],
-  "message": "HTTP 503",
-  "httpStatus": 503,
-  "failedUrl": "https://comunicazione.camera.it/robots.txt",
-  "durationSeconds": 0.95
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
+  "candidateSamples": [],
+  "candidateCount": 12,
+  "datedCount": 6,
+  "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
+  "durationSeconds": 4.11
 }

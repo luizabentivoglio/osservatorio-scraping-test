@@ -4,10 +4,10 @@
   "sourceId": "piu-europa",
   "originUrl": "https://www.piueuropa.eu/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-07T03:50:27.435185Z",
-  "status": "no_feed",
-  "diagnosticCode": "parsing_error",
-  "method": "crawl4ai",
+  "collectedAt": "2026-12-07T20:15:32.036548Z",
+  "status": "blocked",
+  "diagnosticCode": "access_restricted",
+  "method": "html",
   "feedUrl": null,
   "items": [],
   "attempts": [
@@ -17,98 +17,11 @@
     },
     {
       "url": "https://www.piueuropa.eu/",
-      "status": 200
-    },
-    {
-      "url": "https://www.piueuropa.eu/ucraina_della_vedova_anche_melenchon_per_la_fornitura_di_armi",
-      "status": 200
-    },
-    {
-      "url": "https://www.piueuropa.eu/carceri_magi_tra_suicidi_e_sovraffollamento_unico_paradosso_nordio_ministro_oltre_300_suicidi_con_governo_meloni",
-      "status": 200
-    },
-    {
-      "url": "https://www.piueuropa.eu/della_vedova_sul_diritto_di_veto_maggioranza_abdica_alle_decisioni",
-      "status": 200
-    },
-    {
-      "url": "https://www.piueuropa.eu/per_gli_stati_uniti_d_europa",
-      "status": 200
-    },
-    {
-      "url": "https://www.piueuropa.eu/iscrizioni-2026",
-      "status": 200
-    },
-    {
-      "url": "https://www.piueuropa.eu/eureka2026",
-      "status": 200
-    },
-    {
-      "url": "https://www.piueuropa.eu/ucraina_della_vedova_anche_melenchon_per_la_fornitura_di_armi",
-      "status": 200
-    },
-    {
-      "url": "https://www.piueuropa.eu/carceri_magi_tra_suicidi_e_sovraffollamento_unico_paradosso_nordio_ministro_oltre_300_suicidi_con_governo_meloni",
-      "status": 200
-    },
-    {
-      "url": "https://www.piueuropa.eu/della_vedova_sul_diritto_di_veto_maggioranza_abdica_alle_decisioni",
-      "status": 200
-    },
-    {
-      "url": "https://www.piueuropa.eu/per_gli_stati_uniti_d_europa",
-      "status": 200
-    },
-    {
-      "url": "https://www.piueuropa.eu/iscrizioni-2026",
-      "status": 200
-    },
-    {
-      "url": "https://www.piueuropa.eu/eureka2026",
-      "status": 200
+      "status": 403
     }
   ],
-  "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
-  "candidateSamples": [
-    {
-      "url": "https://www.piueuropa.eu/ucraina_della_vedova_anche_melenchon_per_la_fornitura_di_armi",
-      "title": "Ucraina, Della Vedova: anche Melenchon per la fornitura di armi",
-      "h1": "",
-      "dates": []
-    },
-    {
-      "url": "https://www.piueuropa.eu/carceri_magi_tra_suicidi_e_sovraffollamento_unico_paradosso_nordio_ministro_oltre_300_suicidi_con_governo_meloni",
-      "title": "Carceri: Magi, tra suicidi e sovraffollamento unico paradosso è Nordio ministro. Oltre 300 suicidi con governo Meloni",
-      "h1": "",
-      "dates": []
-    },
-    {
-      "url": "https://www.piueuropa.eu/della_vedova_sul_diritto_di_veto_maggioranza_abdica_alle_decisioni",
-      "title": "Della Vedova sul diritto di veto, maggioranza abdica alle decisioni",
-      "h1": "",
-      "dates": []
-    },
-    {
-      "url": "https://www.piueuropa.eu/per_gli_stati_uniti_d_europa",
-      "title": "Appello Stati Uniti d'Europa con Emma",
-      "h1": "Con Emma per gli Stati Uniti d’Europa: firma l’appello di +Europa",
-      "dates": []
-    },
-    {
-      "url": "https://www.piueuropa.eu/iscrizioni-2026",
-      "title": "Tesseramento 2026 Facciamo tutta l'Europa che manca Iscriviti ora →",
-      "h1": "Iscriviti a +Europa!",
-      "dates": []
-    },
-    {
-      "url": "https://www.piueuropa.eu/eureka2026",
-      "title": "Eureka 2026 · Roma, 11–13 dicembre POWHER – Per un altro genere di potere Candidati entro il 6 dicembre →",
-      "h1": "",
-      "dates": []
-    }
-  ],
-  "candidateCount": 12,
-  "datedCount": 0,
-  "listingUrl": "https://www.piueuropa.eu/",
-  "durationSeconds": 3.64
+  "message": "HTTP 403: accesso limitato dalla fonte",
+  "httpStatus": 403,
+  "failedUrl": "https://www.piueuropa.eu/",
+  "durationSeconds": 0.55
 }

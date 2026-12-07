@@ -4,10 +4,10 @@
   "sourceId": "copernicus",
   "originUrl": "https://www.copernicus.eu/en/news",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-07T03:50:40.177744Z",
-  "status": "no_feed",
-  "diagnosticCode": "parsing_error",
-  "method": "crawl4ai",
+  "collectedAt": "2026-12-07T20:15:44.786275Z",
+  "status": "error",
+  "diagnosticCode": "invalid_url",
+  "method": "html",
   "feedUrl": null,
   "items": [],
   "attempts": [
@@ -17,87 +17,11 @@
     },
     {
       "url": "https://www.copernicus.eu/en/news/news",
-      "status": 200
-    },
-    {
-      "url": "https://www.copernicus.eu/en/news/news/observer-2000-images-and-counting-six-years-copernicus-image-day",
-      "status": 308
-    },
-    {
-      "url": "https://www.copernicus.eu/en/news/news/observer-quantum-secure-future-iris2",
-      "status": 308
-    },
-    {
-      "url": "https://www.copernicus.eu/en/news/news/observer-five-copernicus-apps-transforming-climate-and-atmosphere-insights",
-      "status": 308
-    },
-    {
-      "url": "https://www.copernicus.eu/en/news/news/observer-record-breaking-2025-fire-season-eu-insights-copernicus-emergency-management",
-      "status": 308
-    },
-    {
-      "url": "https://www.copernicus.eu/en/news/news/observer-understanding-role-clms-carbon-removal-monitoring",
-      "status": 308
-    },
-    {
-      "url": "https://www.copernicus.eu/en/news/news/observer-understanding-space-weather-events",
-      "status": 308
-    },
-    {
-      "url": "https://www.copernicus.eu/en/news/news/observer-2000-images-and-counting-six-years-copernicus-image-day",
-      "status": 308
-    },
-    {
-      "url": "https://www.copernicus.eu/en/news/news/observer-quantum-secure-future-iris2",
-      "status": 308
-    },
-    {
-      "url": "https://www.copernicus.eu/en/news/news/observer-five-copernicus-apps-transforming-climate-and-atmosphere-insights",
-      "status": 308
-    },
-    {
-      "url": "https://www.copernicus.eu/en/news/news/observer-record-breaking-2025-fire-season-eu-insights-copernicus-emergency-management",
-      "status": 308
-    },
-    {
-      "url": "https://www.copernicus.eu/en/news/news/observer-understanding-role-clms-carbon-removal-monitoring",
-      "status": 308
-    },
-    {
-      "url": "https://www.copernicus.eu/en/news/news/observer-understanding-space-weather-events",
       "status": 308
     }
   ],
-  "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
-  "candidateSamples": [],
-  "candidateCount": 12,
-  "datedCount": 0,
-  "listingUrl": "https://www.copernicus.eu/en/news/news",
-  "durationSeconds": 3.59,
-  "attemptErrors": [
-    {
-      "url": "https://www.copernicus.eu/en/news/news/observer-2000-images-and-counting-six-years-copernicus-image-day",
-      "code": "invalid_url"
-    },
-    {
-      "url": "https://www.copernicus.eu/en/news/news/observer-quantum-secure-future-iris2",
-      "code": "invalid_url"
-    },
-    {
-      "url": "https://www.copernicus.eu/en/news/news/observer-five-copernicus-apps-transforming-climate-and-atmosphere-insights",
-      "code": "invalid_url"
-    },
-    {
-      "url": "https://www.copernicus.eu/en/news/news/observer-record-breaking-2025-fire-season-eu-insights-copernicus-emergency-management",
-      "code": "invalid_url"
-    },
-    {
-      "url": "https://www.copernicus.eu/en/news/news/observer-understanding-role-clms-carbon-removal-monitoring",
-      "code": "invalid_url"
-    },
-    {
-      "url": "https://www.copernicus.eu/en/news/news/observer-understanding-space-weather-events",
-      "code": "invalid_url"
-    }
-  ]
+  "message": "Indirizzo o dominio non autorizzato",
+  "httpStatus": null,
+  "failedUrl": "https://eu-space.europa.eu/explore-euspace/news/component/copernicus/recent",
+  "durationSeconds": 0.69
 }

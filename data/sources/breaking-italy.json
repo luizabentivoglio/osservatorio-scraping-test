@@ -4,17 +4,17 @@
   "sourceId": "breaking-italy",
   "originUrl": "https://breakingitaly.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-07T03:50:27.992994Z",
+  "collectedAt": "2026-12-07T20:15:32.582934Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "In Giappone è stato riconosciuto per la prima volta un matrimonio gay celebrato all'estero",
-      "url": "https://breakingitaly.it/newsletter/in-giappone-e-stato-riconosciuto-per-la-prima-volta-un-matrimonio-gay-celebrato-allestero",
-      "excerpt": "In Giappone è stato riconosciuto per la prima volta un matrimonio gay celebrato all'estero",
-      "publishedAt": "2026-12-04T00:00:00Z",
+      "title": "In Israele Gadi Eisenkot ha formato un nuovo governo",
+      "url": "https://breakingitaly.it/newsletter/in-israele-gadi-eisenkot-ha-formato-un-nuovo-governo",
+      "excerpt": "In Israele Gadi Eisenkot ha formato un nuovo governo",
+      "publishedAt": "2026-12-07T00:00:00Z",
       "dateEvidence": "html:newsletter-publication"
     }
   ],
@@ -32,7 +32,7 @@
       "status": 200
     },
     {
-      "url": "https://breakingitaly.it/newsletter/in-giappone-e-stato-riconosciuto-per-la-prima-volta-un-matrimonio-gay-celebrato-allestero",
+      "url": "https://breakingitaly.it/newsletter/in-israele-gadi-eisenkot-ha-formato-un-nuovo-governo",
       "status": 200
     },
     {
@@ -96,5 +96,5 @@
   "candidateCount": 12,
   "datedCount": 1,
   "listingUrl": "https://breakingitaly.it/",
-  "durationSeconds": 4.73
+  "durationSeconds": 5.43
 }

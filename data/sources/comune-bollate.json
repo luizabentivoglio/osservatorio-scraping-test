@@ -4,12 +4,26 @@
   "sourceId": "comune-bollate",
   "originUrl": "https://comune.bollate.mi.it/it/news",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-07T03:50:34.133187Z",
+  "collectedAt": "2026-12-07T20:15:38.546865Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Polizia Locale, tre interventi sul territorio",
+      "url": "https://comune.bollate.mi.it/it/news/polizia-locale-2094902",
+      "excerpt": "Sito ufficiale Comune di Bollate",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "dateEvidence": "html:news-date-label"
+    },
+    {
+      "title": "Polifunzionale chiuso sabato 12",
+      "url": "https://comune.bollate.mi.it/it/news/comune-chiuso-2094897",
+      "excerpt": "Sito ufficiale Comune di Bollate",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "dateEvidence": "html:news-date-label"
+    },
     {
       "title": "Avviso per la ricerca di un Funzionario tecnico",
       "url": "https://comune.bollate.mi.it/it/news/ricerca-personale",
@@ -37,20 +51,6 @@
       "excerpt": "Sito ufficiale Comune di Bollate",
       "publishedAt": "2026-12-01T00:00:00Z",
       "dateEvidence": "html:news-date-label"
-    },
-    {
-      "title": "Il Natale arriva in città: al via il calendario degli appuntamenti",
-      "url": "https://comune.bollate.mi.it/it/news/natale-a-bollate",
-      "excerpt": "Sito ufficiale Comune di Bollate",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "dateEvidence": "html:news-date-label"
-    },
-    {
-      "title": "Voto fuori sede: nasce l’elenco comunale per gli elettori",
-      "url": "https://comune.bollate.mi.it/it/news/elezioni-2058484",
-      "excerpt": "Sito ufficiale Comune di Bollate",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "html:news-date-label"
     }
   ],
   "attempts": [
@@ -60,6 +60,14 @@
     },
     {
       "url": "https://comune.bollate.mi.it/it/news",
+      "status": 200
+    },
+    {
+      "url": "https://comune.bollate.mi.it/it/news/polizia-locale-2094902",
+      "status": 200
+    },
+    {
+      "url": "https://comune.bollate.mi.it/it/news/comune-chiuso-2094897",
       "status": 200
     },
     {
@@ -77,14 +85,6 @@
     {
       "url": "https://comune.bollate.mi.it/it/news/carta-dedicata-a-te-2051258-2072550",
       "status": 200
-    },
-    {
-      "url": "https://comune.bollate.mi.it/it/news/natale-a-bollate",
-      "status": 200
-    },
-    {
-      "url": "https://comune.bollate.mi.it/it/news/elezioni-2058484",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comune.bollate.mi.it/it/news",
-  "durationSeconds": 3.99
+  "durationSeconds": 4.87
 }

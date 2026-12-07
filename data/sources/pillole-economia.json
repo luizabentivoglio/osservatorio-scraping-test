@@ -4,37 +4,20 @@
   "sourceId": "pillole-economia",
   "originUrl": "https://pilloledieconomia.substack.com/",
   "configuredFeedUrl": "https://pilloledieconomia.substack.com/feed",
-  "collectedAt": "2026-12-07T03:51:22.634246Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "rss",
-  "feedUrl": "https://pilloledieconomia.substack.com/feed",
-  "items": [
-    {
-      "title": "🫰 €100 l’anno per i nuovi nati",
-      "url": "https://pilloledieconomia.substack.com/p/100-lanno-per-i-nuovi-nati",
-      "excerpt": "Come funzionerebbe il fondo pensione per i nati dal 2027? E dove andrebbero i soldi a 18 anni?",
-      "publishedAt": "2026-12-06T07:01:50Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "💸 Le Big Tech devono pagare",
-      "url": "https://pilloledieconomia.substack.com/p/le-big-tech-devono-pagare",
-      "excerpt": "Bruxelles cerca 5 miliardi l’anno, la BCE prepara il dopo Lagarde e a Novara prende forma una fabbrica di chip.",
-      "publishedAt": "2026-11-29T00:00:00Z",
-      "dateEvidence": "feed:published"
-    }
-  ],
+  "collectedAt": "2026-12-07T20:16:29.576392Z",
+  "status": "blocked",
+  "diagnosticCode": "access_restricted",
+  "method": "html",
+  "feedUrl": null,
+  "items": [],
   "attempts": [
     {
       "url": "https://pilloledieconomia.substack.com/robots.txt",
-      "status": 200
-    },
-    {
-      "url": "https://pilloledieconomia.substack.com/feed",
-      "status": 200
+      "status": 403
     }
   ],
-  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.86
+  "message": "HTTP 403: accesso limitato dalla fonte",
+  "httpStatus": 403,
+  "failedUrl": "https://pilloledieconomia.substack.com/robots.txt",
+  "durationSeconds": 0.07
 }

@@ -4,12 +4,118 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-07T03:51:01.848771Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
+  "collectedAt": "2026-12-07T20:16:10.948883Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://www.ilnotiziario.net/feed/",
+  "items": [
+    {
+      "title": "Bollate, non si ferma all’alt e fugge sul ghiaccio, fermato dalla Polizia locale e denunciato: era ubriaco",
+      "url": "https://www.ilnotiziario.net/bollate-non-si-ferma-allalt-e-fugge-sul-ghiaccio-fermato-dalla-polizia-locale-e-denunciato-era-ubriaco/",
+      "excerpt": "A Bollate un uomo alla guida di un’auto non si è fermato all’alt della Polizia locale e ha tentato la fuga in...",
+      "publishedAt": "2026-12-07T15:35:45Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Monopattino rubato in Svizzera ritrovato a Bollate col gps: recuperati sei veicoli elettrici",
+      "url": "https://www.ilnotiziario.net/monopattino-rubato-in-svizzera-ritrovato-a-bollate-col-gps-recuperati-sei-veicoli-elettrici/",
+      "excerpt": "Un monopattino elettrico rubato in Svizzera è stato ritrovato a Bollate grazie ad un localizzatore Gps e recuperato dalla Polizia...",
+      "publishedAt": "2026-12-07T15:18:41Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Milano, due borsoni lanciati dalla finestra durante un controllo, quattro arresti",
+      "url": "https://www.ilnotiziario.net/milano-due-borsoni-lanciati-dalla-finestra-durante-un-controllo-quattro-arresti/",
+      "excerpt": "Milano, due borsoni lanciati dalla finestra durante un controllo, quattro arresti Quattro persone sono state arrestate a Milano...",
+      "publishedAt": "2026-12-07T11:53:43Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Scivola in acqua per recuperare il cane, tragedia sfiorata tra Paderno e Cinisello",
+      "url": "https://www.ilnotiziario.net/scivola-in-acqua-per-recuperare-il-cane-tragedia-sfiorata-tra-paderno-e-cinisello/",
+      "excerpt": "Scivola nel laghetto gelido per recuperare il cane, donna salvata dai Vigili del fuoco. Tragedia sfiorata questa mattina nel...",
+      "publishedAt": "2026-12-07T10:37:17Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Da Saronno a Garbagnate Polizia locale unita di sera: al via il progetto “Smart”",
+      "url": "https://www.ilnotiziario.net/da-saronno-a-garbagnate-polizia-locale-unita-di-sera-al-via-il-progetto-smart/",
+      "excerpt": "Saronno, Origgio, Cislago, Uboldo, Caronno Pertusella e Garbagnate Milanese: sono i comuni che hanno siglato l’accordo per i...",
+      "publishedAt": "2026-12-07T10:04:38Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Ventimila euro e droga in casa, 54enne arrestato a Milano",
+      "url": "https://www.ilnotiziario.net/ventimila-euro-e-droga-in-casa-54enne-arrestato-a-milano/",
+      "excerpt": "Ventimila euro e droga in casa, 54enne arrestato a Milano Un controllo nella zona di Porta Ticinese ha portato all’arresto di un...",
+      "publishedAt": "2026-12-07T09:49:41Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Blitz in negozi di Cislago e Tradate: sequestrati oltre 24 mila addobbi di Natale illegali",
+      "url": "https://www.ilnotiziario.net/blitz-in-negozi-di-cislago-e-tradate-sequestrati-oltre-24-mila-addobbi-di-natale-illegali/",
+      "excerpt": "A Cislago e Tradate, addobbi di Natale illegali, blitz e sequestri della Guardia di Finanza. Oltre 24.000 addobbi natalizi...",
+      "publishedAt": "2026-12-07T07:53:21Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Controlli nelle aree ferroviarie milanesi, doppio arresto e sanzioni per 35mila euro",
+      "url": "https://www.ilnotiziario.net/controlli-nelle-aree-ferroviarie-milanesi-doppio-arresto-e-sanzioni-per-35mila-euro/",
+      "excerpt": "Controlli nelle aree ferroviarie milanesi, doppio arresto e sanzioni per 35mila euro Due arresti, oltre 26 grammi di droga...",
+      "publishedAt": "2026-12-07T07:49:03Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rho, crescono gli accessi negli sportelli antiviolenza per le donne",
+      "url": "https://www.ilnotiziario.net/rho-crescono-gli-accessi-negli-sportelli-antiviolenza-per-le-donne/",
+      "excerpt": "A Rho crescono gli accessi negli sportelli antiviolenza. Ma la città di Rho scende in campo con otto nuovi soggetti che firmano...",
+      "publishedAt": "2026-12-07T07:23:53Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Novate, azzardo: ogni novatese gioca in media 2500 euro all’anno",
+      "url": "https://www.ilnotiziario.net/novate-azzardo-ogni-novatese-gioca-in-media-2500-euro-allanno/",
+      "excerpt": "A Novate per il gioco d’azzardo si gioca in media 2500 euro all’anno a testa. 50 milioni di euro circa nel solo 2024 usciti...",
+      "publishedAt": "2026-12-06T08:35:29Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Bollate, addio a Pietro Minora, una vita di coraggio e generosità",
+      "url": "https://www.ilnotiziario.net/bollate-addio-a-pietro-minora-una-vita-di-coraggio-e-generosita/",
+      "excerpt": "Bollate, dice addio a Pietro Minora, scomparso all’età di 84 anni. Una persona conosciuta e benvoluta da tutti, che ha lasciato...",
+      "publishedAt": "2026-12-06T08:21:34Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Paderno, operazione Smart: trovati anche coltelli e documenti falsi",
+      "url": "https://www.ilnotiziario.net/paderno-operazione-smart-trovati-anche-coltelli-documenti-falsi/",
+      "excerpt": "Paderno, operazione Smart: 132 controlli, quattro denunce, trovati anche coltelli e documenti falsi. Due notti di controlli, otto...",
+      "publishedAt": "2026-12-06T07:45:03Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rho, basket in lutto per il prof Roberto “Sam” Bianchi",
+      "url": "https://www.ilnotiziario.net/rho-basket-in-lutto-per-il-prof-roberto-sam-bianchi/",
+      "excerpt": "Rho, il mondo del basket piange il prof Roberto “Sam” Bianchi. Un lutto improvviso ha colpito il mondo della pallacanestro e...",
+      "publishedAt": "2026-12-06T07:20:45Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Treni rallentati a Milano Bovisa per accertamenti: ritardi fino a 20 minuti",
+      "url": "https://www.ilnotiziario.net/treni-rallentati-a-milano-bovisa-per-accertamenti-ritardi-fino-a-20-minuti/",
+      "excerpt": "Disagi nel pomeriggio di oggi, sabato 5 dicembre, lungo il passante ferroviario milanese. La circolazione dei treni è rallentata...",
+      "publishedAt": "2026-12-05T17:23:48Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Paderno, 7 nuovi cittadini benemeriti e anche una colonna di PizzAut",
+      "url": "https://www.ilnotiziario.net/paderno-7-nuovi-cittadini-benemeriti-e-anche-una-colonna-di-pizzaut/",
+      "excerpt": "A Paderno tra i 7 cittadini benemeriti che la prossima settimana riceveranno la Calderina d’Oro, la massima onorificenza...",
+      "publishedAt": "2026-12-05T11:35:18Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
   "attempts": [
     {
       "url": "https://www.ilnotiziario.net/robots.txt",
@@ -17,11 +123,9 @@
     },
     {
       "url": "https://www.ilnotiziario.net/feed/",
-      "status": 403
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://www.ilnotiziario.net/feed/",
-  "durationSeconds": 0.61
+  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+  "durationSeconds": 1.57
 }

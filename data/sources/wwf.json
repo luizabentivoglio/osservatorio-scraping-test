@@ -4,12 +4,19 @@
   "sourceId": "wwf",
   "originUrl": "https://www.wwf.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-07T03:51:34.846700Z",
+  "collectedAt": "2026-12-07T20:16:43.596188Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Pesca: nasce la rete nazionale “Le Donne del Mare”, dal MASAF l’impegno per misure dedicate",
+      "url": "https://www.wwf.it/pandanews/ambiente/pesca-nasce-la-rete-nazionale-le-donne-del-mare-dal-masaf-limpegno-per-misure-dedicate/",
+      "excerpt": "Un percorso dedicato alle donne nella prossima programmazione europea, anche nell’assegnazione di quote e licenze di pesca",
+      "publishedAt": "2026-12-07T09:00:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "La Terra chiamò: il 5 dicembre a Roma la manifestazione nazionale per il clima",
       "url": "https://www.wwf.it/pandanews/ambiente/la-terra-chiamo-il-5-dicembre-a-roma-la-manifestazione-nazionale-per-il-clima/",
@@ -44,13 +51,6 @@
       "excerpt": "Dall’albero al brindisi di Capodanno, torna il Decalbero del WWF: 10 consigli per una festa più leggera per la natura, ma non meno speciale",
       "publishedAt": "2026-12-02T15:45:17Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Dopo i cacciatori il governo impegnato a fare regali ai pescatori ricreativi",
-      "url": "https://www.wwf.it/pandanews/animali/dopo-i-cacciatori-il-governo-impegnato-a-fare-regali-ai-pescatori-ricreativi/",
-      "excerpt": "No del WWF Italia alla norma che consentirebbe l’introduzione di trote alloctone nelle acque dolci italiane",
-      "publishedAt": "2026-12-02T09:32:10Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -64,6 +64,10 @@
     },
     {
       "url": "https://www.wwf.it/pandanews/ambiente/la-terra-chiamo-il-5-dicembre-a-roma-la-manifestazione-nazionale-per-il-clima/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/ambiente/pesca-nasce-la-rete-nazionale-le-donne-del-mare-dal-masaf-limpegno-per-misure-dedicate/",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://www.wwf.it/pandanews/ambiente/meno-oggetti-piu-festa-il-decalbero-wwf-per-un-natale-che-pensa-alla-natura/",
       "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/dopo-i-cacciatori-il-governo-impegnato-a-fare-regali-ai-pescatori-ricreativi/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.wwf.it/",
-  "durationSeconds": 3.76
+  "durationSeconds": 7.18
 }

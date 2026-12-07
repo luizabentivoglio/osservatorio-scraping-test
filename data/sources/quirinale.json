@@ -4,7 +4,7 @@
   "sourceId": "quirinale",
   "originUrl": "https://www.quirinale.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-07T03:51:27.044793Z",
+  "collectedAt": "2026-12-07T20:16:33.272108Z",
   "status": "blocked",
   "diagnosticCode": "access_restricted",
   "method": "html",
@@ -13,11 +13,204 @@
   "attempts": [
     {
       "url": "https://www.quirinale.it/robots.txt",
-      "status": 403
+      "status": 404
+    },
+    {
+      "url": "https://www.quirinale.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-giordania-per-conferenza-alto-livello-diritto-internazionale-umanitario-1",
+      "status": 200
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/mattarella-ha-incontrato-presidente-bangladesh",
+      "status": 200
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/dichiarazione-presidente-mattarella-occasione-giornata-internazionale-volontariato-3",
+      "status": 200
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/mattarella-presentazione-60-rapporto-censis",
+      "status": 200
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/quirinale-rappresentanza-partecipanti-xx-world-summit-of-nobel-laureates-for-peace",
+      "status": 200
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/nostra-repubblica-compie-ottant-anni-1",
+      "status": 200
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-giordania-per-conferenza-alto-livello-diritto-internazionale-umanitario-1",
+      "status": 200
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/mattarella-ha-incontrato-presidente-bangladesh",
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://www.quirinale.it/robots.txt",
-  "durationSeconds": 0.41
+  "message": "Browser HTTP 403",
+  "candidateSamples": [
+    {
+      "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-giordania-per-conferenza-alto-livello-diritto-internazionale-umanitario-1",
+      "title": "Il Presidente Mattarella in Giordania per la Conferenza di Alto livello sul Diritto Internazionale Umanitario Il Presidente della Repubblica, Sergio Mattarella, ha partecipato in Giordania alla Conferenza di Alto Livello sul Diritto Internazionale Umanitario “Humanity in War”. La Conferenza è nata n",
+      "h1": "Il Presidente Mattarella in Giordania per la Conferenza di Alto livello sul Diritto Internazionale Umanitario",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "date-label"
+          ],
+          "text": "Sweimeh, 06/12/2026 (II mandato)",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/mattarella-ha-incontrato-presidente-bangladesh",
+      "title": "Il Presidente della Repubblica Sergio Mattarella incontra il Presidente del Bangladesh, Mirza Fakhrul Islam Alamgir",
+      "h1": "Mattarella ha incontrato il Presidente del Bangladesh",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "date-label"
+          ],
+          "text": "Sweimeh, 07/12/2026 (II mandato)",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/dichiarazione-presidente-mattarella-occasione-giornata-internazionale-volontariato-3",
+      "title": "foto d'archivio",
+      "h1": "Dichiarazione del Presidente Mattarella in occasione della Giornata Internazionale del volontariato",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "date-label"
+          ],
+          "text": "Roma, 05/12/2026 (II mandato)",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/mattarella-presentazione-60-rapporto-censis",
+      "title": "Il Presidente della Repubblica Sergio Mattarella in occasione della presentazione del 60° Rapporto del Censis sulla situazione sociale del Paese",
+      "h1": "Mattarella alla presentazione del 60° Rapporto Censis",
+      "dates": [
+        {
+          "tag": "span",
+          "class": [
+            "data-luogo"
+          ],
+          "text": "Roma, 04/12/2026 (II mandato)",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "data-luogo"
+          ],
+          "text": "Roma, 04/12/2026 (II mandato)",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "data-luogo"
+          ],
+          "text": "Roma, 04/12/2026 (II mandato)",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "data-luogo"
+          ],
+          "text": "Roma, 04/12/2026 (II mandato)",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "data-luogo"
+          ],
+          "text": "Roma, 04/12/2026 (II mandato)",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "data-luogo"
+          ],
+          "text": "Roma, 04/12/2026 (II mandato)",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "data-luogo"
+          ],
+          "text": "Roma, 04/12/2026 (II mandato)",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "data-luogo"
+          ],
+          "text": "Roma, 04/12/2026 (II mandato)",
+          "datetime": null
+        },
+        {
+          "tag": "p",
+          "class": [
+            "date-label"
+          ],
+          "text": "Roma, 04/12/2026 (II mandato)",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/quirinale-rappresentanza-partecipanti-xx-world-summit-of-nobel-laureates-for-peace",
+      "title": "Il Presidente Sergio Mattarella saluta Giorgio Parisi, Premio Nobel per la fisica 2021, Oscar Arias Sanchez, Premio Nobel per la Pace 1987, Josè Ramos Horta, Presmio Nobel per la Pace 1996 e S.E.R. Mons. Vincenzo Paglia, Arcivescovo, al termine dell'incontro con una rappresentanza di partecipanti al",
+      "h1": "Al Quirinale una rappresentanza dei partecipanti al XX World Summit of Nobel Laureates for Peace",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "date-label"
+          ],
+          "text": "Roma, 03/12/2026 (II mandato)",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/nostra-repubblica-compie-ottant-anni-1",
+      "title": "I Volti della Repubblica",
+      "h1": "La nostra Repubblica compie Ottant’anni",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "date-label"
+          ],
+          "text": "Roma, 24/05/2026 (II mandato)",
+          "datetime": null
+        }
+      ]
+    }
+  ],
+  "candidateCount": 11,
+  "datedCount": 0,
+  "listingUrl": "https://www.quirinale.it/",
+  "durationSeconds": 3.79
 }

@@ -4,31 +4,31 @@
   "sourceId": "istituto-bruno-leoni",
   "originUrl": "https://www.brunoleoni.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-07T03:51:03.198128Z",
+  "collectedAt": "2026-12-07T20:16:11.327558Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Piovene, cambiare idea per raccontare la realtà",
-      "url": "https://www.brunoleoni.it/piovene-cambiare-idea-per-raccontare-la-realta/",
-      "excerpt": "Idoli e ragione, uscito postumo nel 1975 ripubblicato dall’Istituto Bruno Leoni",
-      "publishedAt": "2026-12-04T08:01:20Z",
+      "title": "Chi verifica i vantaggi della gestione pubblica",
+      "url": "https://www.brunoleoni.it/chi-verifica-i-vantaggi-della-gestione-pubblica/",
+      "excerpt": "Le gestioni private delle autostrade hanno avuto luci e ombre, ma non è detto che tornare al pubblico risolva i problemi",
+      "publishedAt": "2026-12-07T10:56:09Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "L’Italia di Visco e quella di Rossi. Quel bivio tra redistribuzione e crescita",
-      "url": "https://www.brunoleoni.it/litalia-di-visco-e-quella-di-rossi-quel-bivio-tra-redistribuzione-e-crescita/",
-      "excerpt": "Chi vuole più tasse e chi invece rilancia la ricetta del miracolo economico",
-      "publishedAt": "2026-12-04T07:49:10Z",
+      "title": "La Svizzera neutrale in una crisi di identità",
+      "url": "https://www.brunoleoni.it/la-svizzera-neutrale-in-una-crisi-di-identita/",
+      "excerpt": "Il referendum che ha bocciato una neutralità più rigida evidenzia l'allontanamento dalle radici di una piccola nazione di montagna diventata grande commerciando con tutti",
+      "publishedAt": "2026-12-07T10:55:50Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "«Patrimoniale? La pagherà anche stavolta il ceto medio»",
-      "url": "https://www.brunoleoni.it/patrimoniale-la-paghera-anche-stavolta-il-ceto-medio/",
-      "excerpt": "«Da contribuente non sono tranquillo. Il problema dei bassi salari si risolve con la crescita»",
-      "publishedAt": "2026-12-01T09:11:59Z",
+      "title": "Province a bagnomaria ma va rivisto anche il ruolo delle regioni",
+      "url": "https://www.brunoleoni.it/province-a-bagnomaria-ma-va-rivisto-anche-il-ruolo-delle-regioni/",
+      "excerpt": "Per trent’anni sono state viste come simbolo di spesa pubblica e il funerale non è mai stato celebrato. La politica dovrebbe ragionare su tutti gli enti locali",
+      "publishedAt": "2026-12-07T10:44:34Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
@@ -68,15 +68,15 @@
       "status": 200
     },
     {
-      "url": "https://www.brunoleoni.it/piovene-cambiare-idea-per-raccontare-la-realta/",
+      "url": "https://www.brunoleoni.it/chi-verifica-i-vantaggi-della-gestione-pubblica/",
       "status": 200
     },
     {
-      "url": "https://www.brunoleoni.it/litalia-di-visco-e-quella-di-rossi-quel-bivio-tra-redistribuzione-e-crescita/",
+      "url": "https://www.brunoleoni.it/la-svizzera-neutrale-in-una-crisi-di-identita/",
       "status": 200
     },
     {
-      "url": "https://www.brunoleoni.it/patrimoniale-la-paghera-anche-stavolta-il-ceto-medio/",
+      "url": "https://www.brunoleoni.it/province-a-bagnomaria-ma-va-rivisto-anche-il-ruolo-delle-regioni/",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.brunoleoni.it/",
-  "durationSeconds": 5.36
+  "durationSeconds": 6.76
 }

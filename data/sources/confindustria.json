@@ -4,12 +4,19 @@
   "sourceId": "confindustria",
   "originUrl": "https://www.confindustria.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-07T03:50:38.951540Z",
+  "collectedAt": "2026-12-07T20:15:42.175686Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "ETS, BDI, CONFINDUSTRIA E MEDEF AI LEADER EUROPEI E NAZIONALI: RIVEDERE LA RIFORMA PER SOSTENERE LA COMPETITIVITÀ INDUSTRIALE",
+      "url": "https://www.confindustria.it/comunicati-stampa/ets-bdi-confindustria-e-medef-ai-leader-europei-e-nazionali-rivedere-la-riforma-per-sostenere-la-competitivita-industriale",
+      "excerpt": "Roma/Bruxelles, 7 dicembre 2026 – Servono ulteriori interventi affinché la riduzione delle emissioni avvenga “attraverso gli investimenti e la trasformazione industriale, anziché mediante la contrazione della produzione, la delocalizzazione delle attività produttive e l’aumento delle importazioni”. Così i Presidenti di",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "dateEvidence": "html:press-release-header"
+    },
     {
       "title": "AL VIA DA BARI IL ROADSHOW GSE-CONFINDUSTRIA PER LA TRANSIZIONE ENERGETICA E LA COMPETITIVITÀ DELLE IMPRESE",
       "url": "https://www.confindustria.it/comunicati-stampa/al-via-da-bari-il-roadshow-gse-confindustria-per-la-transizione-energetica-e-la-competitivita-delle-imprese",
@@ -25,6 +32,10 @@
     },
     {
       "url": "https://www.confindustria.it/comunicati-stampa",
+      "status": 200
+    },
+    {
+      "url": "https://www.confindustria.it/comunicati-stampa/ets-bdi-confindustria-e-medef-ai-leader-europei-e-nazionali-rivedere-la-riforma-per-sostenere-la-competitivita-industriale",
       "status": 200
     },
     {
@@ -46,16 +57,12 @@
     {
       "url": "https://www.confindustria.it/comunicati-stampa/intesa-imprese-sindacati-marchesini-confindustria-un-risultato-di-grande-responsabilita-rafforziamo-contrattazione-e-relazioni-industriali",
       "status": 200
-    },
-    {
-      "url": "https://www.confindustria.it/comunicati-stampa/al-via-oggi-la-xxv-settimana-della-cultura-dimpresa",
-      "status": 200
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "2 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.confindustria.it/comunicati-stampa",
-  "durationSeconds": 3.99
+  "durationSeconds": 3.93
 }
