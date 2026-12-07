@@ -4,7 +4,7 @@
   "sourceId": "ingv",
   "originUrl": "https://www.ingv.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-06T22:07:02.231862Z",
+  "collectedAt": "2026-12-07T03:50:58.962855Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
@@ -30,13 +30,6 @@
       "excerpt": "",
       "publishedAt": "2026-11-24T00:00:00Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "GEONEUTRINI | Un nuovo modello 3D della crosta terrestre per interpretare le misure dell’esperimento Borexino",
-      "url": "https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa/geoneutrini-un-nuovo-modello-3d-della-crosta-terrestre-per-interpretare-le-misure-dell-esperimento-borexino",
-      "excerpt": "",
-      "publishedAt": "2026-11-23T00:00:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -54,5 +47,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 1.22
+  "durationSeconds": 1.12
 }

@@ -4,7 +4,7 @@
   "sourceId": "libera",
   "originUrl": "https://www.libera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-06T22:07:11.651317Z",
+  "collectedAt": "2026-12-07T03:51:08.571805Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "html",
@@ -15,13 +15,6 @@
       "url": "https://www.libera.it/it-schede-2881-marsiglia_dove_l_europa_prova_a_non_lasciare_soli_i_suoi_quartieri",
       "excerpt": "La seconda edizione del CHANCE Forum, l'incontro annuale della rete europea impegnata contro la criminalità organizzata e la corruzione",
       "publishedAt": "2026-11-26T00:00:00Z",
-      "dateEvidence": "html:dated-news-card"
-    },
-    {
-      "title": "Decreto Cortei: «No a norme che colpiscono dissenso e partecipazione.",
-      "url": "https://www.libera.it/it-schede-2880-decreto_cortei_no_a_norme_che_colpiscono_studenti_dissenso_e_partecipazione_rimettere_al_centro",
-      "excerpt": "Dalla revoca delle borse di studio agli studenti indagati alle sanzioni per i sindacati: le proposte al centro del nuovo decreto Cortei",
-      "publishedAt": "2026-11-23T00:00:00Z",
       "dateEvidence": "html:dated-news-card"
     }
   ],
@@ -38,5 +31,5 @@
   "message": "Titoli, link e date di pubblicazione verificati nelle schede ufficiali delle notizie.",
   "datedCount": 3,
   "listingUrl": "https://www.libera.it/",
-  "durationSeconds": 1.87
+  "durationSeconds": 2.29
 }

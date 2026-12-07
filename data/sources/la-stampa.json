@@ -4,12 +4,33 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-06T22:07:09.148828Z",
+  "collectedAt": "2026-12-07T03:51:06.064978Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
+    {
+      "title": "Quel filo sottilissimo su cui ricostruire la sicurezza del Paese",
+      "url": "https://www.lastampa.it/esteri/2026/12/07/news/quel_filo_sottilissimo_su_cui_ricostruire_la_sicurezza_del_paese-15820513/",
+      "excerpt": "Dopo oltre diciannove anni complessivi al potere, Netanyahu si avvia a tornare all’opposizione. Eisenkot ha annunciato la formazione del governo senza attendere la decisione di Torah Unita ...",
+      "publishedAt": "2026-12-06T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La Scala dedica “Otello” all’Opera di Kiev",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/07/news/la_scala_dedica_otello_all_opera_di_kiev-15820508/",
+      "excerpt": "Oggi la prima, il capolavoro verdiano diretto da Myung-Whun Chung, regia di Damiano Michieletto",
+      "publishedAt": "2026-12-06T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Don Ciotti: “Santità non è perfezione ma capacità di lasciarsi perdonare da Dio”",
+      "url": "https://www.lastampa.it/cultura/2026/12/07/news/don_ciotti_santita_non_e_perfezione_ma_capacita_di_lasciarsi_perdonare_da_dio-15820504/",
+      "excerpt": "Il fondatore di Libera riflette sul valore profondo del diario di Francesco",
+      "publishedAt": "2026-12-06T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Eisenkot, dalla morte del figlio alla vittoria per cambiare Israele",
       "url": "https://www.lastampa.it/esteri/2026/12/06/news/eisenkot_dalla_morte_del_figlio_alla_vittoria_per_cambiare_israele-15820481/",
@@ -95,7 +116,7 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Torino-Genoa, il ritorno dell’eterno infortunato Pellegri: pari granata all’89’",
+      "title": "Genoa-Torino, il ritorno dell’eterno infortunato Pellegri: pari granata all’89’",
       "url": "https://www.lastampa.it/sport/2026/12/06/news/torino_genoa_risultato_tabellino_cronaca_pagelle-15820121/",
       "excerpt": "Avanti con Casadei, la squadra di Abate viene rimontata da Traoré e Messias. Nel finale il guizzo del centravanti",
       "publishedAt": "2026-12-06T12:23:00Z",
@@ -268,27 +289,6 @@
       "excerpt": "In Cina il fenomeno è diffuso tra i giovani: escono di casa al mattino per far credere ai genitori di avere un’occupazione",
       "publishedAt": "2026-12-05T23:00:00Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Ucraina, Zelensky: “Gli Usa non mi hanno invitato al G20, è un errore”",
-      "url": "https://www.lastampa.it/esteri/2026/12/06/diretta/guerra_russia_ucraina_news_oggi-15819896/",
-      "excerpt": "Attacchi a Zaporizhzhia: 5 morti e 40 feriti. L’Ue evoca “crimini di guerra”",
-      "publishedAt": "2026-12-05T22:02:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Zaporizhzhia, l'esplosione squarcia la piazza addobbata per Natale: la fuga dei passanti",
-      "url": "https://www.lastampa.it/esteri/2026/12/05/video/zaporizhzhia_lesplosione_squarcia_la_piazza_addobbata_per_natale_la_fuga_dei_passanti-15819411/",
-      "excerpt": "Un'esplosione accanto all'albero di Natale, poi la fuga tra le nuvole di fumo. Le telecamere di sorveglianza hanno ripreso l'attacco del 5 dicembre nella piazza degli Artisti di Zaporizhzhia, nel sud-est dell'Ucraina. Secondo il presidente Volodymyr Zelensky, che ha diffuso il video denunciando un attacco russo deliber",
-      "publishedAt": "2026-12-05T13:09:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Regali tech di Natale: 12 idee sotto i 100 euro",
-      "url": "https://www.lastampa.it/tech/2026/12/05/news/la_guida_ai_regali_tech_di_natale_12_idee_sotto_i_100_euro-15819348/",
-      "excerpt": "Dalle cuffie che riprendono quelle del primo Walkman alle luci dell’albero che si programmano con il telefono, dodici idee per la casa, il viaggio e il tempo libero",
-      "publishedAt": "2026-12-05T11:04:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.75
+  "durationSeconds": 0.63
 }

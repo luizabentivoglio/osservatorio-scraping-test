@@ -4,89 +4,20 @@
   "sourceId": "emergency",
   "originUrl": "https://www.emergency.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-06T22:06:55.090022Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "trafilatura",
+  "collectedAt": "2026-12-07T03:50:52.688020Z",
+  "status": "error",
+  "diagnosticCode": "http_error",
+  "method": "html",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "Uganda: inaugurato “Building Joy”, un nuovo parco giochi per i pazienti del nostro ospedale",
-      "url": "https://www.emergency.it/blog/articoli/uganda-inaugurato-building-joy-un-nuovo-parco-giochi-per-i-pazienti-del-nostro-ospedale/",
-      "excerpt": "Uganda: inaugurato “Building Joy”, un nuovo parco giochi per i pazienti del nostro ospedale Uno scivolo, delle altalene, una casetta di legno e uno spazio protetto in cui i bambini e le bambine possano muoversi e giocare all’aria aperta. È stato inaugurato il 20 novembre “Building Joy”, il progetto di un parco giochi f",
-      "publishedAt": "2026-11-23T14:03:12Z",
-      "dateEvidence": "jsonld:datePublished"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://www.emergency.it/robots.txt",
-      "status": 200
-    },
-    {
-      "url": "https://www.emergency.it/",
-      "status": 200
-    },
-    {
-      "url": "https://www.emergency.it/blog/articoli/uganda-inaugurato-building-joy-un-nuovo-parco-giochi-per-i-pazienti-del-nostro-ospedale/",
-      "status": 200
-    },
-    {
-      "url": "https://www.emergency.it/comunicati-stampa/life-support-soccorre-38-persone-nel-mediterraneo-centrale/",
-      "status": 200
-    },
-    {
-      "url": "https://www.emergency.it/panettone/",
-      "status": 200
-    },
-    {
-      "url": "https://www.emergency.it/natale/",
-      "status": 200
-    },
-    {
-      "url": "https://www.emergency.it/io-obietto/",
-      "status": 200
-    },
-    {
-      "url": "https://www.emergency.it/tessera/",
-      "status": 200
+      "status": 415
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [
-    {
-      "url": "https://www.emergency.it/comunicati-stampa/life-support-soccorre-38-persone-nel-mediterraneo-centrale/",
-      "title": "Life Support soccorre 38 persone nel Mediterraneo Centrale",
-      "h1": "Life Support soccorre 38 persone nel Mediterraneo Centrale",
-      "dates": []
-    },
-    {
-      "url": "https://www.emergency.it/panettone/",
-      "title": "“Un Panettone Fatto per Bene” nelle piazze di tutta Italia",
-      "h1": "Il \"Panettone Fatto per Bene\"",
-      "dates": []
-    },
-    {
-      "url": "https://www.emergency.it/natale/",
-      "title": "Negozi di Natale di EMERGENCY",
-      "h1": "Negozi di Natale di EMERGENCY",
-      "dates": []
-    },
-    {
-      "url": "https://www.emergency.it/io-obietto/",
-      "title": "“io obietto”: firma la LIP per il diritto all’obiezione di coscienza alla guerra",
-      "h1": null,
-      "dates": []
-    },
-    {
-      "url": "https://www.emergency.it/tessera/",
-      "title": "Fai la Tessera di EMERGENCY",
-      "h1": "Tessera di EMERGENCY",
-      "dates": []
-    }
-  ],
-  "candidateCount": 10,
-  "datedCount": 1,
-  "listingUrl": "https://www.emergency.it/",
-  "durationSeconds": 7.14
+  "message": "HTTP 415",
+  "httpStatus": 415,
+  "failedUrl": "https://www.emergency.it/robots.txt",
+  "durationSeconds": 0.53
 }
