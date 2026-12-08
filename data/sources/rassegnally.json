@@ -4,7 +4,7 @@
   "sourceId": "rassegnally",
   "originUrl": "https://rassegnally.substack.com/",
   "configuredFeedUrl": "https://rassegnally.substack.com/feed",
-  "collectedAt": "2026-12-07T20:16:36.333652Z",
+  "collectedAt": "2026-12-08T07:54:56.557510Z",
   "status": "blocked",
   "diagnosticCode": "access_restricted",
   "method": "html",
@@ -19,5 +19,5 @@
   "message": "HTTP 403: accesso limitato dalla fonte",
   "httpStatus": 403,
   "failedUrl": "https://rassegnally.substack.com/robots.txt",
-  "durationSeconds": 0.07
+  "durationSeconds": 0.1
 }

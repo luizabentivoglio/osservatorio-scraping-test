@@ -4,7 +4,7 @@
   "sourceId": "istituto-bruno-leoni",
   "originUrl": "https://www.brunoleoni.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-07T20:16:11.327558Z",
+  "collectedAt": "2026-12-08T07:54:29.301890Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -36,13 +36,6 @@
       "url": "https://www.brunoleoni.it/ai-milionari-che-vogliono-essere-patriottici-non-serve-una-tassa/",
       "excerpt": "Riteniamo di fare cosa utile e gradita segnalando che donare una somma di denaro allo Stato italiano è relativamente semplice",
       "publishedAt": "2026-11-30T21:00:00Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "La patrimoniale è il primo mattone di un muro fatto di tasse, regole e burocrazia",
-      "url": "https://www.brunoleoni.it/la-patrimoniale-e-il-primo-mattone/",
-      "excerpt": "Le imposte patrimoniali raramente funzionano, generano un gettito molto inferiore alle attese e sono controproducenti",
-      "publishedAt": "2026-11-23T21:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -80,7 +73,7 @@
       "status": 200
     }
   ],
-  "message": "5 notizie recenti con data verificata; copertura parziale.",
+  "message": "4 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.brunoleoni.it/articoli/",
@@ -92,5 +85,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.brunoleoni.it/",
-  "durationSeconds": 6.76
+  "durationSeconds": 5.05
 }

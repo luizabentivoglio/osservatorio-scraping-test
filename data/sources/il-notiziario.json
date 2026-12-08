@@ -4,12 +4,19 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-07T20:16:10.948883Z",
+  "collectedAt": "2026-12-08T07:54:29.026716Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "Trinity, recensione: l’IA e le guerre atomiche",
+      "url": "https://www.ilnotiziario.net/trinity-recensione-l-ia-e-le-guerre-atomiche/",
+      "excerpt": "di Stefano Di Maria Appena sbarcata su Netflix, la serie TRINITY si è subito conquistata un posto d’onore nella top ten grazie al...",
+      "publishedAt": "2026-12-07T22:07:07Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Bollate, non si ferma all’alt e fugge sul ghiaccio, fermato dalla Polizia locale e denunciato: era ubriaco",
       "url": "https://www.ilnotiziario.net/bollate-non-si-ferma-allalt-e-fugge-sul-ghiaccio-fermato-dalla-polizia-locale-e-denunciato-era-ubriaco/",
@@ -107,13 +114,6 @@
       "excerpt": "Disagi nel pomeriggio di oggi, sabato 5 dicembre, lungo il passante ferroviario milanese. La circolazione dei treni è rallentata...",
       "publishedAt": "2026-12-05T17:23:48Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Paderno, 7 nuovi cittadini benemeriti e anche una colonna di PizzAut",
-      "url": "https://www.ilnotiziario.net/paderno-7-nuovi-cittadini-benemeriti-e-anche-una-colonna-di-pizzaut/",
-      "excerpt": "A Paderno tra i 7 cittadini benemeriti che la prossima settimana riceveranno la Calderina d’Oro, la massima onorificenza...",
-      "publishedAt": "2026-12-05T11:35:18Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.57
+  "durationSeconds": 1.37
 }

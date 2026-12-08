@@ -4,7 +4,7 @@
   "sourceId": "sud-chiama-nord",
   "originUrl": "https://www.sud-chiamanord.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-07T20:16:41.911415Z",
+  "collectedAt": "2026-12-08T07:55:01.452555Z",
   "status": "blocked",
   "diagnosticCode": "access_restricted",
   "method": "html",
@@ -27,5 +27,5 @@
   "message": "HTTP 403: accesso limitato dalla fonte",
   "httpStatus": 403,
   "failedUrl": "https://www.sud-chiamanord.it/blog/",
-  "durationSeconds": 1.68
+  "durationSeconds": 1.18
 }

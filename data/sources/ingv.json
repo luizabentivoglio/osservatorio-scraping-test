@@ -4,7 +4,7 @@
   "sourceId": "ingv",
   "originUrl": "https://www.ingv.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-07T20:16:09.542076Z",
+  "collectedAt": "2026-12-08T07:54:25.753703Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
@@ -23,13 +23,6 @@
       "excerpt": "",
       "publishedAt": "2026-11-25T00:00:00Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "VULCANI | Rilevata dallo spazio una massiccia emissione di metano dal Fentale, in Etiopia",
-      "url": "https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa/vulcani-rilevata-dallo-spazio-una-massiccia-emissione-di-metano-dal-fentale-in-etiopia",
-      "excerpt": "",
-      "publishedAt": "2026-11-24T00:00:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -47,5 +40,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 1.41
+  "durationSeconds": 1.51
 }

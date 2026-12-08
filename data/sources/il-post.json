@@ -4,52 +4,52 @@
   "sourceId": "il-post",
   "originUrl": "https://www.ilpost.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-07T20:16:11.076567Z",
+  "collectedAt": "2026-12-08T07:54:29.029495Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "In Somalia ci sono stati violenti scontri tra l’esercito regolare e le milizie fedeli al governo regionale della Somalia sud-occidentale",
+      "url": "https://www.ilpost.it/2026/12/08/somalia-scontri-esercito-baidoa/?bitPosition=1",
+      "excerpt": "In Somalia ci sono stati violenti scontri tra l’esercito regolare e le milizie fedeli al governo regionale della Somalia sud-occidentale Negli scorsi giorni a Baidoa, il capoluogo dello stato federale somalo della Somalia sud-occidentale, ci sono stati violenti scontri tra le milizie fedeli all’ex governo locale e le f",
+      "publishedAt": "2026-12-08T06:51:13Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Oggi AfD potrebbe iniziare a governare la Sassonia-Anhalt",
+      "url": "https://www.ilpost.it/2026/12/08/afd-voto-sassonia-anhalt-ulrich-siegmund/?homepagePosition=0",
+      "excerpt": "Sarebbe la prima volta per il partito di estrema destra tedesco, dopo la grande vittoria alle elezioni di settembre",
+      "publishedAt": "2026-12-08T06:05:37Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
       "title": "Adriano Galliani è indagato per falsa fatturazione per il trasferimento del calciatore Gianluca Caprari quando gestiva il Monza",
-      "url": "https://www.ilpost.it/2026/12/07/adriano-galliani-indagato-falsa-fatturazione/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/07/adriano-galliani-indagato-falsa-fatturazione/?bitPosition=2",
       "excerpt": "Adriano Galliani è indagato per falsa fatturazione per il trasferimento del calciatore Gianluca Caprari quando gestiva il Monza Il noto dirigente sportivo Adriano Galliani è indagato dalla procura di Roma per falsa fatturazione. Le indagini riguardano il passaggio del calciatore Gianluca Caprari dal Verona al Monza a l",
       "publishedAt": "2026-12-07T15:28:59Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "La crisi di uno dei grandi produttori europei di microchip è rientrata, e ora?",
-      "url": "https://www.ilpost.it/2026/12/07/crisi-investimenti-microchip-stmicroelectronics-catania/?homepagePosition=0",
-      "excerpt": "STMicroelectronics, italo-francese, farà nuovi e cospicui investimenti in un settore in cui però la concorrenza cinese aumenta",
-      "publishedAt": "2026-12-07T14:47:15Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
       "title": "Il New York Times acquisterà Letterboxd, il social network sul cinema, per 330 milioni di dollari",
-      "url": "https://www.ilpost.it/2026/12/07/new-york-times-acquisizione-letterboxd/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/07/new-york-times-acquisizione-letterboxd/?bitPosition=3",
       "excerpt": "Il New York Times acquisterà Letterboxd, il social network sul cinema, per 330 milioni di dollari La New York Times Company (NYTC), la società che pubblica il New York Times, ha detto di aver raggiunto un accordo per acquistare Letterboxd, un noto social network per appassionati di cinema, a 330 milioni di dollari (cir",
       "publishedAt": "2026-12-07T14:42:48Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "Tesla e SpaceX non sono riuscite a mettersi d’accordo per una fusione",
-      "url": "https://www.ilpost.it/2026/12/07/trattative-fusione-tesla-spacex-terminate/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/07/trattative-fusione-tesla-spacex-terminate/?bitPosition=4",
       "excerpt": "Tesla e SpaceX non sono riuscite a mettersi d’accordo per una fusione Si sono concluse con un niente di fatto le trattative per la fusione di Tesla e SpaceX, le due grandi società di Elon Musk che si occupano rispettivamente di auto elettriche, razzi spaziali e intelligenza artificiale: si sarebbe creato un gruppo da c",
       "publishedAt": "2026-12-07T13:21:04Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "È morto il neofascista Franco Freda, uno dei responsabili della strage di piazza Fontana",
-      "url": "https://www.ilpost.it/2026/12/07/franco-freda-morto/?bitPosition=4",
+      "url": "https://www.ilpost.it/2026/12/07/franco-freda-morto/?bitPosition=5",
       "excerpt": "È morto il neofascista Franco Freda, uno dei responsabili della strage di piazza Fontana È morto Franco Freda, esponente del neofascismo italiano e membro dei movimenti terroristici degli anni Settanta. Aveva 85 anni ed era noto soprattutto per il suo coinvolgimento nella strage di piazza Fontana a Milano, nel 1969. Fr",
       "publishedAt": "2026-12-07T12:30:52Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "La Corea del Nord ha chiesto alla popolazione di contribuire a finanziare la costruzione di navi da guerra",
-      "url": "https://www.ilpost.it/2026/12/07/corea-nord-finanziamento-collettivo-navi-da-guerra/?bitPosition=5",
-      "excerpt": "La Corea del Nord ha chiesto alla popolazione di contribuire a finanziare la costruzione di navi da guerra La Corea del Nord ha chiesto alla sua popolazione di finanziare, attraverso una raccolta fondi collettiva, la costruzione di navi da guerra. La richiesta è stata trasmessa dalla televisione statale, controllata da",
-      "publishedAt": "2026-12-07T10:03:03Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -63,27 +63,27 @@
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/07/crisi-investimenti-microchip-stmicroelectronics-catania/?homepagePosition=0",
+      "url": "https://www.ilpost.it/2026/12/08/afd-voto-sassonia-anhalt-ulrich-siegmund/?homepagePosition=0",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/07/adriano-galliani-indagato-falsa-fatturazione/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/08/somalia-scontri-esercito-baidoa/?bitPosition=1",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/07/new-york-times-acquisizione-letterboxd/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/07/adriano-galliani-indagato-falsa-fatturazione/?bitPosition=2",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/07/trattative-fusione-tesla-spacex-terminate/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/07/new-york-times-acquisizione-letterboxd/?bitPosition=3",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/07/franco-freda-morto/?bitPosition=4",
+      "url": "https://www.ilpost.it/2026/12/07/trattative-fusione-tesla-spacex-terminate/?bitPosition=4",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/07/corea-nord-finanziamento-collettivo-navi-da-guerra/?bitPosition=5",
+      "url": "https://www.ilpost.it/2026/12/07/franco-freda-morto/?bitPosition=5",
       "status": 200
     }
   ],
