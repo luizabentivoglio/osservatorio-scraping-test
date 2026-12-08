@@ -4,12 +4,40 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-08T07:54:29.026716Z",
+  "collectedAt": "2026-12-08T22:07:04.987344Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "Paderno Dugnano, blitz notturno della Polizia locale: denunciato un uomo con arnesi da scasso in auto, un altro alla guida drogato",
+      "url": "https://www.ilnotiziario.net/paderno-dugnano-blitz-notturno-della-polizia-locale-denunciato-un-uomo-con-arnesi-da-scasso-in-auto-un-altro-alla-guida-drogato/",
+      "excerpt": "Controlli straordinari nelle ore serali e notturne a Paderno Dugnano, dove il Comando della Polizia locale ha messo in campo...",
+      "publishedAt": "2026-12-08T18:18:07Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rho: Colta da malore mentre entra in Fiera per preparare lo stand",
+      "url": "https://www.ilnotiziario.net/rho-colta-da-malore-mentre-entra-in-fiera-per-preparare-lo-stand/",
+      "excerpt": "Attimi di apprensione questa mattina, martedì 8 dicembre, alle porte del quartiere espositivo di Rho-Pero, dove è in corso...",
+      "publishedAt": "2026-12-08T13:22:54Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Blitz nei boschi di Rho e Lainate: presi i presunti colpevoli dell’omicidio",
+      "url": "https://www.ilnotiziario.net/blitz-nei-boschi-di-rho-e-lainate-presi-i-colpevoli-dellomicidio/",
+      "excerpt": "Un blitz nei boschi di Rho e Lainate per arrestare i presunti colpevoli della morte di un cittadino marocchino di 30 anni, ucciso...",
+      "publishedAt": "2026-12-08T09:42:19Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Aereo avanti e indietro nella notte tra Bollate, Novate e Cormano: cosa ci faceva nei cieli dell’hinterland?",
+      "url": "https://www.ilnotiziario.net/aereo-avanti-e-indietro-nella-notte-tra-bollate-novate-e-cormano-cosa-ci-faceva-nei-cieli-dellhinterland/",
+      "excerpt": "Un piccolo aereo che fa la spola per ore nel cuore della notte, disegnando una fitta griglia di linee parallele sopra l’area a...",
+      "publishedAt": "2026-12-08T08:30:55Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Trinity, recensione: l’IA e le guerre atomiche",
       "url": "https://www.ilnotiziario.net/trinity-recensione-l-ia-e-le-guerre-atomiche/",
@@ -86,34 +114,6 @@
       "excerpt": "A Novate per il gioco d’azzardo si gioca in media 2500 euro all’anno a testa. 50 milioni di euro circa nel solo 2024 usciti...",
       "publishedAt": "2026-12-06T08:35:29Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Bollate, addio a Pietro Minora, una vita di coraggio e generosità",
-      "url": "https://www.ilnotiziario.net/bollate-addio-a-pietro-minora-una-vita-di-coraggio-e-generosita/",
-      "excerpt": "Bollate, dice addio a Pietro Minora, scomparso all’età di 84 anni. Una persona conosciuta e benvoluta da tutti, che ha lasciato...",
-      "publishedAt": "2026-12-06T08:21:34Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Paderno, operazione Smart: trovati anche coltelli e documenti falsi",
-      "url": "https://www.ilnotiziario.net/paderno-operazione-smart-trovati-anche-coltelli-documenti-falsi/",
-      "excerpt": "Paderno, operazione Smart: 132 controlli, quattro denunce, trovati anche coltelli e documenti falsi. Due notti di controlli, otto...",
-      "publishedAt": "2026-12-06T07:45:03Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Rho, basket in lutto per il prof Roberto “Sam” Bianchi",
-      "url": "https://www.ilnotiziario.net/rho-basket-in-lutto-per-il-prof-roberto-sam-bianchi/",
-      "excerpt": "Rho, il mondo del basket piange il prof Roberto “Sam” Bianchi. Un lutto improvviso ha colpito il mondo della pallacanestro e...",
-      "publishedAt": "2026-12-06T07:20:45Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Treni rallentati a Milano Bovisa per accertamenti: ritardi fino a 20 minuti",
-      "url": "https://www.ilnotiziario.net/treni-rallentati-a-milano-bovisa-per-accertamenti-ritardi-fino-a-20-minuti/",
-      "excerpt": "Disagi nel pomeriggio di oggi, sabato 5 dicembre, lungo il passante ferroviario milanese. La circolazione dei treni è rallentata...",
-      "publishedAt": "2026-12-05T17:23:48Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.37
+  "durationSeconds": 1.23
 }

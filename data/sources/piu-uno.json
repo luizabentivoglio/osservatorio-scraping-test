@@ -4,12 +4,20 @@
   "sourceId": "piu-uno",
   "originUrl": "https://piu.uno/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-08T07:54:52.623546Z",
+  "collectedAt": "2026-12-08T22:07:35.088422Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
-  "items": [],
+  "items": [
+    {
+      "title": "Il Paese a scadenza · Più Uno",
+      "url": "https://piu.uno/notizie/il-paese-a-scadenza",
+      "excerpt": "La legge di bilancio è l’atto più politico di una maggioranza. È lì che un governo dice per chi lavora e quale Paese vuole lasciare. Questa è la quinta del governo Meloni. Cinque manovre con una maggioranza solida sono il tempo necessario per cambiare un Paese, ed è per questo che l’ultima dice quale Italia ha in mente",
+      "publishedAt": "2026-11-27T00:00:00Z",
+      "dateEvidence": "html:publication-time"
+    }
+  ],
   "attempts": [
     {
       "url": "https://piu.uno/robots.txt",
@@ -20,34 +28,34 @@
       "status": 200
     },
     {
+      "url": "https://piu.uno/notizie/il-paese-a-scadenza",
+      "status": 200
+    },
+    {
+      "url": "https://piu.uno/notizie/rai-tgr-bolzano-riportare-al-voto-astensionisti-e-delusi",
+      "status": 200
+    },
+    {
+      "url": "https://piu.uno/notizie/ladige-gabrielli-ai-sindaci-l80-per-cento-delle-responsabilita",
+      "status": 200
+    },
+    {
+      "url": "https://piu.uno/notizie/corriere-ruffini-patrimoniale-insensato-mettere-altre-imposte",
+      "status": 200
+    },
+    {
       "url": "https://piu.uno/notizie/prima-la-targa-poi-la-salute",
       "status": 200
     },
     {
-      "url": "https://piu.uno/notizie/i-soldi-non-bastano-e-le-famiglie-pagano-il-conto",
-      "status": 200
-    },
-    {
-      "url": "https://piu.uno/notizie/dario-nanni-entra-in-piu-uno",
-      "status": 200
-    },
-    {
-      "url": "https://piu.uno/notizie/corriere-gabrielli-ruffini-i-piu-competenti",
-      "status": 200
-    },
-    {
-      "url": "https://piu.uno/notizie/messaggero-proposte-con-copertura-ruffini-gabrielli",
-      "status": 200
-    },
-    {
-      "url": "https://piu.uno/partecipa/eventi/10-dicembre-presentazione-del-libro-cosa-sara-di-ernesto-maria-ruffini-a-prato",
+      "url": "https://piu.uno/partecipa/eventi/18-dicembre-presentazione-del-libro-cosa-sara-con-ernesto-maria-ruffini-a-ostuni",
       "status": 200
     }
   ],
-  "message": "0 notizie recenti con data verificata; copertura parziale.",
+  "message": "1 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://piu.uno/",
-  "durationSeconds": 3.73
+  "durationSeconds": 3.56
 }

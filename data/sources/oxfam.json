@@ -4,7 +4,7 @@
   "sourceId": "oxfam",
   "originUrl": "https://www.oxfamitalia.org/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-08T07:54:38.005847Z",
+  "collectedAt": "2026-12-08T22:07:17.725679Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -29,13 +29,6 @@
       "url": "https://www.oxfamitalia.org/rendiamo-visibili-le-disuguaglianze-che-alimentano-la-violenza-di-genere/",
       "excerpt": "In occasione del 25 novembre, Oxfam accende una luce sul legame tra lavoro di cura e prevenzione della violenza di genere.",
       "publishedAt": "2026-11-25T08:40:33Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Alluvioni a Gaza: migliaia di famiglie senza riparo",
-      "url": "https://www.oxfamitalia.org/alluvioni-a-gaza-migliaia-di-famiglie-senza-riparo/",
-      "excerpt": "Le forti piogge e gli allagamenti a Gaza hanno colpito migliaia di famiglie palestinesi sfollate, già costrette a vivere in tende e rifugi di fortuna.",
-      "publishedAt": "2026-11-24T11:43:20Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -73,10 +66,10 @@
       "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "message": "3 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 8,
   "datedCount": 6,
   "listingUrl": "https://www.oxfamitalia.org/news/",
-  "durationSeconds": 3.76
+  "durationSeconds": 3.89
 }

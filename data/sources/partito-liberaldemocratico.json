@@ -4,92 +4,20 @@
   "sourceId": "partito-liberaldemocratico",
   "originUrl": "https://partitoliberaldemocratico.com/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-08T07:54:42.282564Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "trafilatura",
+  "collectedAt": "2026-12-08T22:07:23.927858Z",
+  "status": "blocked",
+  "diagnosticCode": "robots_disallowed",
+  "method": "html",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "Stasera il nuovo numero della del Partito Liberaldemocratico: iniziative, attivi",
-      "url": "https://partitoliberaldemocratico.com/stasera-il-nuovo-numero-della-del-partito-liberaldemocratico-iniziative-attivi/",
-      "excerpt": "Stasera il nuovo numero della del Partito Liberaldemocratico: iniziative, attivi Partito Liberaldemocratico",
-      "publishedAt": "2026-12-06T17:24:35Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Da una parte sedici definizioni che riassumono le nostre proposte su imprese, ri",
-      "url": "https://partitoliberaldemocratico.com/da-una-parte-sedici-definizioni-che-riassumono-le-nostre-proposte-su-imprese-ri/",
-      "excerpt": "Da una parte sedici definizioni che riassumono le nostre proposte su imprese, ri Partito Liberaldemocratico",
-      "publishedAt": "2026-12-06T13:35:22Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Il governo fissa i prezzi per vent’anni e lascia senza gara le concessioni scadu",
-      "url": "https://partitoliberaldemocratico.com/il-governo-fissa-i-prezzi-per-ventanni-e-lascia-senza-gara-le-concessioni-scadu/",
-      "excerpt": "Il governo fissa i prezzi per vent’anni e lascia senza gara le concessioni scadu Partito Liberaldemocratico",
-      "publishedAt": "2026-12-05T14:15:48Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Benvenuto Claudio Mereghetti Preside di un liceo dopo una lunga carriera nella s",
-      "url": "https://partitoliberaldemocratico.com/benvenuto-claudio-mereghetti-preside-di-un-liceo-dopo-una-lunga-carriera-nella-s/",
-      "excerpt": "Benvenuto Claudio Mereghetti Preside di un liceo dopo una lunga carriera nella s Partito Liberaldemocratico",
-      "publishedAt": "2026-12-03T16:13:53Z",
-      "dateEvidence": "jsonld:datePublished"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://partitoliberaldemocratico.com/robots.txt",
       "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/stasera-il-nuovo-numero-della-del-partito-liberaldemocratico-iniziative-attivi/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/da-una-parte-sedici-definizioni-che-riassumono-le-nostre-proposte-su-imprese-ri/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/il-governo-fissa-i-prezzi-per-ventanni-e-lascia-senza-gara-le-concessioni-scadu/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/benvenuto-claudio-mereghetti-preside-di-un-liceo-dopo-una-lunga-carriera-nella-s/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/proposte/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/tesseramento/",
-      "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [
-    {
-      "url": "https://partitoliberaldemocratico.com/proposte/",
-      "title": "Le Nostre Campagne",
-      "h1": "Proposte concrete",
-      "dates": []
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/tesseramento/",
-      "title": "Tesseramento",
-      "h1": "T e s s e r a m e n t o",
-      "dates": []
-    }
-  ],
-  "candidateCount": 9,
-  "datedCount": 4,
-  "listingUrl": "https://partitoliberaldemocratico.com/",
-  "durationSeconds": 10.27
+  "message": "Percorso escluso da robots.txt",
+  "httpStatus": null,
+  "failedUrl": "https://partitoliberaldemocratico.com/",
+  "durationSeconds": 0.14
 }
