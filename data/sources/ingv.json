@@ -4,7 +4,7 @@
   "sourceId": "ingv",
   "originUrl": "https://www.ingv.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-08T22:07:02.009419Z",
+  "collectedAt": "2026-12-09T07:11:43.012580Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
@@ -15,13 +15,6 @@
       "url": "https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa/ingv-la-rete-idrogeochimica-diventa-infrastruttura-nazionale-il-3-dicembre-la-presentazione-nella-sezione-di-palermo",
       "excerpt": "",
       "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "TSUNAMI | Operativo nel Mediterraneo il nuovo sistema INGV per la previsione probabilistica degli tsunami: arriva anche il premio HPCwire",
-      "url": "https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa/tsunami-operativo-nel-mediterraneo-il-nuovo-sistema-ingv-per-la-previsione-probabilistica-degli-tsunami-arriva-anche-il-premio-hpcwire",
-      "excerpt": "",
-      "publishedAt": "2026-11-25T00:00:00Z",
       "dateEvidence": "feed:published"
     }
   ],
@@ -40,5 +33,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 1.51
+  "durationSeconds": 1.27
 }

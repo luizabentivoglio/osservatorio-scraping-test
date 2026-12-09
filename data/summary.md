@@ -11,7 +11,7 @@
 | cisl | blocked | html | 0 | robots_disallowed |
 | cnr | error | html | 0 | connection_error |
 | coldiretti | ok | trafilatura | 2 | — |
-| commissione-europea | blocked | html | 0 | rate_limited |
+| commissione-europea | ok | trafilatura | 1 | — |
 | comune-bollate | ok | trafilatura | 6 | — |
 | confcommercio | blocked | html | 0 | access_restricted |
 | confindustria | ok | trafilatura | 2 | — |
@@ -34,8 +34,8 @@
 | iai | ok | trafilatura | 3 | — |
 | il-fatto | blocked | html | 0 | robots_disallowed |
 | il-notiziario | ok | rss | 15 | — |
-| il-post | ok | trafilatura | 6 | — |
-| ingv | ok | rss | 2 | — |
+| il-post | ok | trafilatura | 4 | — |
+| ingv | ok | rss | 1 | — |
 | ispi | blocked | html | 0 | robots_disallowed |
 | ispra | ok | rss | 0 | — |
 | iss | error | html | 0 | robots_unavailable |
@@ -44,16 +44,16 @@
 | italia-domani-rizzo | ok | trafilatura | 3 | — |
 | italia-viva | blocked | html | 0 | access_restricted |
 | la-stampa | ok | rss | 40 | — |
-| legambiente | error | html | 0 | timeout |
+| legambiente | ok | trafilatura | 0 | — |
 | libera | ok | html | 2 | — |
 | mef | ok | trafilatura | 1 | — |
 | msf | ok | trafilatura | 6 | — |
-| osservatorio-cpi | ok | trafilatura | 6 | — |
+| osservatorio-cpi | ok | trafilatura | 5 | — |
 | oxfam | ok | trafilatura | 3 | — |
 | pagella-politica | ok | trafilatura | 6 | — |
 | palazzo-chigi | ok | rss | 10 | — |
 | parlamento-europeo | blocked | html | 0 | access_restricted |
-| partito-liberaldemocratico | blocked | html | 0 | robots_disallowed |
+| partito-liberaldemocratico | ok | trafilatura | 4 | — |
 | patt | ok | rss | 0 | — |
 | patto-nord | no_feed | crawl4ai | 0 | parsing_error |
 | pillole-economia | blocked | html | 0 | access_restricted |
@@ -66,7 +66,7 @@
 | reuters | blocked | html | 0 | robots_disallowed |
 | senato | no_feed | crawl4ai | 0 | parsing_error |
 | sud-chiama-nord | blocked | html | 0 | access_restricted |
-| svp | ok | trafilatura | 1 | — |
+| svp | ok | trafilatura | 0 | — |
 | tgr-lombardia | no_feed | crawl4ai | 0 | parsing_error |
 | wwf | ok | trafilatura | 6 | — |
 
