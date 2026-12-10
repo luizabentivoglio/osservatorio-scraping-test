@@ -4,12 +4,19 @@
   "sourceId": "italia-domani-rizzo",
   "originUrl": "https://www.italiadomanirizzo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-09T07:11:47.382111Z",
+  "collectedAt": "2026-12-10T01:09:06.732503Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Marco Rizzo ad Atreju: \"Fermiamo il declino, questa sinistra merita di perdere\" - Italia Domani",
+      "url": "https://www.italiadomanirizzo.it/marco-rizzo-ad-atreju-fermiamo-il-declino-questa-sinistra-me/",
+      "excerpt": "Il leader di Italia Domani Marco Rizzo traccia la rotta: fermare il declino causato dalla grande finanza e dall'UE, mentre il nostro movimento cresce con risultati concreti.",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "A Campi Bisenzio il primo coordinamento di Italia Domani: parte il tour nei territori - Italia Domani",
       "url": "https://www.italiadomanirizzo.it/a-campi-bisenzio-il-primo-coordinamento-di-italia-domani-par/",
@@ -21,13 +28,6 @@
       "title": "Scafati allagata: Italia Domani di Marco Rizzo contro l'incuria dell'amministrazione - Italia Domani",
       "url": "https://www.italiadomanirizzo.it/scafati-sott-acqua-italia-domani-denuncia-l-incuria-dell-amm/",
       "excerpt": "Italia Domani di Marco Rizzo al fianco dei cittadini di Scafati: Sorrentino denuncia l'incuria delle infrastrutture e l'inefficacia dell'amministrazione locale dopo i gravi allagamenti.",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Italia Domani cresce a Torino: nuovi ingressi, sede a Borgo Vittoria e corsa a sindaco - Italia Domani",
-      "url": "https://www.italiadomanirizzo.it/italia-domani-cresce-a-torino-nuovi-ingressi-sede-a-borgo-vi/",
-      "excerpt": "Grande fermento a Torino per Italia Domani: accolti due consiglieri circoscrizionali, inaugurata la sede a Borgo Vittoria e presentate le proposte del candidato sindaco Salvatore Ippolito.",
       "publishedAt": "2026-11-27T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     }
@@ -42,15 +42,15 @@
       "status": 200
     },
     {
+      "url": "https://www.italiadomanirizzo.it/marco-rizzo-ad-atreju-fermiamo-il-declino-questa-sinistra-me/",
+      "status": 200
+    },
+    {
       "url": "https://www.italiadomanirizzo.it/a-campi-bisenzio-il-primo-coordinamento-di-italia-domani-par/",
       "status": 200
     },
     {
       "url": "https://www.italiadomanirizzo.it/scafati-sott-acqua-italia-domani-denuncia-l-incuria-dell-amm/",
-      "status": 200
-    },
-    {
-      "url": "https://www.italiadomanirizzo.it/italia-domani-cresce-a-torino-nuovi-ingressi-sede-a-borgo-vi/",
       "status": 200
     },
     {
@@ -98,6 +98,22 @@
           "class": [
             "elementor-post__meta-data"
           ],
+          "text": "8 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "elementor-post-date"
+          ],
+          "text": "8 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "div",
+          "class": [
+            "elementor-post__meta-data"
+          ],
           "text": "1 Dicembre 2026",
           "datetime": null
         },
@@ -171,22 +187,6 @@
             "elementor-post-date"
           ],
           "text": "24 Novembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "div",
-          "class": [
-            "elementor-post__meta-data"
-          ],
-          "text": "19 Novembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "span",
-          "class": [
-            "elementor-post-date"
-          ],
-          "text": "19 Novembre 2026",
           "datetime": null
         }
       ]
@@ -195,5 +195,5 @@
   "candidateCount": 7,
   "datedCount": 3,
   "listingUrl": "https://www.italiadomanirizzo.it/",
-  "durationSeconds": 7.64
+  "durationSeconds": 8.92
 }

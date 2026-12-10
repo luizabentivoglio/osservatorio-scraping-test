@@ -4,16 +4,37 @@
   "sourceId": "pagella-politica",
   "originUrl": "https://pagellapolitica.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-09T07:11:56.610851Z",
+  "collectedAt": "2026-12-10T01:09:17.817169Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "Per facilitare i pensionamenti, il governo vuole togliere soldi per i pensionamenti",
+      "url": "https://pagellapolitica.it/articoli/pensioni-legge-di-bilancio-2027",
+      "excerpt": "Con un emendamento alla manovra l’esecutivo prevede di ampliare l’accesso all’APE sociale, tagliando però i fondi...",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
+      "title": "Fratoianni confonde il calo dei prezzi e quello dell’inflazione",
+      "url": "https://pagellapolitica.it/articoli/fratoianni-calo-prezzi-inflazione",
+      "excerpt": "Secondo il segretario di Sinistra Italiana in Europa i prezzi stanno scendendo ovunque tranne che nel nostro Paese,...",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
       "title": "Futuro Nazionale sta scendendo nei sondaggi",
       "url": "https://pagellapolitica.it/articoli/sondaggi-novembre-2026",
       "excerpt": "Per il secondo mese di fila il partito di Vannacci ha perso voti ed è stato superato da Forza Italia",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
+      "title": "Il governo Meloni ha cambiato ancora le regole sulle concessioni balneari",
+      "url": "https://pagellapolitica.it/articoli/governo-meloni-cambio-regole-concessioni-balneari",
+      "excerpt": "È stato introdotto un nuovo sistema per accertare la scarsità delle spiagge, che potrebbe rendere più difficile per...",
       "publishedAt": "2026-12-03T00:00:00Z",
       "dateEvidence": "html:post-date"
     },
@@ -30,27 +51,6 @@
       "excerpt": "I leader del centrosinistra avevano promesso un accordo entro la fine di novembre, ma non è stato così per via...",
       "publishedAt": "2026-12-02T00:00:00Z",
       "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Il nuovo libro di Vannacci è pieno di inesattezze e teorie del complotto",
-      "url": "https://pagellapolitica.it/articoli/libro-vannacci-remigrazione-teorie-complotto",
-      "excerpt": "Dalla sostituzione etnica al turismo assistenziale, passando per il mito del “Paese del Bengodi” e la teoria del...",
-      "publishedAt": "2026-12-02T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Quali limiti hanno le dichiarazioni dei presidenti delle Camere",
-      "url": "https://pagellapolitica.it/articoli/limiti-dichiarazioni-presidenti-camere-la-russa",
-      "excerpt": "Dopo le parole di La Russa sulla Corte costituzionale, abbiamo fatto il punto sulle norme, i precedenti e sulle...",
-      "publishedAt": "2026-12-02T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Perché le pensioni si rivalutano e gli stipendi no",
-      "url": "https://pagellapolitica.it/articoli/adeguare-pensioni-stipendi-inflazione",
-      "excerpt": "Per il 2027 il governo vuole ridurre gli adeguamenti delle pensioni all’inflazione. Finora il sistema delle...",
-      "publishedAt": "2026-12-02T00:00:00Z",
-      "dateEvidence": "html:post-date"
     }
   ],
   "attempts": [
@@ -63,7 +63,19 @@
       "status": 200
     },
     {
+      "url": "https://pagellapolitica.it/articoli/pensioni-legge-di-bilancio-2027",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/fratoianni-calo-prezzi-inflazione",
+      "status": 200
+    },
+    {
       "url": "https://pagellapolitica.it/articoli/sondaggi-novembre-2026",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/governo-meloni-cambio-regole-concessioni-balneari",
       "status": 200
     },
     {
@@ -73,18 +85,6 @@
     {
       "url": "https://pagellapolitica.it/articoli/programma-campo-largo-ritardo",
       "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/libro-vannacci-remigrazione-teorie-complotto",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/limiti-dichiarazioni-presidenti-camere-la-russa",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/adeguare-pensioni-stipendi-inflazione",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 6,
   "datedCount": 6,
   "listingUrl": "https://pagellapolitica.it/articoli",
-  "durationSeconds": 5.24
+  "durationSeconds": 6.39
 }

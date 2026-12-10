@@ -4,7 +4,7 @@
   "sourceId": "corte-conti",
   "originUrl": "https://www.corteconti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-09T07:11:23.470063Z",
+  "collectedAt": "2026-12-10T01:08:45.129445Z",
   "status": "no_feed",
   "diagnosticCode": "parsing_error",
   "method": "crawl4ai",
@@ -40,7 +40,7 @@
       "status": 200
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=0bb468e3-5341-4156-8c42-5add01520a01",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=848cb07b-b157-40d9-9f24-7953218727e3",
       "status": 200
     },
     {
@@ -64,7 +64,7 @@
       "status": 200
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=0bb468e3-5341-4156-8c42-5add01520a01",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=848cb07b-b157-40d9-9f24-7953218727e3",
       "status": 200
     }
   ],
@@ -101,8 +101,8 @@
       "dates": []
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=0bb468e3-5341-4156-8c42-5add01520a01",
-      "title": "CONCORSO PUBBLICO, PER ESAMI, A N. 13 UNITÀ DI PERSONALE AMMINISTRATIVO APPARTENENTE ALL’AREA DEI FUNZIONARI - FAMIGLIA AMMINISTRATIVA E GIUSCONTABILE – CON ORIENTAMENTO GIURIDICO - DA INQUADRARE NEI RUOLI DEL PERSONALE DELLA CORTE DEI CONTI Leggi di più",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=848cb07b-b157-40d9-9f24-7953218727e3",
+      "title": "AGGIORNAMENTO FAQ SU QUESITI INERENTI AI BANDI PER IL RECLUTAMENTO DI ELEVATE PROFESSIONALITA', GIA' PUBBLICATE SUL PORTALE INPA Leggi di più",
       "h1": "Corte dei conti",
       "dates": []
     }
@@ -110,5 +110,5 @@
   "candidateCount": 12,
   "datedCount": 0,
   "listingUrl": "https://www.corteconti.it/",
-  "durationSeconds": 4.72
+  "durationSeconds": 4.73
 }

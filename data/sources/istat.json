@@ -4,17 +4,38 @@
   "sourceId": "istat",
   "originUrl": "https://www.istat.it/",
   "configuredFeedUrl": "https://www.istat.it/feed/",
-  "collectedAt": "2026-12-09T07:11:44.313473Z",
+  "collectedAt": "2026-12-10T01:09:03.400463Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.istat.it/feed/",
   "items": [
     {
+      "title": "CIG BD74203D05 – Servizi congressuali integrati per la realizzazione della XVI Conferenza Nazionale di Statistica",
+      "url": "https://www.istat.it/bando-di-gara/cig-bd74203d05-servizi-congressuali-integrati-per-la-realizzazione-della-xvi-conferenza-nazionale-di-statistica/",
+      "excerpt": "Online la delibera di affidamento",
+      "publishedAt": "2026-12-09T13:57:03Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "#IstatNewsletter",
+      "url": "https://www.istat.it/newsletter/online-istatnewsletter-la-newsletter-dellistat/",
+      "excerpt": "Online il numero 45 del 2026. Lascia la tua email e riceverai ogni lunedì tutti gli aggiornamenti del sito Istat",
+      "publishedAt": "2026-12-09T11:55:19Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Concorso pubblico a 46 posti di tecnologo di III livello professionale a tempo indeterminato (cod",
+      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
+      "excerpt": "Online l'esito delle prove orali del concorso pubblico per Tecnologo di III livello area C, sessione del 4 dicembre 2026",
+      "publishedAt": "2026-12-09T09:50:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
       "title": "Concorso pubblico a 54 posti di ricercatore di III livello professionale a tempo indeterminato (cod",
       "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-54-posti-di-ricercatore-di-iii-livello-professionale-a-tempo-indeterminato-cod-ric-iii-2025/",
-      "excerpt": "Online l'esito delle prove orali del concorso pubblico per Ricercatore di III livello area C",
-      "publishedAt": "2026-12-04T13:50:00Z",
+      "excerpt": "Online l'esito delle prove orali del concorso pubblico per Ricercatore di III livello area C , sessione del 4 dicembre 2026",
+      "publishedAt": "2026-12-09T09:50:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -39,13 +60,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Concorso pubblico a 46 posti di tecnologo di III livello professionale a tempo indeterminato (cod",
-      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
-      "excerpt": "Online la Delibera di nomina del componente aggiunto esperto in informatica per le aree C-H",
-      "publishedAt": "2026-12-03T17:55:06Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Analisi statistica del disagio socio-economico nella Città di Bari",
       "url": "https://www.istat.it/evento-territoriale/analisi-statistica-del-disagio-socio-economico-nella-citta-di-bari-strumenti-e-opportunita-per-la-policy-locale/",
       "excerpt": "A Bari il 17 dicembre focus dell'Istat sul disagio socio-economico: analisi e dati granulari per le politiche del territorio",
@@ -65,20 +79,6 @@
       "excerpt": "L’indagine sulle spese delle famiglie ha lo scopo di rilevare i comportamenti di spesa delle famiglie residenti in Italia",
       "publishedAt": "2026-12-03T17:13:05Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Nuove modalità di accesso alla classificazione ATECO",
-      "url": "https://www.istat.it/notizia/nuove-modalita-di-accesso-alla-classificazione-ateco/",
-      "excerpt": "L’Istat rende disponibili due nuovi strumenti per facilitare la consultazione e l’utilizzo della classificazione ATECO: In.ATECO e il Chatbot Smart ATECO",
-      "publishedAt": "2026-12-03T13:51:59Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Navigatore ATECO 2025",
-      "url": "https://www.istat.it/classificazione/navigatore-ateco-2025/",
-      "excerpt": "Rinnovato il navigatore ATECO 2025",
-      "publishedAt": "2026-12-03T12:12:52Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -92,5 +92,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 3.19
+  "durationSeconds": 3.33
 }

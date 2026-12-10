@@ -4,12 +4,19 @@
   "sourceId": "amnesty",
   "originUrl": "https://www.amnesty.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-09T07:11:11.030961Z",
+  "collectedAt": "2026-12-10T01:08:29.739191Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Il Premio Ambasciatori della coscienza 2026",
+      "url": "https://www.amnesty.it/il-premio-ambasciatori-della-coscienza-2026/",
+      "excerpt": "Il riconoscimento è stato assegnato a Wesam Hamada, alla Ong Al-Haq, a Francesca Albanese e all’attore e attivista Javier Bardem.",
+      "publishedAt": "2026-12-09T08:43:20Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Usa: eseguita la condanna a morte di Nidal Hasan",
       "url": "https://www.amnesty.it/usa-eseguita-la-condanna-a-morte-di-nidal-hasan/",
@@ -35,6 +42,10 @@
       "status": 200
     },
     {
+      "url": "https://www.amnesty.it/appelli/arabia-saudita-yusuf-al-manasif-rischia-lesecuzione/",
+      "status": 200
+    },
+    {
       "url": "https://www.amnesty.it/appelli/marocco-liberta-per-attivista-saharawi/",
       "status": 200
     },
@@ -43,7 +54,7 @@
       "status": 200
     },
     {
-      "url": "https://www.amnesty.it/appelli/iran-ricercatore-universitario-rischia-la-pena-morte/",
+      "url": "https://www.amnesty.it/il-premio-ambasciatori-della-coscienza-2026/",
       "status": 200
     },
     {
@@ -53,14 +64,16 @@
     {
       "url": "https://www.amnesty.it/lo-spyware-contro-giorgia-linardi-e-una-grave-violazione-dei-diritti-umani/",
       "status": 200
-    },
-    {
-      "url": "https://www.amnesty.it/cop31-fermata-la-carta-degli-inquinatori/",
-      "status": 200
     }
   ],
-  "message": "2 notizie recenti con data verificata; copertura parziale.",
+  "message": "3 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
+    {
+      "url": "https://www.amnesty.it/appelli/arabia-saudita-yusuf-al-manasif-rischia-lesecuzione/",
+      "title": "ARABIA SAUDITA: YUSUF AL-MANASIF RISCHIA L’ESECUZIONE Firma ora",
+      "h1": "ARABIA SAUDITA: YUSUF AL-MANASIF RISCHIA L’ESECUZIONE",
+      "dates": []
+    },
     {
       "url": "https://www.amnesty.it/appelli/marocco-liberta-per-attivista-saharawi/",
       "title": "Marocco/Sahara Occidentale: libertà per attivista Saharawi Firma ora",
@@ -72,16 +85,10 @@
       "title": "Chiediamo i codici identificativi per le forze di polizia Firma ora",
       "h1": "Chiediamo i codici identificativi per le forze di polizia",
       "dates": []
-    },
-    {
-      "url": "https://www.amnesty.it/appelli/iran-ricercatore-universitario-rischia-la-pena-morte/",
-      "title": "Salviamo Ahmad dalla pena di morte Firma ora",
-      "h1": "Salviamo Ahmad dalla pena di morte",
-      "dates": []
     }
   ],
   "candidateCount": 12,
   "datedCount": 3,
   "listingUrl": "https://www.amnesty.it/",
-  "durationSeconds": 6.08
+  "durationSeconds": 6.98
 }

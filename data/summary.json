@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T07:12:27.478889+00:00",
+  "generatedAt": "2026-12-10T01:09:49.728092+00:00",
   "sourceCount": 67,
-  "ok": 36,
-  "items": 152,
+  "ok": 37,
+  "items": 157,
   "results": [
     {
       "sourceId": "amnesty",
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "2 notizie recenti con data verificata; copertura parziale.",
+      "message": "3 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 3,
-      "itemCount": 2
+      "itemCount": 3
     },
     {
       "sourceId": "ap-news",
@@ -117,13 +117,13 @@
     },
     {
       "sourceId": "confcommercio",
-      "status": "blocked",
-      "method": "html",
-      "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
-      "candidateCount": null,
-      "datedCount": null,
-      "itemCount": 0
+      "status": "ok",
+      "method": "trafilatura",
+      "diagnosticCode": null,
+      "message": "4 notizie recenti con data verificata; copertura parziale.",
+      "candidateCount": 12,
+      "datedCount": 5,
+      "itemCount": 4
     },
     {
       "sourceId": "confindustria",
@@ -161,7 +161,7 @@
       "method": "crawl4ai",
       "diagnosticCode": "parsing_error",
       "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
-      "candidateCount": 2,
+      "candidateCount": 1,
       "datedCount": 0,
       "itemCount": 0
     },
@@ -330,10 +330,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "4 notizie recenti con data verificata; copertura parziale.",
+      "message": "6 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 6,
-      "itemCount": 4
+      "itemCount": 6
     },
     {
       "sourceId": "ingv",
@@ -369,8 +369,8 @@
       "sourceId": "iss",
       "status": "error",
       "method": "html",
-      "diagnosticCode": "robots_unavailable",
-      "message": "robots.txt non verificabile",
+      "diagnosticCode": "connection_error",
+      "message": "ConnectionError",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -443,7 +443,7 @@
       "message": "Titoli, link e date di pubblicazione verificati nelle schede ufficiali delle notizie.",
       "candidateCount": null,
       "datedCount": 3,
-      "itemCount": 2
+      "itemCount": 1
     },
     {
       "sourceId": "mef",
@@ -472,7 +472,7 @@
       "diagnosticCode": null,
       "message": "5 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
-      "datedCount": 5,
+      "datedCount": 6,
       "itemCount": 5
     },
     {
@@ -480,10 +480,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "3 notizie recenti con data verificata; copertura parziale.",
+      "message": "1 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 8,
       "datedCount": 6,
-      "itemCount": 3
+      "itemCount": 1
     },
     {
       "sourceId": "pagella-politica",
@@ -591,7 +591,7 @@
       "method": "html",
       "diagnosticCode": "access_restricted",
       "message": "Verifica interattiva richiesta",
-      "candidateCount": 11,
+      "candidateCount": 12,
       "datedCount": 0,
       "itemCount": 0
     },
@@ -650,10 +650,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "0 notizie recenti con data verificata; copertura parziale.",
+      "message": "1 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 1,
-      "itemCount": 0
+      "itemCount": 1
     },
     {
       "sourceId": "tgr-lombardia",

@@ -4,17 +4,17 @@
   "sourceId": "breaking-italy",
   "originUrl": "https://breakingitaly.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-09T07:11:11.547466Z",
+  "collectedAt": "2026-12-10T01:08:30.267995Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "In Israele Gadi Eisenkot ha formato un nuovo governo",
-      "url": "https://breakingitaly.it/newsletter/in-israele-gadi-eisenkot-ha-formato-un-nuovo-governo",
-      "excerpt": "In Israele Gadi Eisenkot ha formato un nuovo governo",
-      "publishedAt": "2026-12-07T00:00:00Z",
+      "title": "Il partito di estrema destra AfD conquista il potere in Sassonia-Anhalt",
+      "url": "https://breakingitaly.it/newsletter/il-partito-di-estrema-destra-afd-conquista-il-potere-in-sassonia-anhalt",
+      "excerpt": "Il partito di estrema destra AfD conquista il potere in Sassonia-Anhalt",
+      "publishedAt": "2026-12-09T00:00:00Z",
       "dateEvidence": "html:newsletter-publication"
     }
   ],
@@ -32,7 +32,7 @@
       "status": 200
     },
     {
-      "url": "https://breakingitaly.it/newsletter/in-israele-gadi-eisenkot-ha-formato-un-nuovo-governo",
+      "url": "https://breakingitaly.it/newsletter/il-partito-di-estrema-destra-afd-conquista-il-potere-in-sassonia-anhalt",
       "status": 200
     },
     {
@@ -96,5 +96,5 @@
   "candidateCount": 12,
   "datedCount": 1,
   "listingUrl": "https://breakingitaly.it/",
-  "durationSeconds": 5.27
+  "durationSeconds": 5.52
 }

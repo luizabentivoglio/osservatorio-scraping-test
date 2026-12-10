@@ -4,7 +4,7 @@
   "sourceId": "oxfam",
   "originUrl": "https://www.oxfamitalia.org/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-09T07:11:55.175166Z",
+  "collectedAt": "2026-12-10T01:09:15.693330Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -15,20 +15,6 @@
       "url": "https://www.oxfamitalia.org/la-terra-ci-chiama-il-5-dicembre-scendiamo-in-piazza/",
       "excerpt": "Il 5 dicembre siamo in Piazza del Popolo a Roma per “La Terra chiamò”, per chiedere giustizia climatica",
       "publishedAt": "2026-12-02T07:00:03Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Violenza di genere: perché è una questione globale",
-      "url": "https://www.oxfamitalia.org/violenza-di-genere/",
-      "excerpt": "Cos’è la violenza di genere, quali forme assume e quanto è diffusa nel mondo e in Italia. Le leggi, i dati e cosa serve per fermarla.",
-      "publishedAt": "2026-11-25T11:51:19Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "RENDIAMO VISIBILI LE DISUGUAGLIANZE CHE ALIMENTANO LA VIOLENZA DI GENERE",
-      "url": "https://www.oxfamitalia.org/rendiamo-visibili-le-disuguaglianze-che-alimentano-la-violenza-di-genere/",
-      "excerpt": "In occasione del 25 novembre, Oxfam accende una luce sul legame tra lavoro di cura e prevenzione della violenza di genere.",
-      "publishedAt": "2026-11-25T08:40:33Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -66,10 +52,10 @@
       "status": 200
     }
   ],
-  "message": "3 notizie recenti con data verificata; copertura parziale.",
+  "message": "1 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 8,
   "datedCount": 6,
   "listingUrl": "https://www.oxfamitalia.org/news/",
-  "durationSeconds": 3.7
+  "durationSeconds": 3.87
 }

@@ -4,7 +4,7 @@
   "sourceId": "libera",
   "originUrl": "https://www.libera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-09T07:11:49.082148Z",
+  "collectedAt": "2026-12-10T01:09:08.913807Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "html",
@@ -15,13 +15,6 @@
       "url": "https://www.libera.it/it-schede-2883-corruzione_italia_sotto_mazzetta",
       "excerpt": "Un'inchiesta ogni tre giorni, un indagato ogni nove ore. Il monitoraggio di Libera: 907 persone indagate, 43 procure coinvolte in 16 regioni italiane.",
       "publishedAt": "2026-12-08T00:00:00Z",
-      "dateEvidence": "html:dated-news-card"
-    },
-    {
-      "title": "Marsiglia, dove l’Europa prova a non lasciare soli i suoi quartieri",
-      "url": "https://www.libera.it/it-schede-2881-marsiglia_dove_l_europa_prova_a_non_lasciare_soli_i_suoi_quartieri",
-      "excerpt": "La seconda edizione del CHANCE Forum, l'incontro annuale della rete europea impegnata contro la criminalità organizzata e la corruzione",
-      "publishedAt": "2026-11-26T00:00:00Z",
       "dateEvidence": "html:dated-news-card"
     }
   ],
@@ -38,5 +31,5 @@
   "message": "Titoli, link e date di pubblicazione verificati nelle schede ufficiali delle notizie.",
   "datedCount": 3,
   "listingUrl": "https://www.libera.it/",
-  "durationSeconds": 2.89
+  "durationSeconds": 2.94
 }

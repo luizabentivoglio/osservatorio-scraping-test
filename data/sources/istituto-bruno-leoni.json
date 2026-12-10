@@ -4,12 +4,19 @@
   "sourceId": "istituto-bruno-leoni",
   "originUrl": "https://www.brunoleoni.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-09T07:11:46.156574Z",
+  "collectedAt": "2026-12-10T01:09:06.156273Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "L’iper regolamentazione zavorra l’industria europea",
+      "url": "https://www.brunoleoni.it/liper-regolamentazione-zavorra-lindustria-europea/",
+      "excerpt": "Le imprese sanno fare il proprio mestiere: non hanno bisogno che sia la politica a imbeccarle",
+      "publishedAt": "2026-12-09T14:44:50Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Chi verifica i vantaggi della gestione pubblica",
       "url": "https://www.brunoleoni.it/chi-verifica-i-vantaggi-della-gestione-pubblica/",
@@ -22,13 +29,6 @@
       "url": "https://www.brunoleoni.it/la-svizzera-neutrale-in-una-crisi-di-identita/",
       "excerpt": "Il referendum che ha bocciato una neutralità più rigida evidenzia l'allontanamento dalle radici di una piccola nazione di montagna diventata grande commerciando con tutti",
       "publishedAt": "2026-12-07T10:55:50Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Province a bagnomaria ma va rivisto anche il ruolo delle regioni",
-      "url": "https://www.brunoleoni.it/province-a-bagnomaria-ma-va-rivisto-anche-il-ruolo-delle-regioni/",
-      "excerpt": "Per trent’anni sono state viste come simbolo di spesa pubblica e il funerale non è mai stato celebrato. La politica dovrebbe ragionare su tutti gli enti locali",
-      "publishedAt": "2026-12-07T10:44:34Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
@@ -61,15 +61,15 @@
       "status": 200
     },
     {
+      "url": "https://www.brunoleoni.it/liper-regolamentazione-zavorra-lindustria-europea/",
+      "status": 200
+    },
+    {
       "url": "https://www.brunoleoni.it/chi-verifica-i-vantaggi-della-gestione-pubblica/",
       "status": 200
     },
     {
       "url": "https://www.brunoleoni.it/la-svizzera-neutrale-in-una-crisi-di-identita/",
-      "status": 200
-    },
-    {
-      "url": "https://www.brunoleoni.it/province-a-bagnomaria-ma-va-rivisto-anche-il-ruolo-delle-regioni/",
       "status": 200
     }
   ],
@@ -85,5 +85,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.brunoleoni.it/",
-  "durationSeconds": 5.68
+  "durationSeconds": 6.43
 }

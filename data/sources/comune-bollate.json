@@ -4,12 +4,19 @@
   "sourceId": "comune-bollate",
   "originUrl": "https://comune.bollate.mi.it/it/news",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-09T07:11:17.112757Z",
+  "collectedAt": "2026-12-10T01:08:36.725224Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "IMU, aggiornamento sulle scadenze",
+      "url": "https://comune.bollate.mi.it/it/news/imu",
+      "excerpt": "Sito ufficiale Comune di Bollate",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "dateEvidence": "html:news-date-label"
+    },
     {
       "title": "Polizia Locale, tre interventi sul territorio",
       "url": "https://comune.bollate.mi.it/it/news/polizia-locale-2094902",
@@ -44,13 +51,6 @@
       "excerpt": "Sito ufficiale Comune di Bollate",
       "publishedAt": "2026-12-01T00:00:00Z",
       "dateEvidence": "html:news-date-label"
-    },
-    {
-      "title": "Carta “Dedicata a te: pubblicata la graduatoria dei benificiari",
-      "url": "https://comune.bollate.mi.it/it/news/carta-dedicata-a-te-2051258-2072550",
-      "excerpt": "Sito ufficiale Comune di Bollate",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "dateEvidence": "html:news-date-label"
     }
   ],
   "attempts": [
@@ -60,6 +60,10 @@
     },
     {
       "url": "https://comune.bollate.mi.it/it/news",
+      "status": 200
+    },
+    {
+      "url": "https://comune.bollate.mi.it/it/news/imu",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://comune.bollate.mi.it/it/news/consiglio-ragazzi-2089302-2092716",
       "status": 200
-    },
-    {
-      "url": "https://comune.bollate.mi.it/it/news/carta-dedicata-a-te-2051258-2072550",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comune.bollate.mi.it/it/news",
-  "durationSeconds": 4.3
+  "durationSeconds": 5.0
 }

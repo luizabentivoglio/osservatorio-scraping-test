@@ -4,24 +4,24 @@
   "sourceId": "coldiretti",
   "originUrl": "https://www.coldiretti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-09T07:11:16.656639Z",
+  "collectedAt": "2026-12-10T01:08:35.855896Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "Natale, la statuina del Presepe 2026 rappresenta l'incontro tra talento umano e intelligenza artificiale",
+      "url": "https://www.coldiretti.it/economia/natale-la-statuina-del-presepe-2026-rappresenta-lincontro-tra-talento-umano-e-intelligenza-artificiale",
+      "excerpt": "Consegnata al presidente della CEI, cardinal Zuppi, da Fondazione Symbola, Confartigianato e Coldiretti, con il patrocinio di Avvenire",
+      "publishedAt": "2026-12-09T14:01:51Z",
+      "dateEvidence": "meta:article:published_time"
+    },
+    {
       "title": "Ue: il 10 dicembre migliaia di agricoltori in piazza a Bruxelles per fermare la proteina artificiale",
       "url": "https://www.coldiretti.it/economia/ue-il-10-dicembre-migliaia-di-agricoltori-in-piazza-a-bruxelles-per-fermare-la-proteina-artificiale",
       "excerpt": "La Commissione europea fermi l’autorizzazione di Solein, la proteina artificiale che vuole uccidere l'agricoltura",
       "publishedAt": "2026-12-07T09:27:23Z",
-      "dateEvidence": "meta:article:published_time"
-    },
-    {
-      "title": "Immacolata, in 650mila scelgono l'agriturismo per il ponte",
-      "url": "https://www.coldiretti.it/economia/immacolata-650mila-scelgono-lagriturismo-per-il-ponte",
-      "excerpt": "Vince la vacanza di prossimità. Toscana in testa alle preferenze, cresce il turismo esperienziale legato alle produzioni agricole",
-      "publishedAt": "2026-12-04T09:00:49Z",
       "dateEvidence": "meta:article:published_time"
     }
   ],
@@ -39,10 +39,6 @@
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/immacolata-650mila-scelgono-lagriturismo-per-il-ponte",
-      "status": 200
-    },
-    {
       "url": "https://www.coldiretti.it/economia/ue-da-mercati-contadini-e-fattorie-sociali-multifunzionalita-vale-14-miliardi",
       "status": 200
     },
@@ -57,6 +53,10 @@
     {
       "url": "https://www.coldiretti.it/economia/salute-non-fermare-i-cibi-ultraformulati-e-un-crimine-contro-lumanita",
       "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/natale-la-statuina-del-presepe-2026-rappresenta-lincontro-tra-talento-umano-e-intelligenza-artificiale",
+      "status": 200
     }
   ],
   "message": "2 notizie recenti con data verificata; copertura parziale.",
@@ -64,5 +64,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.coldiretti.it/",
-  "durationSeconds": 17.29
+  "durationSeconds": 9.47
 }

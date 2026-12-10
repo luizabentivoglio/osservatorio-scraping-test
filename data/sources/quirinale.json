@@ -4,7 +4,7 @@
   "sourceId": "quirinale",
   "originUrl": "https://www.quirinale.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-09T07:12:07.016358Z",
+  "collectedAt": "2026-12-10T01:09:27.877300Z",
   "status": "blocked",
   "diagnosticCode": "access_restricted",
   "method": "html",
@@ -20,6 +20,14 @@
       "status": 200
     },
     {
+      "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-ha-adottato-due-provvedimenti-clemenza-individuale-1",
+      "status": 200
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-incontra-giovani-sopravvissuti-tragedia-crans-montana",
+      "status": 200
+    },
+    {
       "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-giordania-per-conferenza-alto-livello-diritto-internazionale-umanitario-1",
       "status": 200
     },
@@ -32,14 +40,6 @@
       "status": 200
     },
     {
-      "url": "https://www.quirinale.it/it/notizie/mattarella-presentazione-60-rapporto-censis",
-      "status": 200
-    },
-    {
-      "url": "https://www.quirinale.it/it/notizie/quirinale-rappresentanza-partecipanti-xx-world-summit-of-nobel-laureates-for-peace",
-      "status": 200
-    },
-    {
       "url": "https://www.quirinale.it/it/notizie/nostra-repubblica-compie-ottant-anni-1",
       "status": 200
     }
@@ -47,8 +47,38 @@
   "message": "Verifica interattiva richiesta",
   "candidateSamples": [
     {
+      "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-ha-adottato-due-provvedimenti-clemenza-individuale-1",
+      "title": "Il Presidente Mattarella ha adottato due provvedimenti di clemenza individuale Il Presidente della Repubblica Sergio Mattarella ha firmato – ai sensi di quanto previsto dall’art. 87 comma 11 della Costituzione – due decreti di grazia, in ordine ai quali il Ministro della Giustizia a conclusione dell",
+      "h1": "Il Presidente Mattarella ha adottato due provvedimenti di clemenza individuale",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "date-label"
+          ],
+          "text": "Roma, 09/12/2026 (II mandato)",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-incontra-giovani-sopravvissuti-tragedia-crans-montana",
+      "title": "Il Presidente della Repubblica Sergio Mattarella in occasione dell'incontro con i giovani sopravvissuti alla tragedia di Crans Montana e con i familiari dei giovani deceduti",
+      "h1": "Il Presidente Mattarella incontra i giovani sopravvissuti alla tragedia di Crans Montana",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "date-label"
+          ],
+          "text": "Roma, 09/12/2026 (II mandato)",
+          "datetime": null
+        }
+      ]
+    },
+    {
       "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-giordania-per-conferenza-alto-livello-diritto-internazionale-umanitario-1",
-      "title": "Il Presidente Mattarella in Giordania per la Conferenza di Alto livello sul Diritto Internazionale Umanitario Il Presidente della Repubblica, Sergio Mattarella, ha partecipato in Giordania alla Conferenza di Alto Livello sul Diritto Internazionale Umanitario “Humanity in War”. La Conferenza è nata n",
+      "title": "Il Presidente della Repubblica Sergio Mattarella in occasione del suo discorso alla Conferenza di Alto Livello sul Diritto Internazionale Umanitario “Humanity in War”",
       "h1": "Il Presidente Mattarella in Giordania per la Conferenza di Alto livello sul Diritto Internazionale Umanitario",
       "dates": [
         {
@@ -92,100 +122,6 @@
       ]
     },
     {
-      "url": "https://www.quirinale.it/it/notizie/mattarella-presentazione-60-rapporto-censis",
-      "title": "Il Presidente della Repubblica Sergio Mattarella in occasione della presentazione del 60° Rapporto del Censis sulla situazione sociale del Paese",
-      "h1": "Mattarella alla presentazione del 60° Rapporto Censis",
-      "dates": [
-        {
-          "tag": "span",
-          "class": [
-            "data-luogo"
-          ],
-          "text": "Roma, 04/12/2026 (II mandato)",
-          "datetime": null
-        },
-        {
-          "tag": "span",
-          "class": [
-            "data-luogo"
-          ],
-          "text": "Roma, 04/12/2026 (II mandato)",
-          "datetime": null
-        },
-        {
-          "tag": "span",
-          "class": [
-            "data-luogo"
-          ],
-          "text": "Roma, 04/12/2026 (II mandato)",
-          "datetime": null
-        },
-        {
-          "tag": "span",
-          "class": [
-            "data-luogo"
-          ],
-          "text": "Roma, 04/12/2026 (II mandato)",
-          "datetime": null
-        },
-        {
-          "tag": "span",
-          "class": [
-            "data-luogo"
-          ],
-          "text": "Roma, 04/12/2026 (II mandato)",
-          "datetime": null
-        },
-        {
-          "tag": "span",
-          "class": [
-            "data-luogo"
-          ],
-          "text": "Roma, 04/12/2026 (II mandato)",
-          "datetime": null
-        },
-        {
-          "tag": "span",
-          "class": [
-            "data-luogo"
-          ],
-          "text": "Roma, 04/12/2026 (II mandato)",
-          "datetime": null
-        },
-        {
-          "tag": "span",
-          "class": [
-            "data-luogo"
-          ],
-          "text": "Roma, 04/12/2026 (II mandato)",
-          "datetime": null
-        },
-        {
-          "tag": "p",
-          "class": [
-            "date-label"
-          ],
-          "text": "Roma, 04/12/2026 (II mandato)",
-          "datetime": null
-        }
-      ]
-    },
-    {
-      "url": "https://www.quirinale.it/it/notizie/quirinale-rappresentanza-partecipanti-xx-world-summit-of-nobel-laureates-for-peace",
-      "title": "Il Presidente Sergio Mattarella saluta Giorgio Parisi, Premio Nobel per la fisica 2021, Oscar Arias Sanchez, Premio Nobel per la Pace 1987, Josè Ramos Horta, Presmio Nobel per la Pace 1996 e S.E.R. Mons. Vincenzo Paglia, Arcivescovo, al termine dell'incontro con una rappresentanza di partecipanti al",
-      "h1": "Al Quirinale una rappresentanza dei partecipanti al XX World Summit of Nobel Laureates for Peace",
-      "dates": [
-        {
-          "tag": "p",
-          "class": [
-            "date-label"
-          ],
-          "text": "Roma, 03/12/2026 (II mandato)",
-          "datetime": null
-        }
-      ]
-    },
-    {
       "url": "https://www.quirinale.it/it/notizie/nostra-repubblica-compie-ottant-anni-1",
       "title": "I Volti della Repubblica",
       "h1": "La nostra Repubblica compie Ottant’anni",
@@ -201,8 +137,8 @@
       ]
     }
   ],
-  "candidateCount": 11,
+  "candidateCount": 12,
   "datedCount": 0,
   "listingUrl": "https://www.quirinale.it/",
-  "durationSeconds": 3.81
+  "durationSeconds": 4.03
 }

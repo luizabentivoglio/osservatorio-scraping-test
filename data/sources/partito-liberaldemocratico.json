@@ -4,12 +4,26 @@
   "sourceId": "partito-liberaldemocratico",
   "originUrl": "https://partitoliberaldemocratico.com/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-09T07:11:59.491028Z",
+  "collectedAt": "2026-12-10T01:09:20.115595Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Siamo lieti di accogliere nella comunità del Partito Liberaldemocratico il movim",
+      "url": "https://partitoliberaldemocratico.com/siamo-lieti-di-accogliere-nella-comunita-del-partito-liberaldemocratico-il-movim/",
+      "excerpt": "Siamo lieti di accogliere nella comunità del Partito Liberaldemocratico il movim Partito Liberaldemocratico",
+      "publishedAt": "2026-12-09T16:47:59Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Tutti hanno sempre promesso “meno tasse”. E non le abbiamo mai avute. Noi del Pa",
+      "url": "https://partitoliberaldemocratico.com/tutti-hanno-sempre-promesso-meno-tasse-e-non-le-abbiamo-mai-avute-noi-del-pa/",
+      "excerpt": "Tutti hanno sempre promesso “meno tasse”. E non le abbiamo mai avute. Noi del Pa Partito Liberaldemocratico",
+      "publishedAt": "2026-12-09T08:55:04Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Stasera il nuovo numero della del Partito Liberaldemocratico: iniziative, attivi",
       "url": "https://partitoliberaldemocratico.com/stasera-il-nuovo-numero-della-del-partito-liberaldemocratico-iniziative-attivi/",
@@ -23,20 +37,6 @@
       "excerpt": "Da una parte sedici definizioni che riassumono le nostre proposte su imprese, ri Partito Liberaldemocratico",
       "publishedAt": "2026-12-06T13:35:22Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Il governo fissa i prezzi per vent’anni e lascia senza gara le concessioni scadu",
-      "url": "https://partitoliberaldemocratico.com/il-governo-fissa-i-prezzi-per-ventanni-e-lascia-senza-gara-le-concessioni-scadu/",
-      "excerpt": "Il governo fissa i prezzi per vent’anni e lascia senza gara le concessioni scadu Partito Liberaldemocratico",
-      "publishedAt": "2026-12-05T14:15:48Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Benvenuto Claudio Mereghetti Preside di un liceo dopo una lunga carriera nella s",
-      "url": "https://partitoliberaldemocratico.com/benvenuto-claudio-mereghetti-preside-di-un-liceo-dopo-una-lunga-carriera-nella-s/",
-      "excerpt": "Benvenuto Claudio Mereghetti Preside di un liceo dopo una lunga carriera nella s Partito Liberaldemocratico",
-      "publishedAt": "2026-12-03T16:13:53Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -49,19 +49,19 @@
       "status": 200
     },
     {
+      "url": "https://partitoliberaldemocratico.com/siamo-lieti-di-accogliere-nella-comunita-del-partito-liberaldemocratico-il-movim/",
+      "status": 200
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/tutti-hanno-sempre-promesso-meno-tasse-e-non-le-abbiamo-mai-avute-noi-del-pa/",
+      "status": 200
+    },
+    {
       "url": "https://partitoliberaldemocratico.com/stasera-il-nuovo-numero-della-del-partito-liberaldemocratico-iniziative-attivi/",
       "status": 200
     },
     {
       "url": "https://partitoliberaldemocratico.com/da-una-parte-sedici-definizioni-che-riassumono-le-nostre-proposte-su-imprese-ri/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/il-governo-fissa-i-prezzi-per-ventanni-e-lascia-senza-gara-le-concessioni-scadu/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/benvenuto-claudio-mereghetti-preside-di-un-liceo-dopo-una-lunga-carriera-nella-s/",
       "status": 200
     },
     {
@@ -91,5 +91,5 @@
   "candidateCount": 9,
   "datedCount": 4,
   "listingUrl": "https://partitoliberaldemocratico.com/",
-  "durationSeconds": 3.81
+  "durationSeconds": 3.6
 }

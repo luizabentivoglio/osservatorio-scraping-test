@@ -4,7 +4,7 @@
   "sourceId": "commissione-europea",
   "originUrl": "https://commission.europa.eu/news-and-media_en",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-09T07:11:16.822812Z",
+  "collectedAt": "2026-12-10T01:08:35.858421Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -54,26 +54,26 @@
         {
           "tag": "time",
           "class": [],
-          "text": "2 December 2026",
-          "datetime": "2026-12-02T12:00:00Z"
+          "text": "20 November 2026",
+          "datetime": "2026-11-20T12:00:00Z"
         },
         {
           "tag": "time",
           "class": [],
-          "text": "2 December 2026",
-          "datetime": "2026-12-02T12:00:00Z"
+          "text": "15 September 2026",
+          "datetime": "2026-09-15T12:00:00Z"
         },
         {
           "tag": "time",
           "class": [],
-          "text": "25 November 2026",
-          "datetime": "2026-11-25T12:00:00Z"
+          "text": "22 July 2026",
+          "datetime": "2026-07-22T12:00:00Z"
         },
         {
           "tag": "time",
           "class": [],
-          "text": "24 November 2026",
-          "datetime": "2026-11-24T12:00:00Z"
+          "text": "5 March 2026",
+          "datetime": "2026-03-05T12:00:00Z"
         },
         {
           "tag": "div",
@@ -139,20 +139,20 @@
         {
           "tag": "time",
           "class": [],
-          "text": "8 December 2026",
-          "datetime": "2026-12-08T12:00:00Z"
+          "text": "9 December 2026",
+          "datetime": "2026-12-09T12:00:00Z"
         },
         {
           "tag": "time",
           "class": [],
-          "text": "8 December 2026",
-          "datetime": "2026-12-08T12:00:00Z"
+          "text": "9 December 2026",
+          "datetime": "2026-12-09T12:00:00Z"
         },
         {
           "tag": "time",
           "class": [],
-          "text": "8 December 2026",
-          "datetime": "2026-12-08T12:00:00Z"
+          "text": "9 December 2026",
+          "datetime": "2026-12-09T12:00:00Z"
         }
       ]
     },
@@ -172,5 +172,5 @@
   "candidateCount": 4,
   "datedCount": 1,
   "listingUrl": "https://commission.europa.eu/news-and-media_en",
-  "durationSeconds": 3.14
+  "durationSeconds": 2.95
 }

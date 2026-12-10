@@ -4,12 +4,19 @@
   "sourceId": "osservatorio-cpi",
   "originUrl": "https://osservatoriocpi.unicatt.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-09T07:11:55.020552Z",
+  "collectedAt": "2026-12-10T01:09:15.690601Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Spesa sanitaria, finanziamento del SSN e disavanzi regionali",
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/spesa-sanitaria-finanziamento-del-ssn-e-disavanzi-regionali.html",
+      "excerpt": "Il dibattito sull’adeguatezza del finanziamento del Servizio sanitario nazionale (SSN) si è intensificato con la presentazione del disegno di legge di bilancio per il 2027. Il divario tra spesa sanitaria pubblica e finanziamento ordinario non misura i disavanzi regionali, la cui evoluzione merita un attento monitoraggi",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "dateEvidence": "html:article-header"
+    },
     {
       "title": "Europa in declino? Cosa ci dicono gli indicatori di benessere",
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/europa-in-declino-cosa-ci-dicono-gli-indicatori-di-benessere.html",
@@ -37,13 +44,6 @@
       "excerpt": "Le proposte di imposte patrimoniali di AVS, PD, M5S e CGIL presentano caratteristiche e stime di gettito diverse. Le stime sono basate, in alcuni casi, su dati vecchi di 10 anni e presentano un elevato grado di incertezza sulla platea dei contribuenti coinvolti. L’introduzione di una nuova tassa presenta alcune critici",
       "publishedAt": "2026-11-27T00:00:00Z",
       "dateEvidence": "html:article-header"
-    },
-    {
-      "title": "ZES: incentivi territoriali, semplificazioni per tutti?",
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/zes-incentivi-terriitoriali-semplificazioni-per-tutti.html",
-      "excerpt": "A quasi tre anni dalla sua introduzione, il perimetro della ZES Unica si è notevolmente ampliato. Per valutarne l’efficacia occorre però stabilire quanti investimenti siano effettivamente aggiuntivi rispetto a quelli che sarebbero stati realizzati comunque e distinguere tra incentivi e semplificazioni.",
-      "publishedAt": "2026-11-26T00:00:00Z",
-      "dateEvidence": "html:article-header"
     }
   ],
   "attempts": [
@@ -53,6 +53,10 @@
     },
     {
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni.html",
+      "status": 200
+    },
+    {
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/spesa-sanitaria-finanziamento-del-ssn-e-disavanzi-regionali.html",
       "status": 200
     },
     {
@@ -79,13 +83,7 @@
   "message": "5 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
-  "datedCount": 5,
+  "datedCount": 6,
   "listingUrl": "https://osservatoriocpi.unicatt.it/pubblicazioni.html",
-  "durationSeconds": 5.93,
-  "attemptErrors": [
-    {
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/spesa-sanitaria-finanziamento-del-ssn-e-disavanzi-regionali.html",
-      "code": "connection_error"
-    }
-  ]
+  "durationSeconds": 6.65
 }
