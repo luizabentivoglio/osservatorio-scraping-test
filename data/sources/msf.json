@@ -4,12 +4,19 @@
   "sourceId": "msf",
   "originUrl": "https://www.medicisenzafrontiere.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T01:09:11.855521Z",
+  "collectedAt": "2026-12-10T17:20:34.011417Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Rotta atlantica, MSF: “In 2 mesi assistite oltre 12.000 persone in Senegal e Mauritania”",
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/rotta-atlantica-msf-2-mesi-assistite-oltre-12-000-persone-senegal-mauritania/",
+      "excerpt": "Oltre 12.000 persone migranti sono state assistite dai team di Medici Senza Frontiere a Dakar, in Senegal, e a Nouadhibou, in Mauritania in soli 2 mesi, dal 1° ottobre a fine novembre. Assistenza medica e umanitaria sulla rotta migratoria atlantica Le 12.000 persone, tra cui 969 donne e 980 minori, stavano tentando di ",
+      "publishedAt": "2026-12-09T16:38:20Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Gaza, MSF: “Disidratazione, diarrea, scabbia, malattie infettive: accesso all’acqua utilizzato come arma contro la popolazione”",
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/gaza-msf-disidratazione-diarrea-scabbia-malattie-infettive-accesso-acqua-utilizzato-arma-contro-popolazione/",
@@ -44,13 +51,6 @@
       "excerpt": "A Gaza, migliaia di palestinesi affrontano il quarto inverno consecutivo in rifugi sovraffollati e danneggiati, senza adeguata protezione dal freddo e dalla pioggia. Le conseguenze del blocco israeliano Denunciamo il protrarsi del blocco israeliano, che espone la popolazione a condizioni di vita catastrofiche e aumenta",
       "publishedAt": "2026-12-02T16:42:23Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "HIV/MSF: “L’accesso al lenacapavir non può dipendere dalle decisioni di Gilead”",
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/hiv-msf-laccesso-al-lenacapavir-non-puo-dipendere-dalle-decisioni-di-gilead/",
-      "excerpt": "In occasione della Giornata mondiale contro l’AIDS, che ricorre domani, 1° dicembre, Medici Senza Frontiere torna a chiedere che il lenacapavir, un farmaco altamente efficace per la prevenzione dell’HIV, sia reso accessibile a un numero maggiore di persone in tutto il mondo. Un'innovazione ostacolata da prezzi inaccess",
-      "publishedAt": "2026-11-30T16:21:55Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -60,6 +60,10 @@
     },
     {
       "url": "https://www.medicisenzafrontiere.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/rotta-atlantica-msf-2-mesi-assistite-oltre-12-000-persone-senegal-mauritania/",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/inverno-gaza-msf-curati-8-000-pazienti-infezioni-respiratorie-revocare-blocco-aiuti/",
       "status": 200
-    },
-    {
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/hiv-msf-laccesso-al-lenacapavir-non-puo-dipendere-dalle-decisioni-di-gilead/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.medicisenzafrontiere.it/",
-  "durationSeconds": 3.58
+  "durationSeconds": 4.05
 }

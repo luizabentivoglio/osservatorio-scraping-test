@@ -4,24 +4,38 @@
   "sourceId": "coldiretti",
   "originUrl": "https://www.coldiretti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T01:08:35.855896Z",
+  "collectedAt": "2026-12-10T17:19:57.465994Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Natale, la statuina del Presepe 2026 rappresenta l'incontro tra talento umano e intelligenza artificiale",
-      "url": "https://www.coldiretti.it/economia/natale-la-statuina-del-presepe-2026-rappresenta-lincontro-tra-talento-umano-e-intelligenza-artificiale",
-      "excerpt": "Consegnata al presidente della CEI, cardinal Zuppi, da Fondazione Symbola, Confartigianato e Coldiretti, con il patrocinio di Avvenire",
-      "publishedAt": "2026-12-09T14:01:51Z",
+      "title": "Proteine artificiali, da Fitto e Várhelyi impegno a tenere alta l’attenzione",
+      "url": "https://www.coldiretti.it/economia/proteine-artificiali-da-fitto-e-varhelyi-impegno-a-tenere-alta-lattenzione",
+      "excerpt": "Oltre duemila agricoltori in piazza a Bruxelles, presentato il manifesto con cinque priorità per agricoltura e salute",
+      "publishedAt": "2026-12-10T15:07:32Z",
       "dateEvidence": "meta:article:published_time"
     },
     {
-      "title": "Ue: il 10 dicembre migliaia di agricoltori in piazza a Bruxelles per fermare la proteina artificiale",
-      "url": "https://www.coldiretti.it/economia/ue-il-10-dicembre-migliaia-di-agricoltori-in-piazza-a-bruxelles-per-fermare-la-proteina-artificiale",
-      "excerpt": "La Commissione europea fermi l’autorizzazione di Solein, la proteina artificiale che vuole uccidere l'agricoltura",
-      "publishedAt": "2026-12-07T09:27:23Z",
+      "title": "Cibo artificiale, Gesmundo: no al disegno orwelliano che vuole cancellare l’agricoltura",
+      "url": "https://www.coldiretti.it/economia/cibo-artificiale-gesmundo-no-al-disegno-orwelliano-che-vuole-cancellare-lagricoltura",
+      "excerpt": "Oltre 2mila agricoltori in piazza a Bruxelles contro la proteina artificiale di Solar Foods e un modello che minaccia le produzioni agricole",
+      "publishedAt": "2026-12-10T12:37:30Z",
+      "dateEvidence": "meta:article:published_time"
+    },
+    {
+      "title": "Coldiretti, in 2mila in piazza a Bruxelles per fermare la proteina artificiale che vuole uccidere l’agricoltura",
+      "url": "https://www.coldiretti.it/economia/coldiretti-in-2mila-in-piazza-a-bruxelles-per-fermare-la-proteina-artificiale-che-vuole-uccidere-lagricoltura",
+      "excerpt": "La protesta contro il progetto di Solar Foods che punta a sostituire le produzioni agricole con alimenti realizzati nei bioreattori",
+      "publishedAt": "2026-12-10T09:13:19Z",
+      "dateEvidence": "meta:article:published_time"
+    },
+    {
+      "title": "Olio, guerra ai trafficanti che minacciano la salute dei cittadini e il reddito degli agricoltori",
+      "url": "https://www.coldiretti.it/economia/olio-guerra-ai-trafficanti-che-minacciano-la-salute-dei-cittadini-e-il-reddito-degli-agricoltori",
+      "excerpt": "Basta burocrazia per chi produce, inasprire i controlli sull’olio che arriva dall’estero",
+      "publishedAt": "2026-12-10T07:22:17Z",
       "dateEvidence": "meta:article:published_time"
     }
   ],
@@ -35,15 +49,15 @@
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/ue-il-10-dicembre-migliaia-di-agricoltori-in-piazza-a-bruxelles-per-fermare-la-proteina-artificiale",
+      "url": "https://www.coldiretti.it/economia/proteine-artificiali-da-fitto-e-varhelyi-impegno-a-tenere-alta-lattenzione",
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/ue-da-mercati-contadini-e-fattorie-sociali-multifunzionalita-vale-14-miliardi",
+      "url": "https://www.coldiretti.it/economia/cibo-artificiale-gesmundo-no-al-disegno-orwelliano-che-vuole-cancellare-lagricoltura",
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/made-in-italy-gesmundo-trump-e-ursula-giu-le-mani-dal-nostro-cibo-leuropa-difenda-gli-agricoltori-non-le-multinazionali",
+      "url": "https://www.coldiretti.it/economia/coldiretti-in-2mila-in-piazza-a-bruxelles-per-fermare-la-proteina-artificiale-che-vuole-uccidere-lagricoltura",
       "status": 200
     },
     {
@@ -55,14 +69,14 @@
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/natale-la-statuina-del-presepe-2026-rappresenta-lincontro-tra-talento-umano-e-intelligenza-artificiale",
+      "url": "https://www.coldiretti.it/economia/olio-guerra-ai-trafficanti-che-minacciano-la-salute-dei-cittadini-e-il-reddito-degli-agricoltori",
       "status": 200
     }
   ],
-  "message": "2 notizie recenti con data verificata; copertura parziale.",
+  "message": "4 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.coldiretti.it/",
-  "durationSeconds": 9.47
+  "durationSeconds": 8.41
 }

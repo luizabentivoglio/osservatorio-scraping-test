@@ -4,7 +4,7 @@
   "sourceId": "greenpeace",
   "originUrl": "https://www.greenpeace.org/italy/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T01:08:59.805591Z",
+  "collectedAt": "2026-12-10T17:20:22.211061Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -29,13 +29,6 @@
       "url": "https://www.greenpeace.org/italy/storia/32432/plastica-e-pesca-minacce-tartarughe-delfini-e-cetacei/",
       "excerpt": "I ricercatori del Dipartimento di Biomedicina Comparata e Alimentazione dell'Università di Padova ci hanno accompagnato alla scoperta di una realtà spesso ignorata.",
       "publishedAt": "2026-11-27T16:08:29Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "“Gli allevamenti intensivi sono una merda!”. In azione alla Fiera Internazionale Zootecnica di Cremona",
-      "url": "https://www.greenpeace.org/italy/storia/32383/gli-allevamenti-intensivi-sono-una-merda-in-azione/",
-      "excerpt": "Questa mattina siamo entrati in azione portando una montagna di letame e un messaggio.",
-      "publishedAt": "2026-11-26T12:15:11Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -81,7 +74,7 @@
       "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "message": "3 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.greenpeace.org/italy/cosa-puoi-fare-tu/firma-le-petizioni/",
@@ -93,5 +86,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.greenpeace.org/italy/",
-  "durationSeconds": 4.74
+  "durationSeconds": 4.79
 }

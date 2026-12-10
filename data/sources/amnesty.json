@@ -4,31 +4,31 @@
   "sourceId": "amnesty",
   "originUrl": "https://www.amnesty.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T01:08:29.739191Z",
+  "collectedAt": "2026-12-10T17:19:51.576193Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "Nasce il Comitato nazionale “Sacco e Vanzetti – Memoria Viva 1927/2027”",
+      "url": "https://www.amnesty.it/nasce-il-comitato-nazionale-sacco-e-vanzetti-memoria-viva-1927-2027/",
+      "excerpt": "Il Comitato nasce per ricordare il centesimo anniversario dell'esecuzione di Nicola Sacco e Bartolomeo Vanzetti.",
+      "publishedAt": "2026-12-10T14:40:25Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Albania: la brutale repressione delle proteste giovanili",
+      "url": "https://www.amnesty.it/albania-la-brutale-repressione-delle-proteste-giovanili/",
+      "excerpt": "Uso ingiustificato, eccessivo e pericoloso della forza da parte della polizia albanese durante le manifestazioni del movimento dei Fenicotteri.",
+      "publishedAt": "2026-12-10T08:24:43Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
       "title": "Il Premio Ambasciatori della coscienza 2026",
       "url": "https://www.amnesty.it/il-premio-ambasciatori-della-coscienza-2026/",
       "excerpt": "Il riconoscimento è stato assegnato a Wesam Hamada, alla Ong Al-Haq, a Francesca Albanese e all’attore e attivista Javier Bardem.",
       "publishedAt": "2026-12-09T08:43:20Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Usa: eseguita la condanna a morte di Nidal Hasan",
-      "url": "https://www.amnesty.it/usa-eseguita-la-condanna-a-morte-di-nidal-hasan/",
-      "excerpt": "A diciassette anni dalla strage di Fort Hood, gli Stati Uniti hanno eseguito la condanna a morte di Nidal Hasan tramite plotone d’esecuzione.",
-      "publishedAt": "2026-12-05T19:32:16Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Lo spyware contro Giorgia Linardi è una grave violazione dei diritti umani",
-      "url": "https://www.amnesty.it/lo-spyware-contro-giorgia-linardi-e-una-grave-violazione-dei-diritti-umani/",
-      "excerpt": "Profonda preoccupazione per l'uso illegale di strumenti di sorveglianza contro persone e organizzazioni che difendono i diritti umani.",
-      "publishedAt": "2026-12-03T12:31:40Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -39,6 +39,10 @@
     },
     {
       "url": "https://www.amnesty.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.amnesty.it/albania-la-brutale-repressione-delle-proteste-giovanili/",
       "status": 200
     },
     {
@@ -54,15 +58,11 @@
       "status": 200
     },
     {
+      "url": "https://www.amnesty.it/nasce-il-comitato-nazionale-sacco-e-vanzetti-memoria-viva-1927-2027/",
+      "status": 200
+    },
+    {
       "url": "https://www.amnesty.it/il-premio-ambasciatori-della-coscienza-2026/",
-      "status": 200
-    },
-    {
-      "url": "https://www.amnesty.it/usa-eseguita-la-condanna-a-morte-di-nidal-hasan/",
-      "status": 200
-    },
-    {
-      "url": "https://www.amnesty.it/lo-spyware-contro-giorgia-linardi-e-una-grave-violazione-dei-diritti-umani/",
       "status": 200
     }
   ],
@@ -90,5 +90,5 @@
   "candidateCount": 12,
   "datedCount": 3,
   "listingUrl": "https://www.amnesty.it/",
-  "durationSeconds": 6.98
+  "durationSeconds": 6.2
 }

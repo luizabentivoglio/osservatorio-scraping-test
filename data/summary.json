@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T01:09:49.728092+00:00",
+  "generatedAt": "2026-12-10T17:21:11.989824+00:00",
   "sourceCount": 67,
   "ok": 37,
-  "items": 157,
+  "items": 179,
   "results": [
     {
       "sourceId": "amnesty",
@@ -67,43 +67,43 @@
     },
     {
       "sourceId": "cisl",
-      "status": "blocked",
+      "status": "error",
       "method": "html",
-      "diagnosticCode": "robots_disallowed",
-      "message": "Percorso escluso da robots.txt",
+      "diagnosticCode": "timeout",
+      "message": "Timeout della fonte",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
     },
     {
       "sourceId": "cnr",
-      "status": "error",
-      "method": "html",
-      "diagnosticCode": "connection_error",
-      "message": "SSLError",
+      "status": "ok",
+      "method": "rss",
+      "diagnosticCode": null,
+      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 0
+      "itemCount": 20
     },
     {
       "sourceId": "coldiretti",
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "2 notizie recenti con data verificata; copertura parziale.",
+      "message": "4 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 6,
-      "itemCount": 2
+      "itemCount": 4
     },
     {
       "sourceId": "commissione-europea",
-      "status": "ok",
-      "method": "trafilatura",
-      "diagnosticCode": null,
-      "message": "1 notizie recenti con data verificata; copertura parziale.",
-      "candidateCount": 4,
-      "datedCount": 1,
-      "itemCount": 1
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "rate_limited",
+      "message": "HTTP 429: accesso limitato dalla fonte",
+      "candidateCount": null,
+      "datedCount": null,
+      "itemCount": 0
     },
     {
       "sourceId": "comune-bollate",
@@ -130,10 +130,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "2 notizie recenti con data verificata; copertura parziale.",
+      "message": "3 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 6,
-      "itemCount": 2
+      "itemCount": 3
     },
     {
       "sourceId": "consiglio-ue",
@@ -161,7 +161,7 @@
       "method": "crawl4ai",
       "diagnosticCode": "parsing_error",
       "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
-      "candidateCount": 1,
+      "candidateCount": 2,
       "datedCount": 0,
       "itemCount": 0
     },
@@ -280,10 +280,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "4 notizie recenti con data verificata; copertura parziale.",
+      "message": "3 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 5,
-      "itemCount": 4
+      "itemCount": 3
     },
     {
       "sourceId": "hrw",
@@ -390,10 +390,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "4 notizie recenti con data verificata; copertura parziale.",
+      "message": "5 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 5,
-      "itemCount": 4
+      "itemCount": 5
     },
     {
       "sourceId": "italia-domani-rizzo",

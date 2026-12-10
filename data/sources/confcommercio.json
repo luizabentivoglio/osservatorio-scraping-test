@@ -4,12 +4,19 @@
   "sourceId": "confcommercio",
   "originUrl": "https://www.confcommercio.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T01:08:38.834170Z",
+  "collectedAt": "2026-12-10T17:19:58.719152Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Nel terziario di mercato oltre il 70% delle imprese è guidato da donne",
+      "url": "https://www.confcommercio.it/notizie/nel-terziario-di-mercato-oltre-il-70-delle-imprese-e-guidato-da-donne",
+      "excerpt": "Al XII Forum Terziario Donna Confcommercio l'analisi dell'Ufficio Studi: allineare l'occupazione femminile alla media UE vale 45 miliardi.",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Moda: consumi in calo del 6% a novembre",
       "url": "https://www.confcommercio.it/notizie/consumi-moda",
@@ -22,13 +29,6 @@
       "url": "https://www.confcommercio.it/notizie/palermo-per-le-imprese",
       "excerpt": "La presidente Patrizia Di Dio lancia un appello bipartisan a maggioranza e opposizione per reperire le risorse dell'avviso esplorativo comunale.…",
       "publishedAt": "2026-12-07T00:00:00Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "IA e informazione: perché l’Europa non deve avere paura della tecnologia",
-      "url": "https://www.confcommercio.it/notizie/rubrica-su-comunicazione",
-      "excerpt": "Editori, giornalisti e politica a confronto nell'evento Confcommercio sul ruolo dell'IA e sulle sfide dell'informazione.",
-      "publishedAt": "2026-12-02T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
@@ -69,7 +69,7 @@
       "status": 200
     },
     {
-      "url": "https://www.confcommercio.it/notizie/rubrica-su-comunicazione",
+      "url": "https://www.confcommercio.it/notizie/nel-terziario-di-mercato-oltre-il-70-delle-imprese-e-guidato-da-donne",
       "status": 200
     }
   ],
@@ -109,5 +109,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.confcommercio.it/",
-  "durationSeconds": 5.69
+  "durationSeconds": 7.4
 }

@@ -4,7 +4,7 @@
   "sourceId": "istituto-bruno-leoni",
   "originUrl": "https://www.brunoleoni.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T01:09:06.156273Z",
+  "collectedAt": "2026-12-10T17:20:28.390621Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -32,6 +32,13 @@
       "dateEvidence": "jsonld:datePublished"
     },
     {
+      "title": "«Patrimoniale? La pagherà anche stavolta il ceto medio»",
+      "url": "https://www.brunoleoni.it/patrimoniale-la-paghera-anche-stavolta-il-ceto-medio/",
+      "excerpt": "«Da contribuente non sono tranquillo. Il problema dei bassi salari si risolve con la crescita»",
+      "publishedAt": "2026-12-01T09:11:59Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
       "title": "Ai milionari che vogliono essere patriottici non serve una tassa: ecco le istruzioni",
       "url": "https://www.brunoleoni.it/ai-milionari-che-vogliono-essere-patriottici-non-serve-una-tassa/",
       "excerpt": "Riteniamo di fare cosa utile e gradita segnalando che donare una somma di denaro allo Stato italiano è relativamente semplice",
@@ -53,11 +60,11 @@
       "status": 200
     },
     {
-      "url": "https://www.brunoleoni.it/ai-milionari-che-vogliono-essere-patriottici-non-serve-una-tassa/",
+      "url": "https://www.brunoleoni.it/patrimoniale-la-paghera-anche-stavolta-il-ceto-medio/",
       "status": 200
     },
     {
-      "url": "https://www.brunoleoni.it/la-patrimoniale-e-il-primo-mattone/",
+      "url": "https://www.brunoleoni.it/ai-milionari-che-vogliono-essere-patriottici-non-serve-una-tassa/",
       "status": 200
     },
     {
@@ -73,7 +80,7 @@
       "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "message": "5 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.brunoleoni.it/articoli/",
@@ -85,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.brunoleoni.it/",
-  "durationSeconds": 6.43
+  "durationSeconds": 5.65
 }

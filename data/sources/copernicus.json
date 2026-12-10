@@ -4,7 +4,7 @@
   "sourceId": "copernicus",
   "originUrl": "https://www.copernicus.eu/en/news",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T01:08:44.381040Z",
+  "collectedAt": "2026-12-10T17:20:05.674521Z",
   "status": "error",
   "diagnosticCode": "invalid_url",
   "method": "html",
@@ -13,15 +13,11 @@
   "attempts": [
     {
       "url": "https://www.copernicus.eu/robots.txt",
-      "status": 200
-    },
-    {
-      "url": "https://www.copernicus.eu/en/news/news",
-      "status": 308
+      "status": 302
     }
   ],
   "message": "Indirizzo o dominio non autorizzato",
   "httpStatus": null,
-  "failedUrl": "https://eu-space.europa.eu/explore-euspace/news/component/copernicus/recent",
-  "durationSeconds": 0.66
+  "failedUrl": "https://eu-space.europa.eu/",
+  "durationSeconds": 0.41
 }

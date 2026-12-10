@@ -4,12 +4,33 @@
   "sourceId": "pagella-politica",
   "originUrl": "https://pagellapolitica.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T01:09:17.817169Z",
+  "collectedAt": "2026-12-10T17:20:39.353640Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Sul caso della docente di San Severo anche il governo deve rispettare le regole",
+      "url": "https://pagellapolitica.it/articoli/docente-san-severo-limiti-governo",
+      "excerpt": "Le critiche di Meloni e Valditara all’insegnante rischiano di violare la tutela della privacy e mettono in dubbio i...",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
+      "title": "È impossibile avere i risultati ufficiali dei controlli alle frontiere con la Spagna",
+      "url": "https://pagellapolitica.it/articoli/ceuta-risultati-controlli-frontiere-spagna",
+      "excerpt": "Il Ministero dell’Interno ha bocciato per la seconda volta la nostra richiesta, con motivazioni ancora...",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
+      "title": "I ritardi nelle nomine alle autorità indipendenti sono quasi sempre colpa dei governi",
+      "url": "https://pagellapolitica.it/articoli/ritardi-nomine-autorita-indipendenti",
+      "excerpt": "Il caso dell’ANAC è solo l’ultimo di una lunga serie, spesso accumulati prima ancora che il Parlamento sia chiamato...",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
     {
       "title": "Per facilitare i pensionamenti, il governo vuole togliere soldi per i pensionamenti",
       "url": "https://pagellapolitica.it/articoli/pensioni-legge-di-bilancio-2027",
@@ -30,27 +51,6 @@
       "excerpt": "Per il secondo mese di fila il partito di Vannacci ha perso voti ed è stato superato da Forza Italia",
       "publishedAt": "2026-12-03T00:00:00Z",
       "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Il governo Meloni ha cambiato ancora le regole sulle concessioni balneari",
-      "url": "https://pagellapolitica.it/articoli/governo-meloni-cambio-regole-concessioni-balneari",
-      "excerpt": "È stato introdotto un nuovo sistema per accertare la scarsità delle spiagge, che potrebbe rendere più difficile per...",
-      "publishedAt": "2026-12-03T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Quello che il governo non dice sui risultati del PNRR",
-      "url": "https://pagellapolitica.it/articoli/governo-silenzio-risultati-pnrr",
-      "excerpt": "Con il via libera alla decima rata l’Italia incasserà tutti i fondi europei, ma molti progetti sono ancora in corso...",
-      "publishedAt": "2026-12-03T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Il programma del campo largo è già in ritardo",
-      "url": "https://pagellapolitica.it/articoli/programma-campo-largo-ritardo",
-      "excerpt": "I leader del centrosinistra avevano promesso un accordo entro la fine di novembre, ma non è stato così per via...",
-      "publishedAt": "2026-12-02T00:00:00Z",
-      "dateEvidence": "html:post-date"
     }
   ],
   "attempts": [
@@ -60,6 +60,18 @@
     },
     {
       "url": "https://pagellapolitica.it/articoli",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/docente-san-severo-limiti-governo",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/ceuta-risultati-controlli-frontiere-spagna",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/ritardi-nomine-autorita-indipendenti",
       "status": 200
     },
     {
@@ -73,18 +85,6 @@
     {
       "url": "https://pagellapolitica.it/articoli/sondaggi-novembre-2026",
       "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/governo-meloni-cambio-regole-concessioni-balneari",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/governo-silenzio-risultati-pnrr",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/programma-campo-largo-ritardo",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 6,
   "datedCount": 6,
   "listingUrl": "https://pagellapolitica.it/articoli",
-  "durationSeconds": 6.39
+  "durationSeconds": 6.13
 }

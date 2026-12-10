@@ -4,7 +4,7 @@
   "sourceId": "corte-conti",
   "originUrl": "https://www.corteconti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T01:08:45.129445Z",
+  "collectedAt": "2026-12-10T17:20:06.085735Z",
   "status": "no_feed",
   "diagnosticCode": "parsing_error",
   "method": "crawl4ai",
@@ -40,7 +40,7 @@
       "status": 200
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=848cb07b-b157-40d9-9f24-7953218727e3",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=b547ba05-c7df-4ad8-8e77-aa028d29d09d",
       "status": 200
     },
     {
@@ -64,7 +64,7 @@
       "status": 200
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=848cb07b-b157-40d9-9f24-7953218727e3",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=b547ba05-c7df-4ad8-8e77-aa028d29d09d",
       "status": 200
     }
   ],
@@ -101,8 +101,8 @@
       "dates": []
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=848cb07b-b157-40d9-9f24-7953218727e3",
-      "title": "AGGIORNAMENTO FAQ SU QUESITI INERENTI AI BANDI PER IL RECLUTAMENTO DI ELEVATE PROFESSIONALITA', GIA' PUBBLICATE SUL PORTALE INPA Leggi di più",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=b547ba05-c7df-4ad8-8e77-aa028d29d09d",
+      "title": "7-8/12 A LUXOR IL PANEL DEI CONTROLLORI ESTERNI DELLE NAZIONI UNITE Leggi di più",
       "h1": "Corte dei conti",
       "dates": []
     }
@@ -110,5 +110,5 @@
   "candidateCount": 12,
   "datedCount": 0,
   "listingUrl": "https://www.corteconti.it/",
-  "durationSeconds": 4.73
+  "durationSeconds": 4.43
 }

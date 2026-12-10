@@ -4,12 +4,47 @@
   "sourceId": "istat",
   "originUrl": "https://www.istat.it/",
   "configuredFeedUrl": "https://www.istat.it/feed/",
-  "collectedAt": "2026-12-10T01:09:03.400463Z",
+  "collectedAt": "2026-12-10T17:20:25.072928Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.istat.it/feed/",
   "items": [
+    {
+      "title": "CIG BDB0E1173E – Servizio di catering per la quinta edizione del “Workshop on Methodologies for Official Statistics”",
+      "url": "https://www.istat.it/bando-di-gara/cig-bdb0e1173e-servizio-di-catering-per-la-quinta-edizione-del-workshop-on-methodologies-for-official-statistics/",
+      "excerpt": "Online la delibera di affidamento",
+      "publishedAt": "2026-12-10T15:32:04Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Fragilità dei comuni italiani – Anni 2021-2023",
+      "url": "https://www.istat.it/comunicato-stampa/fragilita-dei-comuni-italiani-anni-2021-2023/",
+      "excerpt": "La fragilità dei Comuni italiani diminuisce ma resta il divario Nord-Sud",
+      "publishedAt": "2026-12-10T11:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Noi Italia – 100 statistiche per capire il Paese in cui viviamo",
+      "url": "https://www.istat.it/comunicato-stampa/noi-italia-100-statistiche-per-capire-il-paese-in-cui-viviamo-edizione-2026-2/",
+      "excerpt": "L’Istat aggiorna la piattaforma web Noi Italia, una selezione di oltre 100 indicatori statistici sulla realtà del nostro Paese",
+      "publishedAt": "2026-12-10T10:01:52Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Noi Italia – 100 statistiche per capire il Paese in cui viviamo Edizione 2026",
+      "url": "https://www.istat.it/produzione-editoriale/noi-italia-100-statistiche-per-capire-il-paese-in-cui-viviamo-edizione-2026/",
+      "excerpt": "Online la pubblicazione web con oltre 100 statistiche per un quadro d’insieme dei diversi aspetti ambientali, economici e sociali dell’Italia",
+      "publishedAt": "2026-12-10T10:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "4th Workshop on Methodologies for Official Statistics – 2025 – Proceedings",
+      "url": "https://www.istat.it/produzione-editoriale/4th-workshop-on-methodologies-for-official-statistics-2025-proceedings/",
+      "excerpt": "Ebook degli Atti del quarto Workshop on Methodologies for Official Statistics, ospitato dall’Istat nei giorni 1 e 2 dicembre 2025",
+      "publishedAt": "2026-12-10T08:00:00Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "CIG BD74203D05 – Servizi congressuali integrati per la realizzazione della XVI Conferenza Nazionale di Statistica",
       "url": "https://www.istat.it/bando-di-gara/cig-bd74203d05-servizi-congressuali-integrati-per-la-realizzazione-della-xvi-conferenza-nazionale-di-statistica/",
@@ -44,41 +79,6 @@
       "excerpt": "La quinta edizione del workshop si concentra soprattutto sull'impatto che nuove fonti di dati e nuovi metodi hanno sulla produzione di statistiche ufficiali.",
       "publishedAt": "2026-12-04T11:15:16Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Tv, radio e informazione – Anni 2024-2025",
-      "url": "https://www.istat.it/comunicato-stampa/tv-radio-e-informazione-anni-2024-2025/",
-      "excerpt": "2025: in 10 anni la fruizione quotidiana della TV passa dall’81,7% al 66,8%, quella della radio dal 32,1% al 28,2%. La lettura dei quotidiani diminuisce di 11,9 punti percentuali, quella dei settimanali o periodici di 23,8 punti",
-      "publishedAt": "2026-12-04T11:00:57Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Commercio al dettaglio – Ottobre 2026",
-      "url": "https://www.istat.it/comunicato-stampa/commercio-al-dettaglio-ottobre-2026/",
-      "excerpt": "A ottobre 2026 le vendite al dettaglio diminuiscono dello 0,2% su settembre e aumentano dello 0,9% su base annua",
-      "publishedAt": "2026-12-04T10:00:32Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Analisi statistica del disagio socio-economico nella Città di Bari",
-      "url": "https://www.istat.it/evento-territoriale/analisi-statistica-del-disagio-socio-economico-nella-citta-di-bari-strumenti-e-opportunita-per-la-policy-locale/",
-      "excerpt": "A Bari il 17 dicembre focus dell'Istat sul disagio socio-economico: analisi e dati granulari per le politiche del territorio",
-      "publishedAt": "2026-12-03T17:40:36Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Sicurezza stradale e territori",
-      "url": "https://www.istat.it/evento/sicurezza-stradale-e-territori-dati-e-strumenti-per-le-decisioni/",
-      "excerpt": "Il workshop approfondisce il tema dell’incidentalità stradale attraverso dati storici e recenti, divari territoriali e tutela dei dati a supporto delle politiche",
-      "publishedAt": "2026-12-03T17:26:10Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Indagine sulle spese delle famiglie: microdati ad uso pubblico",
-      "url": "https://www.istat.it/microdati/indagine-sulle-spese-delle-famiglie-uso-pubblico/",
-      "excerpt": "L’indagine sulle spese delle famiglie ha lo scopo di rilevare i comportamenti di spesa delle famiglie residenti in Italia",
-      "publishedAt": "2026-12-03T17:13:05Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -92,5 +92,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 3.33
+  "durationSeconds": 4.37
 }

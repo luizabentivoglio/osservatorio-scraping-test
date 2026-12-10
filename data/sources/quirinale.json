@@ -4,7 +4,7 @@
   "sourceId": "quirinale",
   "originUrl": "https://www.quirinale.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T01:09:27.877300Z",
+  "collectedAt": "2026-12-10T17:20:50.299366Z",
   "status": "blocked",
   "diagnosticCode": "access_restricted",
   "method": "html",
@@ -20,6 +20,14 @@
       "status": 200
     },
     {
+      "url": "https://www.quirinale.it/it/notizie/mattarella-incontra-presidente-consiglio-altri-membri-governo-vista-consiglio-europeo-7",
+      "status": 200
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/dichiarazione-presidente-mattarella-per-giornata-mondiale-diritti-umani-2026",
+      "status": 200
+    },
+    {
       "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-ha-adottato-due-provvedimenti-clemenza-individuale-1",
       "status": 200
     },
@@ -32,14 +40,6 @@
       "status": 200
     },
     {
-      "url": "https://www.quirinale.it/it/notizie/mattarella-ha-incontrato-presidente-bangladesh",
-      "status": 200
-    },
-    {
-      "url": "https://www.quirinale.it/it/notizie/dichiarazione-presidente-mattarella-occasione-giornata-internazionale-volontariato-3",
-      "status": 200
-    },
-    {
       "url": "https://www.quirinale.it/it/notizie/nostra-repubblica-compie-ottant-anni-1",
       "status": 200
     }
@@ -47,8 +47,38 @@
   "message": "Verifica interattiva richiesta",
   "candidateSamples": [
     {
+      "url": "https://www.quirinale.it/it/notizie/mattarella-incontra-presidente-consiglio-altri-membri-governo-vista-consiglio-europeo-7",
+      "title": "Mattarella incontra il Presidente del Consiglio e altri membri del Governo in vista del Consiglio Europeo Il Presidente della Repubblica, Sergio Mattarella, nel corso della tradizionale colazione di lavoro in vista del prossimo Consiglio Europeo di Bruxelles, ha ricevuto al Quirinale, il Presidente ",
+      "h1": "Mattarella incontra il Presidente del Consiglio e altri membri del Governo in vista del Consiglio Europeo",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "date-label"
+          ],
+          "text": "Roma, 10/12/2026 (II mandato)",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/dichiarazione-presidente-mattarella-per-giornata-mondiale-diritti-umani-2026",
+      "title": "foto d'archivio",
+      "h1": "Dichiarazione del Presidente Mattarella per la Giornata Mondiale dei Diritti Umani 2026",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "date-label"
+          ],
+          "text": "Roma, 10/12/2026 (II mandato)",
+          "datetime": null
+        }
+      ]
+    },
+    {
       "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-ha-adottato-due-provvedimenti-clemenza-individuale-1",
-      "title": "Il Presidente Mattarella ha adottato due provvedimenti di clemenza individuale Il Presidente della Repubblica Sergio Mattarella ha firmato – ai sensi di quanto previsto dall’art. 87 comma 11 della Costituzione – due decreti di grazia, in ordine ai quali il Ministro della Giustizia a conclusione dell",
+      "title": "foto d'archivio",
       "h1": "Il Presidente Mattarella ha adottato due provvedimenti di clemenza individuale",
       "dates": [
         {
@@ -92,36 +122,6 @@
       ]
     },
     {
-      "url": "https://www.quirinale.it/it/notizie/mattarella-ha-incontrato-presidente-bangladesh",
-      "title": "Il Presidente della Repubblica Sergio Mattarella incontra il Presidente del Bangladesh, Mirza Fakhrul Islam Alamgir",
-      "h1": "Mattarella ha incontrato il Presidente del Bangladesh",
-      "dates": [
-        {
-          "tag": "p",
-          "class": [
-            "date-label"
-          ],
-          "text": "Sweimeh, 07/12/2026 (II mandato)",
-          "datetime": null
-        }
-      ]
-    },
-    {
-      "url": "https://www.quirinale.it/it/notizie/dichiarazione-presidente-mattarella-occasione-giornata-internazionale-volontariato-3",
-      "title": "foto d'archivio",
-      "h1": "Dichiarazione del Presidente Mattarella in occasione della Giornata Internazionale del volontariato",
-      "dates": [
-        {
-          "tag": "p",
-          "class": [
-            "date-label"
-          ],
-          "text": "Roma, 05/12/2026 (II mandato)",
-          "datetime": null
-        }
-      ]
-    },
-    {
       "url": "https://www.quirinale.it/it/notizie/nostra-repubblica-compie-ottant-anni-1",
       "title": "I Volti della Repubblica",
       "h1": "La nostra Repubblica compie Ottant’anni",
@@ -140,5 +140,5 @@
   "candidateCount": 12,
   "datedCount": 0,
   "listingUrl": "https://www.quirinale.it/",
-  "durationSeconds": 4.03
+  "durationSeconds": 4.02
 }

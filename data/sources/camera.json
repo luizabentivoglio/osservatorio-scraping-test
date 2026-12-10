@@ -4,51 +4,51 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T01:08:31.376562Z",
+  "collectedAt": "2026-12-10T17:19:53.093829Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Rifiuti, audizione generale Borrelli – Giovedì alle 8.15 diretta webtv",
+      "title": "Omaggio all'alta moda - Lo stile cosmopolita tra Occidente e Oriente - Venerdì alle 17 diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64884",
+      "excerpt": "Venerdì 11 dicembre, alle ore 17, presso la Sala della Regina si svolge il convegno \"Omaggio all'a...",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Emergenza covid, audizione Fattori",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64876",
+      "excerpt": "Venerdì 11 dicembre, alle ore 10, presso l'Aula del II piano di Palazzo San Macuto, la Commissione ...",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Comunicazioni Meloni, approvata risoluzione di maggioranza - Decreto Sicurezza, votata la fiducia",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64864",
+      "excerpt": "In Aula l'esame degli ordini del giorno presentati sul disegno di legge di conversione del decreto ...",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Rifiuti, audizione generale Borrelli",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64833",
       "excerpt": "Giovedì 10 dicembre, alle ore 8.15, presso l’aula del V piano di Palazzo San Macuto, la Commissio...",
       "publishedAt": "2026-12-09T00:00:00Z",
       "dateEvidence": "html:publication-label"
     },
     {
-      "title": "Digitalizzazione dei casi di rimpatrio, audizione Stanzione - Giovedì alle 8.30 diretta webtv",
+      "title": "Digitalizzazione dei casi di rimpatrio, audizione Stanzione",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64834",
-      "excerpt": "Giovedì 10 dicembre, alle ore 8.30, la Commissione Politiche Ue svolge l'audizione del Presidente ...",
+      "excerpt": "Giovedì 10 dicembre, alle ore 8.30, la Commissione Politiche Ue ha svolto l'audizione del Presiden...",
       "publishedAt": "2026-12-09T00:00:00Z",
       "dateEvidence": "html:publication-label"
     },
     {
-      "title": "Il welfare che si prende cura - Giovedì alle 10 diretta webtv",
+      "title": "Il welfare che si prende cura",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64835",
-      "excerpt": "Giovedì 10 dicembre, alle ore 10, presso la Sala Matteotti di Palazzo Theodoli - Bianchelli si svol...",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Le tracce - Una storia di sopravvissute, raccontata da una sopravvissuta - Giovedì alle 16 diretta webtv - Saluto di Mulè",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64841",
-      "excerpt": "Giovedì 10 dicembre, alle ore 16, presso l'Aula dei Gruppi parlamentari si svolge la proiezione de...",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Premio Vincenzo Crocitti – Giovedì alle 16.15 diretta webtv - Messaggio di Fontana",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64869",
-      "excerpt": "Giovedì 10 dicembre, alle ore 16.15, presso la Sala della Regina di Montecitorio si svolge la Cerim...",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Question time con i ministri Ciriani, Lollobrigida, Alberti Casellati e Schillaci",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64831",
-      "excerpt": "Alle ore 15 ha avuto luogo lo svolgimento di interrogazioni a risposta immediata, trasmesse in diret...",
+      "excerpt": "Giovedì 10 dicembre, alle ore 10, presso la Sala Matteotti di Palazzo Theodoli - Bianchelli si è s...",
       "publishedAt": "2026-12-09T00:00:00Z",
       "dateEvidence": "html:publication-label"
     }
@@ -63,6 +63,18 @@
       "status": 200
     },
     {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64884",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64876",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64864",
+      "status": 200
+    },
+    {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64833",
       "status": 200
     },
@@ -73,18 +85,6 @@
     {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64835",
       "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64841",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64869",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64831",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
-  "durationSeconds": 4.32
+  "durationSeconds": 4.28
 }

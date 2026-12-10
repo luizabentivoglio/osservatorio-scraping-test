@@ -4,17 +4,17 @@
   "sourceId": "breaking-italy",
   "originUrl": "https://breakingitaly.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T01:08:30.267995Z",
+  "collectedAt": "2026-12-10T17:19:52.231409Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Il partito di estrema destra AfD conquista il potere in Sassonia-Anhalt",
-      "url": "https://breakingitaly.it/newsletter/il-partito-di-estrema-destra-afd-conquista-il-potere-in-sassonia-anhalt",
-      "excerpt": "Il partito di estrema destra AfD conquista il potere in Sassonia-Anhalt",
-      "publishedAt": "2026-12-09T00:00:00Z",
+      "title": "Rubio accusa Zelensky di ingratitudine nei confronti degli USA",
+      "url": "https://breakingitaly.it/newsletter/rubio-accusa-zelensky-di-ingratitudine-nei-confronti-degli-usa",
+      "excerpt": "Rubio accusa Zelensky di ingratitudine nei confronti degli USA",
+      "publishedAt": "2026-12-10T00:00:00Z",
       "dateEvidence": "html:newsletter-publication"
     }
   ],
@@ -32,7 +32,7 @@
       "status": 200
     },
     {
-      "url": "https://breakingitaly.it/newsletter/il-partito-di-estrema-destra-afd-conquista-il-potere-in-sassonia-anhalt",
+      "url": "https://breakingitaly.it/newsletter/rubio-accusa-zelensky-di-ingratitudine-nei-confronti-degli-usa",
       "status": 200
     },
     {
@@ -96,5 +96,5 @@
   "candidateCount": 12,
   "datedCount": 1,
   "listingUrl": "https://breakingitaly.it/",
-  "durationSeconds": 5.52
+  "durationSeconds": 5.28
 }

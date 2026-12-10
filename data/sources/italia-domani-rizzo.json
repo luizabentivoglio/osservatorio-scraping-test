@@ -4,12 +4,19 @@
   "sourceId": "italia-domani-rizzo",
   "originUrl": "https://www.italiadomanirizzo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T01:09:06.732503Z",
+  "collectedAt": "2026-12-10T17:20:29.442838Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "BariSera news: cresce l'attenzione per un programma politico e sociale - Italia Domani",
+      "url": "https://www.italiadomanirizzo.it/barisera-news-cresce-l-attenzione-per-un-programma-politico/",
+      "excerpt": "BariSera news accende i riflettori sull'importanza di un programma politico improntato al sociale e alla tutela concreta dei bisogni dei cittadini.",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Marco Rizzo ad Atreju: \"Fermiamo il declino, questa sinistra merita di perdere\" - Italia Domani",
       "url": "https://www.italiadomanirizzo.it/marco-rizzo-ad-atreju-fermiamo-il-declino-questa-sinistra-me/",
@@ -23,13 +30,6 @@
       "excerpt": "Mercoledì 2 dicembre all'Hotel 500 di Campi Bisenzio il primo coordinamento toscano con Marco Rizzo e i vertici nazionali. Al via il confronto sui territori.",
       "publishedAt": "2026-12-01T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Scafati allagata: Italia Domani di Marco Rizzo contro l'incuria dell'amministrazione - Italia Domani",
-      "url": "https://www.italiadomanirizzo.it/scafati-sott-acqua-italia-domani-denuncia-l-incuria-dell-amm/",
-      "excerpt": "Italia Domani di Marco Rizzo al fianco dei cittadini di Scafati: Sorrentino denuncia l'incuria delle infrastrutture e l'inefficacia dell'amministrazione locale dopo i gravi allagamenti.",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -42,15 +42,15 @@
       "status": 200
     },
     {
+      "url": "https://www.italiadomanirizzo.it/barisera-news-cresce-l-attenzione-per-un-programma-politico/",
+      "status": 200
+    },
+    {
       "url": "https://www.italiadomanirizzo.it/marco-rizzo-ad-atreju-fermiamo-il-declino-questa-sinistra-me/",
       "status": 200
     },
     {
       "url": "https://www.italiadomanirizzo.it/a-campi-bisenzio-il-primo-coordinamento-di-italia-domani-par/",
-      "status": 200
-    },
-    {
-      "url": "https://www.italiadomanirizzo.it/scafati-sott-acqua-italia-domani-denuncia-l-incuria-dell-amm/",
       "status": 200
     },
     {
@@ -98,6 +98,22 @@
           "class": [
             "elementor-post__meta-data"
           ],
+          "text": "10 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "elementor-post-date"
+          ],
+          "text": "10 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "div",
+          "class": [
+            "elementor-post__meta-data"
+          ],
           "text": "8 Dicembre 2026",
           "datetime": null
         },
@@ -171,22 +187,6 @@
             "elementor-post-date"
           ],
           "text": "27 Novembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "div",
-          "class": [
-            "elementor-post__meta-data"
-          ],
-          "text": "24 Novembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "span",
-          "class": [
-            "elementor-post-date"
-          ],
-          "text": "24 Novembre 2026",
           "datetime": null
         }
       ]
@@ -195,5 +195,5 @@
   "candidateCount": 7,
   "datedCount": 3,
   "listingUrl": "https://www.italiadomanirizzo.it/",
-  "durationSeconds": 8.92
+  "durationSeconds": 6.26
 }

@@ -4,12 +4,33 @@
   "sourceId": "wwf",
   "originUrl": "https://www.wwf.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T01:09:39.540585Z",
+  "collectedAt": "2026-12-10T17:20:58.794906Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Sette europei su dieci vogliono liberare la siderurgia dai fossili",
+      "url": "https://www.wwf.it/pandanews/ambiente/inquinamento/ue-liberare-la-siderurgia-dai-fossili/",
+      "excerpt": "Per il WWF, il messaggio dei cittadini è chiaro: il sostegno all’industria deve andare di pari passo con rigorose condizioni ambientali e sociali",
+      "publishedAt": "2026-12-10T14:56:09Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Novembre 2026 da record: il primo mese con una temperatura media oltre i 2°C",
+      "url": "https://www.wwf.it/pandanews/clima/novembre-2026-da-record-il-primo-mese-con-una-temperatura-media-oltre-i-2c/",
+      "excerpt": "Un nuovo record che segnala quanto rapidamente il pianeta stia entrando in una fase di riscaldamento sempre più pericolosa",
+      "publishedAt": "2026-12-10T11:46:42Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Crimini di natura: uccelli, lupi e specie protette pagano il prezzo più alto in Italia",
+      "url": "https://www.wwf.it/pandanews/animali/crimini-di-natura-uccelli-lupi-e-specie-protette-pagano-il-prezzo-piu-alto-in-italia/",
+      "excerpt": "In occasione della Giornata internazionale dei Diritti degli Animali, il WWF lancia il nuovo report STOP CRIMINI DI NATURA",
+      "publishedAt": "2026-12-10T10:03:19Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Omnibus, l’UE vuole prorogare l’uso di sostanze dannose",
       "url": "https://www.wwf.it/pandanews/societa/politica/omnibus-ue-vuole-prorogare-uso-pesticidi/",
@@ -30,27 +51,6 @@
       "excerpt": "Michele Candotti lascia un segno importante nella storia del WWF Italia",
       "publishedAt": "2026-12-09T09:21:01Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Pesca: nasce la rete nazionale “Le Donne del Mare”, dal MASAF l’impegno per misure dedicate",
-      "url": "https://www.wwf.it/pandanews/ambiente/pesca-nasce-la-rete-nazionale-le-donne-del-mare-dal-masaf-limpegno-per-misure-dedicate/",
-      "excerpt": "Un percorso dedicato alle donne nella prossima programmazione europea, anche nell’assegnazione di quote e licenze di pesca",
-      "publishedAt": "2026-12-07T09:00:00Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "5 dicembre, Giornata Internazionale del volontariato",
-      "url": "https://www.wwf.it/pandanews/ambiente/5-dicembre-giornata-internazionale-volontariato/",
-      "excerpt": "Impegno, passione e competenze dei volontari continuano a rappresentare un valore aggiunto per il raggiungimento della mission WWF",
-      "publishedAt": "2026-12-05T14:03:00Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "La Terra chiamò: il 5 dicembre a Roma la manifestazione nazionale per il clima",
-      "url": "https://www.wwf.it/pandanews/ambiente/la-terra-chiamo-il-5-dicembre-a-roma-la-manifestazione-nazionale-per-il-clima/",
-      "excerpt": "A Piazza del Popolo una grande piazza nazionale per riportare la crisi climatica al centro del dibattito pubblico",
-      "publishedAt": "2026-12-05T12:00:00Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -60,6 +60,18 @@
     },
     {
       "url": "https://www.wwf.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/ambiente/inquinamento/ue-liberare-la-siderurgia-dai-fossili/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/clima/novembre-2026-da-record-il-primo-mese-con-una-temperatura-media-oltre-i-2c/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/animali/crimini-di-natura-uccelli-lupi-e-specie-protette-pagano-il-prezzo-piu-alto-in-italia/",
       "status": 200
     },
     {
@@ -73,18 +85,6 @@
     {
       "url": "https://www.wwf.it/pandanews/wwf-life/dolore-e-incredulita-per-la-scomparsa-di-michele-candotti/",
       "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/ambiente/pesca-nasce-la-rete-nazionale-le-donne-del-mare-dal-masaf-limpegno-per-misure-dedicate/",
-      "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/ambiente/5-dicembre-giornata-internazionale-volontariato/",
-      "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/ambiente/la-terra-chiamo-il-5-dicembre-a-roma-la-manifestazione-nazionale-per-il-clima/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.wwf.it/",
-  "durationSeconds": 4.97
+  "durationSeconds": 4.02
 }

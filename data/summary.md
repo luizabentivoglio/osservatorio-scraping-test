@@ -8,13 +8,13 @@
 | banca-italia | blocked | html | 0 | robots_disallowed |
 | breaking-italy | ok | trafilatura | 1 | — |
 | camera | ok | trafilatura | 6 | — |
-| cisl | blocked | html | 0 | robots_disallowed |
-| cnr | error | html | 0 | connection_error |
-| coldiretti | ok | trafilatura | 2 | — |
-| commissione-europea | ok | trafilatura | 1 | — |
+| cisl | error | html | 0 | timeout |
+| cnr | ok | rss | 20 | — |
+| coldiretti | ok | trafilatura | 4 | — |
+| commissione-europea | blocked | html | 0 | rate_limited |
 | comune-bollate | ok | trafilatura | 6 | — |
 | confcommercio | ok | trafilatura | 4 | — |
-| confindustria | ok | trafilatura | 2 | — |
+| confindustria | ok | trafilatura | 3 | — |
 | consiglio-ue | blocked | html | 0 | access_restricted |
 | copernicus | error | html | 0 | invalid_url |
 | coraggio-italia | no_feed | crawl4ai | 0 | parsing_error |
@@ -29,7 +29,7 @@
 | forza-italia | ok | trafilatura | 1 | — |
 | futuro-nazionale | ok | rss | 0 | — |
 | good-morning-italia | blocked | html | 0 | access_restricted |
-| greenpeace | ok | trafilatura | 4 | — |
+| greenpeace | ok | trafilatura | 3 | — |
 | hrw | blocked | html | 0 | access_restricted |
 | iai | ok | trafilatura | 3 | — |
 | il-fatto | blocked | html | 0 | robots_disallowed |
@@ -40,7 +40,7 @@
 | ispra | ok | rss | 0 | — |
 | iss | error | html | 0 | connection_error |
 | istat | ok | rss | 10 | — |
-| istituto-bruno-leoni | ok | trafilatura | 4 | — |
+| istituto-bruno-leoni | ok | trafilatura | 5 | — |
 | italia-domani-rizzo | ok | trafilatura | 3 | — |
 | italia-viva | blocked | html | 0 | access_restricted |
 | la-stampa | ok | rss | 40 | — |
