@@ -4,7 +4,7 @@
   "sourceId": "copernicus",
   "originUrl": "https://www.copernicus.eu/en/news",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T17:20:05.674521Z",
+  "collectedAt": "2026-12-11T09:28:14.227977Z",
   "status": "error",
   "diagnosticCode": "invalid_url",
   "method": "html",
@@ -19,5 +19,5 @@
   "message": "Indirizzo o dominio non autorizzato",
   "httpStatus": null,
   "failedUrl": "https://eu-space.europa.eu/",
-  "durationSeconds": 0.41
+  "durationSeconds": 0.39
 }

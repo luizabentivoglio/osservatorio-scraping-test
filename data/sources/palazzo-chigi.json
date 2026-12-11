@@ -4,12 +4,26 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T17:20:41.848501Z",
+  "collectedAt": "2026-12-11T09:28:50.769984Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.governo.it/feed/rss",
   "items": [
+    {
+      "title": "Nuovo Governo israeliano, dichiarazione del Presidente Meloni",
+      "url": "https://www.governo.it/it/articolo/nuovo-governo-israeliano-dichiarazione-del-presidente-meloni/33269",
+      "excerpt": "Congratulazioni a Gadi Eisenkot per la formazione del nuovo Governo israeliano e auguri sinceri di buon lavoro. Sono pronta a lavorare insieme per la pace in Medio Oriente, sostenendo i negoziati diretti tra Israele e Libano e una soluzione che garantisca a Israele il diritto di vivere in sicurezza e ai palestinesi il ",
+      "publishedAt": "2026-12-10T21:34:20Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Incontro del Presidente Meloni con il Primo Ministro della Repubblica Ellenica, Kyriakos Mitsotakis",
+      "url": "https://www.governo.it/it/articolo/incontro-con-il-primo-ministro-della-repubblica-ellenica/33262",
+      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, ha incontrato a Palazzo Chigi il Primo Ministro della Repubblica Ellenica, Kyriakos Mitsotakis. I due Leader hanno avuto un approfondito scambio di vedute sul negoziato relativo al prossimo Quadro Finanziario Pluriennale dell’Unione europea, anche alla luce del rinvio della ",
+      "publishedAt": "2026-12-10T18:29:47Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Consiglio europeo del 17 e 18 dicembre, le Comunicazioni del Presidente Meloni in Parlamento",
       "url": "https://www.governo.it/it/articolo/consiglio-europeo-del-17-e-18-dicembre-le-comunicazioni-del-presidente-meloni-parlamento",
@@ -65,20 +79,6 @@
       "excerpt": "È indetta una procedura di selezione per gli sviluppi economici all’interno delle categorie funzionali A e B, riservata al personale dei ruoli della Presidenza del Consiglio dei Ministri, con decorrenza 1° gennaio 2026.",
       "publishedAt": "2026-11-30T00:00:00Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Dichiarazione congiunta Italia-Germania",
-      "url": "https://www.governo.it/it/articolo/dichiarazione-congiunta-italia-germania/33215",
-      "excerpt": "Dichiarazione congiunta Italia-Germania, adottata oggi in occasione dell’incontro bilaterale tra il Presidente del Consiglio Giorgia Meloni e il Cancelliere federale tedesco Friedrich Merz, sullo stato di attuazione del Piano d’Azione, rinnovato in occasione del XXXIII Vertice intergovernativo, svoltosi a Roma il 23 ge",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "PNRR, via libera all’ultima rata da 28,4 miliardi",
-      "url": "https://www.governo.it/it/articolo/pnrr-libera-all-ultima-rata-da-284-miliardi-l-italia-centra-tutti-gli-obiettivi-e-incassa",
-      "excerpt": "PNRR, via libera all’ultima rata da 28,4 miliardi: l’Italia centra tutti gli obiettivi e incassa 194,4 miliardi. Meloni: \"Sfida vinta, orgogliosi dell’Italia\"",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.14
+  "durationSeconds": 30.18
 }

@@ -4,15 +4,24 @@
   "sourceId": "cisl",
   "originUrl": "https://www.cisl.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T17:19:52.246637Z",
-  "status": "error",
-  "diagnosticCode": "timeout",
+  "collectedAt": "2026-12-11T09:27:59.977055Z",
+  "status": "blocked",
+  "diagnosticCode": "robots_disallowed",
   "method": "html",
   "feedUrl": null,
   "items": [],
-  "attempts": [],
-  "message": "Timeout della fonte",
+  "attempts": [
+    {
+      "url": "https://www.cisl.it/robots.txt",
+      "status": 200
+    },
+    {
+      "url": "https://www.cisl.it/",
+      "status": 200
+    }
+  ],
+  "message": "Percorso escluso da robots.txt",
   "httpStatus": null,
-  "failedUrl": "https://www.cisl.it/robots.txt",
-  "durationSeconds": 6.47
+  "failedUrl": "https://www.cisl.it/feed/",
+  "durationSeconds": 15.09
 }

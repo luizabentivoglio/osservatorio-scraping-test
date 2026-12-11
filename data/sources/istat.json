@@ -4,12 +4,26 @@
   "sourceId": "istat",
   "originUrl": "https://www.istat.it/",
   "configuredFeedUrl": "https://www.istat.it/feed/",
-  "collectedAt": "2026-12-10T17:20:25.072928Z",
+  "collectedAt": "2026-12-11T09:28:33.817868Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.istat.it/feed/",
   "items": [
+    {
+      "title": "Produzione industriale – Ottobre 2026",
+      "url": "https://www.istat.it/comunicato-stampa/produzione-industriale-ottobre-2026/",
+      "excerpt": "A ottobre 2026 l’indice della produzione industriale aumenta dello 0,2% su settembre e dell'1,2% su base annua",
+      "publishedAt": "2026-12-11T09:00:24Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Concorso pubblico a 46 posti di tecnologo di III livello professionale a tempo indeterminato (cod",
+      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
+      "excerpt": "Online l'esito delle prove orali del concorso pubblico per Tecnologo di III livello area G, sessione del 10 dicembre 2026",
+      "publishedAt": "2026-12-11T07:15:00Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "CIG BDB0E1173E – Servizio di catering per la quinta edizione del “Workshop on Methodologies for Official Statistics”",
       "url": "https://www.istat.it/bando-di-gara/cig-bdb0e1173e-servizio-di-catering-per-la-quinta-edizione-del-workshop-on-methodologies-for-official-statistics/",
@@ -60,24 +74,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Concorso pubblico a 46 posti di tecnologo di III livello professionale a tempo indeterminato (cod",
-      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
-      "excerpt": "Online l'esito delle prove orali del concorso pubblico per Tecnologo di III livello area C, sessione del 4 dicembre 2026",
-      "publishedAt": "2026-12-09T09:50:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Concorso pubblico a 54 posti di ricercatore di III livello professionale a tempo indeterminato (cod",
       "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-54-posti-di-ricercatore-di-iii-livello-professionale-a-tempo-indeterminato-cod-ric-iii-2025/",
       "excerpt": "Online l'esito delle prove orali del concorso pubblico per Ricercatore di III livello area C , sessione del 4 dicembre 2026",
       "publishedAt": "2026-12-09T09:50:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Fifth Workshop on Methodologies for Official Statistics",
-      "url": "https://www.istat.it/evento/fifth-workshop-on-methodologies-for-official-statistics/",
-      "excerpt": "La quinta edizione del workshop si concentra soprattutto sull'impatto che nuove fonti di dati e nuovi metodi hanno sulla produzione di statistiche ufficiali.",
-      "publishedAt": "2026-12-04T11:15:16Z",
       "dateEvidence": "feed:published"
     }
   ],
@@ -92,5 +92,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 4.37
+  "durationSeconds": 3.28
 }

@@ -4,7 +4,7 @@
   "sourceId": "commissione-europea",
   "originUrl": "https://commission.europa.eu/news-and-media_en",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T17:19:57.585994Z",
+  "collectedAt": "2026-12-11T09:28:05.032976Z",
   "status": "blocked",
   "diagnosticCode": "rate_limited",
   "method": "html",
@@ -29,10 +29,6 @@
     },
     {
       "url": "https://commission.europa.eu/news-and-media/visual-stories_en",
-      "status": 200
-    },
-    {
-      "url": "https://commission.europa.eu/about/contact/press-services_en",
       "status": 429
     }
   ],
@@ -131,8 +127,8 @@
         {
           "tag": "time",
           "class": [],
-          "text": "10 December 2026",
-          "datetime": "2026-12-10T12:00:00Z"
+          "text": "11 December 2026",
+          "datetime": "2026-12-11T12:00:00Z"
         },
         {
           "tag": "time",
@@ -147,15 +143,9 @@
           "datetime": "2026-12-10T12:00:00Z"
         }
       ]
-    },
-    {
-      "url": "https://commission.europa.eu/news-and-media/visual-stories_en",
-      "title": "Visual stories",
-      "h1": "Visual stories",
-      "dates": []
     }
   ],
   "httpStatus": 429,
-  "failedUrl": "https://commission.europa.eu/about/contact/press-services_en",
-  "durationSeconds": 2.63
+  "failedUrl": "https://commission.europa.eu/news-and-media/visual-stories_en",
+  "durationSeconds": 2.29
 }

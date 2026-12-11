@@ -4,12 +4,33 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-10T17:20:26.695110Z",
+  "collectedAt": "2026-12-11T09:28:35.358875Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "Caviglia distrutta in montagna, salvata grazie alla stampa 3D: intervento record al San Gerardo",
+      "url": "https://www.ilnotiziario.net/caviglia-distrutta-in-montagna-salvata-grazie-alla-stampa-3d-intervento-record-al-san-gerardo/",
+      "excerpt": "Una caviglia distrutta in un grave incidente in montagna e ricostruita su misura grazie alla stampa 3D, restituendo al paziente...",
+      "publishedAt": "2026-12-11T09:11:04Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Gli Italiani",
+      "url": "https://www.ilnotiziario.net/gli-italiani/",
+      "excerpt": "Io amo l’Italia e sono italiano anche se, in verità, forse mi manca qualcosa per esserlo al 100%. Da vero italiano considero la...",
+      "publishedAt": "2026-12-11T07:57:08Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rogo in casa, muore una donna a Origgio, Bollate, scarica elettrica, disastro nel quartiere – ANTEPRIMA",
+      "url": "https://www.ilnotiziario.net/rogo-casa-origgio-bollate-scarica-elettrica-anteprima/",
+      "excerpt": "IL NOTIZIARIO È IN EDICOLA E ONLINE! 📰 Torna in edicola e online il nuovo numero del nostro settimanale (11 dicembre 2026, n. 45...",
+      "publishedAt": "2026-12-11T06:35:55Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Pochissimi ristori ai commercianti per i cantieri della tranvia Milano-Seregno",
       "url": "https://www.ilnotiziario.net/pochissimi-ristori-ai-commercianti-per-i-cantieri-della-tranvia-milano-seregno/",
@@ -93,27 +114,6 @@
       "excerpt": "A Cesate, un operatore ecologico è stato colto da malore in strada vicino al confine con Caronno Pertusella. I soccorsi sono...",
       "publishedAt": "2026-12-09T11:11:07Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Elio Fagioli di Saronno, il militante simbolo della possibile fronda nordista della Lega",
-      "url": "https://www.ilnotiziario.net/elio-fagioli-di-saronno-il-militante-simbolo-della-possibile-fronda-nordista-della-lega/",
-      "excerpt": "È un volto storico della Saronno leghista l’uomo indicato come figura-simbolo nei ragionamenti dell’area “nordista” del...",
-      "publishedAt": "2026-12-09T10:11:38Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Ragazzo di 16 anni morto accoltellato in un parco a Milano",
-      "url": "https://www.ilnotiziario.net/ragazzo-di-16-anni-morto-accoltellato-in-un-parco-a-milano/",
-      "excerpt": "Un ragazzo di 16 anni è morto dopo essere stato accoltellato in un parco a Milano nella serata di ieri, martedì 8 dicembre. E’...",
-      "publishedAt": "2026-12-09T09:11:09Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Tamponamento a catena tra cinque veicoli: A9 bloccata verso Milano",
-      "url": "https://www.ilnotiziario.net/tamponamento-a-catena-tra-cinque-veicoli-a9-bloccata-verso-milano/",
-      "excerpt": "Un incidente stradale che ha coinvolto complessivamente cinque veicoli: tre automobili e due furgoni, si è verificato questa...",
-      "publishedAt": "2026-12-09T08:09:31Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.68
+  "durationSeconds": 2.25
 }

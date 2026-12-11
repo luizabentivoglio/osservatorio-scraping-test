@@ -4,15 +4,20 @@
   "sourceId": "iss",
   "originUrl": "https://www.iss.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T17:20:29.161700Z",
+  "collectedAt": "2026-12-11T09:28:37.102971Z",
   "status": "error",
   "diagnosticCode": "connection_error",
   "method": "html",
   "feedUrl": null,
   "items": [],
-  "attempts": [],
+  "attempts": [
+    {
+      "url": "https://www.iss.it/robots.txt",
+      "status": 200
+    }
+  ],
   "message": "ConnectionError",
   "httpStatus": null,
-  "failedUrl": "https://www.iss.it/robots.txt",
-  "durationSeconds": 0.7
+  "failedUrl": "https://www.iss.it/comunicati-stampa",
+  "durationSeconds": 0.98
 }

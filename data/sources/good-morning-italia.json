@@ -4,20 +4,30 @@
   "sourceId": "good-morning-italia",
   "originUrl": "https://goodmorningitalia.substack.com/",
   "configuredFeedUrl": "https://goodmorningitalia.substack.com/feed",
-  "collectedAt": "2026-12-10T17:20:22.123613Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
+  "collectedAt": "2026-12-11T09:28:29.927791Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://goodmorningitalia.substack.com/feed",
+  "items": [
+    {
+      "title": "Che settimana! #49/26",
+      "url": "https://goodmorningitalia.substack.com/p/che-settimana-4926",
+      "excerpt": "La Spagna svolta a destra, finisce l'era Sánchez | Israele verso un governo senza Netanyahu | Huang al Congresso: chip Nvidia potrebbero essere arrivati in Cina | L’Italia vince la Coppa Davis",
+      "publishedAt": "2026-12-04T13:14:43Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
   "attempts": [
     {
       "url": "https://goodmorningitalia.substack.com/robots.txt",
-      "status": 403
+      "status": 200
+    },
+    {
+      "url": "https://goodmorningitalia.substack.com/feed",
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://goodmorningitalia.substack.com/robots.txt",
-  "durationSeconds": 0.09
+  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+  "durationSeconds": 0.65
 }

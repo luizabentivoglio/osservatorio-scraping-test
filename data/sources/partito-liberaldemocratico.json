@@ -4,12 +4,19 @@
   "sourceId": "partito-liberaldemocratico",
   "originUrl": "https://partitoliberaldemocratico.com/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T17:20:42.636034Z",
+  "collectedAt": "2026-12-11T09:28:51.426054Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Cosa proponiamo noi del Partito Liberaldemocratico sulle , per la prossima legis",
+      "url": "https://partitoliberaldemocratico.com/cosa-proponiamo-noi-del-partito-liberaldemocratico-sulle-per-la-prossima-legis/",
+      "excerpt": "Cosa proponiamo noi del Partito Liberaldemocratico sulle , per la prossima legis Partito Liberaldemocratico",
+      "publishedAt": "2026-12-10T08:58:22Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Siamo lieti di accogliere nella comunità del Partito Liberaldemocratico il movim",
       "url": "https://partitoliberaldemocratico.com/siamo-lieti-di-accogliere-nella-comunita-del-partito-liberaldemocratico-il-movim/",
@@ -30,13 +37,6 @@
       "excerpt": "Stasera il nuovo numero della del Partito Liberaldemocratico: iniziative, attivi Partito Liberaldemocratico",
       "publishedAt": "2026-12-06T17:24:35Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Da una parte sedici definizioni che riassumono le nostre proposte su imprese, ri",
-      "url": "https://partitoliberaldemocratico.com/da-una-parte-sedici-definizioni-che-riassumono-le-nostre-proposte-su-imprese-ri/",
-      "excerpt": "Da una parte sedici definizioni che riassumono le nostre proposte su imprese, ri Partito Liberaldemocratico",
-      "publishedAt": "2026-12-06T13:35:22Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -49,6 +49,10 @@
       "status": 200
     },
     {
+      "url": "https://partitoliberaldemocratico.com/cosa-proponiamo-noi-del-partito-liberaldemocratico-sulle-per-la-prossima-legis/",
+      "status": 200
+    },
+    {
       "url": "https://partitoliberaldemocratico.com/siamo-lieti-di-accogliere-nella-comunita-del-partito-liberaldemocratico-il-movim/",
       "status": 200
     },
@@ -58,10 +62,6 @@
     },
     {
       "url": "https://partitoliberaldemocratico.com/stasera-il-nuovo-numero-della-del-partito-liberaldemocratico-iniziative-attivi/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/da-una-parte-sedici-definizioni-che-riassumono-le-nostre-proposte-su-imprese-ri/",
       "status": 200
     },
     {
@@ -91,5 +91,5 @@
   "candidateCount": 9,
   "datedCount": 4,
   "listingUrl": "https://partitoliberaldemocratico.com/",
-  "durationSeconds": 3.93
+  "durationSeconds": 3.77
 }

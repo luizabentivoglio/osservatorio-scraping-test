@@ -4,7 +4,7 @@
   "sourceId": "osservatorio-cpi",
   "originUrl": "https://osservatoriocpi.unicatt.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T17:20:35.703235Z",
+  "collectedAt": "2026-12-11T09:28:45.915258Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -29,20 +29,6 @@
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-bassi-salari-produttivita-contratti-pirata-e-ruolo-dei-sindacati.html",
       "excerpt": "Gli interventi degli ultimi mesi sul lavoro, dal decreto 1° maggio all’accordo interconfederale del 12 novembre, puntano a contrastare i cosiddetti “contratti pirata” e a definire i criteri del “salario giusto”. Le cause dei bassi salari vanno però cercate altrove: nei ritardi nei rinnovi dei CCNL e nella difficoltà de",
       "publishedAt": "2026-12-04T00:00:00Z",
-      "dateEvidence": "html:article-header"
-    },
-    {
-      "title": "Le novità della cedolare secca",
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/le-novita-della-cedolare-secca.html",
-      "excerpt": "Introdotta nel 2011, la cedolare secca per i redditi da locazione era nata soprattutto per combattere l’evasione fiscale. A distanza di quindici anni, è innegabile il successo tra i proprietari di immobili, ma gli obiettivi di fondo non sembrano essere stati raggiunti.",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "dateEvidence": "html:article-header"
-    },
-    {
-      "title": "Le proposte di imposta patrimoniale a confronto: gettito, criticità e alternative",
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/le-proposte-di-imposta-patrimoniale-a-confronto-gettito-criticita-e-alternative.html",
-      "excerpt": "Le proposte di imposte patrimoniali di AVS, PD, M5S e CGIL presentano caratteristiche e stime di gettito diverse. Le stime sono basate, in alcuni casi, su dati vecchi di 10 anni e presentano un elevato grado di incertezza sulla platea dei contribuenti coinvolti. L’introduzione di una nuova tassa presenta alcune critici",
-      "publishedAt": "2026-11-27T00:00:00Z",
       "dateEvidence": "html:article-header"
     }
   ],
@@ -80,10 +66,10 @@
       "status": 200
     }
   ],
-  "message": "5 notizie recenti con data verificata; copertura parziale.",
+  "message": "3 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://osservatoriocpi.unicatt.it/pubblicazioni.html",
-  "durationSeconds": 6.14
+  "durationSeconds": 5.94
 }

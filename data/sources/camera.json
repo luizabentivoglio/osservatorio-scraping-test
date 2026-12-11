@@ -4,12 +4,19 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T17:19:53.093829Z",
+  "collectedAt": "2026-12-11T09:28:00.869506Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Emergenza covid, audizione Fattori - Venerdì alle 10 diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64876",
+      "excerpt": "Venerdì 11 dicembre, alle ore 10, presso l'Aula del II piano di Palazzo San Macuto, la Commissione ...",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
     {
       "title": "Omaggio all'alta moda - Lo stile cosmopolita tra Occidente e Oriente - Venerdì alle 17 diretta webtv",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64884",
@@ -18,16 +25,16 @@
       "dateEvidence": "html:publication-label"
     },
     {
-      "title": "Emergenza covid, audizione Fattori",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64876",
-      "excerpt": "Venerdì 11 dicembre, alle ore 10, presso l'Aula del II piano di Palazzo San Macuto, la Commissione ...",
+      "title": "Comunicazioni Meloni, approvata risoluzione di maggioranza - Approvato decreto sicurezza",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64864",
+      "excerpt": "In Aula alle 9.30 lo svolgimento di interpellanze urgenti (vedi allegato). Nella seduta di giov...",
       "publishedAt": "2026-12-10T00:00:00Z",
       "dateEvidence": "html:publication-label"
     },
     {
-      "title": "Comunicazioni Meloni, approvata risoluzione di maggioranza - Decreto Sicurezza, votata la fiducia",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64864",
-      "excerpt": "In Aula l'esame degli ordini del giorno presentati sul disegno di legge di conversione del decreto ...",
+      "title": "Consiglio europeo, Comunicazioni Meloni",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64788",
+      "excerpt": "Nella seduta odierna il Presidente del Consiglio dei ministri, Giorgia Meloni, ha reso comunicazioni...",
       "publishedAt": "2026-12-10T00:00:00Z",
       "dateEvidence": "html:publication-label"
     },
@@ -44,13 +51,6 @@
       "excerpt": "Giovedì 10 dicembre, alle ore 8.30, la Commissione Politiche Ue ha svolto l'audizione del Presiden...",
       "publishedAt": "2026-12-09T00:00:00Z",
       "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Il welfare che si prende cura",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64835",
-      "excerpt": "Giovedì 10 dicembre, alle ore 10, presso la Sala Matteotti di Palazzo Theodoli - Bianchelli si è s...",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "dateEvidence": "html:publication-label"
     }
   ],
   "attempts": [
@@ -63,15 +63,19 @@
       "status": 200
     },
     {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64884",
-      "status": 200
-    },
-    {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64876",
       "status": 200
     },
     {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64884",
+      "status": 200
+    },
+    {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64864",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64788",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64834",
       "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64835",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
-  "durationSeconds": 4.28
+  "durationSeconds": 4.08
 }

@@ -4,20 +4,12 @@
   "sourceId": "piu-uno",
   "originUrl": "https://piu.uno/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-10T17:20:46.682849Z",
+  "collectedAt": "2026-12-11T09:28:57.801576Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "Il Paese a scadenza · Più Uno",
-      "url": "https://piu.uno/notizie/il-paese-a-scadenza",
-      "excerpt": "La legge di bilancio è l’atto più politico di una maggioranza. È lì che un governo dice per chi lavora e quale Paese vuole lasciare. Questa è la quinta del governo Meloni. Cinque manovre con una maggioranza solida sono il tempo necessario per cambiare un Paese, ed è per questo che l’ultima dice quale Italia ha in mente",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "dateEvidence": "html:publication-time"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://piu.uno/robots.txt",
@@ -52,7 +44,7 @@
       "status": 200
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "0 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
