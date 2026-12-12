@@ -4,12 +4,19 @@
   "sourceId": "msf",
   "originUrl": "https://www.medicisenzafrontiere.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-11T09:28:42.094894Z",
+  "collectedAt": "2026-12-12T03:47:03.005130Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Darfur/Sudan, MSF: “Si aggrava la malnutrizione a causa di siccità e tagli agli aiuti”",
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/darfur-sudan-msf-si-aggrava-malnutrizione-causa-siccita-tagli-aiuti/",
+      "excerpt": "In Darfur, siccità e tagli agli aiuti umanitari stanno mettendo a rischio la vita di migliaia di persone. I raccolti in Sudan sono già compromessi a causa della mancanza di piogge legata a El Niño, e le persone sono costrette a spostarsi all'interno del Darfur e verso il Ciad orientale. Ma chi fugge da fame e violenze ",
+      "publishedAt": "2026-12-11T13:47:27Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Rotta atlantica, MSF: “In 2 mesi assistite oltre 12.000 persone in Senegal e Mauritania”",
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/rotta-atlantica-msf-2-mesi-assistite-oltre-12-000-persone-senegal-mauritania/",
@@ -44,13 +51,6 @@
       "excerpt": "Dal 2024 MSF è Official Partner di X Factor: i brani del Peace Factor, gli appelli di Giorgia e i video di ogni edizione. Scopri come donare.",
       "publishedAt": "2026-12-03T08:20:59Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Inverno a Gaza, MSF: “Già curati 8.000 pazienti per infezioni respiratorie, revocare il blocco agli aiuti”",
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/inverno-gaza-msf-curati-8-000-pazienti-infezioni-respiratorie-revocare-blocco-aiuti/",
-      "excerpt": "A Gaza, migliaia di palestinesi affrontano il quarto inverno consecutivo in rifugi sovraffollati e danneggiati, senza adeguata protezione dal freddo e dalla pioggia. Le conseguenze del blocco israeliano Denunciamo il protrarsi del blocco israeliano, che espone la popolazione a condizioni di vita catastrofiche e aumenta",
-      "publishedAt": "2026-12-02T16:42:23Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -60,6 +60,10 @@
     },
     {
       "url": "https://www.medicisenzafrontiere.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/darfur-sudan-msf-si-aggrava-malnutrizione-causa-siccita-tagli-aiuti/",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/xfactor/",
       "status": 200
-    },
-    {
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/inverno-gaza-msf-curati-8-000-pazienti-infezioni-respiratorie-revocare-blocco-aiuti/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.medicisenzafrontiere.it/",
-  "durationSeconds": 3.79
+  "durationSeconds": 3.69
 }

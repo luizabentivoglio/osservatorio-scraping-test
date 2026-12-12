@@ -4,12 +4,27 @@
   "sourceId": "piu-uno",
   "originUrl": "https://piu.uno/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-11T09:28:57.801576Z",
+  "collectedAt": "2026-12-12T03:47:16.258967Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
-  "items": [],
+  "items": [
+    {
+      "title": "Ernesto Maria Ruffini e Matteo Lepore, dialogo sull’Italia dell’uguaglianza · Eventi · Più Uno",
+      "url": "https://piu.uno/partecipa/eventi/11-dicembre-ernesto-maria-ruffini-e-matteo-lepore-dialogo-sullitalia-delluguaglianza",
+      "excerpt": "Venerdì 11 dicembre, Ernesto Maria Ruffini, fondatore di Più Uno, e Matteo Lepore, Sindaco di Bologna, si incontrano per un dialogo sul futuro della politica e sulle sfide per un’Italia più giusta e inclusiva. L’incontro sarà introdotto da Francesco Ferroni, segretario regionale di Più Uno Emilia-Romagna, e moderato da",
+      "publishedAt": "2026-12-11T18:00:00Z",
+      "dateEvidence": "html:publication-time"
+    },
+    {
+      "title": "Canto di Natale all’Umberto I · Più Uno",
+      "url": "https://piu.uno/notizie/canto-di-natale-allumberto-i",
+      "excerpt": "Nel dicembre del 1843 Charles Dickens pubblicò il suo Canto di Natale. È la storia di Ebenezer Scrooge, un vecchio ricco londinese che conta il denaro e non vede le persone. In una sola notte riceve la visita di tre spiriti, quello del Natale passato, quello del Natale presente e quello del Natale futuro. Al mattino si",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "dateEvidence": "html:publication-time"
+    }
+  ],
   "attempts": [
     {
       "url": "https://piu.uno/robots.txt",
@@ -17,6 +32,10 @@
     },
     {
       "url": "https://piu.uno/",
+      "status": 200
+    },
+    {
+      "url": "https://piu.uno/notizie/canto-di-natale-allumberto-i",
       "status": 200
     },
     {
@@ -36,18 +55,14 @@
       "status": 200
     },
     {
-      "url": "https://piu.uno/notizie/prima-la-targa-poi-la-salute",
-      "status": 200
-    },
-    {
-      "url": "https://piu.uno/partecipa/eventi/18-dicembre-presentazione-del-libro-cosa-sara-con-ernesto-maria-ruffini-a-ostuni",
+      "url": "https://piu.uno/partecipa/eventi/11-dicembre-ernesto-maria-ruffini-e-matteo-lepore-dialogo-sullitalia-delluguaglianza",
       "status": 200
     }
   ],
-  "message": "0 notizie recenti con data verificata; copertura parziale.",
+  "message": "2 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://piu.uno/",
-  "durationSeconds": 3.61
+  "durationSeconds": 3.57
 }

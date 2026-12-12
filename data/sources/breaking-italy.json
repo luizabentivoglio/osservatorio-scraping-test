@@ -4,17 +4,17 @@
   "sourceId": "breaking-italy",
   "originUrl": "https://breakingitaly.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-11T09:27:59.815981Z",
+  "collectedAt": "2026-12-12T03:46:22.157692Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Rubio accusa Zelensky di ingratitudine nei confronti degli USA",
-      "url": "https://breakingitaly.it/newsletter/rubio-accusa-zelensky-di-ingratitudine-nei-confronti-degli-usa",
-      "excerpt": "Rubio accusa Zelensky di ingratitudine nei confronti degli USA",
-      "publishedAt": "2026-12-10T00:00:00Z",
+      "title": "Gadi Eisenkot è il nuovo primo ministro israeliano",
+      "url": "https://breakingitaly.it/newsletter/gadi-eisenkot-e-il-nuovo-primo-ministro-israeliano",
+      "excerpt": "Gadi Eisenkot è il nuovo primo ministro israeliano",
+      "publishedAt": "2026-12-11T00:00:00Z",
       "dateEvidence": "html:newsletter-publication"
     }
   ],
@@ -32,7 +32,7 @@
       "status": 200
     },
     {
-      "url": "https://breakingitaly.it/newsletter/rubio-accusa-zelensky-di-ingratitudine-nei-confronti-degli-usa",
+      "url": "https://breakingitaly.it/newsletter/gadi-eisenkot-e-il-nuovo-primo-ministro-israeliano",
       "status": 200
     },
     {
@@ -96,5 +96,5 @@
   "candidateCount": 12,
   "datedCount": 1,
   "listingUrl": "https://breakingitaly.it/",
-  "durationSeconds": 5.22
+  "durationSeconds": 5.27
 }

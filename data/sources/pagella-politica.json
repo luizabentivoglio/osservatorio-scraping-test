@@ -4,12 +4,33 @@
   "sourceId": "pagella-politica",
   "originUrl": "https://pagellapolitica.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-11T09:28:50.162936Z",
+  "collectedAt": "2026-12-12T03:47:08.468743Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "A che punto siamo con il divieto dei social per i minori",
+      "url": "https://pagellapolitica.it/articoli/italia-divieto-social-minori",
+      "excerpt": "Nel nuovo decreto “Sicurezza” ci sono norme sull’uso dei social per i giovani e anche l’UE sta discutendo nuove...",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
+      "title": "Perché l’Italia discute da quarant’anni di condoni edilizi",
+      "url": "https://pagellapolitica.it/articoli/italia-discute-40-anni-condoni-edilizi",
+      "excerpt": "Il governo Meloni sta cercando una soluzione alle milioni di domande arretrate dalle vecchie sanatorie, decise per...",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
+      "title": "Ma Renzi fa parte o no del campo largo?",
+      "url": "https://pagellapolitica.it/articoli/matteo-renzi-campo-largo",
+      "excerpt": "Il presidente di Italia Viva sostiene il centrosinistra ma non si fa vedere insieme agli altri leader della...",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
     {
       "title": "Sul caso della docente di San Severo anche il governo deve rispettare le regole",
       "url": "https://pagellapolitica.it/articoli/docente-san-severo-limiti-governo",
@@ -30,27 +51,6 @@
       "excerpt": "Il caso dell’ANAC è solo l’ultimo di una lunga serie, spesso accumulati prima ancora che il Parlamento sia chiamato...",
       "publishedAt": "2026-12-04T00:00:00Z",
       "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Per facilitare i pensionamenti, il governo vuole togliere soldi per i pensionamenti",
-      "url": "https://pagellapolitica.it/articoli/pensioni-legge-di-bilancio-2027",
-      "excerpt": "Con un emendamento alla manovra l’esecutivo prevede di ampliare l’accesso all’APE sociale, tagliando però i fondi...",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Fratoianni confonde il calo dei prezzi e quello dell’inflazione",
-      "url": "https://pagellapolitica.it/articoli/fratoianni-calo-prezzi-inflazione",
-      "excerpt": "Secondo il segretario di Sinistra Italiana in Europa i prezzi stanno scendendo ovunque tranne che nel nostro Paese,...",
-      "publishedAt": "2026-12-03T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Futuro Nazionale sta scendendo nei sondaggi",
-      "url": "https://pagellapolitica.it/articoli/sondaggi-novembre-2026",
-      "excerpt": "Per il secondo mese di fila il partito di Vannacci ha perso voti ed è stato superato da Forza Italia",
-      "publishedAt": "2026-12-03T00:00:00Z",
-      "dateEvidence": "html:post-date"
     }
   ],
   "attempts": [
@@ -60,6 +60,18 @@
     },
     {
       "url": "https://pagellapolitica.it/articoli",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/italia-divieto-social-minori",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/italia-discute-40-anni-condoni-edilizi",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/matteo-renzi-campo-largo",
       "status": 200
     },
     {
@@ -73,18 +85,6 @@
     {
       "url": "https://pagellapolitica.it/articoli/ritardi-nomine-autorita-indipendenti",
       "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/pensioni-legge-di-bilancio-2027",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/fratoianni-calo-prezzi-inflazione",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/sondaggi-novembre-2026",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 6,
   "datedCount": 6,
   "listingUrl": "https://pagellapolitica.it/articoli",
-  "durationSeconds": 6.89
+  "durationSeconds": 6.99
 }

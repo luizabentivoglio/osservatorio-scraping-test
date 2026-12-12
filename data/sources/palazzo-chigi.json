@@ -4,12 +4,33 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-11T09:28:50.769984Z",
+  "collectedAt": "2026-12-12T03:47:08.796755Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.governo.it/feed/rss",
   "items": [
+    {
+      "title": "Comunicato stampa del Consiglio dei Ministri n. 202",
+      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-202/33276",
+      "excerpt": "Il Consiglio dei Ministri si è riunito venerdì 11 dicembre 2026, alle ore 12.29 a Palazzo Chigi, sotto la presidenza del Presidente Giorgia Meloni. Segretario, il Sottosegretario alla Presidenza Alfredo Mantovano. ٠٠٠٠٠",
+      "publishedAt": "2026-12-11T18:13:53Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Consiglio dei Ministri n. 202",
+      "url": "https://www.governo.it/it/articolo/consiglio-dei-ministri-n-202/33274",
+      "excerpt": "Si è svolta, a Palazzo Chigi, la riunione del Consiglio dei Ministri. Nel comunicato stampa i provvedimenti approvati.",
+      "publishedAt": "2026-12-11T10:06:37Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Convocazione del Consiglio dei Ministri n. 202",
+      "url": "https://www.governo.it/it/articolo/convocazione-del-consiglio-dei-ministri-n-202/33273",
+      "excerpt": "​Il Consiglio dei Ministri è convocato, venerdì 11 dicembre 2026, alle ore 12.00 a Palazzo Chigi, per l'esame del seguente ordine del giorno:",
+      "publishedAt": "2026-12-11T10:04:02Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Nuovo Governo israeliano, dichiarazione del Presidente Meloni",
       "url": "https://www.governo.it/it/articolo/nuovo-governo-israeliano-dichiarazione-del-presidente-meloni/33269",
@@ -58,27 +79,6 @@
       "excerpt": "Il Consiglio dei Ministri è convocato per giovedì 3 dicembre 2026, alle ore 12.00 a Palazzo Chigi, per l'esame del seguente ordine del giorno:",
       "publishedAt": "2026-12-02T20:13:07Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "PCM 130 Specialisti – Codici DTD1 - DTD2 - Avviso caricamento documentazione titoli di preferenza",
-      "url": "https://www.governo.it/it/articolo/pcm-130-specialisti-codici-dtd1-dtd2-avviso-caricamento-documentazione-titoli-di-preferenza",
-      "excerpt": "Tenuto conto di quanto previsto dall’articolo 9, commi 2 e 3, del bando di concorso , i candidati che hanno superato la prova orale e che alla data di scadenza del termine previsto per la presentazione delle domande di partecipazione, fissata al 27 giugno 2026, hanno dichiarato il possesso di titoli di preferenza devon",
-      "publishedAt": "2026-12-01T19:10:59Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Attacchi contro i luoghi di culto cristiani in Cisgiordania, nota di Palazzo Chigi",
-      "url": "https://www.governo.it/it/articolo/attacchi-contro-i-luoghi-di-culto-cristiani-cisgiordania-nota-di-palazzo-chigi/33224",
-      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, esprime la più ferma condanna per i gravissimi attacchi incendiari e gli atti vandalici perpetrati nella notte contro tre luoghi di culto cristiani in Cisgiordania e rivolge la piena vicinanza e solidarietà del Governo italiano alle comunità cristiane colpite.",
-      "publishedAt": "2026-12-01T13:35:08Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Procedura di selezione per lo sviluppo economico all’interno delle categorie per il personale della Presidenza del Consiglio dei Ministri",
-      "url": "https://www.governo.it/it/articolo/procedura-di-selezione-lo-sviluppo-economico-all-interno-delle-categorie-il-personale-2",
-      "excerpt": "È indetta una procedura di selezione per gli sviluppi economici all’interno delle categorie funzionali A e B, riservata al personale dei ruoli della Presidenza del Consiglio dei Ministri, con decorrenza 1° gennaio 2026.",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.18
+  "durationSeconds": 30.21
 }

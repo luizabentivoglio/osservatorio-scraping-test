@@ -4,12 +4,19 @@
   "sourceId": "ingv",
   "originUrl": "https://www.ingv.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-11T09:28:32.428629Z",
+  "collectedAt": "2026-12-12T03:46:52.707304Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa?format=feed&type=rss",
   "items": [
+    {
+      "title": "FIBER SENSING | INRiM, Politecnico di Milano, INGV e Open Fiber ottengono il brevetto per il monitoraggio infrastrutturale",
+      "url": "https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa/fiber-sensing-inrim-politecnico-di-milano-ingv-e-open-fiber-ottengono-il-brevetto-per-il-monitoraggio-infrastrutturale",
+      "excerpt": "",
+      "publishedAt": "2026-12-10T09:00:00Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "INGV | La Rete Idrogeochimica diventa infrastruttura nazionale: il 3 dicembre la presentazione nella Sezione di Palermo",
       "url": "https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa/ingv-la-rete-idrogeochimica-diventa-infrastruttura-nazionale-il-3-dicembre-la-presentazione-nella-sezione-di-palermo",
@@ -33,5 +40,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 1.39
+  "durationSeconds": 1.35
 }

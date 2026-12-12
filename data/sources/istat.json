@@ -4,12 +4,33 @@
   "sourceId": "istat",
   "originUrl": "https://www.istat.it/",
   "configuredFeedUrl": "https://www.istat.it/feed/",
-  "collectedAt": "2026-12-11T09:28:33.817868Z",
+  "collectedAt": "2026-12-12T03:46:54.061898Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.istat.it/feed/",
   "items": [
+    {
+      "title": "Concorso pubblico a 54 posti di ricercatore di III livello professionale a tempo indeterminato (cod",
+      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-54-posti-di-ricercatore-di-iii-livello-professionale-a-tempo-indeterminato-cod-ric-iii-2025/",
+      "excerpt": "Online l'esito delle prove orali del concorso pubblico per Ricercatore di III livello area E, sessione del 10 dicembre 2026",
+      "publishedAt": "2026-12-11T13:45:24Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Le esportazioni delle Regioni italiane – III trimestre 2026",
+      "url": "https://www.istat.it/comunicato-stampa/le-esportazioni-delle-regioni-italiane-iii-trimestre-2026/",
+      "excerpt": "Nel III trimestre 2026 si registra una crescita congiunturale delle esportazioni per il Sud e Isole (+5,3%), per il Centro (+1,6%) e per il Nord-ovest (+1,2%), e una contrazione per il Nord-est (-1,6%)",
+      "publishedAt": "2026-12-11T11:00:25Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il mercato del lavoro – III trimestre 2026",
+      "url": "https://www.istat.it/comunicato-stampa/il-mercato-del-lavoro-iii-trimestre-2026/",
+      "excerpt": "Nel III trimestre 2026 il numero di occupati diminuisce di 33mila unità, -0,1% rispetto al trimestre precedente",
+      "publishedAt": "2026-12-11T10:00:05Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Produzione industriale – Ottobre 2026",
       "url": "https://www.istat.it/comunicato-stampa/produzione-industriale-ottobre-2026/",
@@ -58,27 +79,6 @@
       "excerpt": "Ebook degli Atti del quarto Workshop on Methodologies for Official Statistics, ospitato dall’Istat nei giorni 1 e 2 dicembre 2025",
       "publishedAt": "2026-12-10T08:00:00Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "CIG BD74203D05 – Servizi congressuali integrati per la realizzazione della XVI Conferenza Nazionale di Statistica",
-      "url": "https://www.istat.it/bando-di-gara/cig-bd74203d05-servizi-congressuali-integrati-per-la-realizzazione-della-xvi-conferenza-nazionale-di-statistica/",
-      "excerpt": "Online la delibera di affidamento",
-      "publishedAt": "2026-12-09T13:57:03Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "#IstatNewsletter",
-      "url": "https://www.istat.it/newsletter/online-istatnewsletter-la-newsletter-dellistat/",
-      "excerpt": "Online il numero 45 del 2026. Lascia la tua email e riceverai ogni lunedì tutti gli aggiornamenti del sito Istat",
-      "publishedAt": "2026-12-09T11:55:19Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Concorso pubblico a 54 posti di ricercatore di III livello professionale a tempo indeterminato (cod",
-      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-54-posti-di-ricercatore-di-iii-livello-professionale-a-tempo-indeterminato-cod-ric-iii-2025/",
-      "excerpt": "Online l'esito delle prove orali del concorso pubblico per Ricercatore di III livello area C , sessione del 4 dicembre 2026",
-      "publishedAt": "2026-12-09T09:50:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -92,5 +92,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 3.28
+  "durationSeconds": 3.21
 }

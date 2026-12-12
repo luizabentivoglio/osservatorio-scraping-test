@@ -4,7 +4,7 @@
   "sourceId": "greenpeace",
   "originUrl": "https://www.greenpeace.org/italy/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-11T09:28:30.422164Z",
+  "collectedAt": "2026-12-12T03:46:52.056913Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -22,13 +22,6 @@
       "url": "https://www.greenpeace.org/italy/storia/25276/regali-solidali-natale/",
       "excerpt": "Sei alla ricerca di prodotti che abbiano un impatto positivo sul pianeta? Lo shop di Greenpeace è il posto giusto.",
       "publishedAt": "2026-12-02T15:37:40Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Plastica e pesca: le minacce invisibili che mettono in pericolo tartarughe, delfini e cetacei",
-      "url": "https://www.greenpeace.org/italy/storia/32432/plastica-e-pesca-minacce-tartarughe-delfini-e-cetacei/",
-      "excerpt": "I ricercatori del Dipartimento di Biomedicina Comparata e Alimentazione dell'Università di Padova ci hanno accompagnato alla scoperta di una realtà spesso ignorata.",
-      "publishedAt": "2026-11-27T16:08:29Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -74,7 +67,7 @@
       "status": 200
     }
   ],
-  "message": "3 notizie recenti con data verificata; copertura parziale.",
+  "message": "2 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.greenpeace.org/italy/cosa-puoi-fare-tu/firma-le-petizioni/",
@@ -86,5 +79,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.greenpeace.org/italy/",
-  "durationSeconds": 4.62
+  "durationSeconds": 4.6
 }

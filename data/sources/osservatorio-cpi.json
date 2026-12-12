@@ -4,12 +4,33 @@
   "sourceId": "osservatorio-cpi",
   "originUrl": "https://osservatoriocpi.unicatt.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-11T09:28:45.915258Z",
+  "collectedAt": "2026-12-12T03:47:06.209262Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "I tempi biblici degli investimenti ferroviari",
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-tempi-biblici-degli-investimenti-ferroviari.html",
+      "excerpt": "La legge di bilancio per il 2027 destina 5,4 miliardi alle ferrovie, quasi la metà per completare grandi opere già avviate. Nonostante gli investimenti ferroviari abbiano raggiunto i livelli più alti degli ultimi anni, le opere procedono molto più lentamente del previsto: per i sette grandi progetti esaminati il ritard",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "dateEvidence": "html:article-header"
+    },
+    {
+      "title": "Quanto varrebbe la mia pensione se non ci fossero stati i tagli all’indicizzazione negli ultimi anni?",
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/quanto-varrebbe-la-mia-pensione-se-non-ci-fossero-stati-i-tagli-all-indicizzazione-negli-ultimi-anni.html",
+      "excerpt": "Dalla Riforma Fornero al disegno di Legge di Bilancio 2027, il meccanismo di adeguamento delle pensioni all’inflazione è stato modificato ripetutamente. Nel 2027, la perdita rispetto alla piena indicizzazione varia dal 4,5% al 18,3%. Circa tre quarti dell’erosione sono riconducibili ai tagli introdotti dal 2012 in poi.",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "dateEvidence": "html:article-header"
+    },
+    {
+      "title": "L’Ufficio Parlamentare di Bilancio e le altre istituzioni fiscali indipendenti",
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/l-ufficio-parlamentare-di-bilancio-e-le-altre-istituzioni-fiscali-indipendenti.html",
+      "excerpt": "L’Ufficio Parlamentare di Bilancio presenta aspetti molto positivi nel confronto con le altre istituzioni fiscali indipendenti dei Paesi avanzati, ma, secondo una recente valutazione dell’OCSE, ci sono ampi margini di miglioramento in termini di impatto comunicativo e di rilevanza nel dibattito pubblico.",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "dateEvidence": "html:article-header"
+    },
     {
       "title": "Spesa sanitaria, finanziamento del SSN e disavanzi regionali",
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/spesa-sanitaria-finanziamento-del-ssn-e-disavanzi-regionali.html",
@@ -42,6 +63,18 @@
       "status": 200
     },
     {
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-tempi-biblici-degli-investimenti-ferroviari.html",
+      "status": 200
+    },
+    {
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/quanto-varrebbe-la-mia-pensione-se-non-ci-fossero-stati-i-tagli-all-indicizzazione-negli-ultimi-anni.html",
+      "status": 200
+    },
+    {
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/l-ufficio-parlamentare-di-bilancio-e-le-altre-istituzioni-fiscali-indipendenti.html",
+      "status": 200
+    },
+    {
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/spesa-sanitaria-finanziamento-del-ssn-e-disavanzi-regionali.html",
       "status": 200
     },
@@ -52,24 +85,12 @@
     {
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-bassi-salari-produttivita-contratti-pirata-e-ruolo-dei-sindacati.html",
       "status": 200
-    },
-    {
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/le-novita-della-cedolare-secca.html",
-      "status": 200
-    },
-    {
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/le-proposte-di-imposta-patrimoniale-a-confronto-gettito-criticita-e-alternative.html",
-      "status": 200
-    },
-    {
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/zes-incentivi-terriitoriali-semplificazioni-per-tutti.html",
-      "status": 200
     }
   ],
-  "message": "3 notizie recenti con data verificata; copertura parziale.",
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://osservatoriocpi.unicatt.it/pubblicazioni.html",
-  "durationSeconds": 5.94
+  "durationSeconds": 6.13
 }

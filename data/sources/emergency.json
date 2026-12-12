@@ -4,7 +4,7 @@
   "sourceId": "emergency",
   "originUrl": "https://www.emergency.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-11T09:28:20.295485Z",
+  "collectedAt": "2026-12-12T03:46:42.255802Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -54,7 +54,7 @@
     },
     {
       "url": "https://www.emergency.it/panettone/",
-      "title": "“Un Panettone Fatto per Bene” nelle piazze di tutta Italia",
+      "title": "“Un Panettone Fatto per Bene”",
       "h1": "Il \"Panettone Fatto per Bene\"",
       "dates": []
     },
@@ -80,5 +80,5 @@
   "candidateCount": 10,
   "datedCount": 1,
   "listingUrl": "https://www.emergency.it/",
-  "durationSeconds": 7.18
+  "durationSeconds": 8.7
 }

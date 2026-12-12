@@ -4,7 +4,7 @@
   "sourceId": "factanza",
   "originUrl": "https://weeklypills.substack.com/",
   "configuredFeedUrl": "https://weeklypills.substack.com/feed",
-  "collectedAt": "2026-12-11T09:28:27.009030Z",
+  "collectedAt": "2026-12-12T03:46:47.916484Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
@@ -15,13 +15,6 @@
       "url": "https://weeklypills.substack.com/p/anche-la-spagna-svolta-a-destra",
       "excerpt": "Tra nuove virate a destra, armi su voli di linea e attacchi in centro città, buona settimana con le Weekly Pills!",
       "publishedAt": "2026-12-05T08:01:48Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Israele ha avvelenato quasi tutta Gaza",
-      "url": "https://weeklypills.substack.com/p/israele-ha-avvelenato-quasi-tutta",
-      "excerpt": "Tra territori avvelenati, CEO reinseriti, e donne private della libertà, buona settimana con le Weekly Pills!",
-      "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "feed:published"
     }
   ],
@@ -36,5 +29,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.03
+  "durationSeconds": 0.81
 }

@@ -4,12 +4,19 @@
   "sourceId": "good-morning-italia",
   "originUrl": "https://goodmorningitalia.substack.com/",
   "configuredFeedUrl": "https://goodmorningitalia.substack.com/feed",
-  "collectedAt": "2026-12-11T09:28:29.927791Z",
+  "collectedAt": "2026-12-12T03:46:51.593413Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://goodmorningitalia.substack.com/feed",
   "items": [
+    {
+      "title": "Che settimana! #50/26",
+      "url": "https://goodmorningitalia.substack.com/p/che-settimana-5026",
+      "excerpt": "Eisenkot è il nuovo premier di Israele | All’estrema destra il governatore della Sassonia-Anhalt | La Fed alza i tassi, nonostante le pressioni di Trump | Dall’Ue uno scudo commerciale contro la Cina",
+      "publishedAt": "2026-12-11T13:06:04Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Che settimana! #49/26",
       "url": "https://goodmorningitalia.substack.com/p/che-settimana-4926",
@@ -29,5 +36,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.65
+  "durationSeconds": 0.62
 }

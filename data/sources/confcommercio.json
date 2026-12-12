@@ -4,7 +4,7 @@
   "sourceId": "confcommercio",
   "originUrl": "https://www.confcommercio.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-11T09:28:07.324981Z",
+  "collectedAt": "2026-12-12T03:46:28.122174Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -29,13 +29,6 @@
       "url": "https://www.confcommercio.it/notizie/palermo-per-le-imprese",
       "excerpt": "La presidente Patrizia Di Dio lancia un appello bipartisan a maggioranza e opposizione per reperire le risorse dell'avviso esplorativo comunale.…",
       "publishedAt": "2026-12-07T00:00:00Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Mercatini di Natale, due italiani su tre pronti a visitarne uno",
-      "url": "https://www.confcommercio.it/notizie/mercatini-natale",
-      "excerpt": "“Vincono” le mete nazionali, con Napoli al primo posto e sugli altri gradini del podio l’accoppiata Bolzano-Roma. Per il 74% sarà l'occasione anche…",
-      "publishedAt": "2026-11-28T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -73,7 +66,7 @@
       "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "message": "3 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.confcommercio.it/approfondimenti/contratto-nazionale-commercio-terziario",
@@ -109,5 +102,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.confcommercio.it/",
-  "durationSeconds": 6.16
+  "durationSeconds": 5.56
 }

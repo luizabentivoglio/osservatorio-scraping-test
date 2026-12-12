@@ -4,31 +4,31 @@
   "sourceId": "istituto-bruno-leoni",
   "originUrl": "https://www.brunoleoni.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-11T09:28:36.711219Z",
+  "collectedAt": "2026-12-12T03:46:57.277452Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "L’autonomia non passa per il ritorno allo stato imprenditore",
+      "url": "https://www.brunoleoni.it/lautonomia-non-passa-per-il-ritorno-allo-stato-imprenditore/",
+      "excerpt": "Sarebbe un errore trasformare le delusioni della liberalizzazione in una giustificazione per tornare alla proprietà pubblica",
+      "publishedAt": "2026-12-11T09:54:37Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Non esistono bacchette magiche",
+      "url": "https://www.brunoleoni.it/non-esistono-bacchette-magiche/",
+      "excerpt": "Se la Ue vuole sopravvivere abbassi l’asticella delle promesse",
+      "publishedAt": "2026-12-11T09:44:36Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
       "title": "L’iper regolamentazione zavorra l’industria europea",
       "url": "https://www.brunoleoni.it/liper-regolamentazione-zavorra-lindustria-europea/",
       "excerpt": "Le imprese sanno fare il proprio mestiere: non hanno bisogno che sia la politica a imbeccarle",
       "publishedAt": "2026-12-09T14:44:50Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Chi verifica i vantaggi della gestione pubblica",
-      "url": "https://www.brunoleoni.it/chi-verifica-i-vantaggi-della-gestione-pubblica/",
-      "excerpt": "Le gestioni private delle autostrade hanno avuto luci e ombre, ma non è detto che tornare al pubblico risolva i problemi",
-      "publishedAt": "2026-12-07T10:56:09Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "La Svizzera neutrale in una crisi di identità",
-      "url": "https://www.brunoleoni.it/la-svizzera-neutrale-in-una-crisi-di-identita/",
-      "excerpt": "Il referendum che ha bocciato una neutralità più rigida evidenzia l'allontanamento dalle radici di una piccola nazione di montagna diventata grande commerciando con tutti",
-      "publishedAt": "2026-12-07T10:55:50Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
@@ -68,15 +68,15 @@
       "status": 200
     },
     {
+      "url": "https://www.brunoleoni.it/lautonomia-non-passa-per-il-ritorno-allo-stato-imprenditore/",
+      "status": 200
+    },
+    {
+      "url": "https://www.brunoleoni.it/non-esistono-bacchette-magiche/",
+      "status": 200
+    },
+    {
       "url": "https://www.brunoleoni.it/liper-regolamentazione-zavorra-lindustria-europea/",
-      "status": 200
-    },
-    {
-      "url": "https://www.brunoleoni.it/chi-verifica-i-vantaggi-della-gestione-pubblica/",
-      "status": 200
-    },
-    {
-      "url": "https://www.brunoleoni.it/la-svizzera-neutrale-in-una-crisi-di-identita/",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.brunoleoni.it/",
-  "durationSeconds": 6.89
+  "durationSeconds": 6.2
 }

@@ -4,12 +4,19 @@
   "sourceId": "partito-liberaldemocratico",
   "originUrl": "https://partitoliberaldemocratico.com/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-11T09:28:51.426054Z",
+  "collectedAt": "2026-12-12T03:47:11.049881Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Salutiamo oggi 3 segretari regionali (su 18) e 13 segretari provinciali (su 75)",
+      "url": "https://partitoliberaldemocratico.com/salutiamo-oggi-3-segretari-regionali-su-18-e-13-segretari-provinciali-su-75/",
+      "excerpt": "Salutiamo oggi 3 segretari regionali (su 18) e 13 segretari provinciali (su 75) Partito Liberaldemocratico",
+      "publishedAt": "2026-12-11T11:50:58Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Cosa proponiamo noi del Partito Liberaldemocratico sulle , per la prossima legis",
       "url": "https://partitoliberaldemocratico.com/cosa-proponiamo-noi-del-partito-liberaldemocratico-sulle-per-la-prossima-legis/",
@@ -30,13 +37,6 @@
       "excerpt": "Tutti hanno sempre promesso “meno tasse”. E non le abbiamo mai avute. Noi del Pa Partito Liberaldemocratico",
       "publishedAt": "2026-12-09T08:55:04Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Stasera il nuovo numero della del Partito Liberaldemocratico: iniziative, attivi",
-      "url": "https://partitoliberaldemocratico.com/stasera-il-nuovo-numero-della-del-partito-liberaldemocratico-iniziative-attivi/",
-      "excerpt": "Stasera il nuovo numero della del Partito Liberaldemocratico: iniziative, attivi Partito Liberaldemocratico",
-      "publishedAt": "2026-12-06T17:24:35Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -49,6 +49,10 @@
       "status": 200
     },
     {
+      "url": "https://partitoliberaldemocratico.com/salutiamo-oggi-3-segretari-regionali-su-18-e-13-segretari-provinciali-su-75/",
+      "status": 200
+    },
+    {
       "url": "https://partitoliberaldemocratico.com/cosa-proponiamo-noi-del-partito-liberaldemocratico-sulle-per-la-prossima-legis/",
       "status": 200
     },
@@ -58,10 +62,6 @@
     },
     {
       "url": "https://partitoliberaldemocratico.com/tutti-hanno-sempre-promesso-meno-tasse-e-non-le-abbiamo-mai-avute-noi-del-pa/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/stasera-il-nuovo-numero-della-del-partito-liberaldemocratico-iniziative-attivi/",
       "status": 200
     },
     {
@@ -91,5 +91,5 @@
   "candidateCount": 9,
   "datedCount": 4,
   "listingUrl": "https://partitoliberaldemocratico.com/",
-  "durationSeconds": 3.77
+  "durationSeconds": 3.81
 }

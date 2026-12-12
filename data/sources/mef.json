@@ -4,12 +4,19 @@
   "sourceId": "mef",
   "originUrl": "https://www.mef.gov.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-11T09:28:43.607999Z",
+  "collectedAt": "2026-12-12T03:47:03.477760Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Euro digitale: Giorgetti, bene intesa, passata nostra linea su zero commissioni fino a 10 euro",
+      "url": "https://www.mef.gov.it/inevidenza/Euro-digitale-Giorgetti-bene-intesa-passata-nostra-linea-su-zero-commissioni-fino-a-10-euro/",
+      "excerpt": "Consiglio e Parlamento europeo trovano accordo sul quadro giuridico del nuovo sistema di pagamento",
+      "publishedAt": "2026-12-10T12:37:00Z",
+      "dateEvidence": "meta:datepublished"
+    },
     {
       "title": "Giorgetti nominato “Cadetto ad honorem” dell’Accademia GdF",
       "url": "https://www.mef.gov.it/inevidenza/Giorgetti-nominato-Cadetto-ad-honorem-dellAccademia-GdF/",
@@ -32,15 +39,15 @@
       "status": 200
     },
     {
+      "url": "https://www.mef.gov.it/inevidenza/Euro-digitale-Giorgetti-bene-intesa-passata-nostra-linea-su-zero-commissioni-fino-a-10-euro/",
+      "status": 200
+    },
+    {
       "url": "https://www.mef.gov.it/inevidenza/Giorgetti-nominato-Cadetto-ad-honorem-dellAccademia-GdF/",
       "status": 200
     },
     {
       "url": "https://www.mef.gov.it/inevidenza/Giornata-della-legalita-finanziaria-il-ministro-Giorgetti-a-Siena-per-la-terza-edizione/",
-      "status": 200
-    },
-    {
-      "url": "https://www.mef.gov.it/inevidenza/SP-Giorgetti-in-tempi-difficili-una-conferma-e-un-successo/",
       "status": 200
     },
     {
@@ -56,10 +63,10 @@
       "status": 200
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "2 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 11,
   "datedCount": 6,
   "listingUrl": "https://www.mef.gov.it/",
-  "durationSeconds": 4.86
+  "durationSeconds": 4.89
 }

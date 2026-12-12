@@ -4,12 +4,19 @@
   "sourceId": "amnesty",
   "originUrl": "https://www.amnesty.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-11T09:27:59.303540Z",
+  "collectedAt": "2026-12-12T03:46:21.644596Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Israele: il nuovo governo ponga fine alla violenza dei coloni",
+      "url": "https://www.amnesty.it/israele-il-nuovo-governo-ponga-fine-alla-violenza-dei-coloni/",
+      "excerpt": "Amnesty International ha dichiarato oggi che la comunità internazionale deve fare pressione sul nuovo governo israeliano, la cui formazione è stata annunciata ieri, affinché smantelli immediatamente il sistema di finanziamenti pubblici e interrompa la fornitura […]",
+      "publishedAt": "2026-12-11T10:17:55Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Nasce il Comitato nazionale “Sacco e Vanzetti – Memoria Viva 1927/2027”",
       "url": "https://www.amnesty.it/nasce-il-comitato-nazionale-sacco-e-vanzetti-memoria-viva-1927-2027/",
@@ -22,13 +29,6 @@
       "url": "https://www.amnesty.it/albania-la-brutale-repressione-delle-proteste-giovanili/",
       "excerpt": "Uso ingiustificato, eccessivo e pericoloso della forza da parte della polizia albanese durante le manifestazioni del movimento dei Fenicotteri.",
       "publishedAt": "2026-12-10T08:24:43Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Il Premio Ambasciatori della coscienza 2026",
-      "url": "https://www.amnesty.it/il-premio-ambasciatori-della-coscienza-2026/",
-      "excerpt": "Il riconoscimento è stato assegnato a Wesam Hamada, alla Ong Al-Haq, a Francesca Albanese e all’attore e attivista Javier Bardem.",
-      "publishedAt": "2026-12-09T08:43:20Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -58,11 +58,11 @@
       "status": 200
     },
     {
-      "url": "https://www.amnesty.it/nasce-il-comitato-nazionale-sacco-e-vanzetti-memoria-viva-1927-2027/",
+      "url": "https://www.amnesty.it/israele-il-nuovo-governo-ponga-fine-alla-violenza-dei-coloni/",
       "status": 200
     },
     {
-      "url": "https://www.amnesty.it/il-premio-ambasciatori-della-coscienza-2026/",
+      "url": "https://www.amnesty.it/nasce-il-comitato-nazionale-sacco-e-vanzetti-memoria-viva-1927-2027/",
       "status": 200
     }
   ],
@@ -90,5 +90,5 @@
   "candidateCount": 12,
   "datedCount": 3,
   "listingUrl": "https://www.amnesty.it/",
-  "durationSeconds": 7.21
+  "durationSeconds": 6.42
 }

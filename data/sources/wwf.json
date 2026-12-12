@@ -4,12 +4,26 @@
   "sourceId": "wwf",
   "originUrl": "https://www.wwf.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-11T09:29:06.622556Z",
+  "collectedAt": "2026-12-12T03:47:28.678464Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Operazione Pettirosso dei Carabinieri: duro colpo al bracconaggio nelle Prealpi",
+      "url": "https://www.wwf.it/pandanews/ambiente/emergenze/operazione-pettirosso-carabinieri/",
+      "excerpt": "Nelle Prealpi lombardo-venete sequestrati quasi 3.000 uccelli e centinaia di trappole per la cattura, un giro d'affari illecito da oltre 100.000 euro",
+      "publishedAt": "2026-12-11T13:45:48Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Il nuovo condono edilizio sarebbe una vergogna italiana",
+      "url": "https://www.wwf.it/pandanews/ambiente/il-nuovo-condono-edilizio-sarebbe-una-vergogna-italiana/",
+      "excerpt": "Gli italiani non hanno bisogno di nuovi condoni, ma di tutela del territorio, rispetto della legge e rapidità dell’azione amministrativa",
+      "publishedAt": "2026-12-11T10:27:52Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Sette europei su dieci vogliono liberare la siderurgia dai fossili",
       "url": "https://www.wwf.it/pandanews/ambiente/inquinamento/ue-liberare-la-siderurgia-dai-fossili/",
@@ -37,20 +51,6 @@
       "excerpt": "Le preoccupazioni del WWF si basano sui risultati del monitoraggio realizzato nel 2021 privatamente nell'ambito della Campagna \"Cambia la Terra\"",
       "publishedAt": "2026-12-09T15:04:59Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "“Battito Animale”, Domenico Aiello tra i premiati della terza edizione",
-      "url": "https://www.wwf.it/pandanews/wwf-life/battito-animale-domenico-aiello-tra-i-premiati-della-terza-edizione/",
-      "excerpt": "L'iniziativa è ideata dall'Ufficio della Garante per la Tutela e il benessere degli animali di Roma Capitale, Patrizia Prestipino",
-      "publishedAt": "2026-12-09T10:13:20Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Dolore e incredulità per la scomparsa di Michele Candotti",
-      "url": "https://www.wwf.it/pandanews/wwf-life/dolore-e-incredulita-per-la-scomparsa-di-michele-candotti/",
-      "excerpt": "Michele Candotti lascia un segno importante nella storia del WWF Italia",
-      "publishedAt": "2026-12-09T09:21:01Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -60,6 +60,14 @@
     },
     {
       "url": "https://www.wwf.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/ambiente/emergenze/operazione-pettirosso-carabinieri/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/ambiente/il-nuovo-condono-edilizio-sarebbe-una-vergogna-italiana/",
       "status": 200
     },
     {
@@ -77,14 +85,6 @@
     {
       "url": "https://www.wwf.it/pandanews/societa/politica/omnibus-ue-vuole-prorogare-uso-pesticidi/",
       "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/wwf-life/battito-animale-domenico-aiello-tra-i-premiati-della-terza-edizione/",
-      "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/wwf-life/dolore-e-incredulita-per-la-scomparsa-di-michele-candotti/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.wwf.it/",
-  "durationSeconds": 11.53
+  "durationSeconds": 4.15
 }

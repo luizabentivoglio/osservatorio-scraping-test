@@ -4,17 +4,192 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-11T09:28:38.603936Z",
+  "collectedAt": "2026-12-12T03:46:59.237472Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
     {
-      "title": "Ultima chiamata per la rottamazione delle cartelle: domande entro il 15 dicembre",
-      "url": "https://www.lastampa.it/economia/2026/12/11/news/ultima_chiamata_per_la_rottamazione_delle_cartelle_domande_entro_il_15_dicembre-15824800/",
-      "excerpt": "Per il pagamento dilazionato almeno 100 euro a rata. Chi salta due versamenti decade. Ecco tutti i dettagli per aderire",
-      "publishedAt": "2026-12-11T08:05:00Z",
+      "title": "Adozione, la battaglia per le coppie non sposate: “Basta discriminazioni”",
+      "url": "https://www.lastampa.it/torino/2026/12/12/news/adozione_la_battaglia_per_le_coppie_non_sposate_basta_discriminazioni-15825597/",
+      "excerpt": "Il caso di due torinesi arriva fino alla Corte Costituzionale",
+      "publishedAt": "2026-12-11T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Morta la donna più anziana del mondo: aveva 117 anni",
+      "url": "https://www.lastampa.it/esteri/2026/12/11/news/morta_la_donna_piu_anziana_del_mondo_aveva_117_anni-15825646/",
+      "excerpt": "Nata il 21 agosto 1909 a Shipton Bellinger, nell'Hampshire, era la penultima di otto figli",
+      "publishedAt": "2026-12-11T20:48:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Milwaukee, assalto al centro islamico. Il killer in mimetica con videocamera",
+      "url": "https://www.lastampa.it/esteri/2026/12/11/news/sparatoria_in_una_moschea_di_milwaukee_ci_sarebbero_molte_vittime-15825571/",
+      "excerpt": "Una vittima durante la preghiera del venerdì. Ferito l’assalitore, un suprematista bianco 19enne. La pista dell’odio anti-migranti. Il centro dava assistenza e distribuiva cibo ai senza tetto",
+      "publishedAt": "2026-12-11T19:28:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Sanremo, il ritorno dei Jalisse, l’esordio dei Tamango. Ecco i big del festival",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/11/news/sanremo_stefano_de_martino_big_in_gara-15825543/",
+      "excerpt": "I campioni diventano 25 con Santamarea e Primogenito: Stefano De Martino li ha ammessi entrambi",
+      "publishedAt": "2026-12-11T19:06:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Attacco hacker a Ryanair: coinvolti i dati di 500 mila clienti",
+      "url": "https://www.lastampa.it/esteri/2026/12/11/news/attacco_hacker_ryanair-15825467/",
+      "excerpt": "Coinvolti i dati personali di 500 mila clienti",
+      "publishedAt": "2026-12-11T17:42:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Addio a Bousquet, fondatore di Cacharel",
+      "url": "https://www.lastampa.it/economia/2026/12/11/news/moda_bousquet_cacharel-15825442/",
+      "excerpt": "Aveva 94 anni, fu pioniere del prêt-à-porter",
+      "publishedAt": "2026-12-11T17:23:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Manovra, arriva lo sconto al superbollo. Risparmi per Suv e auto potenti",
+      "url": "https://www.lastampa.it/economia/2026/12/11/news/dall_imu_precompilata_al_taglio_del_super_bollo_ecco_le_modifiche_alla_manovra-15825337/",
+      "excerpt": "Meloni sbotta sui tempi del ddl bilancio: «Così rischiamo l’esercizio provvisorio»",
+      "publishedAt": "2026-12-11T16:05:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Diciottenne presa a calci e pugni da due ragazzine minorenni: un 16enne avrebbe filmato tutto",
+      "url": "https://www.lastampa.it/cronaca/2026/12/11/video/rovigo_aggressione_stazione_calci_pugni_minorenni-15825332/",
+      "excerpt": "Una ragazza di 18 anni è stata aggredita con calci e pugni all'esterno della stazione ferroviaria di Rovigo. La Polizia di Stato ha denunciato tre minorenni: due ragazze di 14 anni e un ragazzo di 16. Secondo quanto emerso dalle indagini, sarebbe stato proprio il sedicenne a istigare le due amiche ad aggredire la dicio",
+      "publishedAt": "2026-12-11T16:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Sigarette, accise minime più alte e stretta sullo svapo: cosa cambia con il nuovo accordo Ue",
+      "url": "https://www.lastampa.it/economia/2026/12/11/news/sigarette_accise_minime_piu_alte_e_stretta_sullo_svapo_cosa_cambia_con_il_nuovo_accordo-15825330/",
+      "excerpt": "Previste limitazioni anche agli acquisti di sigarette all’estero. L’obiettivo dei Ventisette è ridurre sotto il 5% la quota di popolazione che consuma tabacco entro il 2040",
+      "publishedAt": "2026-12-11T15:52:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Transatlantico con Molinari e De Angelis - Le Pen, Meloni, Vox: il trumpismo che rinasce in Europa",
+      "url": "https://www.lastampa.it/plus/2026/12/11/video/transatlantico_molinari_de_angelis_le_pen_meloni_vox_trumpismo_europa-15825325/",
+      "excerpt": "Alessandro De Angelis e Maurizio Molinari raccontano la politica da Roma a New York. Si parte dai Palazzi della politica italiana, con le decisioni e il clima di una lunga campagna elettorale, e si arriva alle scelte di Washington, che dall'altra parte dell'Atlantico ridisegnano gli equilibri europei. Mettendo a confro",
+      "publishedAt": "2026-12-11T15:40:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il figlio di Bossetti: “Il caso Yara è peggio di Garlasco, mio padre non è l’assassino”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/11/news/il_figlio_di_bossetti_il_caso_yara_e_peggio_di_garlasco_mio_padre_non_e_l_assassino-15825316/",
+      "excerpt": "Ospite domenica a Verissimo: «Né io né la mia famiglia abbiamo mai dubitato di lui. Mi dispiace che non ci sia giustizia anche per quella povera bambina»",
+      "publishedAt": "2026-12-11T15:30:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Televisione, Meloni domina i telegiornali: oltre due ore di parola a ottobre. Schlein seconda",
+      "url": "https://www.lastampa.it/politica/2026/12/11/news/televisione_meloni_telegiornali_oltre_due_ore_di_parola_a_ottobre_schlein_seconda-15825273/",
+      "excerpt": "Al terzo posto il leader del M5s Giuseppe Conte. Crolla invece Tajani che passa al quinto posto. Nei programmi di approfondimento l’opposizione supera la maggioranza",
+      "publishedAt": "2026-12-11T14:58:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Quindicenne accoltella il compagno e una prof: “Seguiva siti violenti”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/11/news/urbania_studente_accoltella_compagno_ferisce_insegnante-15825206/",
+      "excerpt": "Urbania, l’aggressione all’uscita di scuola. Fuori pericolo i feriti. Il ministro Valditara: «Pare che frequentasse pagine estremiste»",
+      "publishedAt": "2026-12-11T13:49:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cateno De Luca attacca Vannacci: \"Generale disertore. Ha approfittato esattamente della politica\"",
+      "url": "https://www.lastampa.it/politica/2026/12/11/video/cateno_de_luca_contro_vannacci-15825203/",
+      "excerpt": "«È un generale disertore». Cateno De Luca attacca Roberto Vannacci nel corso dell'intervista a Myrta Confidential, il programma di Myrta Merlino. Il leader di Sud chiama Nord critica le dichiarazioni dell'europarlamentare sugli studenti con disabilità, definendole «supercazzole», e contesta la sua scelta di abbandonare",
+      "publishedAt": "2026-12-11T13:49:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La pediatra: “Controllate mani e piedi dei neonati, attenzione a coperte e cuscini”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/11/news/bimbo_pavia_pediatra_temperatura_neonato-15825200/",
+      "excerpt": "Claudia Bondone, responsabile del Pronto soccorso del Regina Margherita: «I bimbi più sono piccoli, più sono esposti agli sbalzi repentini di temperatura»",
+      "publishedAt": "2026-12-11T13:47:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Argint ucciso, il padre dell’assassino: “Andate via o libero i pitbull”. Spunta foto col braccialetto elettronico",
+      "url": "https://www.lastampa.it/cronaca/2026/12/11/news/omicidio_riccardo_argint_padre_gatti_pitbull_braccialetto_elettronico-15825092/",
+      "excerpt": "Il padre del 21 enne era accusato di stalking. I vicini avevano lanciato una chat WhatsApp per chiedere aiuto",
+      "publishedAt": "2026-12-11T12:12:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il bilancio europeo, il caos spagnolo e l’incubo francese: l’Ue e lo spettro della paralisi politica",
+      "url": "https://www.lastampa.it/rubriche/condominio-europa/2026/12/11/news/bilancio_ue_vertice_rinviato_elezioni_spagna_francia_2027-15825073/",
+      "excerpt": "Il rinvio a gennaio del vertice sul bilancio Ue non è un problema tecnico ma politico. L’Unione si ferma a ogni elezione nazionale, e nel 2027 se ne terranno molte",
+      "publishedAt": "2026-12-11T11:40:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Sanremo 2027, il nuovo logo è un colpo di genio o un flop? Diteci la vostra",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/11/news/sanremo_2027_il_nuovo_logo_e_un_colpo_di_genio_o_un_flop_diteci_la_vostra-15825070/",
+      "excerpt": "Una grande «S» stilizzata e le lettere che si rincorrono lungo una linea sinuosa: il Festival cambia identità visiva. Originalità o azzardo grafico? La Stampa chiede ai lettori di esprimere il proprio giudizio",
+      "publishedAt": "2026-12-11T11:27:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Centrosinistra, Bonelli frena sulle primarie. Renzi punge Meloni: “Che vita grama tra Salvini e Tajani”",
+      "url": "https://www.lastampa.it/politica/2026/12/11/news/centrosinistra_bonelli_primarie_renzi_meloni-15825021/",
+      "excerpt": "Il leader di Avs chiede un accordo sul programma prima di scegliere il candidato premier: i nodi della politica estera e della patrimoniale. Da Atreju il leader di Italia viva attacca la maggioranza e avverte le opposizioni sui rischi delle divisioni",
+      "publishedAt": "2026-12-11T11:03:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "BCube perde la commessa Iveco, c’è l’accordo sui rimborsi per i lavoratori trasferiti a Venaria",
+      "url": "https://www.lastampa.it/asti/2026/12/11/news/bcube_villanova_commessa_iveco_rimborsi_lavoratori_venaria-15824976/",
+      "excerpt": "I 94 dipendenti riceveranno un indennizzo chilometrico e potranno accedere alla mensa",
+      "publishedAt": "2026-12-11T10:42:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Orgoglio cinepanettoni, De Sica: “Natale sul Nilo ha incassato più di C’è ancora domani”",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/11/news/cinepanettoni_de_sica_cortellesi_polemica_incassi-15824966/",
+      "excerpt": "Dopo la celebrazione del genere ad Atreju, l’attore posta sui social una card nella quale rivendica il successo del suo film del 2002 rispetto a quello di Paola Cortellesi del 2023. Come mai?",
+      "publishedAt": "2026-12-11T10:29:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Apre la biblioteca del Valentino. Lo Russo: “Una nuova visione per Torino”. Il 15 gennaio Mattarella",
+      "url": "https://www.lastampa.it/torino/2026/12/11/news/biblioteca_vale_valentino_apertura_torino_lo_russo-15824923/",
+      "excerpt": "«Torino un luogo così non l’ha mai avuto»: migliaia di torinesi alla scoperta della spettacolare città dei libri a Torino Esposizioni",
+      "publishedAt": "2026-12-11T09:52:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Di Battista racconta il malore e poi l'intervento: \"Mi hanno aperto la testa a quattro mani\"",
+      "url": "https://www.lastampa.it/cronaca/2026/12/11/video/di_battista_racconta_malattia_intervento-15824895/",
+      "excerpt": "Il malore sulla pista dell'aeroporto di Cuba, poco prima di imbarcarsi su un aereo, il ricovero d'urgenza e la scoperta di un tumore al cervello. Ospite di Luca Sommi a Lezioni Private, in onda sabato 12 dicembre sul Nove, Alessandro Di Battista ripercorre i momenti più drammatici della sua malattia e racconta come i m",
+      "publishedAt": "2026-12-11T09:29:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Fra tasse locali e servizi ecco quanto costa vivere in Piemonte: Torino la più cara",
+      "url": "https://www.lastampa.it/nord-ovest/2026/12/11/news/tasse_locali_servizi_costo_vita_piemonte-15824865/",
+      "excerpt": "L'analisi della Uil sul peso fiscale e il costo dei servizi a carico delle famiglie. Vercelli la più economica",
+      "publishedAt": "2026-12-11T08:58:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Sospesi sopra un mare di nuvole: lo spettacolare lavoro degli operai dell'alta tensione",
+      "url": "https://www.lastampa.it/video/socialnews/2026/12/11/video/sospesi_sopra_un_mare_di_nuvole_lo_spettacolare_lavoro_degli_operai_dellalta_tensione-15824849/",
+      "excerpt": "Sembrano camminare tra le nuvole, sospesi nel vuoto, ma non si tratta di un effetto speciale. Le suggestive immagini, riprese da un drone a Lishui, nella provincia cinese orientale dello Zhejiang, mostrano alcuni operai impegnati nell'ispezione delle linee elettriche dell'alta tensione. Dotati di dispositivi di protezi",
+      "publishedAt": "2026-12-11T08:50:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il Colosseo diventa il set per il reality dello youtuber: \"Nessuno gioca qui da 1500 anni\"",
+      "url": "https://www.lastampa.it/roma/2026/12/11/video/colosseo_set_youtuber_polemica_video-15824843/",
+      "excerpt": "Il Colosseo illuminato nella notte, l'arena deserta e una promessa: \"Per 1.500 anni nessuno ha giocato qui. Fino a oggi\". Con un video dalle atmosfere cinematografiche pubblicato su X, Jimmy Donaldson, in arte MrBeast, lo youtuber dei record, ha annunciato la terza stagione di Beast Games, il reality prodotto per Amazo",
+      "publishedAt": "2026-12-11T08:45:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -25,27 +200,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Rivelato chi ha comprato il “vestito della vendetta” di Lady Diana: finirà in Cile",
-      "url": "https://www.lastampa.it/esteri/2026/12/11/news/lady_diana_vestito_vendetta_asta_acquirente_cile-15824780/",
-      "excerpt": "Battuto all'asta per 7,2 milioni di dollari, l'abito simbolo della principessa ha un nuovo proprietario. Ma il suo viaggio non finirà in Sudamerica: nel 2027 tornerà a Parigi",
-      "publishedAt": "2026-12-11T07:52:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Inverno e caldo record a Shanghai, sfiorati i 27 gradi",
-      "url": "https://www.lastampa.it/esteri/2026/12/11/news/shanghai_caldo_record_inverno_quasi_27_gradi-15824765/",
-      "excerpt": "Due picchi in pochi giorni: è il caldo più alto mai registrato",
-      "publishedAt": "2026-12-11T07:48:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Israele, da Trump alla leva: i primi passi del governo Eisenkot",
-      "url": "https://www.lastampa.it/esteri/2026/12/11/news/israele_governo_eisenkot_trump_leva_militare-15824756/",
-      "excerpt": "Alla residenza presidenziale per le candele di Hanukkah, Liberman scherza sul peso di Torah Unita mentre parte il passaggio di consegne con Netanyahu. Il Tycoon annuncia l’invito alla Casa Bianca, Lapid avvia i contatti diplomatici e la Difesa fissa le scadenze su 7 ottobre e bilancio",
-      "publishedAt": "2026-12-11T07:43:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Brunori Sas riceve Laurea Honoris Causa: \"La dice lunga sul declino culturale del nostro paese\"",
       "url": "https://www.lastampa.it/cultura/2026/12/11/video/brunori_sas_laurea_honoris_causa_battuta-15824744/",
       "excerpt": "Dario Brunori, in arte Brunori Sas, ha ricevuto il 10 dicembre la laurea magistrale honoris causa in Scritture, Immagini e Media digitali dall'Università della Calabria. A consegnargli il riconoscimento è stato il rettore Gianluigi Greco, che ha sottolineato il valore della sua scrittura e la capacità del cantautore di",
@@ -53,52 +207,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Il ritorno di Paola e Chiara e dei Jalisse, Sanremo 77 somiglia tanto a quello del ’97",
-      "url": "https://www.lastampa.it/spettacoli/2026/12/11/news/sanremo_2027_anticipazioni_big_paola_chiara_jalisse-15824738/",
-      "excerpt": "I rumors sui nomi dei 24 big in gara che saranno ufficializzati questa sera su Rai 1 da De Martino",
-      "publishedAt": "2026-12-11T07:23:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Trump e Epstein per mano sotto la neve: la provocazione natalizia spunta a New York",
       "url": "https://www.lastampa.it/esteri/2026/12/11/video/trump_epstein_mano_nella_mano_new_york_natale-15824736/",
       "excerpt": "Una gigantesca palla di neve con all'interno due figure che riproducono il presidente degli Stati Uniti Donald Trump e Jeffrey Epstein è comparsa nel cuore di New York. L'installazione, esposta a Father Duffy Square, nell'area di Times Square, è accompagnata da una targa con la scritta \"Best Friends Forever\" (\"Amici pe",
       "publishedAt": "2026-12-11T07:23:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Juventus-Hapoel, Kolo Muani ed Ekhator trascinano i bianconeri: le pagelle",
-      "url": "https://www.lastampa.it/sport/2026/12/11/news/juventus_hapoel_pagelle_kolo_muani_ekhator-15824727/",
-      "excerpt": "Il francese firma una doppietta e sale a quota otto gol stagionali, il giovane attaccante ne segna due e serve altrettanti assist. Bene anche Celik e Cambiaso, Gatti sfortunato nell'autogol",
-      "publishedAt": "2026-12-11T07:15:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Manuela di Chivasso entra come concorrente a Masterchef 16 con una “bugia autunnale”",
-      "url": "https://www.lastampa.it/torino/2026/12/11/news/manuela_chivasso_concorrente_masterchef_bugia_autunnale-15824719/",
-      "excerpt": "Ha presentato un dolce camuffato da primo piatto realizzato con un impasto di pasta fresca colorata con la barbabietola",
-      "publishedAt": "2026-12-11T07:14:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Lite sul Colosseo in affitto allo youtuber dei record. Il Campidoglio: “Serviva un confronto”",
-      "url": "https://www.lastampa.it/cronaca/2026/12/11/news/colosseo_in_affitto_youtuber_polemica_campidoglio-15824716/",
-      "excerpt": "L’Anfiteatro Flavio scelto come set della terza stagione del game show di MrBeast. Il direttore del Parco Archeologico: regole rispettate",
-      "publishedAt": "2026-12-11T07:12:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Meteo, arriva la tempesta di vento sulle Alpi: raffiche fino a 110 km/h, poi irrompe il freddo",
-      "url": "https://www.lastampa.it/cronaca/2026/12/11/news/meteo_alpi_tempesta_vento_raffiche_110_km_h_freddo-15824695/",
-      "excerpt": "Un vortice di origine polare in discesa dalla Scandinavia investe l’arco alpino. Föhn nelle vallate, neve sui confini e forte Maestrale in Sardegna. Nel fine settimana temperature in calo fino a 4 gradi",
-      "publishedAt": "2026-12-11T06:51:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Compri l’auto a rate e la paghi il triplo del prezzo: finanziamenti truffa, allarme dell’Aducon",
-      "url": "https://www.lastampa.it/torino/2026/12/11/news/moncalieri_auto_rate_finanziamenti_prezzo_triplicato_aducon-15824692/",
-      "excerpt": "Già 57 casi sulle vetture acquistate a rate: per una Panda da 17.000 euro bisogna versarne 43.000, «una giungla finanziaria»",
-      "publishedAt": "2026-12-11T06:48:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -116,31 +228,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Polemiche a scuola per il fumetto sui migranti. Dopo le proteste di FdI arrivano gli ispettori",
-      "url": "https://www.lastampa.it/cronaca/2026/12/11/news/cuola_fumetto_migranti_proteste_fdi_ispettori-15824661/",
-      "excerpt": "La vicenda alle medie di Piombino. Nel mirino una vignetta sui militari. Il ministero sollecita accertamenti e l’Ufficio scolastico regionale avvia verifiche",
-      "publishedAt": "2026-12-11T06:15:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Libano, la rabbia di Hezbollah per le strade di Beirut. “Terre e uliveti, abbiamo perso tutto”",
-      "url": "https://www.lastampa.it/esteri/2026/12/11/news/libano_hezbollah_beirut_protesta-15824658/",
-      "excerpt": "Dal primo dicembre il Partito di Dio sta protestando contro la decisione del governo di deferire al Consiglio giudiziario un caso di contrabbando di esplosivo appartenente al gruppo",
-      "publishedAt": "2026-12-11T06:14:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Giganti malati, i nostri ghiacciai si sciolgono: sullo Ciardoney persi tre metri in un anno",
       "url": "https://www.lastampa.it/torino/2026/12/11/news/ghiacciai_si_sciolgono_ciardoney_monviso_monte_bianco_legamniente-15824651/",
       "excerpt": "L’allarme lanciato da Legambiente sulle Alpi Graie e Cozie: «Un periodo disastroso, tra ondate di calore, neve scarsa ed eventi estremi»",
       "publishedAt": "2026-12-11T06:13:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Processo alla banda dei dipinti: venduti come investimenti sicuri, quei quadri erano croste",
-      "url": "https://www.lastampa.it/torino/2026/12/11/news/processo_truffa_quadri_croste_galleristi-15824638/",
-      "excerpt": "Una donna ha pagato 300.000 euro, un’altra 83.000, per opere di valore molto più basso",
-      "publishedAt": "2026-12-11T05:57:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -151,20 +242,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Youssef, Raffaella e i deliri di Rosa e Olindo. Vent’anni fa la strage di Erba (che non è Garlasco)",
-      "url": "https://www.lastampa.it/cronaca/2026/12/11/news/youssef_raffaella_e_i_deliri_di_rosa_e_olindo_vent_anni_fa_la_strage_di_erba_che_non_e_garlasco-15824630/",
-      "excerpt": "L’11 dicembre 2006 la mattanza che sconvolse l’Italia",
-      "publishedAt": "2026-12-11T05:39:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Le famiglie confusive: quando l’amore diventa una prigione emotiva (prima parte)",
-      "url": "https://www.lastampa.it/speciale/benessere/amore-non-e-solo-amare/2026/12/11/news/famiglie_confusive_amore_prigione_emotiva-15824627/",
-      "excerpt": "Nuova puntata della rubrica “Amore non è solo amare” della dott.ssa Valeria Randone (www.valeriarandone.it), psicologo e sessuologo clinico. Se avete domande scrivete a info@valeriarandone.it",
-      "publishedAt": "2026-12-11T05:39:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Chi è David Gatti, il 21enne che ha ucciso Riccardo Argint: i precedenti, le minacce e il debito",
       "url": "https://www.lastampa.it/cronaca/2026/12/11/news/david-gatti-chi-e-omicidio-riccardo-argint-milano-precedenti-spaccio-15824623/",
       "excerpt": "I precedenti fin da minorenne, la famiglia difficile e il legame con il quartiere della vittima. Dietro il delitto la rivalità per lo spaccio, un debito di poche decine di euro e l’appuntamento per vendere 500 euro di hashish",
@@ -172,65 +249,9 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Condono, più tempo per le pratiche: sanzioni ai dirigenti in ritardo sui pareri",
-      "url": "https://www.lastampa.it/economia/2026/12/11/news/condono_piu_tempo_per_le_pratiche_e_sanzioni_ai_dirigenti_in_ritardo-15824369/",
-      "excerpt": "Resta il silenzio assenso sui vincoli paesaggistici. C’è l’emendamento del governo che cancella lo spalmabonus",
-      "publishedAt": "2026-12-11T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Riccardo Argint, ucciso a 16 anni per 500 euro di hashish. Le minacce e la trappola: confessa un 21enne",
-      "url": "https://www.lastampa.it/cronaca/2026/12/11/news/riccardo_ucciso_a_16_anni_per_500_euro_di_hashish_le_minacce_la_trappola_e_la_confessione-15824476/",
-      "excerpt": "L’aggressore si consegna, indagato il complice. I pm: omicidio aggravato dalla rapina. Nei giorni precedenti all’agguato lo avevano minacciato: «Questa piazza è nostra»",
-      "publishedAt": "2026-12-11T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Riccardo Argint, gli amici tra lacrime e rimorsi: “Gli avevamo detto di non andare all’appuntamento”",
+      "title": "Riccardo Argint aveva ricevuto minacce, gli amici: “Gli avevamo detto di non andare all’incontro”",
       "url": "https://www.lastampa.it/cronaca/2026/12/11/news/gli_amici_tra_lacrime_e_rimorsi_gli_avevamo_consigliato_di_non_andare_all_appuntamento-15824442/",
-      "excerpt": "I professori: “Era uno studente brillantissimo, mai sospettato nulla”",
-      "publishedAt": "2026-12-11T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "“Basta armi, avvisate Zelensky”. Conte mette la pietra tombale all’accordo con il Pd sull’Ucraina",
-      "url": "https://www.lastampa.it/politica/2026/12/11/news/basta_armi_avvisate_zelensky_conte_mette_la_pietra_tombale_all_accordo_con_il_pd_sull_ucraina-15824433/",
-      "excerpt": "Domani l’ennesimo tavolo dei capogruppo, ma i dem sono rassegnati",
-      "publishedAt": "2026-12-11T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Bilancio Ue, salta il summit: “Siamo nel caos totale”. Rinviati i fondi all’Ucraina",
-      "url": "https://www.lastampa.it/esteri/2026/12/11/news/bilancio_ue_salta_il_summit_siamo_nel_caos_totale_rinviati_i_fondi_all_ucraina-15824438/",
-      "excerpt": "Sanchez dopo il voto in Spagna: «Non ho il mandato per firmare un accordo». Nuovo vertice a gennaio, ma incombe lo spettro delle elezioni francesi con Le Pen",
-      "publishedAt": "2026-12-11T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "L’Ucraina, l’Europa e l’interesse nazionale smarrito",
-      "url": "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/11/news/l_ucraina_l_europa_e_l_interesse_nazionale_smarrito-15824452/",
-      "excerpt": "Potremmo discettare a lungo - e lasciamo perdere il fuori tema della bagarre al Senato - sulle contraddizioni di Giorgia Meloni in politica estera: la fatica per imporre, nella sua ...",
-      "publishedAt": "2026-12-11T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Garlasco, dai sei ai dieci milioni: ecco il risarcimento che può ottenere Stasi",
-      "url": "https://www.lastampa.it/cronaca/2026/12/11/news/garlasco_dai_sei_ai_dieci_milioni_ecco_il_risarcimento_che_puo_ottenere_stasi-15824400/",
-      "excerpt": "Le stime degli avvocati in vista della revisione. Oltre al danno esistenziale ci sono i mancati guadagni",
-      "publishedAt": "2026-12-11T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Israele, una svolta radicale per il Paese",
-      "url": "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/11/news/un_nuovo_paese_alla_prova_della_pace-15824457/",
-      "excerpt": "Gadi Eisenkot guida in Israele il governo più di centrosinistra degli ultimi 32 anni, con un sostegno parlamentare fragile ma innescando novità, interne ed internazionali, capaci di ...",
-      "publishedAt": "2026-12-11T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Putin non parla di pace e sfida la Nato: “Il nostro arsenale atomico è superiore”",
-      "url": "https://www.lastampa.it/esteri/2026/12/11/news/putin_non_parla_di_pace_e_sfida_la_nato_il_nostro_arsenale_atomico_e_superiore-15824448/",
-      "excerpt": "L’allarme di Zelensky su Kaliningrad: pretesto russo per ammassare truppe sul Baltico",
+      "excerpt": "I professori: «Era uno studente brillantissimo, mai sospettato nulla»",
       "publishedAt": "2026-12-11T03:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -242,30 +263,16 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Quell’Italia senza connessione: dalle Alpi alla Sicilia dove telefonare è un sogno",
-      "url": "https://www.lastampa.it/cronaca/2026/12/10/news/telecomunicazioni_italia_connessione-15824351/",
-      "excerpt": "Ad Armeno, nel Novarese, uno dei tanti Comuni privi di campo. Per poter comunicare gli abitanti si abbonano alle reti satellitari",
+      "title": "Anna Castiglia: \"Non sono d'accordo quando si dice che gli artisti devono solo pensare a cantare\"",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/11/video/anna-castiglia-liberta-espressione-artisti-15824347/",
+      "excerpt": "Come sarebbe oggi la prima pagina di un giornale diretto da Anna Castiglia? A Futura, il format musicale de La Stampa, la cantautrice commenta la prima pagina del giorno della sua nascita, che titolava «Notte d'inferno a Baghdad». «Mi sembra uguale. Metti la città che vuoi: Gaza, Teheran, Kiev», osserva Castiglia, che ",
       "publishedAt": "2026-12-11T03:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Oggi apre “Vale”, la biblioteca al Valentino: tre giorni di festa tra musica, giochi e letture",
-      "url": "https://www.lastampa.it/torino/2026/12/11/news/biblioteca_valentino_programma_tre_giorni_inaugurazione-15824378/",
-      "excerpt": "Alle 12 porte aperte per la nuova cattedrale dei libri: show fino a mezzanotte, programma speciale anche sabato e domenica",
-      "publishedAt": "2026-12-11T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Anna Castiglia e il peggior concerto della sua vita: \"Me ne sono andata piangendo\"",
-      "url": "https://www.lastampa.it/spettacoli/2026/12/11/video/anna-castiglia-peggior-concerto-gavetta-futura-15824343/",
-      "excerpt": "Anna Castiglia racconta a Futura, il format musicale de La Stampa, gli anni della gavetta tra piano bar, matrimoni e serate nei locali. Tra i ricordi, quello del suo peggior concerto: aveva 16 anni e si esibiva nel locale dello zio a Catania quando, dopo due ore di musica, rimase senza voce mentre cantava un brano di C",
-      "publishedAt": "2026-12-11T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Occhio alla clausola rescissoria: i casi Varela, Hojbjerg, Kvernadze. E Vlahovic...",
-      "url": "https://www.lastampa.it/plus/rubriche/il-mercato-non-si-ferma-mai/2026/12/11/news/occhio_alla_clausola_rescissoria_i_casi_varela_hojbjerg_kvernadze_e_vlahovic-15824135/",
-      "excerpt": "Il mercato di gennaio condizionato dai prezzi “compra subito”: Juve e Inter sfidano le big d’Europa per Varela, il centrocampista del Marsiglia viene via quasi gratis. Intanto il Besiktas spera Dusan non voglia ascoltare nessuna offerta prima di fine stagione, costa solo 35 milioni",
+      "title": "Carlotta Gilli: “Pronta per le olimpiadi di Los Angeles, la disabilità non decide il mio futuro”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/11/news/carlotta_gilli_campionessa_nuoto_olimpiadi_los_angeles-15823933/",
+      "excerpt": "A sei anni la diagnosi della sindrome di Stargardt, una malattia genetica rara che le ha cambiato la vista. Da allora la campionessa di nuoto non ha mai smesso di lottare e collezionare record mondiali. Il 13 dicembre sarà madrina di Telethon",
       "publishedAt": "2026-12-11T03:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -277,16 +284,9 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Veronelli contro le armi: “È ora di dire basta”. Quell’appello del 1996 che parla al presente",
-      "url": "https://www.lastampa.it/plus/rubriche/fuori-menu/2026/12/11/news/luigi_veronelli_appello_contro_le_armi_1996-15823796/",
-      "excerpt": "A trent’anni di distanza, il messaggio di Luigi Veronelli sulla pace e contro i fabbricanti di armi conserva una sorprendente attualità. A Ovada, nel centenario della nascita, il genero e scrittore Gian Arturo Rota ha riletto un testo che ha fatto la storia: una presa di posizione contro la guerra e la violenza",
-      "publishedAt": "2026-12-11T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "James Joyce, dieci sogni dal cassetto",
-      "url": "https://www.lastampa.it/cultura/2026/12/11/news/james_joyce_dieci_sogni_dal_cassetto-15824131/",
-      "excerpt": "Scoperto fra i documenti lasciati all’Università di Reading un quadernetto dove lo scrittore li annotò fra il 1915 e il ‘19, quando abitava a Zurigo",
+      "title": "Condono, più tempo per le pratiche: sanzioni ai dirigenti in ritardo sui pareri",
+      "url": "https://www.lastampa.it/economia/2026/12/11/news/condono_piu_tempo_per_le_pratiche_e_sanzioni_ai_dirigenti_in_ritardo-15824369/",
+      "excerpt": "Resta il silenzio assenso sui vincoli paesaggistici. C’è l’emendamento del governo che cancella lo spalmabonus",
       "publishedAt": "2026-12-11T03:00:00Z",
       "dateEvidence": "feed:published"
     }
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.92
+  "durationSeconds": 0.8
 }

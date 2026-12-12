@@ -4,12 +4,19 @@
   "sourceId": "rassegnally",
   "originUrl": "https://rassegnally.substack.com/",
   "configuredFeedUrl": "https://rassegnally.substack.com/feed",
-  "collectedAt": "2026-12-11T09:29:01.408730Z",
+  "collectedAt": "2026-12-12T03:47:20.210960Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://rassegnally.substack.com/feed",
   "items": [
+    {
+      "title": "Comunque, Israele ha un governo senza Netanyahu",
+      "url": "https://rassegnally.substack.com/p/comunque-israele-ha-un-governo-senza",
+      "excerpt": "È una delle 2 notizie di oggi",
+      "publishedAt": "2026-12-11T18:00:41Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Comunque, Israele sta votando la fiducia al governo Eisenkot",
       "url": "https://rassegnally.substack.com/p/comunque-israele-sta-votando-la-fiducia",
@@ -85,5 +92,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.63
+  "durationSeconds": 0.66
 }

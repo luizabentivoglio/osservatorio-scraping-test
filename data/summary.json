@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T09:29:20.947519+00:00",
+  "generatedAt": "2026-12-12T03:47:39.012116+00:00",
   "sourceCount": 67,
   "ok": 41,
-  "items": 210,
+  "items": 215,
   "results": [
     {
       "sourceId": "amnesty",
@@ -120,10 +120,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "4 notizie recenti con data verificata; copertura parziale.",
+      "message": "3 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 5,
-      "itemCount": 4
+      "itemCount": 3
     },
     {
       "sourceId": "confindustria",
@@ -233,7 +233,7 @@
       "message": "Feed ufficiale letto; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 2
+      "itemCount": 1
     },
     {
       "sourceId": "fanpage",
@@ -273,17 +273,17 @@
       "message": "Feed ufficiale letto; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 1
+      "itemCount": 2
     },
     {
       "sourceId": "greenpeace",
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "3 notizie recenti con data verificata; copertura parziale.",
+      "message": "2 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 5,
-      "itemCount": 3
+      "itemCount": 2
     },
     {
       "sourceId": "hrw",
@@ -300,10 +300,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "3 notizie recenti con data verificata; copertura parziale.",
+      "message": "2 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 6,
-      "itemCount": 3
+      "itemCount": 2
     },
     {
       "sourceId": "il-fatto",
@@ -330,10 +330,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "6 notizie recenti con data verificata; copertura parziale.",
+      "message": "5 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 6,
-      "itemCount": 6
+      "itemCount": 5
     },
     {
       "sourceId": "ingv",
@@ -343,7 +343,7 @@
       "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 1
+      "itemCount": 2
     },
     {
       "sourceId": "ispi",
@@ -442,18 +442,18 @@
       "diagnosticCode": null,
       "message": "Titoli, link e date di pubblicazione verificati nelle schede ufficiali delle notizie.",
       "candidateCount": null,
-      "datedCount": 3,
-      "itemCount": 1
+      "datedCount": 4,
+      "itemCount": 2
     },
     {
       "sourceId": "mef",
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "1 notizie recenti con data verificata; copertura parziale.",
+      "message": "2 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 11,
       "datedCount": 6,
-      "itemCount": 1
+      "itemCount": 2
     },
     {
       "sourceId": "msf",
@@ -470,10 +470,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "3 notizie recenti con data verificata; copertura parziale.",
+      "message": "6 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 6,
-      "itemCount": 3
+      "itemCount": 6
     },
     {
       "sourceId": "oxfam",
@@ -537,12 +537,12 @@
     },
     {
       "sourceId": "patto-nord",
-      "status": "error",
-      "method": "html",
-      "diagnosticCode": "connection_error",
-      "message": "ConnectionError",
-      "candidateCount": null,
-      "datedCount": null,
+      "status": "no_feed",
+      "method": "crawl4ai",
+      "diagnosticCode": "parsing_error",
+      "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
+      "candidateCount": 11,
+      "datedCount": 0,
       "itemCount": 0
     },
     {
@@ -570,10 +570,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "0 notizie recenti con data verificata; copertura parziale.",
+      "message": "2 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 6,
-      "itemCount": 0
+      "itemCount": 2
     },
     {
       "sourceId": "pri",
@@ -603,7 +603,7 @@
       "message": "Feed ufficiale letto; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 9
+      "itemCount": 10
     },
     {
       "sourceId": "regione-lombardia",
