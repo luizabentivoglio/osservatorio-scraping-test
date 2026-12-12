@@ -4,31 +4,31 @@
   "sourceId": "italia-domani-rizzo",
   "originUrl": "https://www.italiadomanirizzo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-12T03:46:58.337336Z",
+  "collectedAt": "2026-12-12T22:46:12.509194Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "BariSera news: cresce l'attenzione per un programma politico e sociale - Italia Domani",
-      "url": "https://www.italiadomanirizzo.it/barisera-news-cresce-l-attenzione-per-un-programma-politico/",
-      "excerpt": "BariSera news accende i riflettori sull'importanza di un programma politico improntato al sociale e alla tutela concreta dei bisogni dei cittadini.",
-      "publishedAt": "2026-12-10T00:00:00Z",
+      "title": "Marco Rizzo contro il PD: dai cancelli della Fiat ai carri del Pride - Italia Domani",
+      "url": "https://www.italiadomanirizzo.it/marco-rizzo-contro-il-pd-dai-cancelli-della-fiat-ai-carri-de/",
+      "excerpt": "La critica di Marco Rizzo evidenzia la mutazione del Partito Democratico, sempre più lontano dalle battaglie a difesa dei lavoratori e della produzione nazionale.",
+      "publishedAt": "2026-12-12T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "Marco Rizzo ad Atreju: \"Fermiamo il declino, questa sinistra merita di perdere\" - Italia Domani",
-      "url": "https://www.italiadomanirizzo.it/marco-rizzo-ad-atreju-fermiamo-il-declino-questa-sinistra-me/",
-      "excerpt": "Il leader di Italia Domani Marco Rizzo traccia la rotta: fermare il declino causato dalla grande finanza e dall'UE, mentre il nostro movimento cresce con risultati concreti.",
-      "publishedAt": "2026-12-08T00:00:00Z",
+      "title": "Campania, Italia Domani con Marco Rizzo: «Il pareggio di bilancio non basta» - Italia Domani",
+      "url": "https://www.italiadomanirizzo.it/criscuolo-italia-domani-in-campania-il-pareggio-di-bilancio/",
+      "excerpt": "Per Italia Domani di Marco Rizzo i conti in ordine della Giunta Fico non risolvono l'emergenza sanità in Campania: il coordinatore Criscuolo denuncia liste d'attesa e cure negate.",
+      "publishedAt": "2026-12-12T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "A Campi Bisenzio il primo coordinamento di Italia Domani: parte il tour nei territori - Italia Domani",
-      "url": "https://www.italiadomanirizzo.it/a-campi-bisenzio-il-primo-coordinamento-di-italia-domani-par/",
-      "excerpt": "Mercoledì 2 dicembre all'Hotel 500 di Campi Bisenzio il primo coordinamento toscano con Marco Rizzo e i vertici nazionali. Al via il confronto sui territori.",
-      "publishedAt": "2026-12-01T00:00:00Z",
+      "title": "Italia Domani cresce nelle Marche: a Chiaravalle nasce il coordinamento regionale - Italia Domani",
+      "url": "https://www.italiadomanirizzo.it/italia-domani-cresce-nelle-marche-a-chiaravalle-nasce-il-coo/",
+      "excerpt": "Il movimento guidato da Marco Rizzo si radica sul territorio marchigiano con l'avvio del primo coordinamento regionale a Chiaravalle.",
+      "publishedAt": "2026-12-11T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -42,15 +42,15 @@
       "status": 200
     },
     {
-      "url": "https://www.italiadomanirizzo.it/barisera-news-cresce-l-attenzione-per-un-programma-politico/",
+      "url": "https://www.italiadomanirizzo.it/marco-rizzo-contro-il-pd-dai-cancelli-della-fiat-ai-carri-de/",
       "status": 200
     },
     {
-      "url": "https://www.italiadomanirizzo.it/marco-rizzo-ad-atreju-fermiamo-il-declino-questa-sinistra-me/",
+      "url": "https://www.italiadomanirizzo.it/criscuolo-italia-domani-in-campania-il-pareggio-di-bilancio/",
       "status": 200
     },
     {
-      "url": "https://www.italiadomanirizzo.it/a-campi-bisenzio-il-primo-coordinamento-di-italia-domani-par/",
+      "url": "https://www.italiadomanirizzo.it/italia-domani-cresce-nelle-marche-a-chiaravalle-nasce-il-coo/",
       "status": 200
     },
     {
@@ -98,6 +98,54 @@
           "class": [
             "elementor-post__meta-data"
           ],
+          "text": "12 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "elementor-post-date"
+          ],
+          "text": "12 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "div",
+          "class": [
+            "elementor-post__meta-data"
+          ],
+          "text": "12 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "elementor-post-date"
+          ],
+          "text": "12 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "div",
+          "class": [
+            "elementor-post__meta-data"
+          ],
+          "text": "11 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "elementor-post-date"
+          ],
+          "text": "11 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "div",
+          "class": [
+            "elementor-post__meta-data"
+          ],
           "text": "10 Dicembre 2026",
           "datetime": null
         },
@@ -139,54 +187,6 @@
             "elementor-post-date"
           ],
           "text": "1 Dicembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "div",
-          "class": [
-            "elementor-post__meta-data"
-          ],
-          "text": "27 Novembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "span",
-          "class": [
-            "elementor-post-date"
-          ],
-          "text": "27 Novembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "div",
-          "class": [
-            "elementor-post__meta-data"
-          ],
-          "text": "27 Novembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "span",
-          "class": [
-            "elementor-post-date"
-          ],
-          "text": "27 Novembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "div",
-          "class": [
-            "elementor-post__meta-data"
-          ],
-          "text": "27 Novembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "span",
-          "class": [
-            "elementor-post-date"
-          ],
-          "text": "27 Novembre 2026",
           "datetime": null
         }
       ]
@@ -195,5 +195,5 @@
   "candidateCount": 7,
   "datedCount": 3,
   "listingUrl": "https://www.italiadomanirizzo.it/",
-  "durationSeconds": 7.87
+  "durationSeconds": 5.49
 }

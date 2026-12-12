@@ -4,12 +4,96 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-12T03:46:55.741397Z",
+  "collectedAt": "2026-12-12T22:46:10.328001Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "Como-Bologna, rifinitura pre-match a Lazzate per la squadra di Palladino",
+      "url": "https://www.ilnotiziario.net/como-bologna-rifinitura-pre-match-a-lazzate-per-la-squadra-di-palladino/",
+      "excerpt": "Stasera Como-Bologna per la serie A, stamattina sorpresa a Lazzate per la rifinitura pre match della squadra di Palladino. Questa...",
+      "publishedAt": "2026-12-12T18:35:35Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Arese, pomeriggio contro il bullismo con Mattia Faraoni e Claudio Alberton",
+      "url": "https://www.ilnotiziario.net/arese-pomeriggio-contro-il-bullismo-con-mattia-faraoni-e-claudio-alberton/",
+      "excerpt": "Arese, pomeriggio contro il bullismo con Mattia Faraoni e Claudio Alberton. Un pomeriggio dedicato a prevenzione del bullismo,...",
+      "publishedAt": "2026-12-12T16:04:28Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "A Bollate “Le luci raccontano”: il Natale diventa una fiaba da scoprire in città",
+      "url": "https://www.ilnotiziario.net/a-bollate-le-luci-raccontano-il-natale-diventa-una-fiaba-da-scoprire-in-citta/",
+      "excerpt": "Otto installazioni luminose, otto capitoli e le voci degli otto componenti della Giunta per accompagnare bambini e famiglie in un...",
+      "publishedAt": "2026-12-12T14:52:41Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Stazione di Milano Tibaldi, scattano lo sgombero e sei denunce",
+      "url": "https://www.ilnotiziario.net/stazione-di-milano-tibaldi-scattano-lo-sgombero-e-sei-denunce/",
+      "excerpt": "Stazione di Milano Tibaldi, scattano lo sgombero e sei denunce Un insediamento abusivo è stato sgomberato alla stazione...",
+      "publishedAt": "2026-12-12T13:30:41Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Desio, scatta la sospensione per un locale, nel mirino sicurezza e alcol ai minorenni",
+      "url": "https://www.ilnotiziario.net/desio-scatta-la-sospensione-per-un-locale-nel-mirino-sicurezza-e-alcol-ai-minorenni/",
+      "excerpt": "Desio, scatta la sospensione per un locale, nel mirino sicurezza e alcol ai minorenni Un locale pubblico di Desio dovrà...",
+      "publishedAt": "2026-12-12T12:11:28Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Bollate, polizia Locale: via libera all’uso di spray al peperoncino e bastone",
+      "url": "https://www.ilnotiziario.net/bollate-polizia-locale-via-libera-alluso-di-spray-al-peperoncino-e-bastone/",
+      "excerpt": "Bollate, Polizia Locale: via libera all’uso di spray al peperoncino e bastone. Dopo 36 anni, durante la seduta del Consiglio...",
+      "publishedAt": "2026-12-12T11:32:44Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Ricercato per corruzione, fermato dalla Polfer su un treno da Milano diretto in Svizzera",
+      "url": "https://www.ilnotiziario.net/ricercato-per-corruzione-fermato-dalla-polfer-su-un-treno-da-milano-diretto-in-svizzera/",
+      "excerpt": "Ricercato per corruzione, fermato dalla Polfer su un treno da Milano diretto in Svizzera Un controllo a bordo di un treno diretto...",
+      "publishedAt": "2026-12-12T11:10:37Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cesate, vicini “sentinella” mettono in fuga con l’auto i ladri",
+      "url": "https://www.ilnotiziario.net/cesate-vicini-sentinella-mettono-in-fuga-con-lauto-i-ladri/",
+      "excerpt": "Cesate, vicini “sentinella” mettono in fuga con l’auto i ladri. Non solo telecamere e sistemi d’allarme, ma anche vicini di casa...",
+      "publishedAt": "2026-12-12T10:31:31Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Da Paderno a Como per rubare in casa: arrestata con altre due donne",
+      "url": "https://www.ilnotiziario.net/da-paderno-a-como-per-rubare-in-casa-arrestata-con-altre-due-donne/",
+      "excerpt": "Da Paderno a Como per rubare in casa: arrestata con altre due donne. C’è anche una donna di 36 anni residente a Paderno Dugnano...",
+      "publishedAt": "2026-12-12T08:32:11Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Paura nella notte a Cesano Maderno, fiamme divorano il tetto di una palazzina: evacuati e intossicati",
+      "url": "https://www.ilnotiziario.net/paura-nella-notte-a-cesano-maderno-fiamme-divorano-il-tetto-di-una-palazzina-evacuati-e-intossicati/",
+      "excerpt": "Paura nella notte tra venerdì e sabato a Cesano Maderno per un vasto incendio divampato all’ultimo piano di una palazzina...",
+      "publishedAt": "2026-12-12T08:31:54Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Incidente nella notte a Turate: atterra l’elicottero, tre giovani feriti, uno in codice rosso",
+      "url": "https://www.ilnotiziario.net/incidente-nella-notte-a-turate-atterra-lelicottero-tre-giovani-feriti-uno-in-codice-rosso/",
+      "excerpt": "Grave incidente nella notte a Turate, atterra l’elicottero, 3 giovani feriti, uno in codice rosso. Paura nella notte tra...",
+      "publishedAt": "2026-12-12T08:24:08Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "A Sanremo 77 ci sarà anche 22Simba da Saronno",
+      "url": "https://www.ilnotiziario.net/a-sanremo-77-ci-sara-anche-22simba-da-saronno/",
+      "excerpt": "Ci sarà anche un po’ di Saronno sul palco del Teatro Ariston per la settantasettesima edizione del Festival della canzone...",
+      "publishedAt": "2026-12-12T07:14:46Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Incendio abitazione a Lainate: cinque mezzi dei Vigili del Fuoco al lavoro",
       "url": "https://www.ilnotiziario.net/incendio-abitazione-a-lainate-cinque-mezzi-dei-vigili-del-fuoco-al-lavoro/",
@@ -30,90 +114,6 @@
       "excerpt": "Data Center in progetto a Cesate, presentato il ricorso al Tar. Il ricorso contro il Piano attuativo del data center di via...",
       "publishedAt": "2026-12-11T16:55:52Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Eventi week-end: “Babbo Run” a Solaro, “Festa di Natale” a Villa Arconati di Bollate e a Misinto",
-      "url": "https://www.ilnotiziario.net/eventi-week-end-babbo-run-a-solaro-festa-di-natale-a-villa-arconati-di-bollate-e-a-misinto/",
-      "excerpt": "Per gli eventi week-end, questa settimana, dall’11 al 13 dicembre 2026, evidenziamo la “Babbo Run” a Solaro e la “Festa di...",
-      "publishedAt": "2026-12-11T15:33:56Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Rho, a Natale l’albero dell’Oncologia si riempie di storie e messaggi",
-      "url": "https://www.ilnotiziario.net/rho-a-natale-lalbero-delloncologia-si-riempie-di-storie-e-messaggi/",
-      "excerpt": "Rho, a Natale l’albero dell’Oncologia si riempie di storie e messaggi Nel reparto di Oncologia dell’ospedale di Rho il Natale...",
-      "publishedAt": "2026-12-11T15:01:41Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Smog in Lombardia, scattano nuove restrizioni, coinvolte sei province",
-      "url": "https://www.ilnotiziario.net/smog-in-lombardia-scattano-nuove-restrizioni-coinvolte-sei-province/",
-      "excerpt": "Smog in Lombardia, scattano nuove restrizioni, coinvolte sei province L’aumento delle polveri sottili fa scattare nuove...",
-      "publishedAt": "2026-12-11T13:58:56Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Perchè bisogna vedere “La famiglia Panini”, specialmente in questo momento storico",
-      "url": "https://www.ilnotiziario.net/perche-bisogna-vedere-la-famiglia-panini-specialmente-in-questo-momento-storico/",
-      "excerpt": "Perchè bisognerebbe vedere tutti “La famiglia Panini”, fiction o meglio serie tv prodotta e trasmessa dalla Rai e disponibile...",
-      "publishedAt": "2026-12-11T13:31:35Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Paderno Dugnano, blitz serale alla stazione di Palazzolo: sgomberato un accampamento abusivo e denunciate tre persone",
-      "url": "https://www.ilnotiziario.net/paderno-dugnano-blitz-serale-alla-stazione-di-palazzolo-sgomberato-un-accampamento-abusivo-e-denunciate-tre-persone/",
-      "excerpt": "A Paderno Dugnano un blitz coordinato serale in stazione a Palazzolo, è stato sgomberato un accampamento abusivo e sono state...",
-      "publishedAt": "2026-12-11T13:19:08Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Saronno, incidente davanti alla stazione, auto ribaltata e 3 feriti",
-      "url": "https://www.ilnotiziario.net/saronno-incidente-davanti-alla-stazione-auto-ribaltata-e-3-feriti/",
-      "excerpt": "Saronno, incidente davanti alla stazione, auto ribaltata e 3 feriti Un incidente stradale ha provocato il ribaltamento di un’auto...",
-      "publishedAt": "2026-12-11T09:58:06Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Milano, controlli straordinari attorno alla Stazione Centrale, identificate 189 persone",
-      "url": "https://www.ilnotiziario.net/milano-controlli-straordinari-attorno-alla-stazione-centrale-identificate-189-persone/",
-      "excerpt": "Milano, controlli straordinari attorno alla Stazione Centrale, identificate 189 persone Un nuovo servizio straordinario di...",
-      "publishedAt": "2026-12-11T09:31:22Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Caviglia distrutta in montagna, salvata grazie alla stampa 3D: intervento record al San Gerardo",
-      "url": "https://www.ilnotiziario.net/caviglia-distrutta-in-montagna-salvata-grazie-alla-stampa-3d-intervento-record-al-san-gerardo/",
-      "excerpt": "Una caviglia distrutta in un grave incidente in montagna e ricostruita su misura grazie alla stampa 3D, restituendo al paziente...",
-      "publishedAt": "2026-12-11T09:11:04Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Gli Italiani",
-      "url": "https://www.ilnotiziario.net/gli-italiani/",
-      "excerpt": "Io amo l’Italia e sono italiano anche se, in verità, forse mi manca qualcosa per esserlo al 100%. Da vero italiano considero la...",
-      "publishedAt": "2026-12-11T07:57:08Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Rogo in casa, muore una donna a Origgio, Bollate, scarica elettrica, disastro nel quartiere – ANTEPRIMA",
-      "url": "https://www.ilnotiziario.net/rogo-casa-origgio-bollate-scarica-elettrica-anteprima/",
-      "excerpt": "IL NOTIZIARIO È IN EDICOLA E ONLINE! 📰 Torna in edicola e online il nuovo numero del nostro settimanale (11 dicembre 2026, n. 45...",
-      "publishedAt": "2026-12-11T06:35:55Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Pochissimi ristori ai commercianti per i cantieri della tranvia Milano-Seregno",
-      "url": "https://www.ilnotiziario.net/pochissimi-ristori-ai-commercianti-per-i-cantieri-della-tranvia-milano-seregno/",
-      "excerpt": "Ristori ai commercianti per i cantieri della tranvia Milano-Seregno, poche domande accolte. “Il bando dei ristori che non...",
-      "publishedAt": "2026-12-10T15:29:07Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Toos, il rapimento Van Der Valk, recensione",
-      "url": "https://www.ilnotiziario.net/toos-il-rapimento-van-der-valk-recensione/",
-      "excerpt": "di Stefano Di Maria La nuova serie del momento, uscita su Netflix, è TOOS, IL RAPIMENTO VAN DER VALK. Ispirata a una storia vera,...",
-      "publishedAt": "2026-12-10T14:22:50Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.78
+  "durationSeconds": 1.29
 }

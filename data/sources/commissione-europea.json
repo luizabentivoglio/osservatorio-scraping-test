@@ -4,7 +4,7 @@
   "sourceId": "commissione-europea",
   "originUrl": "https://commission.europa.eu/news-and-media_en",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-12T03:46:27.458667Z",
+  "collectedAt": "2026-12-12T22:45:43.713795Z",
   "status": "blocked",
   "diagnosticCode": "rate_limited",
   "method": "html",
@@ -23,5 +23,5 @@
   "message": "HTTP 429: accesso limitato dalla fonte",
   "httpStatus": 429,
   "failedUrl": "https://commission.europa.eu/news-and-media_en",
-  "durationSeconds": 0.66
+  "durationSeconds": 0.62
 }

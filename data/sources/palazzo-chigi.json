@@ -4,12 +4,19 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-12T03:47:08.796755Z",
+  "collectedAt": "2026-12-12T22:46:24.162568Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.governo.it/feed/rss",
   "items": [
+    {
+      "title": "Esplosioni in Serbia, il cordoglio del Presidente Meloni per le vittime di Barič",
+      "url": "https://www.governo.it/it/articolo/esplosioni-avvenute-bari-serbia-il-cordoglio-del-presidente-meloni/33277",
+      "excerpt": "Esprimo il mio cordoglio e quello del Governo italiano per le vittime e la vicinanza ai numerosi feriti causati dalle violente esplosioni avvenute a Barič, in Serbia. Il nostro pensiero va ai familiari delle vittime, alle persone coinvolte e a tutti i soccorritori impegnati senza sosta nelle operazioni di soccorso e as",
+      "publishedAt": "2026-12-12T14:17:44Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Comunicato stampa del Consiglio dei Ministri n. 202",
       "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-202/33276",
@@ -72,13 +79,6 @@
       "excerpt": "Si è svolta, a Palazzo Chigi, la riunione del Consiglio dei Ministri. Al termine il Vice Ministro dell'Economia e delle Finanze, Maurizio Leo, ha illustrato in conferenza stampa i provvedimenti approvati.",
       "publishedAt": "2026-12-03T10:17:53Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Convocazione del Consiglio dei Ministri n. 201",
-      "url": "https://www.governo.it/it/articolo/convocazione-del-consiglio-dei-ministri-n-201/33231",
-      "excerpt": "Il Consiglio dei Ministri è convocato per giovedì 3 dicembre 2026, alle ore 12.00 a Palazzo Chigi, per l'esame del seguente ordine del giorno:",
-      "publishedAt": "2026-12-02T20:13:07Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.21
+  "durationSeconds": 30.1
 }

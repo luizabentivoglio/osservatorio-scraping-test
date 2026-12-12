@@ -4,12 +4,40 @@
   "sourceId": "oxfam",
   "originUrl": "https://www.oxfamitalia.org/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-12T03:47:06.699765Z",
+  "collectedAt": "2026-12-12T22:46:21.313458Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "TRA LE MAGLIE DELL’ACCOGLIENZA",
+      "url": "https://www.oxfamitalia.org/tra-le-maglie-dellaccoglienza/",
+      "excerpt": "Raccontiamo le difficoltà che incontrano le persone migranti che si trovano in condizione di vulnerabilità nel sistema di accoglienza italiano.",
+      "publishedAt": "2026-12-11T06:30:32Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Gaza: oltre un milione di persone a rischio per le alluvioni",
+      "url": "https://www.oxfamitalia.org/gaza-oltre-un-milione-di-persone-a-rischio-per-le-alluvioni/",
+      "excerpt": "Le forti piogge allagano i campi per sfollati a Gaza. Acqua contaminata, infrastrutture distrutte e oltre un milione di persone esposte al rischio di alluvioni.",
+      "publishedAt": "2026-12-10T16:11:09Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "QUANDO DIFENDERE I DIRITTI DIVENTA UN RISCHIO",
+      "url": "https://www.oxfamitalia.org/quando-difendere-i-diritti-diventa-un-rischio/",
+      "excerpt": "Con il progetto WING raccontiamo le storie di chi è stato criminalizzato per aver soccorso le persone. Scopri di più",
+      "publishedAt": "2026-12-09T11:00:09Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Le conseguenze del cambiamento climatico e chi le paga",
+      "url": "https://www.oxfamitalia.org/conseguenze-cambiamento-climatico/",
+      "excerpt": "Fame, caldo, scuole interrotte: le conseguenze del cambiamento climatico colpiscono chi inquina meno. I dati Oxfam e cosa chiediamo.",
+      "publishedAt": "2026-12-09T07:00:39Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "LA TERRA CI CHIAMA: IL 5 DICEMBRE SCENDIAMO IN PIAZZA",
       "url": "https://www.oxfamitalia.org/la-terra-ci-chiama-il-5-dicembre-scendiamo-in-piazza/",
@@ -28,34 +56,34 @@
       "status": 200
     },
     {
+      "url": "https://www.oxfamitalia.org/tra-le-maglie-dellaccoglienza/",
+      "status": 200
+    },
+    {
+      "url": "https://www.oxfamitalia.org/gaza-oltre-un-milione-di-persone-a-rischio-per-le-alluvioni/",
+      "status": 200
+    },
+    {
+      "url": "https://www.oxfamitalia.org/quando-difendere-i-diritti-diventa-un-rischio/",
+      "status": 200
+    },
+    {
+      "url": "https://www.oxfamitalia.org/conseguenze-cambiamento-climatico/",
+      "status": 200
+    },
+    {
       "url": "https://www.oxfamitalia.org/la-terra-ci-chiama-il-5-dicembre-scendiamo-in-piazza/",
       "status": 200
     },
     {
       "url": "https://www.oxfamitalia.org/violenza-di-genere/",
       "status": 200
-    },
-    {
-      "url": "https://www.oxfamitalia.org/rendiamo-visibili-le-disuguaglianze-che-alimentano-la-violenza-di-genere/",
-      "status": 200
-    },
-    {
-      "url": "https://www.oxfamitalia.org/alluvioni-a-gaza-migliaia-di-famiglie-senza-riparo/",
-      "status": 200
-    },
-    {
-      "url": "https://www.oxfamitalia.org/gaza-avvelenata-la-guerra-ha-contaminato-il-99-del-territorio/",
-      "status": 200
-    },
-    {
-      "url": "https://www.oxfamitalia.org/20-novembre-in-piazza-a-firenze-contro-il-riarmo/",
-      "status": 200
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "5 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 8,
   "datedCount": 6,
   "listingUrl": "https://www.oxfamitalia.org/news/",
-  "durationSeconds": 3.81
+  "durationSeconds": 3.73
 }
