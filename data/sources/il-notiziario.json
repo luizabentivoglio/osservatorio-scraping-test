@@ -4,12 +4,40 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-12T22:46:10.328001Z",
+  "collectedAt": "2026-12-13T09:49:48.661512Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "Due bar chiusi tra Milano e Sesto San Giovanni dopo un’aggressione e i controlli della polizia",
+      "url": "https://www.ilnotiziario.net/due-bar-chiusi-tra-milano-e-sesto-san-giovanni-dopo-unaggressione-e-i-controlli-della-polizia/",
+      "excerpt": "Due bar chiusi tra Milano e Sesto San Giovanni dopo un’aggressione e i controlli della polizia Il Questore di Milano ha...",
+      "publishedAt": "2026-12-13T09:30:27Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Paderno, il centro sportivo Toti si accende di novità",
+      "url": "https://www.ilnotiziario.net/paderno-il-centro-sportivo-toti-si-accende-di-novita/",
+      "excerpt": "Paderno, il centro sportivo Toti si accende di novità. Nuove torri faro in arrivo al centro sportivo Toti di via Serra: prende...",
+      "publishedAt": "2026-12-13T08:45:06Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Bollo auto 2027 gratis in Lombardia, ma c’è una trappola: cosa fare subito per non pagarlo lo stesso",
+      "url": "https://www.ilnotiziario.net/bollo-auto-2027-gratis-in-lombardia-ma-ce-una-trappola-cosa-fare-subito-per-non-pagarlo-lo-stesso/",
+      "excerpt": "Dal 1° gennaio 2027 entra in vigore l’esenzione dal pagamento del bollo auto per molte categorie di veicoli. Il beneficio scatta...",
+      "publishedAt": "2026-12-13T07:34:17Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Un albero di caschi per non dimenticare: a Rho torna il simbolo della sicurezza sul lavoro",
+      "url": "https://www.ilnotiziario.net/un-albero-di-caschi-per-non-dimenticare-a-rho-torna-il-simbolo-della-sicurezza-sul-lavoro/",
+      "excerpt": "Un albero di caschi per non dimenticare: a Rho torna il simbolo della sicurezza sul lavoro. Per il quinto anno consecutivo,...",
+      "publishedAt": "2026-12-13T07:20:03Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Como-Bologna, rifinitura pre-match a Lazzate per la squadra di Palladino",
       "url": "https://www.ilnotiziario.net/como-bologna-rifinitura-pre-match-a-lazzate-per-la-squadra-di-palladino/",
@@ -86,34 +114,6 @@
       "excerpt": "Grave incidente nella notte a Turate, atterra l’elicottero, 3 giovani feriti, uno in codice rosso. Paura nella notte tra...",
       "publishedAt": "2026-12-12T08:24:08Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "A Sanremo 77 ci sarà anche 22Simba da Saronno",
-      "url": "https://www.ilnotiziario.net/a-sanremo-77-ci-sara-anche-22simba-da-saronno/",
-      "excerpt": "Ci sarà anche un po’ di Saronno sul palco del Teatro Ariston per la settantasettesima edizione del Festival della canzone...",
-      "publishedAt": "2026-12-12T07:14:46Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Incendio abitazione a Lainate: cinque mezzi dei Vigili del Fuoco al lavoro",
-      "url": "https://www.ilnotiziario.net/incendio-abitazione-a-lainate-cinque-mezzi-dei-vigili-del-fuoco-al-lavoro/",
-      "excerpt": "Grosso incendio di una abitazione a Lainate. Momenti di apprensione questa sera, venerdì 11 dicembre a Lainate in via Arno, a...",
-      "publishedAt": "2026-12-11T20:40:15Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Auto per il trasporto di organi rubata nella notte a Ceriano Laghetto e ritrovata a Saronno",
-      "url": "https://www.ilnotiziario.net/auto-per-il-trasporto-di-organi-rubata-nella-notte-a-ceriano-laghetto-e-ritrovata-a-saronno/",
-      "excerpt": "Auto per il trasporto organi e sangue rubata a Ceriano e ritrovata poche ore dopo a Saronno. È stata ritrovata nel pomeriggio...",
-      "publishedAt": "2026-12-11T17:13:59Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Data center Cesate, ricorso depositato al Tar: il Comitato contesta il Piano attuativo",
-      "url": "https://www.ilnotiziario.net/data-center-cesate-ricorso-depositato-al-tar-il-comitato-contesta-il-piano-attuativo/",
-      "excerpt": "Data Center in progetto a Cesate, presentato il ricorso al Tar. Il ricorso contro il Piano attuativo del data center di via...",
-      "publishedAt": "2026-12-11T16:55:52Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.29
+  "durationSeconds": 1.64
 }
