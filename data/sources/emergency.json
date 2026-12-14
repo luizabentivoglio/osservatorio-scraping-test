@@ -4,81 +4,20 @@
   "sourceId": "emergency",
   "originUrl": "https://www.emergency.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-14T02:13:58.484773Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "trafilatura",
+  "collectedAt": "2026-12-14T18:01:43.538132Z",
+  "status": "error",
+  "diagnosticCode": "http_error",
+  "method": "html",
   "feedUrl": null,
   "items": [],
   "attempts": [
     {
       "url": "https://www.emergency.it/robots.txt",
-      "status": 200
-    },
-    {
-      "url": "https://www.emergency.it/",
-      "status": 200
-    },
-    {
-      "url": "https://www.emergency.it/blog/articoli/uganda-inaugurato-building-joy-un-nuovo-parco-giochi-per-i-pazienti-del-nostro-ospedale/",
-      "status": 200
-    },
-    {
-      "url": "https://www.emergency.it/comunicati-stampa/life-support-soccorre-38-persone-nel-mediterraneo-centrale/",
-      "status": 200
-    },
-    {
-      "url": "https://www.emergency.it/panettone/",
-      "status": 200
-    },
-    {
-      "url": "https://www.emergency.it/natale/",
-      "status": 200
-    },
-    {
-      "url": "https://www.emergency.it/io-obietto/",
-      "status": 200
-    },
-    {
-      "url": "https://www.emergency.it/tessera/",
-      "status": 200
+      "status": 415
     }
   ],
-  "message": "0 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [
-    {
-      "url": "https://www.emergency.it/comunicati-stampa/life-support-soccorre-38-persone-nel-mediterraneo-centrale/",
-      "title": "Life Support soccorre 38 persone nel Mediterraneo Centrale",
-      "h1": "Life Support soccorre 38 persone nel Mediterraneo Centrale",
-      "dates": []
-    },
-    {
-      "url": "https://www.emergency.it/panettone/",
-      "title": "“Un Panettone Fatto per Bene”",
-      "h1": "Il \"Panettone Fatto per Bene\"",
-      "dates": []
-    },
-    {
-      "url": "https://www.emergency.it/natale/",
-      "title": "Negozi di Natale di EMERGENCY",
-      "h1": "Negozi di Natale di EMERGENCY",
-      "dates": []
-    },
-    {
-      "url": "https://www.emergency.it/io-obietto/",
-      "title": "“io obietto”: firma la LIP per il diritto all’obiezione di coscienza alla guerra",
-      "h1": null,
-      "dates": []
-    },
-    {
-      "url": "https://www.emergency.it/tessera/",
-      "title": "Fai la Tessera di EMERGENCY",
-      "h1": "Tessera di EMERGENCY",
-      "dates": []
-    }
-  ],
-  "candidateCount": 10,
-  "datedCount": 1,
-  "listingUrl": "https://www.emergency.it/",
-  "durationSeconds": 6.6
+  "message": "HTTP 415",
+  "httpStatus": 415,
+  "failedUrl": "https://www.emergency.it/robots.txt",
+  "durationSeconds": 0.52
 }

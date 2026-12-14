@@ -4,12 +4,26 @@
   "sourceId": "pagella-politica",
   "originUrl": "https://pagellapolitica.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-14T02:14:21.944244Z",
+  "collectedAt": "2026-12-14T18:02:08.012284Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Come saranno le nuove banconote in euro",
+      "url": "https://pagellapolitica.it/articoli/nuove-banconote-euro",
+      "excerpt": "La Banca centrale europea ha rivelato il design scelto tramite il voto di quasi 10 milioni di cittadini europei",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
+      "title": "Per Conte le primarie del campo largo valgono solo a livello nazionale",
+      "url": "https://pagellapolitica.it/articoli/conte-primarie-elezioni-politiche-2027",
+      "excerpt": "Il leader del Movimento 5 Stelle vuole che siano gli elettori a scegliere il leader del centrosinistra per le...",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
     {
       "title": "A che punto siamo con il divieto dei social per i minori",
       "url": "https://pagellapolitica.it/articoli/italia-divieto-social-minori",
@@ -18,38 +32,24 @@
       "dateEvidence": "html:post-date"
     },
     {
+      "title": "Conte sbaglia: non tutti i Paesi europei hanno abolito la patrimoniale",
+      "url": "https://pagellapolitica.it/articoli/conte-patrimoniale-paesi-ue",
+      "excerpt": "Diversi Stati l’hanno cancellata negli ultimi decenni, ma altri continuano ad applicarla. E l’Ungheria ha appena...",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
+      "title": "Tutte le volte che il centrosinistra ha proposto di introdurre il congedo paritario",
+      "url": "https://pagellapolitica.it/articoli/proposte-centrosinistra-congedo-paritario",
+      "excerpt": "Dall’insediamento del governo Meloni all’ultima legge di Bilancio, i partiti di opposizione hanno presentato almeno...",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
       "title": "Perché l’Italia discute da quarant’anni di condoni edilizi",
       "url": "https://pagellapolitica.it/articoli/italia-discute-40-anni-condoni-edilizi",
       "excerpt": "Il governo Meloni sta cercando una soluzione alle milioni di domande arretrate dalle vecchie sanatorie, decise per...",
       "publishedAt": "2026-12-09T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Ma Renzi fa parte o no del campo largo?",
-      "url": "https://pagellapolitica.it/articoli/matteo-renzi-campo-largo",
-      "excerpt": "Il presidente di Italia Viva sostiene il centrosinistra ma non si fa vedere insieme agli altri leader della...",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Sul caso della docente di San Severo anche il governo deve rispettare le regole",
-      "url": "https://pagellapolitica.it/articoli/docente-san-severo-limiti-governo",
-      "excerpt": "Le critiche di Meloni e Valditara all’insegnante rischiano di violare la tutela della privacy e mettono in dubbio i...",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "È impossibile avere i risultati ufficiali dei controlli alle frontiere con la Spagna",
-      "url": "https://pagellapolitica.it/articoli/ceuta-risultati-controlli-frontiere-spagna",
-      "excerpt": "Il Ministero dell’Interno ha bocciato per la seconda volta la nostra richiesta, con motivazioni ancora...",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "I ritardi nelle nomine alle autorità indipendenti sono quasi sempre colpa dei governi",
-      "url": "https://pagellapolitica.it/articoli/ritardi-nomine-autorita-indipendenti",
-      "excerpt": "Il caso dell’ANAC è solo l’ultimo di una lunga serie, spesso accumulati prima ancora che il Parlamento sia chiamato...",
-      "publishedAt": "2026-12-04T00:00:00Z",
       "dateEvidence": "html:post-date"
     }
   ],
@@ -63,27 +63,27 @@
       "status": 200
     },
     {
+      "url": "https://pagellapolitica.it/articoli/nuove-banconote-euro",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/conte-primarie-elezioni-politiche-2027",
+      "status": 200
+    },
+    {
       "url": "https://pagellapolitica.it/articoli/italia-divieto-social-minori",
       "status": 200
     },
     {
+      "url": "https://pagellapolitica.it/articoli/conte-patrimoniale-paesi-ue",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/proposte-centrosinistra-congedo-paritario",
+      "status": 200
+    },
+    {
       "url": "https://pagellapolitica.it/articoli/italia-discute-40-anni-condoni-edilizi",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/matteo-renzi-campo-largo",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/docente-san-severo-limiti-governo",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/ceuta-risultati-controlli-frontiere-spagna",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/ritardi-nomine-autorita-indipendenti",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 6,
   "datedCount": 6,
   "listingUrl": "https://pagellapolitica.it/articoli",
-  "durationSeconds": 5.07
+  "durationSeconds": 10.92
 }

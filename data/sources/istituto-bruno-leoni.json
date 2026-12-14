@@ -4,31 +4,31 @@
   "sourceId": "istituto-bruno-leoni",
   "originUrl": "https://www.brunoleoni.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-14T02:14:09.972740Z",
+  "collectedAt": "2026-12-14T18:01:54.448476Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "Dove va il liberalismo: Leo Strauss e l’attualità della ribellione liberale",
+      "url": "https://www.brunoleoni.it/dove-va-il-liberalismo-leo-strauss-e-lattualita-della-ribellione-liberale/",
+      "excerpt": "La critica radicale allo Stato assoluto e al potere sovrano è oggi ancora urgente di fronte a Big Tech, organismi internazionali e immigrazione illimitata",
+      "publishedAt": "2026-12-14T11:17:36Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Piovene, libero di cambiare idea contro le mode e gli ideologismi",
+      "url": "https://www.brunoleoni.it/piovene-libero-di-cambiare-idea-contro-le-mode-e-gli-ideologismi/",
+      "excerpt": "La forza della ragione opposta ai dogmi. Il bilancio di una vita turbolenta",
+      "publishedAt": "2026-12-14T10:14:46Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
       "title": "L’autonomia non passa per il ritorno allo stato imprenditore",
       "url": "https://www.brunoleoni.it/lautonomia-non-passa-per-il-ritorno-allo-stato-imprenditore/",
       "excerpt": "Sarebbe un errore trasformare le delusioni della liberalizzazione in una giustificazione per tornare alla proprietà pubblica",
       "publishedAt": "2026-12-11T09:54:37Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Non esistono bacchette magiche",
-      "url": "https://www.brunoleoni.it/non-esistono-bacchette-magiche/",
-      "excerpt": "Se la Ue vuole sopravvivere abbassi l’asticella delle promesse",
-      "publishedAt": "2026-12-11T09:44:36Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "L’iper regolamentazione zavorra l’industria europea",
-      "url": "https://www.brunoleoni.it/liper-regolamentazione-zavorra-lindustria-europea/",
-      "excerpt": "Le imprese sanno fare il proprio mestiere: non hanno bisogno che sia la politica a imbeccarle",
-      "publishedAt": "2026-12-09T14:44:50Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
@@ -68,15 +68,15 @@
       "status": 200
     },
     {
+      "url": "https://www.brunoleoni.it/dove-va-il-liberalismo-leo-strauss-e-lattualita-della-ribellione-liberale/",
+      "status": 200
+    },
+    {
+      "url": "https://www.brunoleoni.it/piovene-libero-di-cambiare-idea-contro-le-mode-e-gli-ideologismi/",
+      "status": 200
+    },
+    {
       "url": "https://www.brunoleoni.it/lautonomia-non-passa-per-il-ritorno-allo-stato-imprenditore/",
-      "status": 200
-    },
-    {
-      "url": "https://www.brunoleoni.it/non-esistono-bacchette-magiche/",
-      "status": 200
-    },
-    {
-      "url": "https://www.brunoleoni.it/liper-regolamentazione-zavorra-lindustria-europea/",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.brunoleoni.it/",
-  "durationSeconds": 5.49
+  "durationSeconds": 6.05
 }

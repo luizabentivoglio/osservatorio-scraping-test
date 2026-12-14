@@ -4,17 +4,17 @@
   "sourceId": "italia-domani-rizzo",
   "originUrl": "https://www.italiadomanirizzo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-14T02:14:10.202109Z",
+  "collectedAt": "2026-12-14T18:01:55.008851Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Marco Rizzo contro il PD: dai cancelli della Fiat ai carri del Pride - Italia Domani",
-      "url": "https://www.italiadomanirizzo.it/marco-rizzo-contro-il-pd-dai-cancelli-della-fiat-ai-carri-de/",
-      "excerpt": "La critica di Marco Rizzo evidenzia la mutazione del Partito Democratico, sempre più lontano dalle battaglie a difesa dei lavoratori e della produzione nazionale.",
-      "publishedAt": "2026-12-12T00:00:00Z",
+      "title": "Marco Rizzo smaschera la narrazione dei media sulla tragedia in Serbia - Italia Domani",
+      "url": "https://www.italiadomanirizzo.it/marco-rizzo-smaschera-la-narrazione-dei-media-sulla-tragedia/",
+      "excerpt": "Il leader di Italia Domani Marco Rizzo contesta le insinuazioni della stampa sulle esplosioni nella fabbrica di armi serba e ricorda i precedenti sul caso Nord Stream.",
+      "publishedAt": "2026-12-13T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
@@ -25,10 +25,10 @@
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "Italia Domani cresce nelle Marche: a Chiaravalle nasce il coordinamento regionale - Italia Domani",
-      "url": "https://www.italiadomanirizzo.it/italia-domani-cresce-nelle-marche-a-chiaravalle-nasce-il-coo/",
-      "excerpt": "Il movimento guidato da Marco Rizzo si radica sul territorio marchigiano con l'avvio del primo coordinamento regionale a Chiaravalle.",
-      "publishedAt": "2026-12-11T00:00:00Z",
+      "title": "Marco Rizzo contro il PD: dai cancelli della Fiat ai carri del Pride - Italia Domani",
+      "url": "https://www.italiadomanirizzo.it/marco-rizzo-contro-il-pd-dai-cancelli-della-fiat-ai-carri-de/",
+      "excerpt": "La critica di Marco Rizzo evidenzia la mutazione del Partito Democratico, sempre più lontano dalle battaglie a difesa dei lavoratori e della produzione nazionale.",
+      "publishedAt": "2026-12-12T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -42,7 +42,7 @@
       "status": 200
     },
     {
-      "url": "https://www.italiadomanirizzo.it/marco-rizzo-contro-il-pd-dai-cancelli-della-fiat-ai-carri-de/",
+      "url": "https://www.italiadomanirizzo.it/marco-rizzo-smaschera-la-narrazione-dei-media-sulla-tragedia/",
       "status": 200
     },
     {
@@ -50,7 +50,7 @@
       "status": 200
     },
     {
-      "url": "https://www.italiadomanirizzo.it/italia-domani-cresce-nelle-marche-a-chiaravalle-nasce-il-coo/",
+      "url": "https://www.italiadomanirizzo.it/marco-rizzo-contro-il-pd-dai-cancelli-della-fiat-ai-carri-de/",
       "status": 200
     },
     {
@@ -98,6 +98,22 @@
           "class": [
             "elementor-post__meta-data"
           ],
+          "text": "13 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "elementor-post-date"
+          ],
+          "text": "13 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "div",
+          "class": [
+            "elementor-post__meta-data"
+          ],
           "text": "12 Dicembre 2026",
           "datetime": null
         },
@@ -171,22 +187,6 @@
             "elementor-post-date"
           ],
           "text": "8 Dicembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "div",
-          "class": [
-            "elementor-post__meta-data"
-          ],
-          "text": "1 Dicembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "span",
-          "class": [
-            "elementor-post-date"
-          ],
-          "text": "1 Dicembre 2026",
           "datetime": null
         }
       ]
@@ -195,5 +195,5 @@
   "candidateCount": 7,
   "datedCount": 3,
   "listingUrl": "https://www.italiadomanirizzo.it/",
-  "durationSeconds": 6.3
+  "durationSeconds": 7.73
 }

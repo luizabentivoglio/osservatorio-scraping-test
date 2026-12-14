@@ -4,17 +4,17 @@
   "sourceId": "breaking-italy",
   "originUrl": "https://breakingitaly.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-14T02:13:34.633229Z",
+  "collectedAt": "2026-12-14T18:01:25.690095Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Gadi Eisenkot è il nuovo primo ministro israeliano",
-      "url": "https://breakingitaly.it/newsletter/gadi-eisenkot-e-il-nuovo-primo-ministro-israeliano",
-      "excerpt": "Gadi Eisenkot è il nuovo primo ministro israeliano",
-      "publishedAt": "2026-12-11T00:00:00Z",
+      "title": "Comincia oggi il G20 di Miami",
+      "url": "https://breakingitaly.it/newsletter/comincia-oggi-il-g20-di-miami",
+      "excerpt": "Comincia oggi il G20 di Miami",
+      "publishedAt": "2026-12-14T00:00:00Z",
       "dateEvidence": "html:newsletter-publication"
     }
   ],
@@ -32,7 +32,7 @@
       "status": 200
     },
     {
-      "url": "https://breakingitaly.it/newsletter/gadi-eisenkot-e-il-nuovo-primo-ministro-israeliano",
+      "url": "https://breakingitaly.it/newsletter/comincia-oggi-il-g20-di-miami",
       "status": 200
     },
     {
@@ -96,5 +96,5 @@
   "candidateCount": 12,
   "datedCount": 1,
   "listingUrl": "https://breakingitaly.it/",
-  "durationSeconds": 5.22
+  "durationSeconds": 5.26
 }

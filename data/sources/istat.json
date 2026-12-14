@@ -4,12 +4,54 @@
   "sourceId": "istat",
   "originUrl": "https://www.istat.it/",
   "configuredFeedUrl": "https://www.istat.it/feed/",
-  "collectedAt": "2026-12-14T02:14:07.434232Z",
+  "collectedAt": "2026-12-14T18:01:52.572722Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.istat.it/feed/",
   "items": [
+    {
+      "title": "Dalla A alla W tutto quello che c’è da sapere",
+      "url": "https://www.istat.it/news-dati-alla-mano/dalla-a-alla-w-tutto-quello-che-ce-da-sapere/",
+      "excerpt": "Tante informazioni e una novità nell’edizione 2026 di \"Noi Italia\"",
+      "publishedAt": "2026-12-14T14:37:44Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Concorso pubblico a 46 posti di tecnologo di III livello professionale a tempo indeterminato (cod",
+      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
+      "excerpt": "Pubblicato sul Portale inPA l'esito delle prove orali del concorso pubblico per Tecnologo di III livello area G",
+      "publishedAt": "2026-12-14T13:31:57Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "#IstatNewsletter",
+      "url": "https://www.istat.it/newsletter/online-istatnewsletter-la-newsletter-dellistat/",
+      "excerpt": "Online il numero 46 del 2026. Lascia la tua email e riceverai ogni lunedì tutti gli aggiornamenti del sito Istat",
+      "publishedAt": "2026-12-14T11:51:20Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Le vittime di omicidio – Anno 2025",
+      "url": "https://www.istat.it/comunicato-stampa/le-vittime-di-omicidio-anno-2025/",
+      "excerpt": "Nel 2025 si sono verificati 295 omicidi (-9,8% rispetto al 2024): 99 donne (-14,7%) e 196 uomini (-7,1%)",
+      "publishedAt": "2026-12-14T11:03:22Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Indicatori del parco veicolare – Anno 2025",
+      "url": "https://www.istat.it/sistema-informativo-6/indicatori-del-parco-veicolare-anno-2025/",
+      "excerpt": "Nel 2025 il tasso di motorizzazione sale a 655 autovetture per 1.000 abitanti (erano 651 nel 2024 e 596 nel 2015)",
+      "publishedAt": "2026-12-14T10:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Indici spaziali dei prezzi al consumo – Anno 2024",
+      "url": "https://www.istat.it/statistica-sperimentale/indici-spaziali-dei-prezzi-al-consumo-anno-2024/",
+      "excerpt": "Istat pubblica l’aggiornamento al 2024 degli indici spaziali dei prezzi al consumo, già disponibili per cinque divisioni di spesa, introducendo anche la nuova divisione relativa ad Affitti, acqua, elettricità e combustibili",
+      "publishedAt": "2026-12-14T08:00:00Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Concorso pubblico a 54 posti di ricercatore di III livello professionale a tempo indeterminato (cod",
       "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-54-posti-di-ricercatore-di-iii-livello-professionale-a-tempo-indeterminato-cod-ric-iii-2025/",
@@ -37,48 +79,6 @@
       "excerpt": "A ottobre 2026 l’indice della produzione industriale aumenta dello 0,2% su settembre e dell'1,2% su base annua",
       "publishedAt": "2026-12-11T09:00:24Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Concorso pubblico a 46 posti di tecnologo di III livello professionale a tempo indeterminato (cod",
-      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
-      "excerpt": "Online l'esito delle prove orali del concorso pubblico per Tecnologo di III livello area G, sessione del 10 dicembre 2026",
-      "publishedAt": "2026-12-11T07:15:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "CIG BDB0E1173E – Servizio di catering per la quinta edizione del “Workshop on Methodologies for Official Statistics”",
-      "url": "https://www.istat.it/bando-di-gara/cig-bdb0e1173e-servizio-di-catering-per-la-quinta-edizione-del-workshop-on-methodologies-for-official-statistics/",
-      "excerpt": "Online la delibera di affidamento",
-      "publishedAt": "2026-12-10T15:32:04Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Fragilità dei comuni italiani – Anni 2021-2023",
-      "url": "https://www.istat.it/comunicato-stampa/fragilita-dei-comuni-italiani-anni-2021-2023/",
-      "excerpt": "La fragilità dei Comuni italiani diminuisce ma resta il divario Nord-Sud",
-      "publishedAt": "2026-12-10T11:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Noi Italia – 100 statistiche per capire il Paese in cui viviamo",
-      "url": "https://www.istat.it/comunicato-stampa/noi-italia-100-statistiche-per-capire-il-paese-in-cui-viviamo-edizione-2026-2/",
-      "excerpt": "L’Istat aggiorna la piattaforma web Noi Italia, una selezione di oltre 100 indicatori statistici sulla realtà del nostro Paese",
-      "publishedAt": "2026-12-10T10:01:52Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Noi Italia – 100 statistiche per capire il Paese in cui viviamo Edizione 2026",
-      "url": "https://www.istat.it/produzione-editoriale/noi-italia-100-statistiche-per-capire-il-paese-in-cui-viviamo-edizione-2026/",
-      "excerpt": "Online la pubblicazione web con oltre 100 statistiche per un quadro d’insieme dei diversi aspetti ambientali, economici e sociali dell’Italia",
-      "publishedAt": "2026-12-10T10:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "4th Workshop on Methodologies for Official Statistics – 2025 – Proceedings",
-      "url": "https://www.istat.it/produzione-editoriale/4th-workshop-on-methodologies-for-official-statistics-2025-proceedings/",
-      "excerpt": "Ebook degli Atti del quarto Workshop on Methodologies for Official Statistics, ospitato dall’Istat nei giorni 1 e 2 dicembre 2025",
-      "publishedAt": "2026-12-10T08:00:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -92,5 +92,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 2.32
+  "durationSeconds": 2.43
 }

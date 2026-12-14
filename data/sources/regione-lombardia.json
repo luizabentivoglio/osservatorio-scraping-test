@@ -4,20 +4,307 @@
   "sourceId": "regione-lombardia",
   "originUrl": "https://www.regione.lombardia.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-14T02:14:36.697367Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
+  "collectedAt": "2026-12-14T18:02:20.585997Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://www.lombardianotizie.online/feed/",
+  "items": [
+    {
+      "title": "Fine anno, Fontana incontra la stampa: 2026 meraviglioso anno olimpico",
+      "url": "https://www.lombardianotizie.online/fine-anno-fontana-lombardia/",
+      "excerpt": "Al brindisi anche diversi assessori regionali e sottosegretari alla Presidenza The post Fine anno, Fontana incontra la stampa: 2026 meraviglioso anno olimpico appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-14T17:10:12Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Nuovi strumenti per contenimento pesce siluro nel Lago di Garda",
+      "url": "https://www.lombardianotizie.online/pesce-siluro-lago-garda/",
+      "excerpt": "Da Regione soluzione per operatori professionali attenta alla sostenibilità The post Nuovi strumenti per contenimento pesce siluro nel Lago di Garda appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-14T17:04:42Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Regione Lombardia investe 500.000 euro per il bicentenario voltiano",
+      "url": "https://www.lombardianotizie.online/bicentenario-voltiano-lombardia/",
+      "excerpt": "Caruso: celebriamo un grande lombardo che ha cambiato la storia della scienza The post Regione Lombardia investe 500.000 euro per il bicentenario voltiano appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-14T16:50:28Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Lombardia punto di riferimento nazionale per sangue e plasma",
+      "url": "https://www.lombardianotizie.online/donazione-sangue-plasma-lombardia/",
+      "excerpt": "Bertolaso: presentata campagna per sensibilizzare i cittadini alla donazione The post Lombardia punto di riferimento nazionale per sangue e plasma appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-14T16:18:06Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Mauceri commissario del ponte San Michele e linea Milano-Mortara",
+      "url": "https://www.lombardianotizie.online/ponte-san-michele-milano-mortara/",
+      "excerpt": "Terzi: infrastrutture fondamentali e strategiche per la Lombardia The post Mauceri commissario del ponte San Michele e linea Milano-Mortara appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-14T15:55:30Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Da Regione 450.000 euro per difesa del suolo di Torno e valle Pedegola",
+      "url": "https://www.lombardianotizie.online/difesa-del-suolo-torno/",
+      "excerpt": "Stanziati 300.000 euro per il primo lotto di interventi già concluso. The post Da Regione 450.000 euro per difesa del suolo di Torno e valle Pedegola appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-14T15:53:40Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Accordo Regione-Carabinieri forestali per tutela ambiente e territorio",
+      "url": "https://www.lombardianotizie.online/carabinieri-forestali-tutela-ambiente/",
+      "excerpt": "Prosegue collaborazione per rafforzare protezione del patrimonio naturale The post Accordo Regione-Carabinieri forestali per tutela ambiente e territorio appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-14T14:51:59Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La Lombardia valorizza il Cenacolo Vinciano e i luoghi leonardeschi",
+      "url": "https://www.lombardianotizie.online/cenacolo-vinciano-lombardia/",
+      "excerpt": "Dal 2027 maggiori opportunità di visita con 200 posti in più al giorno The post La Lombardia valorizza il Cenacolo Vinciano e i luoghi leonardeschi appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-14T14:32:36Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Oltre 20 milioni per la sostituzione degli impianti termici inquinanti",
+      "url": "https://www.lombardianotizie.online/impianti-termici-inquinanti/",
+      "excerpt": "Maione: risorse per cittadini, imprese e Terzo settore The post Oltre 20 milioni per la sostituzione degli impianti termici inquinanti appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-14T14:02:46Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Lecco prima provincia in Italia per la Qualità della vita 2026",
+      "url": "https://www.lombardianotizie.online/qualita-della-vita-2026/",
+      "excerpt": "Top ten dell'indagine de 'Il Sole 24 Ore' con quattro province lombarde. Presidente Fontana e sottosegretario Piazza: Regione merita autonomia The post Lecco prima provincia in Italia per la Qualità della vita 2026 appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-14T11:43:58Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Al San Gerardo di Monza ricostruito astragalo con stampa 3D",
+      "url": "https://www.lombardianotizie.online/monza-astragalo-stampa-3d/",
+      "excerpt": "Intervento di alta complessità per operare la caviglia dopo un grave trauma The post Al San Gerardo di Monza ricostruito astragalo con stampa 3D appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-14T11:20:56Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Disattivate misure antinquinamento in 5 province",
+      "url": "https://www.lombardianotizie.online/disattivate-misure-antinquinamento/",
+      "excerpt": "Disposizioni non più in vigore a Milano, Monza e Brianza, Lodi, Mantova e Pavia In provincia di Cremona restano le limitazioni di secondo livello The post Disattivate misure antinquinamento in 5 province appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-14T11:08:47Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Mondiali Under 17 calcio, Fontana: successo parla anche ‘lombardo’",
+      "url": "https://www.lombardianotizie.online/mondiali-under-17/",
+      "excerpt": "Il presidente: complimenti agli 'Azzurrini' The post Mondiali Under 17 calcio, Fontana: successo parla anche ‘lombardo’ appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-13T18:54:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Milano Cortina 2026, volontari e sanità: il grazie della Lombardia",
+      "url": "https://www.lombardianotizie.online/milano-cortina-2026-volontari-sanita-olimpica/",
+      "excerpt": "La cerimonia all'Auditorium Testori: 7.100 pergamene e 8.500 turni coperti. Pensiero per Erik Pettavino, il finanziere travolto da una slavina a Madesimo The post Milano Cortina 2026, volontari e sanità: il grazie della Lombardia appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-12T14:24:35Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Capitale italiana Cultura 2029 con finaliste Cremona e Valle Camonica",
+      "url": "https://www.lombardianotizie.online/capitale-cultura-2029-cremona-valle-camonica/",
+      "excerpt": "Fontana e Caruso: orgoglio lombardo, Regione al loro fianco The post Capitale italiana Cultura 2029 con finaliste Cremona e Valle Camonica appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-11T18:35:08Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Nuovo Teatro di Varese al Politeama, Fontana: diverso da mia idea",
+      "url": "https://www.lombardianotizie.online/nuovo-teatro-varese-politeama/",
+      "excerpt": "Il governatore: risultato differente da quello previsto quando ero sindaco Presente alla cerimonia anche il sottosegretario Raffaele Cattaneo The post Nuovo Teatro di Varese al Politeama, Fontana: diverso da mia idea appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-11T18:30:50Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Online venticinquesima puntata di ‘Lombardia in Primo Piano’",
+      "url": "https://www.lombardianotizie.online/lombardia-in-primo-piano-11-dicembre/",
+      "excerpt": "Nuovo approfondimento settimanale The post Online venticinquesima puntata di ‘Lombardia in Primo Piano’ appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-11T18:00:25Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Direttiva nitrati, con rinvio voto in Ue apertura a mondo agricolo",
+      "url": "https://www.lombardianotizie.online/rinvio-direttiva-nitrati-beduschi/",
+      "excerpt": "Beduschi: diamo finalmente un'apertura all'uso del digestato naturale The post Direttiva nitrati, con rinvio voto in Ue apertura a mondo agricolo appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-11T15:36:26Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Completati i lavori di riqualificazione dell’ospedale Sacco di Milano",
+      "url": "https://www.lombardianotizie.online/riqualificazione-ospedale-sacco/",
+      "excerpt": "Tra servizi restituiti a piena operatività, al Padiglione 1 la Medicina riabilitativa E sono incluse nella sistemazione le relative palestre e il Day Hospital Oncologico The post Completati i lavori di riqualificazione dell’ospedale Sacco di Milano appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-11T15:26:27Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Bando innevamento 2026, 1,4 milioni per impianti di sci in Lombardia",
+      "url": "https://www.lombardianotizie.online/bando-impianti-innevamento-lombardia-2026/",
+      "excerpt": "Con 20 beneficiari la provincia di Sondrio è prima per domande finanziate The post Bando innevamento 2026, 1,4 milioni per impianti di sci in Lombardia appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-11T14:02:50Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Terminata fase di test per bonifica del sin Brescia-Caffaro",
+      "url": "https://www.lombardianotizie.online/caffaro-test-bonifica/",
+      "excerpt": "Maione: può diventare simbolo di rinascita The post Terminata fase di test per bonifica del sin Brescia-Caffaro appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-11T13:41:10Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cultura in mostra al MA*GA, Dinamo tra Futurismo e impresa",
+      "url": "https://www.lombardianotizie.online/dinamo-futurismo-impresa/",
+      "excerpt": "Caruso: valorizziamo il contributo dei grandi artisti alle aziende italiane. Dopo Palazzo Lombardia, un nuovo percorso tra arte e industria The post Cultura in mostra al MA*GA, Dinamo tra Futurismo e impresa appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-11T13:26:21Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "A Brescia la Regione ha investito 400 milioni in infrastrutture",
+      "url": "https://www.lombardianotizie.online/stati-generali-infrastrutture-brescia/",
+      "excerpt": "Il valore delle progettualità sul territorio supera i 5,3 miliardi di euro The post A Brescia la Regione ha investito 400 milioni in infrastrutture appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-11T13:18:31Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "A Palazzo Lombardia la Conferenza sulla sussidiarietà",
+      "url": "https://www.lombardianotizie.online/conferenza-sussidiarieta-lombardia/",
+      "excerpt": "Fontana: attenzione ai territori è pilastro di nostre politiche di sviluppo Cattaneo: no alla centralizzazione della gestione delle risorse europee The post A Palazzo Lombardia la Conferenza sulla sussidiarietà appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-11T11:29:10Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rosa Camuna, in Regione i bozzetti dello stemma della Lombardia",
+      "url": "https://www.lombardianotizie.online/bozzetti-stemma-lombardia-rosa-camuna/",
+      "excerpt": "Caruso: oltre 500 proposte raccontano come immaginavano il simbolo The post Rosa Camuna, in Regione i bozzetti dello stemma della Lombardia appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-11T11:20:57Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Unimont, compie 30 anni l’università della montagna",
+      "url": "https://www.lombardianotizie.online/unimont-montagna/",
+      "excerpt": "Assessore Fermi: questo polo d'eccellenza è un investimento strategico per il futuro del nostro territorio The post Unimont, compie 30 anni l’università della montagna appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-11T11:04:52Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "‘Top of the Forbes’ premia l’impegno di Massari per la Lombardia",
+      "url": "https://www.lombardianotizie.online/turismo-lombardia-premio-massari/",
+      "excerpt": "L’assessore al Turismo, Marketing territoriale e Moda di Regione Lombardia, Debora Massari, ha ricevuto il premio ‘Top of the Forbes‘, assegnato per la capacità di trasferire nel ruolo pubblico le competenze maturate nel mondo dell’impresa. Le motivazioni sottolineano il suo impegno per far conoscere i territori lombar",
+      "publishedAt": "2026-12-11T10:56:34Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Fontana consegna premio Rosa Camuna all’insegnante Chiara Mocchi",
+      "url": "https://www.lombardianotizie.online/rosa-camuna-chiara-mocchi/",
+      "excerpt": "Il presidente: riconoscimento al coraggio e alla straordinaria forza dimostrata The post Fontana consegna premio Rosa Camuna all’insegnante Chiara Mocchi appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-10T18:56:36Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Feste di Natale protette con l’anticorpo anti-sinciziale per i neonati",
+      "url": "https://www.lombardianotizie.online/virus-respiratorio-sinciziale-prevenzione/",
+      "excerpt": "Nuova 'Pillola di salute' di Lombardia Notizie su importanza della prevenzione The post Feste di Natale protette con l’anticorpo anti-sinciziale per i neonati appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-10T18:54:35Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Presentata la candidatura di Cremona Capitale della Cultura 2029",
+      "url": "https://www.lombardianotizie.online/cremona-capitale-cultura-2029/",
+      "excerpt": "Fontana: l'obiettivo è lasciare un'eredità concreta e duratura nella provincia Caruso: progetto dà spazio alla creatività e riscopre il legame con il Po The post Presentata la candidatura di Cremona Capitale della Cultura 2029 appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-10T18:53:59Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Lombardia, il luogo dell’anima, a IsolaSet mostra di Antonio Pedretti",
+      "url": "https://www.lombardianotizie.online/lombardia-luogo-anima-mostra/",
+      "excerpt": "Comazzi: riscopriamo l'incanto dei nostri luoghi del cuore attraverso l'arte. Caruso: questo è davvero un percorso artistico di straordinaria sensibilità. The post Lombardia, il luogo dell’anima, a IsolaSet mostra di Antonio Pedretti appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-10T18:50:32Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "In Regione la presentazione del libro del presidente dell’Uzbekistan",
+      "url": "https://www.lombardianotizie.online/uzbekistan-presentazione-libro/",
+      "excerpt": "Fontana: rapporti solidi, collaborazioni su innovazione e ricerca scientifica Cattaneo: importanti prospettive di crescita per le nostre aziende The post In Regione la presentazione del libro del presidente dell’Uzbekistan appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-10T17:08:09Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Attivate misure antinquinamento in 6 province della Lombardia",
+      "url": "https://www.lombardianotizie.online/antinquinamento-6-province/",
+      "excerpt": "Coinvolte Milano, Mantova, Monza e Brianza, Pavia, Lodi, Cremona The post Attivate misure antinquinamento in 6 province della Lombardia appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-10T16:44:17Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Tavolo Carne bovina al Masaf sinergico all’azione della Lombardia",
+      "url": "https://www.lombardianotizie.online/tavolo-carne-bovina-masaf/",
+      "excerpt": "Beduschi: obiettivo comune rafforzare l'autoapprovvigionamento The post Tavolo Carne bovina al Masaf sinergico all’azione della Lombardia appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-10T16:43:26Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Ammessi 130 progetti a bando Area Sportiva Giovani su attività outdoor",
+      "url": "https://www.lombardianotizie.online/bando-area-sportiva-giovani/",
+      "excerpt": "Picchi: iniziative utili come leva di socialità e antidoto al degrado The post Ammessi 130 progetti a bando Area Sportiva Giovani su attività outdoor appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-10T16:02:22Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Regione sostiene i presepi lombardi, 22 i progetti finanziati",
+      "url": "https://www.lombardianotizie.online/finanziamento-progetti-presepi-lombardia/",
+      "excerpt": "Caruso: sosteniamo le comunità che tramandano nostre tradizioni cristiane The post Regione sostiene i presepi lombardi, 22 i progetti finanziati appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-10T15:28:51Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Disabilità e caregiver, Regione Lombardia investe 2,3 milioni di euro",
+      "url": "https://www.lombardianotizie.online/disabilita-caregiver-lombardia/",
+      "excerpt": "Assessore Lucchini: al centro autonomia, dignità e sostegno alle famiglie The post Disabilità e caregiver, Regione Lombardia investe 2,3 milioni di euro appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-10T13:49:45Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Nella Bergamasca 46 nuovi alloggi a canone accessibile",
+      "url": "https://www.lombardianotizie.online/alloggi-canone-accessibile-bergamo/",
+      "excerpt": "Franco: un sostegno alla classe media, esclusa da edilizia privata e pubblica The post Nella Bergamasca 46 nuovi alloggi a canone accessibile appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-10T12:41:44Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "In Lombardia una strategia regionale per le risorse idriche",
+      "url": "https://www.lombardianotizie.online/strategia-regionale-cambiamento-climatico/",
+      "excerpt": "Sertori: convenzione tra Regione, Università degli Studi e Politecnico Milano The post In Lombardia una strategia regionale per le risorse idriche appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-10T12:16:49Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Per Piano Fitosanitario Lombardia 2027-2029 stanziati 9 milioni",
+      "url": "https://www.lombardianotizie.online/piano-fitosanitario-lombardia-2027-2029/",
+      "excerpt": "Beduschi: tuteliamo salute delle piante in contesti di cambiamenti climatici Altri 2,8 milioni per la convenzione con Fondazione Minoprio per i controlli The post Per Piano Fitosanitario Lombardia 2027-2029 stanziati 9 milioni appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-09T16:51:31Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
   "attempts": [
     {
       "url": "https://www.lombardianotizie.online/robots.txt",
-      "status": 403
+      "status": 200
+    },
+    {
+      "url": "https://www.lombardianotizie.online/",
+      "status": 200
+    },
+    {
+      "url": "https://www.lombardianotizie.online/feed/",
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://www.lombardianotizie.online/robots.txt",
-  "durationSeconds": 0.26
+  "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
+  "durationSeconds": 1.94
 }

@@ -4,24 +4,24 @@
   "sourceId": "confcommercio",
   "originUrl": "https://www.confcommercio.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-14T02:13:42.705321Z",
+  "collectedAt": "2026-12-14T18:01:36.123873Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Nel terziario di mercato oltre il 70% delle imprese è guidato da donne",
-      "url": "https://www.confcommercio.it/notizie/nel-terziario-di-mercato-oltre-il-70-delle-imprese-e-guidato-da-donne",
-      "excerpt": "Al XII Forum Terziario Donna Confcommercio l'analisi dell'Ufficio Studi: allineare l'occupazione femminile alla media UE vale 45 miliardi.",
-      "publishedAt": "2026-12-10T00:00:00Z",
+      "title": "Assonat: portualità turistica tra transizione ESG, fisco e nuove regole",
+      "url": "https://www.confcommercio.it/notizie/assemblea-assonat-confcom-futuro-porti-turistici",
+      "excerpt": "L’Assemblea ASSONAT Confcom del 10 dicembre 2026 fa il punto sulla portualità turistica: sostenibilità ESG, canoni ISTAT, Ddl Concorrenza e fisco.",
+      "publishedAt": "2026-12-14T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "Moda: consumi in calo del 6% a novembre",
-      "url": "https://www.confcommercio.it/notizie/consumi-moda",
-      "excerpt": "Federazione Moda Italia parla di un dato negativo per sette negozi su dieci. Felloni: “dicembre e Natale possono ridare fiato al settore, servono…",
-      "publishedAt": "2026-12-09T00:00:00Z",
+      "title": "Lusetti: \"importantissimo l'accordo di San Martino con i sindacati, ora ragionare con il governo\"",
+      "url": "https://www.confcommercio.it/notizie/lusetti-accordo-san-martino",
+      "excerpt": "Il vicepresidente di Confcommercio Mauro Lusetti interviene ad Atreju 2026 sull'Accordo di San Martino:",
+      "publishedAt": "2026-12-11T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
@@ -46,11 +46,15 @@
       "status": 200
     },
     {
-      "url": "https://www.confcommercio.it/notizie/consumi-moda",
+      "url": "https://www.confcommercio.it/notizie/assemblea-assonat-confcom-futuro-porti-turistici",
       "status": 200
     },
     {
       "url": "https://www.confcommercio.it/approfondimenti/contratto-nazionale-commercio-terziario",
+      "status": 200
+    },
+    {
+      "url": "https://www.confcommercio.it/notizie/lusetti-accordo-san-martino",
       "status": 200
     },
     {
@@ -59,10 +63,6 @@
     },
     {
       "url": "https://www.confcommercio.it/notizie/imposta-soggiorno",
-      "status": 200
-    },
-    {
-      "url": "https://www.confcommercio.it/notizie/nel-terziario-di-mercato-oltre-il-70-delle-imprese-e-guidato-da-donne",
       "status": 200
     }
   ],
@@ -102,5 +102,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.confcommercio.it/",
-  "durationSeconds": 6.97
+  "durationSeconds": 7.92
 }

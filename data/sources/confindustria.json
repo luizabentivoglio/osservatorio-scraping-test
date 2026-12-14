@@ -4,12 +4,19 @@
   "sourceId": "confindustria",
   "originUrl": "https://www.confindustria.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-14T02:13:43.910071Z",
+  "collectedAt": "2026-12-14T18:01:37.213793Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "ETS, ORSINI: BENE L’ITALIA A BRUXELLES, ORA UNA RIFORMA A TUTELA DELL’INDUSTRIA",
+      "url": "https://www.confindustria.it/comunicati-stampa/ets-orsini-bene-litalia-a-bruxelles-ora-una-riforma-a-tutela-dellindustria",
+      "excerpt": "Roma, 12 dicembre 2026 – “Sulla revisione del mercato europeo del carbonio (ETS), ieri a Bruxelles l’Italia ha fatto bene a guidare e mantenere compatta la minoranza di blocco, non lasciando passare un compromesso al ribasso che non avrebbe affatto tutelato la nostra industria”, così in una nota il presidente di Confin",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "dateEvidence": "html:press-release-header"
+    },
     {
       "title": "Confindustria e AI4I siglano BRIDGE TO AI: un piano nazionale per portare l’intelligenza artificiale nelle imprese",
       "url": "https://www.confindustria.it/comunicati-stampa/confindustria-e-ai4i-siglano-bridge-to-ai-un-piano-nazionale-per-portare-lintelligenza-artificiale-nelle-imprese",
@@ -42,6 +49,10 @@
       "status": 200
     },
     {
+      "url": "https://www.confindustria.it/comunicati-stampa/ets-orsini-bene-litalia-a-bruxelles-ora-una-riforma-a-tutela-dellindustria",
+      "status": 200
+    },
+    {
       "url": "https://www.confindustria.it/comunicati-stampa/confindustria-e-ai4i-siglano-bridge-to-ai-un-piano-nazionale-per-portare-lintelligenza-artificiale-nelle-imprese",
       "status": 200
     },
@@ -60,13 +71,9 @@
     {
       "url": "https://www.confindustria.it/comunicati-stampa/underwater-confindustria-e-fondazione-polo-nazionale-della-dimensione-subacquea-firmano-intesa-per-rafforzare-la-filiera-italiana",
       "status": 200
-    },
-    {
-      "url": "https://www.confindustria.it/comunicati-stampa/dl-scuola-somma-confindustria-difendere-la-lettura-e-gli-investimenti-delleditoria-italiana",
-      "status": 200
     }
   ],
-  "message": "3 notizie recenti con data verificata; copertura parziale.",
+  "message": "4 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,

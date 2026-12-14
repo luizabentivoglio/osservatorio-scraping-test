@@ -4,12 +4,19 @@
   "sourceId": "msf",
   "originUrl": "https://www.medicisenzafrontiere.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-14T02:14:15.469811Z",
+  "collectedAt": "2026-12-14T18:02:02.371184Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "CPR, rapporto MSF: “La detenzione amministrativa è incompatibile con la tutela della salute”",
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/cpr-rapporto-msf-la-detenzione-amministrativa-e-incompatibile-con-la-tutela-della-salute/",
+      "excerpt": "Rapporto MSF “Nuoce gravemente alla salute” Una raccolta sistematica di dati sulle condizioni sanitarie nei CPR. 136 istanze di accesso civico generalizzato, testimonianze dirette, interviste a esperti e visite del personale MSF all’interno dei Centri. Il trattenimento nei Centri di Permanenza per i Rimpatri nuoce alla",
+      "publishedAt": "2026-12-14T10:35:56Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Darfur/Sudan, MSF: “Si aggrava la malnutrizione a causa di siccità e tagli agli aiuti”",
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/darfur-sudan-msf-si-aggrava-malnutrizione-causa-siccita-tagli-aiuti/",
@@ -44,13 +51,6 @@
       "excerpt": "Medici Senza Frontiere condanna con fermezza la prospettiva di un’adesione dell’Italia al progetto dei return hub in Ruanda, evocata oggi dal ministro dell’Interno Piantedosi. Promosso da Austria, Danimarca, Germania, Grecia e Paesi Bassi e presentato come una soluzione “innovativa”, questo progetto pilota rischia di e",
       "publishedAt": "2026-12-04T16:28:22Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "X Factor e Medici Senza Frontiere: la partnership edizione per edizione",
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/xfactor/",
-      "excerpt": "Dal 2024 MSF è Official Partner di X Factor: i brani del Peace Factor, gli appelli di Giorgia e i video di ogni edizione. Scopri come donare.",
-      "publishedAt": "2026-12-03T08:20:59Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -60,6 +60,10 @@
     },
     {
       "url": "https://www.medicisenzafrontiere.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/cpr-rapporto-msf-la-detenzione-amministrativa-e-incompatibile-con-la-tutela-della-salute/",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/migrazione-msf-replica-piantedosi-return-hub-ruanda-non-sono-soluzione-percorribile/",
       "status": 200
-    },
-    {
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/xfactor/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.medicisenzafrontiere.it/",
-  "durationSeconds": 3.96
+  "durationSeconds": 5.64
 }

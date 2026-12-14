@@ -4,93 +4,20 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-14T02:13:35.382493Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "trafilatura",
+  "collectedAt": "2026-12-14T18:01:30.182034Z",
+  "status": "error",
+  "diagnosticCode": "http_error",
+  "method": "html",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "Decreto autotrasporto, agricoltura e pesca",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64918",
-      "excerpt": "In Aula alle ore 16 la discussione generale del disegno di legge di conversione, con modificazioni, ...",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Orbite terrestri: vantaggi, rischi, governance - Giornata nazionale dello spazio 2026 - Lunedì alle 9.30 diretta webtv e canale satellitare - Saluto di Fontana",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64910",
-      "excerpt": "Lunedì 14 dicembre, alle ore 9.30, presso l'Aula dei Gruppi parlamentari si svolge il convegno \"Orb...",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Pancreas: sfide e prospettive - Lunedì alle 14 diretta webtv – Saluto di Fontana",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64913",
-      "excerpt": "Lunedì 14 dicembre, alle ore 14, presso la Sala della Regina si svolge il convegno \"Pancreas: sfid...",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Lifestyle Medicine - Lunedì alle 15 diretta webtv",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64911",
-      "excerpt": "Lunedì 14 dicembre, alle ore 15, presso la Sala Matteotti di Palazzo Theodoli - Bianchelli si svolg...",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Copasir, audizioni Mantovano e Piantedosi – Martedì e mercoledì",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64920",
-      "excerpt": "Il Comitato parlamentare per la sicurezza della Repubblica svolge le seguenti audizioni ai sensi del...",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Difesa, audizioni Portolano e Crosetto – Martedì e mercoledì diretta webtv",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64923",
-      "excerpt": "Le Commissioni Difesa di Camera e Senato svolgono le seguenti audizioni nell’ambito dell’esame d...",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://comunicazione.camera.it/robots.txt",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64918",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64910",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64913",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64911",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64920",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64923",
-      "status": 200
+      "status": 503
     }
   ],
-  "message": "6 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [],
-  "candidateCount": 12,
-  "datedCount": 6,
-  "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
-  "durationSeconds": 4.53
+  "message": "HTTP 503",
+  "httpStatus": 503,
+  "failedUrl": "https://comunicazione.camera.it/robots.txt",
+  "durationSeconds": 0.5
 }

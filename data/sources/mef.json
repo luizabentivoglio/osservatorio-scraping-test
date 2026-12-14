@@ -4,62 +4,20 @@
   "sourceId": "mef",
   "originUrl": "https://www.mef.gov.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-14T02:14:15.876884Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "trafilatura",
+  "collectedAt": "2026-12-14T18:02:02.740502Z",
+  "status": "blocked",
+  "diagnosticCode": "access_restricted",
+  "method": "html",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "Euro digitale: Giorgetti, bene intesa, passata nostra linea su zero commissioni fino a 10 euro",
-      "url": "https://www.mef.gov.it/inevidenza/Euro-digitale-Giorgetti-bene-intesa-passata-nostra-linea-su-zero-commissioni-fino-a-10-euro/",
-      "excerpt": "Consiglio e Parlamento europeo trovano accordo sul quadro giuridico del nuovo sistema di pagamento",
-      "publishedAt": "2026-12-10T12:37:00Z",
-      "dateEvidence": "meta:datepublished"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://www.mef.gov.it/robots.txt",
-      "status": 302
-    },
-    {
-      "url": "https://www.mef.gov.it/export/sites/MEF/robots.txt",
-      "status": 200
-    },
-    {
-      "url": "https://www.mef.gov.it/",
-      "status": 200
-    },
-    {
-      "url": "https://www.mef.gov.it/inevidenza/Euro-digitale-Giorgetti-bene-intesa-passata-nostra-linea-su-zero-commissioni-fino-a-10-euro/",
-      "status": 200
-    },
-    {
-      "url": "https://www.mef.gov.it/inevidenza/Giorgetti-nominato-Cadetto-ad-honorem-dellAccademia-GdF/",
-      "status": 200
-    },
-    {
-      "url": "https://www.mef.gov.it/inevidenza/Giornata-della-legalita-finanziaria-il-ministro-Giorgetti-a-Siena-per-la-terza-edizione/",
-      "status": 200
-    },
-    {
-      "url": "https://www.mef.gov.it/focus/BTP-Valore-doppio-dal-19-al-23-ottobre/",
-      "status": 200
-    },
-    {
-      "url": "https://www.mef.gov.it/focus/2022-2026-quattro-anni-di-governo-le-principali-misure-adottate/",
-      "status": 200
-    },
-    {
-      "url": "https://www.mef.gov.it/focus/TrovaTU-il-motore-di-ricerca-dei-nuovi-Testi-Unici/",
-      "status": 200
+      "status": 403
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [],
-  "candidateCount": 11,
-  "datedCount": 6,
-  "listingUrl": "https://www.mef.gov.it/",
-  "durationSeconds": 4.7
+  "message": "HTTP 403: accesso limitato dalla fonte",
+  "httpStatus": 403,
+  "failedUrl": "https://www.mef.gov.it/robots.txt",
+  "durationSeconds": 0.38
 }

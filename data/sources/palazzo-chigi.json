@@ -4,12 +4,26 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-14T02:14:22.717096Z",
+  "collectedAt": "2026-12-14T18:02:08.275059Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.governo.it/feed/rss",
   "items": [
+    {
+      "title": "Vertice G20 di Miami",
+      "url": "https://www.governo.it/it/articolo/vertice-g20-di-miami/33280",
+      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, partecipa il 14 e 15 dicembre, al vertice dei Leader del G20, a Miami (Stati Uniti). In corso il suo intervento alla prima sessione plenaria.",
+      "publishedAt": "2026-12-14T11:56:20Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Terra dei Fuochi, riunione della cabina di regia",
+      "url": "https://www.governo.it/it/articolo/terra-dei-fuochi-riunione-della-cabina-di-regia/33279",
+      "excerpt": "Si è svolta a Palazzo Chigi la 12 a riunione della cabina di regia, coordinata dal Sottosegretario alla Presidenza del Consiglio Alfredo Mantovano, dedicata alle attività di contrasto alla gestione illecita dei rifiuti, alla bonifica e al recupero dei territori inquinati nell’area della Terra dei Fuochi.",
+      "publishedAt": "2026-12-14T10:02:52Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Esplosioni in Serbia, il cordoglio del Presidente Meloni per le vittime di Barič",
       "url": "https://www.governo.it/it/articolo/esplosioni-avvenute-bari-serbia-il-cordoglio-del-presidente-meloni/33277",
@@ -64,20 +78,6 @@
       "url": "https://www.governo.it/it/articolo/sviluppo-del-primo-modulo-abitativo-pressurizzato-sulla-luna-dichiarazione-del-presidente",
       "excerpt": "L’accordo sottoscritto oggi tra l’Agenzia Spaziale Italiana e la NASA per sviluppare in Italia il primo modulo abitativo pressurizzato sulla Luna rappresenta un risultato di grande portata e ribadisce il protagonismo della nostra Nazione nell’ambito della Space economy. [...]",
       "publishedAt": "2026-12-08T17:27:17Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Comunicato stampa del Consiglio dei Ministri n. 201",
-      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-201/33238",
-      "excerpt": "Il Consiglio dei Ministri si è riunito giovedì 3 dicembre 2026, alle ore 12.35 a Palazzo Chigi, sotto la presidenza del Presidente Giorgia Meloni. Segretario, il Sottosegretario alla Presidenza Alfredo Mantovano. ٠٠٠٠٠ CODICE TRIBUTARIO Il Consiglio dei Ministri, su proposta del Ministro dell’economia e delle finanze G",
-      "publishedAt": "2026-12-03T18:40:46Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Consiglio dei Ministri n. 201",
-      "url": "https://www.governo.it/it/articolo/consiglio-dei-ministri-n-201/33233",
-      "excerpt": "Si è svolta, a Palazzo Chigi, la riunione del Consiglio dei Ministri. Al termine il Vice Ministro dell'Economia e delle Finanze, Maurizio Leo, ha illustrato in conferenza stampa i provvedimenti approvati.",
-      "publishedAt": "2026-12-03T10:17:53Z",
       "dateEvidence": "feed:published"
     }
   ],

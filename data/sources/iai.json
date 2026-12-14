@@ -4,12 +4,26 @@
   "sourceId": "iai",
   "originUrl": "https://www.iai.it/it",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-14T02:14:05.912478Z",
+  "collectedAt": "2026-12-14T18:01:47.766449Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "The G20’s Make-or-Break Moment",
+      "url": "https://www.iai.it/it/pubblicazioni/c05/g20s-make-or-break-moment",
+      "excerpt": "The G20 has already failed twice this year to agree unanimously on a final communiqué, and the Miami summit risks meeting the same fate.",
+      "publishedAt": "2026-12-14T12:00:00Z",
+      "dateEvidence": "html:publication-time"
+    },
+    {
+      "title": "Lower Tariffs, Higher Carbon Costs: Can The EU-India Trade Deal and CBAM Coexist?",
+      "url": "https://www.iai.it/it/pubblicazioni/c05/lower-tariffs-higher-carbon-costs-can-eu-india-trade-deal-and-cbam-coexist",
+      "excerpt": "The EU-India FTA and CBAM hit Indian steel. A small tariff goes, a charge of about 23 per cent comes.The first model to run the two together finds no conflict: the EU-India FTA keeps its gains, emissions do not rise.Each policy was assessed on its own.",
+      "publishedAt": "2026-12-14T12:00:00Z",
+      "dateEvidence": "html:publication-time"
+    },
     {
       "title": "Italy and Spain after Sánchez: The Limits of Rapprochement",
       "url": "https://www.iai.it/it/pubblicazioni/c05/italy-and-spain-after-sanchez-limits-rapprochement",
@@ -35,6 +49,14 @@
       "status": 200
     },
     {
+      "url": "https://www.iai.it/it/pubblicazioni/c05/g20s-make-or-break-moment",
+      "status": 200
+    },
+    {
+      "url": "https://www.iai.it/it/pubblicazioni/c05/lower-tariffs-higher-carbon-costs-can-eu-india-trade-deal-and-cbam-coexist",
+      "status": 200
+    },
+    {
       "url": "https://www.iai.it/it/pubblicazioni/c05/italy-and-spain-after-sanchez-limits-rapprochement",
       "status": 200
     },
@@ -49,20 +71,12 @@
     {
       "url": "https://www.iai.it/it/pubblicazioni/c05/blue-tsunami-same-waters-us-foreign-policy-after-midterms",
       "status": 200
-    },
-    {
-      "url": "https://www.iai.it/it/pubblicazioni/c05/end-trump-era-only-beginning",
-      "status": 200
-    },
-    {
-      "url": "https://www.iai.it/it/pubblicazioni/c05/la-germania-e-le-regole-del-mercato-europeo-della-difesa",
-      "status": 200
     }
   ],
-  "message": "2 notizie recenti con data verificata; copertura parziale.",
+  "message": "4 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.iai.it/it/pubblicazioni/lista/iai-commentaries",
-  "durationSeconds": 4.27
+  "durationSeconds": 5.29
 }
