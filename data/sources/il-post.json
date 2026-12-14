@@ -4,38 +4,52 @@
   "sourceId": "il-post",
   "originUrl": "https://www.ilpost.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-13T09:49:49.379272Z",
+  "collectedAt": "2026-12-14T02:14:09.812868Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Le aziende delle AI continuano a non dire quanta acqua consumano",
-      "url": "https://www.ilpost.it/2026/12/13/consumo-acqua-data-center-ai/?homepagePosition=0",
-      "excerpt": "Raffreddare i data center ne richiede grandi quantità, ma capire quanta ne consumi l’intelligenza artificiale resta molto difficile",
-      "publishedAt": "2026-12-13T08:15:23Z",
+      "title": "Sofia Goggia e Marta Bassino sono arrivate prima e seconda nel supergigante di Coppa del Mondo di sci, in Colorado",
+      "url": "https://www.ilpost.it/2026/12/13/goggia-bassino-doppietta-colorado/?bitPosition=1",
+      "excerpt": "Sofia Goggia e Marta Bassino sono arrivate prima e seconda nel supergigante di Coppa del Mondo di sci, in Colorado Sofia Goggia ha vinto il supergigante di Coppa del Mondo di sci a Beaver Creek, in Colorado. Marta Bassino, un’altra sciatrice italiana, è arrivata seconda. Tra i tempi delle due sciatrici c’è stato un dis",
+      "publishedAt": "2026-12-13T18:42:23Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "È morto l’attore statunitense Lee Majors, protagonista della serie tv “L’uomo da sei milioni di dollari”",
+      "url": "https://www.ilpost.it/2026/12/13/morto-lee-majors-attore-serie-tv/?bitPosition=2",
+      "excerpt": "È morto l’attore statunitense Lee Majors, protagonista della serie tv “L’uomo da sei milioni di dollari” È morto a 87 anni Lee Majors, attore statunitense noto per i suoi ruoli da protagonista in alcune serie televisive di grande successo tra gli anni Settanta e Ottanta, fra cui soprattutto L’uomo da sei milioni di dol",
+      "publishedAt": "2026-12-13T15:39:44Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Il mondo parallelo di Destra Volturno",
+      "url": "https://www.ilpost.it/2026/12/13/castelvolturno-destra-volturno-migranti/?homepagePosition=0",
+      "excerpt": "In un sobborgo vicino a Napoli vivono migliaia di migranti dall'Africa in condizioni estreme: quasi tutto è abusivo e le vie principali si chiamano Buffalo e Azonto Road",
+      "publishedAt": "2026-12-13T12:00:31Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "I morti nell’esplosione della fabbrica di esplosivi in Serbia sono saliti a 14",
+      "url": "https://www.ilpost.it/2026/12/13/morti-esplosione-serbia/?bitPosition=3",
+      "excerpt": "I morti nell’esplosione della fabbrica di esplosivi in Serbia sono saliti a 14 È salito da 11 a 14 il numero di persone morte sabato a causa dell’esplosione della fabbrica Prva Iskra, nella città serba di Barič, vicino alla capitale Belgrado. I feriti al momento sono 1.770. Quella di Prva Iskra è una fabbrica molto imp",
+      "publishedAt": "2026-12-13T11:10:34Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Negli Stati Uniti è finito lo scrutinio delle elezioni di metà mandato: alla Camera i Democratici avranno 260 seggi su 435",
+      "url": "https://www.ilpost.it/2026/12/13/fine-scrutinio-meta-mandato-stati-uniti/?bitPosition=4",
+      "excerpt": "Negli Stati Uniti è finito lo scrutinio delle elezioni di metà mandato: alla Camera i Democratici avranno 260 seggi su 435 A più di un mese dalle elezioni di metà mandato del 4 novembre negli Stati Uniti è finito lo scrutinio dei voti in tutti i seggi, e sono stati quindi definiti i risultati finali. Gli ultimi seggi d",
+      "publishedAt": "2026-12-13T09:33:23Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "Canada e India hanno annunciato un importante accordo commerciale",
-      "url": "https://www.ilpost.it/2026/12/13/canada-india-accordo-commerciale/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/13/canada-india-accordo-commerciale/?bitPosition=5",
       "excerpt": "Canada e India hanno annunciato un importante accordo commerciale Sabato il primo ministro del Canada Mark Carney e quello dell’India Narendra Modi hanno annunciato un importante accordo commerciale per incentivare il libero scambio tra i due paesi, durante una visita di Modi in Canada. L’accordo prevede di ridurre o a",
       "publishedAt": "2026-12-13T06:20:15Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "È stato fermato anche il secondo ragazzo sospettato di essere coinvolto nell’omicidio del 16enne Riccardo Argint a Milano",
-      "url": "https://www.ilpost.it/2026/12/12/secondo-ragazzo-argint-omicidio-fermo/?bitPosition=2",
-      "excerpt": "È stato fermato anche il secondo ragazzo sospettato di essere coinvolto nell’omicidio del 16enne Riccardo Argint a Milano Sabato i carabinieri hanno fermato anche il secondo ragazzo sospettato di essere coinvolto nell’omicidio del 16enne Riccardo Argint di martedì 8 dicembre a Milano. Argint era stato accoltellato in z",
-      "publishedAt": "2026-12-12T16:51:38Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "È morto il velista Cino Ricci, noto soprattutto per essere stato il primo a guidare una barca italiana alla Coppa America",
-      "url": "https://www.ilpost.it/2026/12/12/cino-ricci-velista-morte/?bitPosition=3",
-      "excerpt": "È morto il velista Cino Ricci, noto soprattutto per essere stato il primo a guidare una barca italiana alla Coppa America Sabato è morto a 92 anni Cino Ricci, un importante velista italiano noto soprattutto per essere stato il primo a guidare una barca italiana nella competizione che precede la Coppa America, nel 1983.",
-      "publishedAt": "2026-12-12T16:02:13Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -49,34 +63,34 @@
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/13/consumo-acqua-data-center-ai/?homepagePosition=0",
+      "url": "https://www.ilpost.it/2026/12/13/castelvolturno-destra-volturno-migranti/?homepagePosition=0",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/07/25/elettricita-data-center/?homepagePosition=0.1&referrerPost=3754680",
+      "url": "https://www.ilpost.it/2026/12/13/goggia-bassino-doppietta-colorado/?bitPosition=1",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/07/12/data-center-pregnana-lombardia-milano-problemi/?homepagePosition=0.2&referrerPost=3754680",
+      "url": "https://www.ilpost.it/2026/12/13/morto-lee-majors-attore-serie-tv/?bitPosition=2",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/13/canada-india-accordo-commerciale/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/13/morti-esplosione-serbia/?bitPosition=3",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/12/secondo-ragazzo-argint-omicidio-fermo/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/13/fine-scrutinio-meta-mandato-stati-uniti/?bitPosition=4",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/12/cino-ricci-velista-morte/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/13/canada-india-accordo-commerciale/?bitPosition=5",
       "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.ilpost.it/",
-  "durationSeconds": 3.53
+  "durationSeconds": 3.56
 }

@@ -4,52 +4,143 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-13T09:49:51.332153Z",
+  "collectedAt": "2026-12-14T02:14:11.111476Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
     {
-      "title": "Milano, ventenne colpito alla testa con una bottiglia e accoltellato: è grave",
+      "title": "Effetto Naza sugli intellettuali arabi: non se ne parla, ma tutti l’hanno visto",
+      "url": "https://www.lastampa.it/cultura/2026/12/14/news/effetto_naza_sugli_intellettuali_arabi_non_se_ne_parla_ma_tutti_l_hanno_visto-15826828/",
+      "excerpt": "Il documentario israeliano sui massacri a Gaza è l’elefante nella stanza tra scetticismi e speranze",
+      "publishedAt": "2026-12-14T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Oggi il G20 a Miami. Il premier britannico: “Se Putin si collega, lo interrogherò sull’Ucraina”",
+      "url": "https://www.lastampa.it/esteri/2026/12/14/diretta/guerra_russia_ucraina_news_oggi-15826945/",
+      "excerpt": "Zelensky non sarà presente a vertice, lo zar in video collegamento. Putin: «Il nostro sistema missilistico nucleare è operativo». Il leader ucraino: «Il Cremlino non vuole la pace»",
+      "publishedAt": "2026-12-13T22:01:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il Napoli ferma il Milan al Maradona, finisce 1-1. La Lazio prova la fuga",
+      "url": "https://www.lastampa.it/sport/2026/12/13/news/napoli_milan_risultato_classifica_campionato-15826938/",
+      "excerpt": "Pulisic porta avanti i rossoneri, McTominay firma il pareggio su assist di De Bruyne. I biancocelesti, in testa alla classifica, salgono a +5 sul Milan e sull’Inter",
+      "publishedAt": "2026-12-13T20:52:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Sci Coppa del Mondo, doppietta azzurra in superG: Goggia vince, Bassino torna sul podio",
+      "url": "https://www.lastampa.it/sport/2026/12/13/news/sci_coppa_mondo_superg_goggia_vince_bassino_podio-15826877/",
+      "excerpt": "Sofia precede Marta Bassino di 15 centesimi: per la piemontese è il ritorno tra le prime tre dopo tre anni difficili e un lungo stop per infortunio. L’Italia ritrova la doppietta in Coppa del Mondo a nove mesi dall’ultima",
+      "publishedAt": "2026-12-13T19:40:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Italia Under 17 campione del mondo, battuta la Spagna 3-1. Il ct: “Emozione indescrivibile”",
+      "url": "https://www.lastampa.it/sport/2026/12/13/news/italia_under_17_campione_del_mondo_battuta_spagna_prima_volta-15826738/",
+      "excerpt": "Gli Azzurrini passano in vantaggio al secondo minuto. Dopo il pareggio su rigore, i nostri segnano il 2 a 1 e poi all’88 la terza rete. Perillo autore del secondo gol lo dedica al padre scomparso: «Mi guarda da lassù». La premier Meloni: «Orgogliosi di voi»",
+      "publishedAt": "2026-12-13T17:04:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Condono, accordo raggiunto: 12 mesi per il parere delle soprintendenze. Giuli favorevole",
+      "url": "https://www.lastampa.it/economia/2026/12/13/news/condono_accordo_raggiunto_12_mesi_parere_soprintendenze_giuli_favorevole-15826718/",
+      "excerpt": "Sbloccata l’impasse nella trattativa",
+      "publishedAt": "2026-12-13T16:10:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il Toro sfiora l’impresa a San Siro: con l’Inter finisce 3-3",
+      "url": "https://www.lastampa.it/sport/calcio/2026/12/13/news/il_toro_sfiora_l_impresa_a_san_siro_con_l_inter_finisce_3-3-15826690/",
+      "excerpt": "Granata per tre volte in vantaggio, un gol di Martinez all’88’ chiude i giochi. La Lazio allunga in classifica",
+      "publishedAt": "2026-12-13T15:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Milano, la testimone dell'aggressione: \"In dieci inseguivano un ragazzo, era pieno di sangue\"",
+      "url": "https://www.lastampa.it/milano/2026/12/13/video/milano_la_testimone_dellaggressione_in_dieci_inseguivano_un_ragazzo_era_pieno_di_sangue-15826636/",
+      "excerpt": "\"Verso le 23 ho visto una decina di persone che inseguivano un ragazzo\". A raccontare gli attimi della fuga del giovane aggredito nel quartiere Bicocca, a Milano, è Lorenza, residente del palazzo in cui la vittima ha cercato riparo. \"Altri vicini mi hanno riferito che era pieno di sangue. È corso nel nostro cortile con",
+      "publishedAt": "2026-12-13T12:59:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La Russa ad Atreju : \"La Costituzione non è antifascista\". Ecco cosa dice davvero la Carta",
+      "url": "https://www.lastampa.it/politica/2026/12/13/video/la-russa-atreju-perche-costituzione-italiana-antifascista-15826619/",
+      "excerpt": "\"Quando mi dicono che devo dire che la Costituzione è antifascista, rispondo che le Costituzioni non sono mai anti ma pro\". Così il presidente del Senato Ignazio La Russa, intervistato da Massimo Franco sul palco di Atreju, la festa di Fratelli d’Italia al Circo Massimo di Roma. \"Questa è una Costituzione per la libert",
+      "publishedAt": "2026-12-13T12:17:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "L’uccisione di Argint a Milano, Gatti: “Dopo averlo accoltellato ho fumato hashish con gli amici”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/13/news/omicidio_riccardo_argint_milano_gip_david_gatti_violenza-15826616/",
+      "excerpt": "Il giovane è accusato di omicidio volontario. Secondo la gip non pare attendibile la tesi della legittima difesa",
+      "publishedAt": "2026-12-13T12:16:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Conte: “Stop al tavolo non per colpa del M5s, avevamo cercato una mediazione. Domani vedo Schlein”",
+      "url": "https://www.lastampa.it/politica/2026/12/13/news/renzi_dividere_il_centrosinistra_e_masochista_noi_al_lavoro_per_l_unita_oltre_gli_egoismi-15826613/",
+      "excerpt": "Renzi dopo la rottura tra Pd e M5S: «Dividere il centrosinistra è masochista, noi al lavoro per l’unità oltre gli egoismi. Se restiamo uniti possiamo bloccare l'avanzata nera in Europa». Bonaccini: «Senza accordo sul programma niente primarie»",
+      "publishedAt": "2026-12-13T11:54:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il momento in cui la figlia dei Jalisse scopre che mamma e papà torneranno a Sanremo",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/13/video/sanremo-2027-jalisse-reazione-figlia-angelica-ricci-dedica-genitori-15826570/",
+      "excerpt": "\"Ho aspettato 26 anni\". Tanti quanti ne ha Angelica Ricci, la primogenita dei Jalisse, che sui social ha condiviso il momento in cui ha scoperto che i genitori sarebbero tornati in gara al Festival di Sanremo. Quando Alessandra Drusian e Fabio Ricci vinsero all'Ariston nel 1997 con \"Fiumi di parole\", lei non era ancora",
+      "publishedAt": "2026-12-13T10:18:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Tutta la nuova biblioteca di Torino canta \"Imagine\": il coro si leva dalle balconate",
+      "url": "https://www.lastampa.it/torino/2026/12/13/video/tutta_la_nuova_biblioteca_di_torino_canta_imagine_il_coro_si_leva_dalle_balconate-15826562/",
+      "excerpt": "Per una volta il silenzio in biblioteca può aspettare. Dalle balconate della nuova Biblioteca Civica Centrale di Torino si levano le note di \"Imagine\", il celebre inno alla pace di John Lennon. Un'esibizione corale tra gli scaffali e i visitatori affacciati sulle grandi sale dell'ex Torino Esposizioni, al Valentino. Un",
+      "publishedAt": "2026-12-13T09:58:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "L’abbraccio di oltre 40 mila Babbi Natale ai bambini ricoverati al Regina Margherita Foto/Video",
+      "url": "https://www.lastampa.it/torino/2026/12/13/news/raduno_babbi_natale_ospedale_regina_margherita_oggi-15826559/",
+      "excerpt": "Il tradizionale raduno davanti all’infantile è giunto alla sedicesima edizione. L’evento è occasione per raccogliere fondi destinati alla nuova emodinamica pediatrica",
+      "publishedAt": "2026-12-13T09:56:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Duplice omicidio nel Nuorese, uccisi a colpi di arma da fuoco padre e figlio",
+      "url": "https://www.lastampa.it/cronaca/2026/12/13/news/duplice_omicidio_nel_nuorese_uccisi_a_colpi_di_arma_da_fuoco_padre_e_figlio-15826557/",
+      "excerpt": "Le vittime avevano 60 e 28 anni, indagano i carabinieri",
+      "publishedAt": "2026-12-13T09:45:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Omicidio di Bra, il cerchio si stringe attorno a un giovane ripreso dalle telecamere",
+      "url": "https://www.lastampa.it/cuneo/2026/12/13/news/omicidio_bra_mohamed_er_rouchani_ricerche_assassino-15826556/",
+      "excerpt": "Nelle immagini dei circuiti di videosorveglianza ci sarebbe il volto dell’assassino di «Momo»",
+      "publishedAt": "2026-12-13T09:28:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Una lite sui social, poi l’aggressione con mazze e coltelli: a Milano grave un 20enne",
       "url": "https://www.lastampa.it/cronaca/2026/12/13/news/milano_aggressione_e_accoltellamento_in_centro_grave_un_20enne-15826549/",
-      "excerpt": "Il giovane sarebbe stato ferito al torace presumibilmente con un coltello",
+      "excerpt": "Il gruppo era composto da una quindicina di persone. La spedizione filmata e trasmessa in diretta su TikTok. L’allarme lanciato da una residente",
       "publishedAt": "2026-12-13T08:22:00Z",
       "dateEvidence": "feed:published"
     },
     {
       "title": "San Severo, donna precipita dal balcone e muore. Svolta nell’inchiesta: indagato il compagno",
       "url": "https://www.lastampa.it/cronaca/2026/12/13/news/san_severo_donna_precipita_balcone_ipotesi_femminicidio-15826548/",
-      "excerpt": "La donna di 44 anni era caduta la scorsa settimana dal balcone dell'abitazione al terzo piano. Disposta l'autopsia",
+      "excerpt": "La donna di 44 anni era caduta la scorsa settimana dal terzo piano dell’abitazione. Disposta l'autopsia",
       "publishedAt": "2026-12-13T08:04:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "L’epopea dei Tamango, dal liceo di Chieri a Sanremo: “Siamo outsider, restiamo fedeli a noi stessi”",
-      "url": "https://www.lastampa.it/torino/2026/12/13/news/tamango_liceo_chieri_festival_sanremo-15826540/",
-      "excerpt": "Il gruppo, nato tra i banchi del classico Monti, è piaciuto a Stefano De Martino che lo ha voluto in gara al “Festival 77” dal 16 febbraio",
-      "publishedAt": "2026-12-13T06:35:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La rissa in strada poi le coltellate: cosa sappiamo del ventenne ucciso a Bra",
-      "url": "https://www.lastampa.it/cuneo/2026/12/13/news/ventenne_ucciso_bra_coltellate-15826512/",
-      "excerpt": "L’omicidio nella cittadina del Cuneese intorno alle 2 di venerdì notte. A chiamare i soccorsi altri ragazzi",
-      "publishedAt": "2026-12-13T05:54:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Ipotesi suprematisti dietro l’accoltellamento nella scuola di Urbania, il 15enne: “Farò una strage”",
-      "url": "https://www.lastampa.it/cronaca/2026/12/13/news/urbania_accoltellamento_studente_scuola-15826508/",
-      "excerpt": "Il padre del ferito: «L’ha colpito per il colore della pelle»",
-      "publishedAt": "2026-12-13T05:49:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Trump a Zelensky: “Vai a trattare con Mosca”. E lo esclude dal G20, Putin ci sarà via Zoom",
-      "url": "https://www.lastampa.it/esteri/2026/12/13/diretta/guerra_russia_ucraina_news_oggi-15826496/",
-      "excerpt": "Il Financial Times ricostruisce la telefonata di 50 minuti: il presidente Usa accusa Kiev di ostacolare la pace e insiste perché raggiunga un accordo con Putin",
-      "publishedAt": "2026-12-13T04:59:00Z",
+      "title": "Prima aggredisce i medici, poi i carabinieri: ancora violenza e minacce in ospedale",
+      "url": "https://www.lastampa.it/torino/2026/12/13/news/gradenigo_aggressione_medici_arrestato-15826543/",
+      "excerpt": "Al Gradenigo un trentacinquenne ubriaco e drogato minaccia il personale",
+      "publishedAt": "2026-12-13T07:06:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -60,80 +151,17 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "“Eisenkot mi ricorda Rabin, cerca la pace. È su Gaza che rischia l’appoggio arabo”",
-      "url": "https://www.lastampa.it/esteri/2026/12/13/news/israele-benny-morris-intervista-eisenkot-rabin-netanyahu-gaza-15826362/",
-      "excerpt": "Lo storico israeliano: “Netanyahu è finito. L’Europa dia tempo al nuovo governo, senza pesanti sanzioni subito”",
-      "publishedAt": "2026-12-13T03:11:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "“Stop ai contatti tra boss”. Disturbatori di frequenze sui tetti dei penitenziari",
-      "url": "https://www.lastampa.it/cronaca/2026/12/13/news/stop_ai_contatti_tra_boss_disturbatori_di_frequenze_sui_tetti_dei_penitenziari-15826407/",
-      "excerpt": "A Secondigliano e Torino jammer per schermare telefoni clandestini Il progetto sarà esteso. Il sottosegretario Balboni: «Proteste false per fermarci»",
+      "title": "Dal Safari alla Microlino, mezzo secolo dopo ecco la nuova scommessa del Suv",
+      "url": "https://www.lastampa.it/torino/2026/12/13/news/safari_microlino_nuovo_suv_la_loggia-15826311/",
+      "excerpt": "Il gruppo svizzero che produce la piccola elettrica ispirata alla Bmw Isetta pronto a lanciare un nuovo modello",
       "publishedAt": "2026-12-13T03:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Manovra, Fedriga scrive a Meloni: “Cancellate la norma sull’idroelettrico”",
-      "url": "https://www.lastampa.it/economia/2026/12/13/news/manovra_fedriga_scrive_meloni_idroelettrico-15826384/",
-      "excerpt": "Le Regioni: “Misura incostituzionale, danneggia gli investimenti”. Ancora stallo sulle regole del condono",
+      "title": "Coppia di ragazzi aggredita alla Torretta. Naso rotto e lividi dopo i pugni in faccia",
+      "url": "https://www.lastampa.it/savona/2026/12/13/news/coppia_di_ragazzi_aggredita_alla_torretta_naso_rotto_e_lividi_dopo_i_pugni_in_faccia-15826118/",
+      "excerpt": "L’episodio alle 4 del mattino. I giovani sono stati soccorsi dalla Croce Bianca e poi medicati in ospedale",
       "publishedAt": "2026-12-13T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Supermercati Gs (ex Carrefour), sciopero il 23 dicembre. L’azienda: “Chiusi anche la Vigilia”",
-      "url": "https://www.lastampa.it/economia/2026/12/13/news/sciopero_carrefour_supermercati_gs_23_dicembre_vigilia-15826421/",
-      "excerpt": "Protesta proclamata dai sindacati per “le continue scelte unilaterali dell’impresa”. Ma il presidente di Gs, Mastrolia, non ci sta: “Irresponsabili”",
-      "publishedAt": "2026-12-13T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Caro-giocattoli, stangata negli Stati Uniti. In Italia il settore frena col calo delle nascite",
-      "url": "https://www.lastampa.it/economia/2026/12/13/news/caro-giocattoli_a_natale_stangata_negli_stati_uniti_in_italia_pesa_calo_delle_nascite-15826386/",
-      "excerpt": "Il mercato Usa registra aumenti del 13% in dieci mesi, in Europa corsa ai regali di Natale e agli acquisti online",
-      "publishedAt": "2026-12-13T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Nel Texas delle stragi a scuola, dove i bimbi imparano a salvarsi dalle sparatorie",
-      "url": "https://www.lastampa.it/cronaca/2026/12/13/news/texas_stragi_scuola_bimbi_imparano_salvarsi_sparatorie-15826416/",
-      "excerpt": "Il vocabolario del pericolo nell’America che non vuole rinunciare alle armi",
-      "publishedAt": "2026-12-13T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il Sanremo della Gen Z",
-      "url": "https://www.lastampa.it/spettacoli/2026/12/13/news/il_sanremo_della_gen_z-15826240/",
-      "excerpt": "Da Emma Nolde ai Tamango la carica dei ventenni alla conquista del Festival",
-      "publishedAt": "2026-12-13T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Giandotti: “Le risse non aiutano lo share. Credo nell’equidistanza e nello sguardo femminile”",
-      "url": "https://www.lastampa.it/spettacoli/2026/12/13/news/giandotti_le_risse_non_aiutano_lo_share_credo_nell_equidistanza_e_nello_sguardo_femminile-15826252/",
-      "excerpt": "La conduttrice di “Tg2Post”: “Cresciuta alla scuola di Michele Santoro”",
-      "publishedAt": "2026-12-13T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Roghi nelle fabbriche d’armi da Estonia-Bulgaria alla Serbia. L’ombra della guerra russa all’Europa",
-      "url": "https://www.lastampa.it/esteri/2026/12/13/news/roghi_nelle_fabbriche_d_armi_da_estonia-bulgaria_alla_serbia_l_ombra_della_guerra_russa_all_europa-15826330/",
-      "excerpt": "Nel maggio 2025 i servizi esteri russi (Svr) denunciarono proprio lo stabilimento serbo esploso ieri: “Manda armi a Kiev”. Con la distruzione di Prva Iskra, in Europa resta una sola fabbrica di TNT",
-      "publishedAt": "2026-12-12T23:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Guerra ibrida e l’impossibile neutralità degli europei",
-      "url": "https://www.lastampa.it/esteri/2026/12/13/news/guerra_ibrida_e_l_impossibile_neutralita_degli_europei-15826373/",
-      "excerpt": "La guerra ibrida vive di ambiguità e di scarsissime certezze. Con tutta probabilità non sapremo mai se la distruzione della cittadina di Baric è il frutto di un attentato o di un incidente. Di ...",
-      "publishedAt": "2026-12-12T23:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Serbia, politica nel caos e centinaia di sfollati: “Il tetto ci cadeva in testa, ma siamo vivi”",
-      "url": "https://www.lastampa.it/esteri/2026/12/13/news/serbia_belgrado_incendio_baric_ucraina_russia-15826351/",
-      "excerpt": "Mentre a Belgrado si discute sulle responsabilità dell’incendio di Barič tante famiglie non sanno dove andare",
-      "publishedAt": "2026-12-12T23:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -144,59 +172,73 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "L’amico spagnolo Abascal portato in trionfo: “Con Roma e Parigi rifacciamo l’Europa”",
-      "url": "https://www.lastampa.it/politica/2026/12/13/news/l_amico_spagnolo_abascal_portato_in_trionfo_con_roma_e_parigi_rifacciamo_l_europa-15826419/",
-      "excerpt": "Il leader di Vox ospite di Meloni ad Atreju tra gli applausi e gli insulti a Sanchez",
+      "title": "Roghi nelle fabbriche d’armi in Estonia, Bulgaria e Serbia. L’ombra della guerra russa all’Europa",
+      "url": "https://www.lastampa.it/esteri/2026/12/13/news/roghi_nelle_fabbriche_d_armi_da_estonia-bulgaria_alla_serbia_l_ombra_della_guerra_russa_all_europa-15826330/",
+      "excerpt": "Nel maggio 2025 i servizi esteri russi (Svr) denunciarono proprio lo stabilimento serbo esploso ieri: “Manda armi a Kiev”. Con la distruzione di Prva Iskra, in Europa resta una sola fabbrica di TNT",
       "publishedAt": "2026-12-12T23:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Paramenti sacri e bagagli, svaligiati i bus dei preti a Roma per vedere il Papa",
-      "url": "https://www.lastampa.it/cronaca/2026/12/13/news/paramenti_sacri_e_bagagli_svaligiati_i_bus_dei_preti_a_roma_per_vedere_il_papa-15826424/",
-      "excerpt": "Il furto durante la veglia di preghiera a San Paolo fuori le Mura Don Di Giacomo: «Non è solo questione di valore economico»",
+      "title": "Dal giorno più corto al dicembre più mite: a Nordovest pioggia e neve attesi solo da metà settimana",
+      "url": "https://www.lastampa.it/cuneo/2026/12/13/news/santa_lucia-15826315/",
+      "excerpt": "Oggi, Santa Lucia e primo allungarsi - ma soltanto alla sera - della luce, prosegue la pressione da Nordovest ma con sole prevalente",
       "publishedAt": "2026-12-12T23:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Maxi operazione contro il sito sessista. Due arrestati per pedopornografia",
-      "url": "https://www.lastampa.it/cronaca/2026/12/13/news/maxi_operazione_contro_il_sito_sessista_due_arrestati_per_pedopornografia-15826399/",
-      "excerpt": "L’inchiesta della procura di Roma dopo le segnalazioni di decine di donne: 40 denunce e perquisizioni in tutta Italia. Foto rubate, frasi violente, umiliazioni: gli utenti usavano email a tempo per evitare i controlli. Trovate immagini di minori",
+      "title": "In corsia fa tutto l’Ai: ascolta i pazienti e suggerisce le cure",
+      "url": "https://www.lastampa.it/specchio/rubriche/scienza-e-salute/2026/12/13/news/in_corsia_fa_tutto_l_ai_ascolta_i_pazienti_e_suggerisce_le_cure-15823957/",
+      "excerpt": "Gli scenari in ospedale che diventano già realtà",
       "publishedAt": "2026-12-12T23:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Così il G20 di Trump lascia a casa Zelensky. Cena privata con Xi per la tregua sui dazi",
-      "url": "https://www.lastampa.it/esteri/2026/12/13/news/g20_trump_zelensky_xi_tregua_dazi-15826364/",
-      "excerpt": "Il presidente riunisce i Grandi a Miami e punta su energia e commercio. Mosca manda Lavrov",
+      "title": "Partner sbagliati e altri auto-sabotaggi: la trasgressione è nel Dna?",
+      "url": "https://www.lastampa.it/specchio/rubriche/societa/2026/12/13/news/partner_sbagliati_e_altri_auto-sabotaggi_la_trasgressione_e_nel_dna-15823883/",
+      "excerpt": "Ci sono cazzate che richiedono anni di preparazione e altre che concretizziamo in una manciata di secondi. Alcune le commettiamo con nonchalance, altre le reiteriamo nonostante ...",
       "publishedAt": "2026-12-12T23:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Biglietto per Marte, pochi pionieri e tanti sfruttatori all’ombra di Musk e della Nasa",
-      "url": "https://www.lastampa.it/specchio/temi/2026/12/13/news/biglietto_per_marte_pochi_pionieri_e_tanti_sfruttatori_all_ombra_di_musk_e_della_nasa-15823988/",
-      "excerpt": "Gli scenari della prima colonia al di fuori della Terra",
+      "title": "Facili, veloci e gustose dieci tartine per Natale: “Il salmone è l’evergreen”",
+      "url": "https://www.lastampa.it/specchio/rubriche/sapore/2026/12/13/news/facili_veloci_e_gustose_dieci_tartine_per_natale_il_salmone_e_l_evergreen-15823876/",
+      "excerpt": "Come fare bella figura in pochi minuti. L’esperto: «Meglio non esagerare»",
       "publishedAt": "2026-12-12T23:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "La megalomania di Saddam e il sogno di mostrarsi più forte di Nabucodonosor",
-      "url": "https://www.lastampa.it/specchio/rubriche/il-reportage/2026/12/13/news/la_megalomania_di_saddam_e_il_sogno_di_mostrarsi_piu_forte_di_nabucodonosor-15823940/",
-      "excerpt": "Il palazzo voluto dal defunto leader sorge sulle rovine dell’antica Babilonia",
+      "title": "Gabriela Hearst: “Nel mondo di oggi non c’è spazio per gli snob . Conta restare umani”",
+      "url": "https://www.lastampa.it/specchio/rubriche/domenica-con/2026/12/13/news/gabriela_hearst_nel_mondo_di_oggi_non_c_e_spazio_per_gli_snob__conta_restare_umani-15823867/",
+      "excerpt": "La stilista uruguaiana che vive a New York, già direttrice creativa di Chloé, si racconta",
       "publishedAt": "2026-12-12T23:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Martine Beauregard, un delitto con 4 testimoni e nessun colpevole",
-      "url": "https://www.lastampa.it/specchio/rubriche/i-grandi-gialli/2026/12/13/news/martine_beauregard_un_delitto_con_4_testimoni_e_nessun_colpevole-15823923/",
-      "excerpt": "Nel 1969 l’omicidio de “la parigina” scosse la Torino bene",
+      "title": "La libertà di essere criptici e prolissi",
+      "url": "https://www.lastampa.it/specchio/rubriche/fuori-strada/2026/12/13/news/la_liberta_di_essere_criptici_e_prolissi-15823946/",
+      "excerpt": "Avverto una graduale dispersione di ciò che ci rende diversi dagli altri. È un patrimonio che giorno dopo giorno ci lasciamo alle spalle, come se camminassimo con un ...",
       "publishedAt": "2026-12-12T23:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Cara Maria, siamo quasi a Natale...",
-      "url": "https://www.lastampa.it/specchio/rubriche/amore-moderno/2026/12/13/news/cara_maria_siamo_quasi_a_natale-15823909/",
-      "excerpt": "Cara Maria,siamo quasi a Natale, una ricorrenza che mi è sempre piaciuta moltissimo, che aspettavo con gioia. Ma adesso tutto è cambiato perché passerò un Natale sola, in compagnia ...",
+      "title": "Erige Sehiri: Sono ancora qui a fare film sulla Tunisia che si crede bianca e non si sente africana",
+      "url": "https://www.lastampa.it/specchio/rubriche/a-tu-per-tu/2026/12/13/news/erige_sehiri_sono_ancora_qui_a_fare_film_sulla_tunisia_che_si_crede_bianca_e_non_si_sente_africana-15823919/",
+      "excerpt": "La regista è una delle voci più interessanti della nuova generazione",
       "publishedAt": "2026-12-12T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Oriana Fallaci non ha pace, o la manipolano o la ammansiscono",
+      "url": "https://www.lastampa.it/cultura/2026/12/13/news/oriana_fallaci_non_ha_pace_o_la_manipolano_o_la_ammansiscono-15826321/",
+      "excerpt": "La mostra a Palazzo Reale di Milano per i vent’anni dalla morte della giornalista è un elogio con diverse omissioni",
+      "publishedAt": "2026-12-12T22:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il potere domestico delle ateniesi era anche politico",
+      "url": "https://www.lastampa.it/cultura/2026/12/13/news/il_potere_domestico_delle_ateniesi_era_anche_politico-15826304/",
+      "excerpt": "Nella Grecia del V secolo le donne non erano discriminate come si pensa: alla democrazia si partecipava anche da casa",
+      "publishedAt": "2026-12-12T22:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -207,17 +249,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "I punti del G20 di Miami, Trump: parleremo di economia, bilaterale con Meloni e cena solo con Xi",
-      "url": "https://www.lastampa.it/esteri/2026/12/12/news/i_punti_del_g20_di_miami_trump_parleremo_di_economia_bilaterale_con_erdogan_e_cena_solo_con_xi-15826217/",
-      "excerpt": "Incontro a due anche con Erdogan. Presente al vertice Lavrov per la Russia, non invitato Zelensky. I leader delle nazioni ospitati nella tenuta di El Doral",
-      "publishedAt": "2026-12-12T17:38:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Addio a Cino Ricci, il volto italiano della vela",
-      "url": "https://www.lastampa.it/mare/2026/12/12/news/addio_a_cino_ricci_il_volto_italiano_della_vela-15826056/",
-      "excerpt": "Lo skipper di Azzurra è morto a 92 anni nella sua Ravenna. “Ragazzi, il babbo non c’è più”, il messaggio sulla chat del team che scese in acqua a Newport nel 1983",
-      "publishedAt": "2026-12-12T15:03:00Z",
+      "title": "Sara Curtis, ritorno a casa da campionessa: \"Cosa mi manca negli Usa? La pasta di mia nonna\"",
+      "url": "https://www.lastampa.it/cuneo/2026/12/12/video/sara_curtis_ritorno_a_casa_da_campionessa_cosa_mi_manca_negli_usa_la_pasta_di_mia_nonna-15826163/",
+      "excerpt": "\"Sono contenta di essere tornata a casa a Savigliano, in questo posto bellissimo, era da agosto che non venivo qui dalla mia famiglia. Per me è un onore, è importante e speciale avere qualcuno che in qualche modo spera di diventare come te. E' una grandissima responsabilità\". Così la campionessa azzurra di nuoto Sara C",
+      "publishedAt": "2026-12-12T16:52:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -235,6 +270,13 @@
       "dateEvidence": "feed:published"
     },
     {
+      "title": "Cerca di rapire una bimba di tre anni per strada: la reazione della madre",
+      "url": "https://www.lastampa.it/video/socialnews/2026/12/12/video/londra-tentato-rapimento-bambina-madre-video-15825845/",
+      "excerpt": "Una madre interviene quando uno sconosciuto afferra la figlia di tre anni mentre camminano su Leigham Court Road, nel quartiere londinese di Streatham. La Metropolitan Police ha diffuso le immagini della videosorveglianza per identificare l’uomo, che gli agenti intervenuti non erano riusciti a rintracciare. La bambina ",
+      "publishedAt": "2026-12-12T11:21:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
       "title": "I Jalisse a Sanremo dopo 29 bocciature, ma c'è un imprevisto che rischia di far saltare tutto",
       "url": "https://www.lastampa.it/spettacoli/2026/12/12/video/i_jalisse_a_sanremo_dopo_29_bocciature_ma_ce_un_imprevisto_che_rischia_di_far_saltare_tutto-15825826/",
       "excerpt": "Il televisore che non prende il segnale, il telecomando che passa di mano, poi lo stupore e l'abbraccio. I Jalisse hanno scelto l'ironia per celebrare sui social il loro ritorno in gara al Festival di Sanremo, a trent'anni esatti dalla vittoria con \"Fiumi di parole\" nel 1997. Dopo 29 candidature respinte consecutivamen",
@@ -246,27 +288,6 @@
       "url": "https://www.lastampa.it/plus/2026/12/11/video/transatlantico_molinari_de_angelis_le_pen_meloni_vox_trumpismo_europa-15825325/",
       "excerpt": "Alessandro De Angelis e Maurizio Molinari raccontano la politica da Roma a New York. Si parte dai Palazzi della politica italiana, con le decisioni e il clima di una lunga campagna elettorale, e si arriva alle scelte di Washington, che dall'altra parte dell'Atlantico ridisegnano gli equilibri europei. Mettendo a confro",
       "publishedAt": "2026-12-11T15:40:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Cosa si vede dallo spazio durante un maxi blackout? La Nasa diffonde le immagini",
-      "url": "https://www.lastampa.it/esteri/2026/12/11/video/paraguay_asuncion_blackout_spazio_immagini_satellitari_nasa-15825307/",
-      "excerpt": "Come appare una città vista dallo spazio quando viene colpita da un blackout? Le immagini satellitari di NASA Worldview, raccolte tra il 7 e il 10 dicembre, mostrano gli effetti della violenta tempesta che ha investito Asunción, la capitale del Paraguay. Il confronto tra le immagini precedenti e successive al passaggio",
-      "publishedAt": "2026-12-11T15:19:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Trump e Epstein per mano sotto la neve: la provocazione natalizia spunta a New York",
-      "url": "https://www.lastampa.it/esteri/2026/12/11/video/trump_epstein_mano_nella_mano_new_york_natale-15824736/",
-      "excerpt": "Una gigantesca palla di neve con all'interno due figure che riproducono il presidente degli Stati Uniti Donald Trump e Jeffrey Epstein è comparsa nel cuore di New York. L'installazione, esposta a Father Duffy Square, nell'area di Times Square, è accompagnata da una targa con la scritta \"Best Friends Forever\" (\"Amici pe",
-      "publishedAt": "2026-12-11T07:23:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Anna Castiglia: \"Non sono d'accordo quando si dice che gli artisti devono solo pensare a cantare\"",
-      "url": "https://www.lastampa.it/spettacoli/2026/12/11/video/anna-castiglia-liberta-espressione-artisti-15824347/",
-      "excerpt": "Come sarebbe oggi la prima pagina di un giornale diretto da Anna Castiglia? A Futura, il format musicale de La Stampa, la cantautrice commenta la prima pagina del giorno della sua nascita, che titolava «Notte d'inferno a Baghdad». «Mi sembra uguale. Metti la città che vuoi: Gaza, Teheran, Kiev», osserva Castiglia, che ",
-      "publishedAt": "2026-12-11T03:00:00Z",
       "dateEvidence": "feed:published"
     }
   ],

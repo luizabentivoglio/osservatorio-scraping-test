@@ -4,12 +4,19 @@
   "sourceId": "partito-liberaldemocratico",
   "originUrl": "https://partitoliberaldemocratico.com/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-13T09:50:01.968318Z",
+  "collectedAt": "2026-12-14T02:14:23.788122Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Ridurre le tasse senza compromettere i servizi pubblici: è possibile? Si, partec",
+      "url": "https://partitoliberaldemocratico.com/ridurre-le-tasse-senza-compromettere-i-servizi-pubblici-e-possibile-si-partec/",
+      "excerpt": "Ridurre le tasse senza compromettere i servizi pubblici: è possibile? Si, partec Partito Liberaldemocratico",
+      "publishedAt": "2026-12-13T13:00:25Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Salutiamo oggi 3 segretari regionali (su 18) e 13 segretari provinciali (su 75)",
       "url": "https://partitoliberaldemocratico.com/salutiamo-oggi-3-segretari-regionali-su-18-e-13-segretari-provinciali-su-75/",
@@ -30,13 +37,6 @@
       "excerpt": "Siamo lieti di accogliere nella comunità del Partito Liberaldemocratico il movim Partito Liberaldemocratico",
       "publishedAt": "2026-12-09T16:47:59Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Tutti hanno sempre promesso “meno tasse”. E non le abbiamo mai avute. Noi del Pa",
-      "url": "https://partitoliberaldemocratico.com/tutti-hanno-sempre-promesso-meno-tasse-e-non-le-abbiamo-mai-avute-noi-del-pa/",
-      "excerpt": "Tutti hanno sempre promesso “meno tasse”. E non le abbiamo mai avute. Noi del Pa Partito Liberaldemocratico",
-      "publishedAt": "2026-12-09T08:55:04Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -49,6 +49,10 @@
       "status": 200
     },
     {
+      "url": "https://partitoliberaldemocratico.com/ridurre-le-tasse-senza-compromettere-i-servizi-pubblici-e-possibile-si-partec/",
+      "status": 200
+    },
+    {
       "url": "https://partitoliberaldemocratico.com/salutiamo-oggi-3-segretari-regionali-su-18-e-13-segretari-provinciali-su-75/",
       "status": 200
     },
@@ -58,10 +62,6 @@
     },
     {
       "url": "https://partitoliberaldemocratico.com/siamo-lieti-di-accogliere-nella-comunita-del-partito-liberaldemocratico-il-movim/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/tutti-hanno-sempre-promesso-meno-tasse-e-non-le-abbiamo-mai-avute-noi-del-pa/",
       "status": 200
     },
     {
@@ -91,5 +91,5 @@
   "candidateCount": 9,
   "datedCount": 4,
   "listingUrl": "https://partitoliberaldemocratico.com/",
-  "durationSeconds": 3.81
+  "durationSeconds": 3.79
 }
