@@ -4,7 +4,7 @@
   "sourceId": "msf",
   "originUrl": "https://www.medicisenzafrontiere.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-14T18:02:02.371184Z",
+  "collectedAt": "2026-12-15T14:29:08.405703Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -15,6 +15,13 @@
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/cpr-rapporto-msf-la-detenzione-amministrativa-e-incompatibile-con-la-tutela-della-salute/",
       "excerpt": "Rapporto MSF “Nuoce gravemente alla salute” Una raccolta sistematica di dati sulle condizioni sanitarie nei CPR. 136 istanze di accesso civico generalizzato, testimonianze dirette, interviste a esperti e visite del personale MSF all’interno dei Centri. Il trattenimento nei Centri di Permanenza per i Rimpatri nuoce alla",
       "publishedAt": "2026-12-14T10:35:56Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Serbia, esplosioni a Barič: MSF dona beni di prima necessità alle famiglie evacuate",
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/serbia-esplosioni-baric-msf-dona-beni-prima-necessita-famiglie-evacuate/",
+      "excerpt": "A seguito delle esplosioni che hanno interessato lo stabilimento Prva Iskra a Barič, in Serbia, Medici Senza Frontiere ha donato beni di prima necessità alle persone evacuate e ospitate nella vicina città di Obrenovac, tra cui coperte, sacchi a pelo, abiti e kit per l’igiene personale. Una donazione per le persone evac",
+      "publishedAt": "2026-12-14T09:02:46Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
@@ -44,13 +51,6 @@
       "excerpt": "In seguito agli scontri scoppiati nella mattinata di domenica 6 dicembre nella città di Baidoa, in Somalia, e nelle aree circostanti, il Bay Regional Hospital, supportato da Medici Senza Frontiere, è stato direttamente coinvolto nelle violenze. Un magazzino contenente forniture mediche e logistiche e il pronto soccorso",
       "publishedAt": "2026-12-06T13:49:38Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Migrazione, MSF replica a Piantedosi: “I Return Hub in Ruanda non sono soluzione percorribile”",
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/migrazione-msf-replica-piantedosi-return-hub-ruanda-non-sono-soluzione-percorribile/",
-      "excerpt": "Medici Senza Frontiere condanna con fermezza la prospettiva di un’adesione dell’Italia al progetto dei return hub in Ruanda, evocata oggi dal ministro dell’Interno Piantedosi. Promosso da Austria, Danimarca, Germania, Grecia e Paesi Bassi e presentato come una soluzione “innovativa”, questo progetto pilota rischia di e",
-      "publishedAt": "2026-12-04T16:28:22Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -64,6 +64,10 @@
     },
     {
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/cpr-rapporto-msf-la-detenzione-amministrativa-e-incompatibile-con-la-tutela-della-salute/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/serbia-esplosioni-baric-msf-dona-beni-prima-necessita-famiglie-evacuate/",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/somalia-colpita-struttura-sanitaria-baidoa-msf-proteggere-ospedali-pazienti-personale-sanitario/",
       "status": 200
-    },
-    {
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/migrazione-msf-replica-piantedosi-return-hub-ruanda-non-sono-soluzione-percorribile/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.medicisenzafrontiere.it/",
-  "durationSeconds": 5.64
+  "durationSeconds": 3.61
 }

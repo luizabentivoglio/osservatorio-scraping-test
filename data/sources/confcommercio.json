@@ -4,12 +4,19 @@
   "sourceId": "confcommercio",
   "originUrl": "https://www.confcommercio.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-14T18:01:36.123873Z",
+  "collectedAt": "2026-12-15T14:28:33.696090Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Tredicesime, a Milano più di 5,4 miliardi di euro da spendere",
+      "url": "https://www.confcommercio.it/notizie/tredicesime-milano",
+      "excerpt": "Stime del Centro Studi di Confcommercio Milano Lodi Monza Brianza: il canale preferito negli acquisti è l’online con il 34%, con i negozi di…",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Assonat: portualità turistica tra transizione ESG, fisco e nuove regole",
       "url": "https://www.confcommercio.it/notizie/assemblea-assonat-confcom-futuro-porti-turistici",
@@ -23,13 +30,6 @@
       "excerpt": "Il vicepresidente di Confcommercio Mauro Lusetti interviene ad Atreju 2026 sull'Accordo di San Martino:",
       "publishedAt": "2026-12-11T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Confcom Palermo: \"Salviamo i 2 milioni per le imprese\"",
-      "url": "https://www.confcommercio.it/notizie/palermo-per-le-imprese",
-      "excerpt": "La presidente Patrizia Di Dio lancia un appello bipartisan a maggioranza e opposizione per reperire le risorse dell'avviso esplorativo comunale.…",
-      "publishedAt": "2026-12-07T00:00:00Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -42,7 +42,7 @@
       "status": 200
     },
     {
-      "url": "https://www.confcommercio.it/notizie/palermo-per-le-imprese",
+      "url": "https://www.confcommercio.it/notizie/tredicesime-milano",
       "status": 200
     },
     {
@@ -102,5 +102,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.confcommercio.it/",
-  "durationSeconds": 7.92
+  "durationSeconds": 7.02
 }

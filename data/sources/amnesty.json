@@ -4,24 +4,24 @@
   "sourceId": "amnesty",
   "originUrl": "https://www.amnesty.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-14T18:01:24.829087Z",
+  "collectedAt": "2026-12-15T14:28:26.732361Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Israele: il nuovo governo ponga fine alla violenza dei coloni",
-      "url": "https://www.amnesty.it/israele-il-nuovo-governo-ponga-fine-alla-violenza-dei-coloni/",
-      "excerpt": "Amnesty International ha dichiarato oggi che la comunità internazionale deve fare pressione sul nuovo governo israeliano, la cui formazione è stata annunciata ieri, affinché smantelli immediatamente il sistema di finanziamenti pubblici e interrompa la fornitura […]",
-      "publishedAt": "2026-12-11T10:17:55Z",
+      "title": "Cina: i crimini contro l’umanità nello Xinjiang continuano",
+      "url": "https://www.amnesty.it/cina-i-crimini-contro-lumanita-nello-xinjiang-continuano/",
+      "excerpt": "Uiguri, kazaki e altri gruppi etnici a maggioranza musulmana continuano a subire violazioni dei diritti umani massicce e sistematiche.",
+      "publishedAt": "2026-12-15T13:46:14Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "Nasce il Comitato nazionale “Sacco e Vanzetti – Memoria Viva 1927/2027”",
-      "url": "https://www.amnesty.it/nasce-il-comitato-nazionale-sacco-e-vanzetti-memoria-viva-1927-2027/",
-      "excerpt": "Il Comitato nasce per ricordare il centesimo anniversario dell'esecuzione di Nicola Sacco e Bartolomeo Vanzetti.",
-      "publishedAt": "2026-12-10T14:40:25Z",
+      "title": "Israele: il nuovo governo ponga fine alla violenza dei coloni",
+      "url": "https://www.amnesty.it/israele-il-nuovo-governo-ponga-fine-alla-violenza-dei-coloni/",
+      "excerpt": "La comunità internazionale deve fare pressione sul governo israeliano affinché interrompa ogni sostegno che alimenta la violenza dei coloni.",
+      "publishedAt": "2026-12-11T10:17:55Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
@@ -42,6 +42,10 @@
       "status": 200
     },
     {
+      "url": "https://www.amnesty.it/cina-i-crimini-contro-lumanita-nello-xinjiang-continuano/",
+      "status": 200
+    },
+    {
       "url": "https://www.amnesty.it/albania-la-brutale-repressione-delle-proteste-giovanili/",
       "status": 200
     },
@@ -59,10 +63,6 @@
     },
     {
       "url": "https://www.amnesty.it/israele-il-nuovo-governo-ponga-fine-alla-violenza-dei-coloni/",
-      "status": 200
-    },
-    {
-      "url": "https://www.amnesty.it/nasce-il-comitato-nazionale-sacco-e-vanzetti-memoria-viva-1927-2027/",
       "status": 200
     }
   ],
@@ -90,5 +90,5 @@
   "candidateCount": 12,
   "datedCount": 3,
   "listingUrl": "https://www.amnesty.it/",
-  "durationSeconds": 5.35
+  "durationSeconds": 6.72
 }

@@ -4,12 +4,19 @@
   "sourceId": "rassegnally",
   "originUrl": "https://rassegnally.substack.com/",
   "configuredFeedUrl": "https://rassegnally.substack.com/feed",
-  "collectedAt": "2026-12-14T18:02:20.016365Z",
+  "collectedAt": "2026-12-15T14:29:29.161729Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://rassegnally.substack.com/feed",
   "items": [
+    {
+      "title": "Comunque, al G20 Meloni ha risposto a Putin sull'Ucraina",
+      "url": "https://rassegnally.substack.com/p/comunque-al-g20-meloni-ha-risposto",
+      "excerpt": "È una delle 4 notizie di oggi",
+      "publishedAt": "2026-12-14T19:20:42Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "L’Euro digitale, spiegato dall’inizio",
       "url": "https://rassegnally.substack.com/p/leuro-digitale-spiegato-dallinizio",
@@ -85,5 +92,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.57
+  "durationSeconds": 0.56
 }

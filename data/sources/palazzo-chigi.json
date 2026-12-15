@@ -4,7 +4,7 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-14T18:02:08.275059Z",
+  "collectedAt": "2026-12-15T14:29:15.851546Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
@@ -13,8 +13,29 @@
     {
       "title": "Vertice G20 di Miami",
       "url": "https://www.governo.it/it/articolo/vertice-g20-di-miami/33280",
-      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, partecipa il 14 e 15 dicembre, al vertice dei Leader del G20, a Miami (Stati Uniti). In corso il suo intervento alla prima sessione plenaria.",
-      "publishedAt": "2026-12-14T11:56:20Z",
+      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, partecipa al Vertice dei Capi di Stato e di Governo del G20, che si tiene a Miami il 14 e 15 dicembre, sotto la Presidenza degli Stati Uniti d’America.",
+      "publishedAt": "2026-12-15T11:56:20Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Vertice G20 di Miami, incontro del Presidente Meloni con il Presidente dell’Uzbekistan",
+      "url": "https://www.governo.it/it/articolo/vertice-g20-di-miami-incontro-del-presidente-meloni-con-il-presidente-dell-uzbekistan/33293",
+      "excerpt": "A margine del Vertice G20 di Miami, il Presidente del Consiglio, Giorgia Meloni, ha avuto un incontro con il Presidente dell’Uzbekistan, Shavkat Mirziyoyev. Ampio spazio è stato dedicato alla cooperazione bilaterale quale seguito dell’intesa conclusa nel corso della visita del Presidente del Consiglio a Samarcanda nel ",
+      "publishedAt": "2026-12-14T22:15:31Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Vertice G20 di Miami, incontro del Presidente Meloni con il Presidente della Repubblica di Corea",
+      "url": "https://www.governo.it/it/articolo/vertice-g20-di-miami-incontro-del-presidente-meloni-con-il-presidente-della-repubblica-di",
+      "excerpt": "A margine del Vertice G20 di Miami, il Presidente del Consiglio Giorgia Meloni, ha incontrato il Presidente coreano Lee Jae Myung. I due leader hanno espresso soddisfazione per i progressi del Partenariato Strategico Speciale da loro annunciato in occasione della visita di Stato in Italia del Presidente Lee dello scors",
+      "publishedAt": "2026-12-14T20:11:28Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Vertice G20 di Miami, incontro bilaterale Meloni-Takaichi",
+      "url": "https://www.governo.it/it/articolo/inocntro-bilaterale-meloni-takaichi/33283",
+      "excerpt": "Nell’ambito della partecipazione al Vertice G20 di Miami il Presidente del Consiglio, Giorgia Meloni, ha incontrato il Primo Ministro giapponese, Sanae Takaichi. Le due Leader hanno adottato una dichiarazione congiunta sui progressi del Partenariato strategico speciale, da loro lanciato nel gennaio 2026.",
+      "publishedAt": "2026-12-14T14:57:40Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -58,27 +79,6 @@
       "excerpt": "Congratulazioni a Gadi Eisenkot per la formazione del nuovo Governo israeliano e auguri sinceri di buon lavoro. Sono pronta a lavorare insieme per la pace in Medio Oriente, sostenendo i negoziati diretti tra Israele e Libano e una soluzione che garantisca a Israele il diritto di vivere in sicurezza e ai palestinesi il ",
       "publishedAt": "2026-12-10T21:34:20Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Incontro del Presidente Meloni con il Primo Ministro della Repubblica Ellenica, Kyriakos Mitsotakis",
-      "url": "https://www.governo.it/it/articolo/incontro-con-il-primo-ministro-della-repubblica-ellenica/33262",
-      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, ha incontrato a Palazzo Chigi il Primo Ministro della Repubblica Ellenica, Kyriakos Mitsotakis. I due Leader hanno avuto un approfondito scambio di vedute sul negoziato relativo al prossimo Quadro Finanziario Pluriennale dell’Unione europea, anche alla luce del rinvio della ",
-      "publishedAt": "2026-12-10T18:29:47Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Consiglio europeo del 17 e 18 dicembre, le Comunicazioni del Presidente Meloni in Parlamento",
-      "url": "https://www.governo.it/it/articolo/consiglio-europeo-del-17-e-18-dicembre-le-comunicazioni-del-presidente-meloni-parlamento",
-      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, ha reso in Parlamento le Comunicazioni in vista del Consiglio europeo del 17 e 18 dicembre.",
-      "publishedAt": "2026-12-10T07:26:22Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Sviluppo del primo modulo abitativo pressurizzato sulla Luna, dichiarazione del Presidente Meloni",
-      "url": "https://www.governo.it/it/articolo/sviluppo-del-primo-modulo-abitativo-pressurizzato-sulla-luna-dichiarazione-del-presidente",
-      "excerpt": "L’accordo sottoscritto oggi tra l’Agenzia Spaziale Italiana e la NASA per sviluppare in Italia il primo modulo abitativo pressurizzato sulla Luna rappresenta un risultato di grande portata e ribadisce il protagonismo della nostra Nazione nell’ambito della Space economy. [...]",
-      "publishedAt": "2026-12-08T17:27:17Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.1
+  "durationSeconds": 30.17
 }

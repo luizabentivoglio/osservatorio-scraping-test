@@ -4,12 +4,33 @@
   "sourceId": "istat",
   "originUrl": "https://www.istat.it/",
   "configuredFeedUrl": "https://www.istat.it/feed/",
-  "collectedAt": "2026-12-14T18:01:52.572722Z",
+  "collectedAt": "2026-12-15T14:29:00.215555Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.istat.it/feed/",
   "items": [
+    {
+      "title": "Imprese e ICT – Anno 2026",
+      "url": "https://www.istat.it/comunicato-stampa/imprese-e-ict-anno-2026/",
+      "excerpt": "L'utilizzo dell'Intelligenza Artificiale nelle imprese con almeno 10 addetti registra nel 2026 una ulteriore e rilevante crescita: in un anno la quota di imprese utilizzatrici passa dal 16,4% al 29,5%",
+      "publishedAt": "2026-12-15T13:32:22Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Investimenti del PNRR e indicatori statistici di contesto",
+      "url": "https://www.istat.it/comunicato-stampa/investimenti-del-pnrr-e-indicatori-statistici-di-contesto/",
+      "excerpt": "Istat e Ragioneria Generale dello Stato rinnovano l’aggiornamento online della dashboard per l’analisi del PNRR",
+      "publishedAt": "2026-12-15T10:00:39Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Incidenti stradali a livello regionale – Anno 2025",
+      "url": "https://www.istat.it/comunicato-territoriale/incidenti-stradali-a-livello-regionale-anno-2025/",
+      "excerpt": "Disponibili i report regionali e quelli di Trento e Bolzano",
+      "publishedAt": "2026-12-15T09:00:00Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Dalla A alla W tutto quello che c’è da sapere",
       "url": "https://www.istat.it/news-dati-alla-mano/dalla-a-alla-w-tutto-quello-che-ce-da-sapere/",
@@ -58,27 +79,6 @@
       "excerpt": "Online l'esito delle prove orali del concorso pubblico per Ricercatore di III livello area E, sessione del 10 dicembre 2026",
       "publishedAt": "2026-12-11T13:45:24Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Le esportazioni delle Regioni italiane – III trimestre 2026",
-      "url": "https://www.istat.it/comunicato-stampa/le-esportazioni-delle-regioni-italiane-iii-trimestre-2026/",
-      "excerpt": "Nel III trimestre 2026 si registra una crescita congiunturale delle esportazioni per il Sud e Isole (+5,3%), per il Centro (+1,6%) e per il Nord-ovest (+1,2%), e una contrazione per il Nord-est (-1,6%)",
-      "publishedAt": "2026-12-11T11:00:25Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il mercato del lavoro – III trimestre 2026",
-      "url": "https://www.istat.it/comunicato-stampa/il-mercato-del-lavoro-iii-trimestre-2026/",
-      "excerpt": "Nel III trimestre 2026 il numero di occupati diminuisce di 33mila unità, -0,1% rispetto al trimestre precedente",
-      "publishedAt": "2026-12-11T10:00:05Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Produzione industriale – Ottobre 2026",
-      "url": "https://www.istat.it/comunicato-stampa/produzione-industriale-ottobre-2026/",
-      "excerpt": "A ottobre 2026 l’indice della produzione industriale aumenta dello 0,2% su settembre e dell'1,2% su base annua",
-      "publishedAt": "2026-12-11T09:00:24Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -92,5 +92,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 2.43
+  "durationSeconds": 5.62
 }

@@ -4,12 +4,19 @@
   "sourceId": "comune-bollate",
   "originUrl": "https://comune.bollate.mi.it/it/news",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-14T18:01:31.557328Z",
+  "collectedAt": "2026-12-15T14:28:33.451978Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Le luci raccontano: il Natale diventa una fiaba da scoprire in città",
+      "url": "https://comune.bollate.mi.it/it/news/le-luci-raccontano-il-natale-diventa-una-fiaba-da-scoprire-in-citta",
+      "excerpt": "Sito ufficiale Comune di Bollate",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "dateEvidence": "html:news-date-label"
+    },
     {
       "title": "Consultazioni aperte per il Piano Integrato Attività e Organizzazione (PIAO) 2027/2029",
       "url": "https://comune.bollate.mi.it/it/news/piao-2096533",
@@ -20,13 +27,6 @@
     {
       "title": "Mercato di Cassina Nuova. Ecco cosa cambia",
       "url": "https://comune.bollate.mi.it/it/news/mercato-2096568",
-      "excerpt": "Sito ufficiale Comune di Bollate",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "dateEvidence": "html:news-date-label"
-    },
-    {
-      "title": "Convocazione Commissione Tecnico Finanziaria",
-      "url": "https://comune.bollate.mi.it/it/news/commissione-2020529-2041932-2056666-2088145-2096402",
       "excerpt": "Sito ufficiale Comune di Bollate",
       "publishedAt": "2026-12-11T00:00:00Z",
       "dateEvidence": "html:news-date-label"
@@ -63,15 +63,15 @@
       "status": 200
     },
     {
+      "url": "https://comune.bollate.mi.it/it/news/le-luci-raccontano-il-natale-diventa-una-fiaba-da-scoprire-in-citta",
+      "status": 200
+    },
+    {
       "url": "https://comune.bollate.mi.it/it/news/piao-2096533",
       "status": 200
     },
     {
       "url": "https://comune.bollate.mi.it/it/news/mercato-2096568",
-      "status": 200
-    },
-    {
-      "url": "https://comune.bollate.mi.it/it/news/commissione-2020529-2041932-2056666-2088145-2096402",
       "status": 200
     },
     {
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comune.bollate.mi.it/it/news",
-  "durationSeconds": 4.42
+  "durationSeconds": 4.78
 }

@@ -4,7 +4,7 @@
   "sourceId": "pagella-politica",
   "originUrl": "https://pagellapolitica.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-14T18:02:08.012284Z",
+  "collectedAt": "2026-12-15T14:29:15.545067Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -32,6 +32,13 @@
       "dateEvidence": "html:post-date"
     },
     {
+      "title": "Le comunicazioni di Meloni in Parlamento alla prova del fact-checking",
+      "url": "https://pagellapolitica.it/articoli/comunicazioni-meloni-parlamento-fact-checking",
+      "excerpt": "Dal nuovo bilancio europeo all’immigrazione, abbiamo verificato nove dichiarazioni della presidente del Consiglio...",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
       "title": "Conte sbaglia: non tutti i Paesi europei hanno abolito la patrimoniale",
       "url": "https://pagellapolitica.it/articoli/conte-patrimoniale-paesi-ue",
       "excerpt": "Diversi Stati l’hanno cancellata negli ultimi decenni, ma altri continuano ad applicarla. E l’Ungheria ha appena...",
@@ -43,13 +50,6 @@
       "url": "https://pagellapolitica.it/articoli/proposte-centrosinistra-congedo-paritario",
       "excerpt": "Dall’insediamento del governo Meloni all’ultima legge di Bilancio, i partiti di opposizione hanno presentato almeno...",
       "publishedAt": "2026-12-10T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Perché l’Italia discute da quarant’anni di condoni edilizi",
-      "url": "https://pagellapolitica.it/articoli/italia-discute-40-anni-condoni-edilizi",
-      "excerpt": "Il governo Meloni sta cercando una soluzione alle milioni di domande arretrate dalle vecchie sanatorie, decise per...",
-      "publishedAt": "2026-12-09T00:00:00Z",
       "dateEvidence": "html:post-date"
     }
   ],
@@ -75,15 +75,15 @@
       "status": 200
     },
     {
+      "url": "https://pagellapolitica.it/articoli/comunicazioni-meloni-parlamento-fact-checking",
+      "status": 200
+    },
+    {
       "url": "https://pagellapolitica.it/articoli/conte-patrimoniale-paesi-ue",
       "status": 200
     },
     {
       "url": "https://pagellapolitica.it/articoli/proposte-centrosinistra-congedo-paritario",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/italia-discute-40-anni-condoni-edilizi",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 6,
   "datedCount": 6,
   "listingUrl": "https://pagellapolitica.it/articoli",
-  "durationSeconds": 10.92
+  "durationSeconds": 8.73
 }

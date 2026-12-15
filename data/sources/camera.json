@@ -4,20 +4,93 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-14T18:01:30.182034Z",
-  "status": "error",
-  "diagnosticCode": "http_error",
-  "method": "html",
+  "collectedAt": "2026-12-15T14:28:28.305803Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "trafilatura",
   "feedUrl": null,
-  "items": [],
+  "items": [
+    {
+      "title": "Decreti autotrasporto, agricoltura e pesca e Campi Flegrei",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64972",
+      "excerpt": "Alle 14 l'esame del disegno di legge di conversione, con modificazioni, del decreto 23 ottobre 2026...",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Svolgimento di interpellanze e di una interrogazione",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64977",
+      "excerpt": "Nella seduta di martedì 15 dicembre ha avuto luogo lo svolgimento di interpellanze e di una interro...",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Proroga del termine di presentazione di manifestazioni di interesse per la nomina dell'Organismo per la parità",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64959",
+      "excerpt": "Ai sensi dell'articolo 3 del decreto legislativo 7 maggio 2026, n. 91, il Presidente e i quattro com...",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Assemblea ex parlamentari: omaggio ai soci novantenni - Saluto di Mulè",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64968",
+      "excerpt": "Martedì 15 dicembre, alle ore 9.30, presso l'Aula dei Gruppi parlamentari si è svolta l'Assemble...",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "David Rossi, audizione del giornalista David Taddei",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64930",
+      "excerpt": "Martedì 15 dicembre, alle ore 10.30, presso l’aula del IV piano di Palazzo San Macuto, la Commiss...",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Audizioni su codice amministrazione digitale",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64932",
+      "excerpt": "Martedì 15 dicembre, la Commissione Affari costituzionali ha svolto le seguenti audizioni nell’a...",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    }
+  ],
   "attempts": [
     {
       "url": "https://comunicazione.camera.it/robots.txt",
-      "status": 503
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64972",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64977",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64959",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64968",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64930",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64932",
+      "status": 200
     }
   ],
-  "message": "HTTP 503",
-  "httpStatus": 503,
-  "failedUrl": "https://comunicazione.camera.it/robots.txt",
-  "durationSeconds": 0.5
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
+  "candidateSamples": [],
+  "candidateCount": 12,
+  "datedCount": 6,
+  "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
+  "durationSeconds": 4.22
 }
