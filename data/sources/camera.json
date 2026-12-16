@@ -4,93 +4,20 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-16T07:12:17.190869Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "trafilatura",
+  "collectedAt": "2026-12-16T20:04:05.127296Z",
+  "status": "blocked",
+  "diagnosticCode": "access_restricted",
+  "method": "html",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "Decreti autotrasporto, agricoltura e pesca e Campi Flegrei",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65017",
-      "excerpt": "In Aula alle 9,30 le dichiarazioni di voto e la votazione finale del diisegno di legge di convers...",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Rischio idrogeologico, audizione Pecoraro Scanio - Mercoledì alle 8.30 diretta webtv",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64979",
-      "excerpt": "Mercoledì 16 dicembre, alle ore 8.30, presso l’aula del III piano di Palazzo San Macuto, la Commi...",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Esteri, interrogazioni a risposta immediata – Ministero degli Affari esteri e della Cooperazione internazionale - Mercoledì alle 8.30 diretta webtv",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64978",
-      "excerpt": "Mercoledì 16 dicembre, alle ore 8.30, la Commissione Esteri svolge interrogazioni a risposta immed...",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Criminalità organizzata, sicurezza e carceri: stato dell'arte e proposte di soluzione - Mercoledì alle 9.30 diretta webtv",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64980",
-      "excerpt": "Mercoledì 16 dicembre, alle ore 9.30, presso la Sala del Refettorio di Palazzo San Macuto si svolge...",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Premio Luigi Broglio - Mercoledì alle 10 diretta webtv – Messaggio di Fontana",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64981",
-      "excerpt": "Domani, mercoledì 16 dicembre, alle ore 10, presso la Sala della Regina di Montecitorio, si svolge ...",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Audizioni su riforma codice protezione civile – Mercoledì e giovedì diretta webtv",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64984",
-      "excerpt": "La Commissione Ambiente svolge le seguenti audizioni nell’ambito dell’esame dello schema di dec...",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://comunicazione.camera.it/robots.txt",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65017",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64979",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64978",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64980",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64981",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64984",
-      "status": 200
+      "status": 403
     }
   ],
-  "message": "6 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [],
-  "candidateCount": 12,
-  "datedCount": 6,
-  "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
-  "durationSeconds": 4.23
+  "message": "HTTP 403: accesso limitato dalla fonte",
+  "httpStatus": 403,
+  "failedUrl": "https://comunicazione.camera.it/robots.txt",
+  "durationSeconds": 0.29
 }

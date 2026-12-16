@@ -4,7 +4,7 @@
   "sourceId": "commissione-europea",
   "originUrl": "https://commission.europa.eu/news-and-media_en",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-16T07:12:21.407316Z",
+  "collectedAt": "2026-12-16T20:04:09.315648Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -145,14 +145,14 @@
         {
           "tag": "time",
           "class": [],
-          "text": "15 December 2026",
-          "datetime": "2026-12-15T12:00:00Z"
+          "text": "16 December 2026",
+          "datetime": "2026-12-16T12:00:00Z"
         },
         {
           "tag": "time",
           "class": [],
-          "text": "15 December 2026",
-          "datetime": "2026-12-15T12:00:00Z"
+          "text": "16 December 2026",
+          "datetime": "2026-12-16T12:00:00Z"
         }
       ]
     },
@@ -172,5 +172,5 @@
   "candidateCount": 4,
   "datedCount": 1,
   "listingUrl": "https://commission.europa.eu/news-and-media_en",
-  "durationSeconds": 2.76
+  "durationSeconds": 2.8
 }

@@ -4,17 +4,17 @@
   "sourceId": "breaking-italy",
   "originUrl": "https://breakingitaly.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-16T07:12:16.131388Z",
+  "collectedAt": "2026-12-16T20:04:04.014177Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Russia e Ucraina hanno concordato alcune tregue per le festività",
-      "url": "https://breakingitaly.it/newsletter/russia-e-ucraina-hanno-concordato-alcune-tregue-per-le-festivita",
-      "excerpt": "Russia e Ucraina hanno concordato alcune tregue per le festività",
-      "publishedAt": "2026-12-15T00:00:00Z",
+      "title": "La Corte penale internazionale ha chiesto aiuto all’Europa",
+      "url": "https://breakingitaly.it/newsletter/la-corte-penale-internazionale-ha-chiesto-aiuto-alleuropa",
+      "excerpt": "La Corte penale internazionale ha chiesto aiuto all’Europa",
+      "publishedAt": "2026-12-16T00:00:00Z",
       "dateEvidence": "html:newsletter-publication"
     }
   ],
@@ -32,7 +32,7 @@
       "status": 200
     },
     {
-      "url": "https://breakingitaly.it/newsletter/russia-e-ucraina-hanno-concordato-alcune-tregue-per-le-festivita",
+      "url": "https://breakingitaly.it/newsletter/la-corte-penale-internazionale-ha-chiesto-aiuto-alleuropa",
       "status": 200
     },
     {
@@ -96,5 +96,5 @@
   "candidateCount": 12,
   "datedCount": 1,
   "listingUrl": "https://breakingitaly.it/",
-  "durationSeconds": 5.18
+  "durationSeconds": 5.19
 }

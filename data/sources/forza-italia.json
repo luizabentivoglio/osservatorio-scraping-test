@@ -4,7 +4,7 @@
   "sourceId": "forza-italia",
   "originUrl": "https://forzaitalia.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-16T07:12:46.109710Z",
+  "collectedAt": "2026-12-16T20:04:33.995174Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -30,23 +30,12 @@
     {
       "url": "https://forzaitalia.it/procedura-voto-referendum-italiani-allestero/",
       "status": 200
-    },
-    {
-      "url": "https://forzaitalia.it/eventi/consiglionazionale/",
-      "status": 200
     }
   ],
   "message": "0 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [
-    {
-      "url": "https://forzaitalia.it/eventi/consiglionazionale/",
-      "title": "RIVEDI L'EVENTO",
-      "h1": "Consiglio Nazionale",
-      "dates": []
-    }
-  ],
-  "candidateCount": 4,
+  "candidateSamples": [],
+  "candidateCount": 3,
   "datedCount": 3,
   "listingUrl": "https://forzaitalia.it/",
-  "durationSeconds": 3.25
+  "durationSeconds": 2.69
 }

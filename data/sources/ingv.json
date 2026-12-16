@@ -4,12 +4,19 @@
   "sourceId": "ingv",
   "originUrl": "https://www.ingv.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-16T07:12:48.956330Z",
+  "collectedAt": "2026-12-16T20:04:36.689707Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa?format=feed&type=rss",
   "items": [
+    {
+      "title": "EINSTEIN TELESCOPE | L’INGV presenta a Lula i risultati dell'indagine geofisica da elicottero: il sottosuolo esplorato fino a 500 metri di profondità",
+      "url": "https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa/einstein-telescope-l-ingv-presenta-a-lula-i-risultati-dellindagine-geofisica-da-elicottero-il-sottosuolo-esplorato-fino-a-500-metri-di-profondita",
+      "excerpt": "",
+      "publishedAt": "2026-12-16T08:00:00Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "FIBER SENSING | INRiM, Politecnico di Milano, INGV e Open Fiber ottengono il brevetto per il monitoraggio infrastrutturale",
       "url": "https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa/fiber-sensing-inrim-politecnico-di-milano-ingv-e-open-fiber-ottengono-il-brevetto-per-il-monitoraggio-infrastrutturale",
@@ -33,5 +40,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 1.33
+  "durationSeconds": 1.34
 }

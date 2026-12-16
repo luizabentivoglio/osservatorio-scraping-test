@@ -4,24 +4,24 @@
   "sourceId": "confcommercio",
   "originUrl": "https://www.confcommercio.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-16T07:12:24.183916Z",
+  "collectedAt": "2026-12-16T20:04:12.118025Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "Sul sito degli hotel il prezzo è nel 58% dei casi più basso rispetto alle online travel agency",
+      "url": "https://www.confcommercio.it/notizie/prezzo-camere-alberghi",
+      "excerpt": "Secondo una ricerca VistaLink il risparmio medio è del 13% rispetto a Booking o Expedia. Federalberghi: “invitiamo i viaggiatori a verificare sempre…",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
       "title": "Tredicesime, a Milano più di 5,4 miliardi di euro da spendere",
       "url": "https://www.confcommercio.it/notizie/tredicesime-milano",
       "excerpt": "Stime del Centro Studi di Confcommercio Milano Lodi Monza Brianza: il canale preferito negli acquisti è l’online con il 34%, con i negozi di…",
       "publishedAt": "2026-12-15T00:00:00Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Assonat: portualità turistica tra transizione ESG, fisco e nuove regole",
-      "url": "https://www.confcommercio.it/notizie/assemblea-assonat-confcom-futuro-porti-turistici",
-      "excerpt": "L’Assemblea ASSONAT Confcom del 10 dicembre 2026 fa il punto sulla portualità turistica: sostenibilità ESG, canoni ISTAT, Ddl Concorrenza e fisco.",
-      "publishedAt": "2026-12-14T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
@@ -46,11 +46,15 @@
       "status": 200
     },
     {
-      "url": "https://www.confcommercio.it/notizie/assemblea-assonat-confcom-futuro-porti-turistici",
+      "url": "https://www.confcommercio.it/notizie/prezzo-camere-alberghi",
       "status": 200
     },
     {
       "url": "https://www.confcommercio.it/approfondimenti/contratto-nazionale-commercio-terziario",
+      "status": 200
+    },
+    {
+      "url": "https://www.confcommercio.it/notizie/intesa-rappresentanza-contrattazione-collettiva",
       "status": 200
     },
     {
@@ -59,10 +63,6 @@
     },
     {
       "url": "https://www.confcommercio.it/notizie/mercatini-natale",
-      "status": 200
-    },
-    {
-      "url": "https://www.confcommercio.it/notizie/imposta-soggiorno",
       "status": 200
     }
   ],
@@ -102,5 +102,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.confcommercio.it/",
-  "durationSeconds": 5.45
+  "durationSeconds": 6.93
 }

@@ -4,12 +4,19 @@
   "sourceId": "wwf",
   "originUrl": "https://www.wwf.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-16T07:13:24.874310Z",
+  "collectedAt": "2026-12-16T20:05:15.638227Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Allarme WWF per l’elefante di foresta in Africa centrale",
+      "url": "https://www.wwf.it/pandanews/animali/allarme-wwf-per-lelefante-di-foresta-in-africa-centrale/",
+      "excerpt": "Il WWF rilancia l’impegno sul campo a fianco dei ranger e chiama i cittadini all’azione per salvare il “giardiniere delle foreste”",
+      "publishedAt": "2026-12-16T09:58:17Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Nuove banconote euro, la natura diventa simbolo dell’Europa",
       "url": "https://www.wwf.it/pandanews/wwf-life/nuove-banconote-euro-la-natura-diventa-simbolo-delleuropa/",
@@ -44,13 +51,6 @@
       "excerpt": "Per il WWF, il messaggio dei cittadini è chiaro: il sostegno all’industria deve andare di pari passo con rigorose condizioni ambientali e sociali",
       "publishedAt": "2026-12-10T14:56:09Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Novembre 2026 da record: il primo mese con una temperatura media oltre i 2°C",
-      "url": "https://www.wwf.it/pandanews/clima/novembre-2026-da-record-il-primo-mese-con-una-temperatura-media-oltre-i-2c/",
-      "excerpt": "Un nuovo record che segnala quanto rapidamente il pianeta stia entrando in una fase di riscaldamento sempre più pericolosa",
-      "publishedAt": "2026-12-10T11:46:42Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -60,6 +60,10 @@
     },
     {
       "url": "https://www.wwf.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/animali/allarme-wwf-per-lelefante-di-foresta-in-africa-centrale/",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://www.wwf.it/pandanews/ambiente/inquinamento/ue-liberare-la-siderurgia-dai-fossili/",
       "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/clima/novembre-2026-da-record-il-primo-mese-con-una-temperatura-media-oltre-i-2c/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.wwf.it/",
-  "durationSeconds": 4.16
+  "durationSeconds": 6.84
 }

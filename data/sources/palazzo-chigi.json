@@ -4,12 +4,26 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-16T07:13:04.336423Z",
+  "collectedAt": "2026-12-16T20:04:52.645463Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.governo.it/feed/rss",
   "items": [
+    {
+      "title": "Consiglio europeo del 16 dicembre",
+      "url": "https://www.governo.it/it/articolo/consiglio-europeo-del-16-dicembre/33306",
+      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, è a Bruxelles per prendere parte al Consiglio europeo.",
+      "publishedAt": "2026-12-16T17:04:48Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Procedura di selezione per gli sviluppi economici all’interno delle Categorie A e B per il personale appartenente ai ruoli della PCM per l’anno 2026: nomina della Commissione di valutazione",
+      "url": "https://www.governo.it/it/articolo/procedura-di-selezione-gli-sviluppi-economici-all-interno-delle-categorie-e-b-il-personale",
+      "excerpt": "Procedura di selezione per gli sviluppi economici all’interno delle Categorie A e B per il personale appartenente ai ruoli della Presidenza del Consiglio dei ministri per l’anno 2026. Nomina della Commissione di valutazione.",
+      "publishedAt": "2026-12-16T12:53:21Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Vertice G20 di Miami",
       "url": "https://www.governo.it/it/articolo/vertice-g20-di-miami/33280",
@@ -65,20 +79,6 @@
       "excerpt": "Si è svolta, a Palazzo Chigi, la riunione del Consiglio dei Ministri. Nel comunicato stampa i provvedimenti approvati.",
       "publishedAt": "2026-12-11T10:06:37Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Convocazione del Consiglio dei Ministri n. 202",
-      "url": "https://www.governo.it/it/articolo/convocazione-del-consiglio-dei-ministri-n-202/33273",
-      "excerpt": "​Il Consiglio dei Ministri è convocato, venerdì 11 dicembre 2026, alle ore 12.00 a Palazzo Chigi, per l'esame del seguente ordine del giorno:",
-      "publishedAt": "2026-12-11T10:04:02Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Nuovo Governo israeliano, dichiarazione del Presidente Meloni",
-      "url": "https://www.governo.it/it/articolo/nuovo-governo-israeliano-dichiarazione-del-presidente-meloni/33269",
-      "excerpt": "Congratulazioni a Gadi Eisenkot per la formazione del nuovo Governo israeliano e auguri sinceri di buon lavoro. Sono pronta a lavorare insieme per la pace in Medio Oriente, sostenendo i negoziati diretti tra Israele e Libano e una soluzione che garantisca a Israele il diritto di vivere in sicurezza e ai palestinesi il ",
-      "publishedAt": "2026-12-10T21:34:20Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.16
+  "durationSeconds": 30.19
 }

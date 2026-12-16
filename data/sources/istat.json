@@ -4,7 +4,7 @@
   "sourceId": "istat",
   "originUrl": "https://www.istat.it/",
   "configuredFeedUrl": "https://www.istat.it/feed/",
-  "collectedAt": "2026-12-16T07:12:50.291280Z",
+  "collectedAt": "2026-12-16T20:04:38.030478Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
@@ -13,8 +13,22 @@
     {
       "title": "Concorso pubblico a 46 posti di tecnologo di III livello professionale a tempo indeterminato (cod",
       "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
-      "excerpt": "Pubblicato sul Portale inPA l'esito delle prove orali del concorso pubblico per Tecnologo di III livello area H",
-      "publishedAt": "2026-12-15T15:00:00Z",
+      "excerpt": "Pubblicato sul Portale inPA l'esito delle prove orali del concorso pubblico per Tecnologo di III livello area G, sessione del 15 dicembre 2026",
+      "publishedAt": "2026-12-16T14:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Commercio con l’estero e prezzi all’import – Ottobre 2026",
+      "url": "https://www.istat.it/comunicato-stampa/commercio-con-lestero-e-prezzi-allimport-ottobre-2026/",
+      "excerpt": "A ottobre 2026 export -0,9%, import +4,3%; prezzi all’import +2,7% su settembre",
+      "publishedAt": "2026-12-16T10:17:25Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Prezzi al consumo – Novembre 2026",
+      "url": "https://www.istat.it/comunicato-stampa/prezzi-al-consumo-novembre-2026/",
+      "excerpt": "A novembre 2026 indice per l'intera collettività (NIC) -0,4% su ottobre e +5,4% in un anno",
+      "publishedAt": "2026-12-16T09:01:27Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -64,20 +78,6 @@
       "url": "https://www.istat.it/sistema-informativo-6/indicatori-del-parco-veicolare-anno-2025/",
       "excerpt": "Nel 2025 il tasso di motorizzazione sale a 655 autovetture per 1.000 abitanti (erano 651 nel 2024 e 596 nel 2015)",
       "publishedAt": "2026-12-14T10:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Indici spaziali dei prezzi al consumo – Anno 2024",
-      "url": "https://www.istat.it/statistica-sperimentale/indici-spaziali-dei-prezzi-al-consumo-anno-2024/",
-      "excerpt": "Istat pubblica l’aggiornamento al 2024 degli indici spaziali dei prezzi al consumo, già disponibili per cinque divisioni di spesa, introducendo anche la nuova divisione relativa ad Affitti, acqua, elettricità e combustibili",
-      "publishedAt": "2026-12-14T08:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Concorso pubblico a 54 posti di ricercatore di III livello professionale a tempo indeterminato (cod",
-      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-54-posti-di-ricercatore-di-iii-livello-professionale-a-tempo-indeterminato-cod-ric-iii-2025/",
-      "excerpt": "Online l'esito delle prove orali del concorso pubblico per Ricercatore di III livello area E, sessione del 10 dicembre 2026",
-      "publishedAt": "2026-12-11T13:45:24Z",
       "dateEvidence": "feed:published"
     }
   ],

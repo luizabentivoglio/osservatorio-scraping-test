@@ -4,12 +4,19 @@
   "sourceId": "rassegnally",
   "originUrl": "https://rassegnally.substack.com/",
   "configuredFeedUrl": "https://rassegnally.substack.com/feed",
-  "collectedAt": "2026-12-16T07:13:16.619712Z",
+  "collectedAt": "2026-12-16T20:05:06.969172Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://rassegnally.substack.com/feed",
   "items": [
+    {
+      "title": "Comunque, il G20 si è chiuso senza mai nominare l'Ucraina",
+      "url": "https://rassegnally.substack.com/p/comunque-il-g20-si-e-chiuso-senza",
+      "excerpt": "È una delle 2 notizie di oggi",
+      "publishedAt": "2026-12-16T17:32:28Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Comunque, il Parlamento europeo ha votato per ammorbidire lo stop alle auto a benzina e diesel dal 2035",
       "url": "https://rassegnally.substack.com/p/comunque-il-parlamento-europeo-ha",
@@ -72,13 +79,6 @@
       "excerpt": "È una delle 2 notizie di oggi",
       "publishedAt": "2026-12-03T17:58:03Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Comunque, la Russia ha attaccato Kiev in pieno giorno per il secondo giorno consecutivo",
-      "url": "https://rassegnally.substack.com/p/comunque-la-russia-ha-attaccato-kiev",
-      "excerpt": "È una delle 2 notizie di oggi",
-      "publishedAt": "2026-12-02T17:30:18Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -92,5 +92,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.82
+  "durationSeconds": 0.87
 }

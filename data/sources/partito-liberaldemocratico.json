@@ -4,12 +4,26 @@
   "sourceId": "partito-liberaldemocratico",
   "originUrl": "https://partitoliberaldemocratico.com/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-16T07:13:06.584534Z",
+  "collectedAt": "2026-12-16T20:04:55.247502Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Hai una domanda di condono ferma da decenni? Non sei l’unico: ce ne sono 4,3 mil",
+      "url": "https://partitoliberaldemocratico.com/hai-una-domanda-di-condono-ferma-da-decenni-non-sei-lunico-ce-ne-sono-43-mil/",
+      "excerpt": "Hai una domanda di condono ferma da decenni? Non sei l’unico: ce ne sono 4,3 mil Partito Liberaldemocratico",
+      "publishedAt": "2026-12-16T15:32:41Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Perché la patrimoniale proposta dal campo largo è una pessima idea. In meno di 3",
+      "url": "https://partitoliberaldemocratico.com/perche-la-patrimoniale-proposta-dal-campo-largo-e-una-pessima-idea-in-meno-di-3/",
+      "excerpt": "Perché la patrimoniale proposta dal campo largo è una pessima idea. In meno di 3 Partito Liberaldemocratico",
+      "publishedAt": "2026-12-15T19:38:44Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Lettera aperta a sostegno del progetto Liberaldemocratico. Link nelle stories",
       "url": "https://partitoliberaldemocratico.com/lettera-aperta-a-sostegno-del-progetto-liberaldemocratico-link-nelle-stories/",
@@ -23,20 +37,6 @@
       "excerpt": "La Sterzata Liberale francese sta iniziando, aiutaci a costruirla anche in Itali Partito Liberaldemocratico",
       "publishedAt": "2026-12-14T08:35:32Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Ridurre le tasse senza compromettere i servizi pubblici: è possibile? Si, partec",
-      "url": "https://partitoliberaldemocratico.com/ridurre-le-tasse-senza-compromettere-i-servizi-pubblici-e-possibile-si-partec/",
-      "excerpt": "Ridurre le tasse senza compromettere i servizi pubblici: è possibile? Si, partec Partito Liberaldemocratico",
-      "publishedAt": "2026-12-13T13:00:25Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Salutiamo oggi 3 segretari regionali (su 18) e 13 segretari provinciali (su 75)",
-      "url": "https://partitoliberaldemocratico.com/salutiamo-oggi-3-segretari-regionali-su-18-e-13-segretari-provinciali-su-75/",
-      "excerpt": "Salutiamo oggi 3 segretari regionali (su 18) e 13 segretari provinciali (su 75) Partito Liberaldemocratico",
-      "publishedAt": "2026-12-11T11:50:58Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -49,19 +49,19 @@
       "status": 200
     },
     {
+      "url": "https://partitoliberaldemocratico.com/hai-una-domanda-di-condono-ferma-da-decenni-non-sei-lunico-ce-ne-sono-43-mil/",
+      "status": 200
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/perche-la-patrimoniale-proposta-dal-campo-largo-e-una-pessima-idea-in-meno-di-3/",
+      "status": 200
+    },
+    {
       "url": "https://partitoliberaldemocratico.com/lettera-aperta-a-sostegno-del-progetto-liberaldemocratico-link-nelle-stories/",
       "status": 200
     },
     {
       "url": "https://partitoliberaldemocratico.com/la-sterzata-liberale-francese-sta-iniziando-aiutaci-a-costruirla-anche-in-itali/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/ridurre-le-tasse-senza-compromettere-i-servizi-pubblici-e-possibile-si-partec/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/salutiamo-oggi-3-segretari-regionali-su-18-e-13-segretari-provinciali-su-75/",
       "status": 200
     },
     {
@@ -91,5 +91,5 @@
   "candidateCount": 9,
   "datedCount": 4,
   "listingUrl": "https://partitoliberaldemocratico.com/",
-  "durationSeconds": 3.78
+  "durationSeconds": 11.19
 }

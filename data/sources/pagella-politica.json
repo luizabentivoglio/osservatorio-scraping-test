@@ -4,12 +4,26 @@
   "sourceId": "pagella-politica",
   "originUrl": "https://pagellapolitica.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-16T07:13:04.325422Z",
+  "collectedAt": "2026-12-16T20:04:52.612501Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Che cosa prevede l’accordo sul condono edilizio del governo Meloni",
+      "url": "https://pagellapolitica.it/articoli/condono-edilizio-2027",
+      "excerpt": "È stato presentato l’emendamento alla legge di Bilancio con cui l’esecutivo vuole rispondere a milioni di domande...",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
+      "title": "Piantedosi esagera i meriti del governo sulla sicurezza",
+      "url": "https://pagellapolitica.it/articoli/piantedosi-atreju-esagera-sicurezza",
+      "excerpt": "Ospite di Atreju, il ministro dell’Interno ha parlato di diversi temi, dalla criminalità minorile ai centri in...",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
     {
       "title": "Come saranno le nuove banconote in euro",
       "url": "https://pagellapolitica.it/articoli/nuove-banconote-euro",
@@ -18,38 +32,24 @@
       "dateEvidence": "html:post-date"
     },
     {
-      "title": "Per Conte le primarie del campo largo valgono solo a livello nazionale",
-      "url": "https://pagellapolitica.it/articoli/conte-primarie-elezioni-politiche-2027",
-      "excerpt": "Il leader del Movimento 5 Stelle vuole che siano gli elettori a scegliere il leader del centrosinistra per le...",
+      "title": "Le armi all’Ucraina dividono il centrosinistra anche fuori dall’Italia",
+      "url": "https://pagellapolitica.it/articoli/armi-ucraina-divisioni-centrosinistra-europa",
+      "excerpt": "In Germania e in Spagna i socialdemocratici si dividono dalla sinistra radicale, mentre in Francia gli ecologisti...",
       "publishedAt": "2026-12-14T00:00:00Z",
       "dateEvidence": "html:post-date"
     },
     {
-      "title": "L’intelligenza artificiale di Fratelli d’Italia mette in discussione i risultati del governo",
-      "url": "https://pagellapolitica.it/articoli/intelligenza-artificiale-fratelli-italia-sirio",
-      "excerpt": "Il partito di Meloni ha presentato Sirio, un assistente AI per «smontare la propaganda dell’opposizione», ma...",
-      "publishedAt": "2026-12-11T00:00:00Z",
+      "title": "L’euro digitale è una questione geopolitica",
+      "url": "https://pagellapolitica.it/articoli/euro-digitale-geopolitica",
+      "excerpt": "Si è raggiunto un accordo per la sua implementazione e potrebbe essere un primo passo importante verso l’autonomia...",
+      "publishedAt": "2026-12-14T00:00:00Z",
       "dateEvidence": "html:post-date"
     },
     {
-      "title": "Tra AfD e la destra italiana non è tutto rose e fiori",
-      "url": "https://pagellapolitica.it/articoli/rapporti-destra-italiana-afd",
-      "excerpt": "Tra vecchie alleanze e prese di distanza, i recenti risultati del partito tedesco hanno fatto riemergere le...",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "A che punto siamo con il divieto dei social per i minori",
-      "url": "https://pagellapolitica.it/articoli/italia-divieto-social-minori",
-      "excerpt": "Nel nuovo decreto “Sicurezza” ci sono norme sull’uso dei social per i giovani e anche l’UE sta discutendo nuove...",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Le comunicazioni di Meloni in Parlamento alla prova del fact-checking",
-      "url": "https://pagellapolitica.it/articoli/comunicazioni-meloni-parlamento-fact-checking",
-      "excerpt": "Dal nuovo bilancio europeo all’immigrazione, abbiamo verificato nove dichiarazioni della presidente del Consiglio...",
-      "publishedAt": "2026-12-10T00:00:00Z",
+      "title": "Per Conte le primarie del campo largo valgono solo a livello nazionale",
+      "url": "https://pagellapolitica.it/articoli/conte-primarie-elezioni-politiche-2027",
+      "excerpt": "Il leader del Movimento 5 Stelle vuole che siano gli elettori a scegliere il leader del centrosinistra per le...",
+      "publishedAt": "2026-12-14T00:00:00Z",
       "dateEvidence": "html:post-date"
     }
   ],
@@ -63,27 +63,27 @@
       "status": 200
     },
     {
+      "url": "https://pagellapolitica.it/articoli/condono-edilizio-2027",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/piantedosi-atreju-esagera-sicurezza",
+      "status": 200
+    },
+    {
       "url": "https://pagellapolitica.it/articoli/nuove-banconote-euro",
       "status": 200
     },
     {
+      "url": "https://pagellapolitica.it/articoli/armi-ucraina-divisioni-centrosinistra-europa",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/euro-digitale-geopolitica",
+      "status": 200
+    },
+    {
       "url": "https://pagellapolitica.it/articoli/conte-primarie-elezioni-politiche-2027",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/intelligenza-artificiale-fratelli-italia-sirio",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/rapporti-destra-italiana-afd",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/italia-divieto-social-minori",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/comunicazioni-meloni-parlamento-fact-checking",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 6,
   "datedCount": 6,
   "listingUrl": "https://pagellapolitica.it/articoli",
-  "durationSeconds": 7.25
+  "durationSeconds": 6.7
 }

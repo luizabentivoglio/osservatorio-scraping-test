@@ -4,12 +4,19 @@
   "sourceId": "msf",
   "originUrl": "https://www.medicisenzafrontiere.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-16T07:12:58.653586Z",
+  "collectedAt": "2026-12-16T20:04:47.103216Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Nasce SHIFT, il think tank di MSF in Italia per “ripensare l’azione umanitaria”",
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/nasce-shift-think-tank-msf-italia-per-ripensare-azione-umanitaria/",
+      "excerpt": "Medici Senza Frontiere lancia SHIFT, il nuovo think tank che nasce per promuovere ricerca e riflessione critica sull'azione umanitaria – il primo centro studi del genere in Italia. SHIFT - il nostro nuovo centro studi Come organizzazione umanitaria che opera in contesti di emergenza e di conflitto, denunciare pubblicam",
+      "publishedAt": "2026-12-16T16:00:53Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "CPR, rapporto MSF: “La detenzione amministrativa è incompatibile con la tutela della salute”",
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/cpr-rapporto-msf-la-detenzione-amministrativa-e-incompatibile-con-la-tutela-della-salute/",
@@ -44,13 +51,6 @@
       "excerpt": "L’85% delle famiglie a Gaza non ha un accesso sicuro e sufficiente all’acqua ma Israele continua a bloccare l’ingresso di forniture essenziali. Il blocco israeliano rende impossibile riparare le infrastrutture idriche danneggiate Chiediamo a Israele di porre fine al blocco sull’ingresso di forniture essenziali per l’ac",
       "publishedAt": "2026-12-07T14:12:04Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Somalia, colpita una struttura sanitaria a Baidoa. MSF: “Proteggere ospedali, pazienti e personale sanitario”",
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/somalia-colpita-struttura-sanitaria-baidoa-msf-proteggere-ospedali-pazienti-personale-sanitario/",
-      "excerpt": "In seguito agli scontri scoppiati nella mattinata di domenica 6 dicembre nella città di Baidoa, in Somalia, e nelle aree circostanti, il Bay Regional Hospital, supportato da Medici Senza Frontiere, è stato direttamente coinvolto nelle violenze. Un magazzino contenente forniture mediche e logistiche e il pronto soccorso",
-      "publishedAt": "2026-12-06T13:49:38Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -60,6 +60,10 @@
     },
     {
       "url": "https://www.medicisenzafrontiere.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/nasce-shift-think-tank-msf-italia-per-ripensare-azione-umanitaria/",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/gaza-msf-disidratazione-diarrea-scabbia-malattie-infettive-accesso-acqua-utilizzato-arma-contro-popolazione/",
       "status": 200
-    },
-    {
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/somalia-colpita-struttura-sanitaria-baidoa-msf-proteggere-ospedali-pazienti-personale-sanitario/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.medicisenzafrontiere.it/",
-  "durationSeconds": 3.57
+  "durationSeconds": 3.65
 }

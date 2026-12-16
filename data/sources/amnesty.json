@@ -4,7 +4,7 @@
   "sourceId": "amnesty",
   "originUrl": "https://www.amnesty.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-16T07:12:15.616215Z",
+  "collectedAt": "2026-12-16T20:04:03.499460Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -25,10 +25,10 @@
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "Albania: la brutale repressione delle proteste giovanili",
-      "url": "https://www.amnesty.it/albania-la-brutale-repressione-delle-proteste-giovanili/",
-      "excerpt": "Uso ingiustificato, eccessivo e pericoloso della forza da parte della polizia albanese durante le manifestazioni del movimento dei Fenicotteri.",
-      "publishedAt": "2026-12-10T08:24:43Z",
+      "title": "Nasce il Comitato nazionale “Sacco e Vanzetti – Memoria Viva 1927/2027”",
+      "url": "https://www.amnesty.it/nasce-il-comitato-nazionale-sacco-e-vanzetti-memoria-viva-1927-2027/",
+      "excerpt": "Il Comitato nasce per ricordare il centesimo anniversario dell'esecuzione di Nicola Sacco e Bartolomeo Vanzetti.",
+      "publishedAt": "2026-12-10T14:40:25Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -46,10 +46,6 @@
       "status": 200
     },
     {
-      "url": "https://www.amnesty.it/albania-la-brutale-repressione-delle-proteste-giovanili/",
-      "status": 200
-    },
-    {
       "url": "https://www.amnesty.it/appelli/arabia-saudita-yusuf-al-manasif-rischia-lesecuzione/",
       "status": 200
     },
@@ -63,6 +59,10 @@
     },
     {
       "url": "https://www.amnesty.it/israele-il-nuovo-governo-ponga-fine-alla-violenza-dei-coloni/",
+      "status": 200
+    },
+    {
+      "url": "https://www.amnesty.it/nasce-il-comitato-nazionale-sacco-e-vanzetti-memoria-viva-1927-2027/",
       "status": 200
     }
   ],
@@ -90,5 +90,5 @@
   "candidateCount": 12,
   "datedCount": 3,
   "listingUrl": "https://www.amnesty.it/",
-  "durationSeconds": 5.79
+  "durationSeconds": 5.86
 }
