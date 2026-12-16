@@ -4,12 +4,19 @@
   "sourceId": "confindustria",
   "originUrl": "https://www.confindustria.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-15T14:28:38.233033Z",
+  "collectedAt": "2026-12-16T07:12:25.865362Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "RICERCA E SVILUPPO: CONFINDUSTRIA PREMIA 12 CAMPIONI DELL’INNOVAZIONE INDUSTRIALE",
+      "url": "https://www.confindustria.it/comunicati-stampa/ricerca-e-sviluppo-confindustria-premia-12-campioni-dellinnovazione-industriale",
+      "excerpt": "Roma, 15 dicembre 2026 – Sono 12 le aziende premiate da Confindustria nell’ambito della XV edizione del “Premio Imprese per Innovazione”, il riconoscimento destinato alle imprese che hanno investito con successo in ricerca, sviluppo e innovazione, che dalla sua istituzione ha coinvolto oltre 2.500 imprese. Le imprese p",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "dateEvidence": "html:press-release-header"
+    },
     {
       "title": "ETS, ORSINI: BENE L’ITALIA A BRUXELLES, ORA UNA RIFORMA A TUTELA DELL’INDUSTRIA",
       "url": "https://www.confindustria.it/comunicati-stampa/ets-orsini-bene-litalia-a-bruxelles-ora-una-riforma-a-tutela-dellindustria",
@@ -49,6 +56,10 @@
       "status": 200
     },
     {
+      "url": "https://www.confindustria.it/comunicati-stampa/ricerca-e-sviluppo-confindustria-premia-12-campioni-dellinnovazione-industriale",
+      "status": 200
+    },
+    {
       "url": "https://www.confindustria.it/comunicati-stampa/ets-orsini-bene-litalia-a-bruxelles-ora-una-riforma-a-tutela-dellindustria",
       "status": 200
     },
@@ -67,16 +78,12 @@
     {
       "url": "https://www.confindustria.it/comunicati-stampa/pmi-day-2026-la-crescita-del-paese-parte-dai-giovani",
       "status": 200
-    },
-    {
-      "url": "https://www.confindustria.it/comunicati-stampa/underwater-confindustria-e-fondazione-polo-nazionale-della-dimensione-subacquea-firmano-intesa-per-rafforzare-la-filiera-italiana",
-      "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "message": "5 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.confindustria.it/comunicati-stampa",
-  "durationSeconds": 4.57
+  "durationSeconds": 5.08
 }

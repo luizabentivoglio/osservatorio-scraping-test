@@ -4,31 +4,220 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-15T14:29:05.672947Z",
+  "collectedAt": "2026-12-16T07:12:56.010727Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
     {
-      "title": "Skf cede Automotive Seals: in Italia coinvolti 560 addetti tra Asti, Torino e Varese",
-      "url": "https://www.lastampa.it/economia/2026/12/15/news/skf_accordo_cessione_automotive_seals-15828411/",
-      "excerpt": "L'attività proseguirà il percorso di sviluppo sotto la proprietà di Ecco Group. Chiusura prevista nei primi sei mesi del 2027",
-      "publishedAt": "2026-12-15T12:03:00Z",
+      "title": "È disgelo tra Europa e Israele, verso il ritiro delle sanzioni. Kallas a Ramallah: ora le elezioni",
+      "url": "https://www.lastampa.it/esteri/2026/12/16/news/europa_israele_sanzioni_cisgiordania-15828933/",
+      "excerpt": "L’Alta rappresentate dell’Ue a Gerusalemme. Il ministro Lapid sulle violenze dei coloni e sulla tragedia di Gaza: “Avete ragione”",
+      "publishedAt": "2026-12-16T03:01:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Milano, rapina in casa da un milione: imprenditori legati. Allarme della tata, fuga in Tangenziale",
+      "title": "Appendino: “Il no alle armi all’Ucraina è la nostra linea rossa. Decidano le primarie”",
+      "url": "https://www.lastampa.it/politica/2026/12/16/news/appendino_il_no_alle_armi_all_ucraina_e_la_nostra_linea_rossa_decidano_le_primarie-15828903/",
+      "excerpt": "L’ex sindaca di Torino: “Discontinuità rispetto a Lo Russo”",
+      "publishedAt": "2026-12-16T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "MrBeast al Colosseo, ma la cultura è un’infrastruttura: proteggiamola dalle svendite agli youtuber",
+      "url": "https://www.lastampa.it/cultura/2026/12/16/news/la_cultura_e_un_infrastruttura_impariamo_a_proteggerlasenza_svendite_agli_youtuber-15828582/",
+      "excerpt": "Le “nostre bellezze” sempre più richieste per scenografie, set, pubblicità e grandi eventi. Il saggio di Ghia, “Governare l’immaginario” è una risposta perfetta al caso di MrBeast al Colosseo",
+      "publishedAt": "2026-12-16T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Quel mitico Sanremo del 1997 a casa di Luca (cari Jalisse, attenti a cosa desiderate)",
+      "url": "https://www.lastampa.it/rubriche/2026/12/16/news/quel_mitico_sanremo_del_1997_a_casa_di_luca_cari_jalisse_attenti_a_cosa_desiderate-15828510/",
+      "excerpt": "A riascoltarlo oggi, il Festival di Sanremo del 1997 è stato uno dei più belli degli ultimi trent’anni. Alla fine è passato alla storia fondamentalmente per la vittoria dei Jalisse, ma ...",
+      "publishedAt": "2026-12-16T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dai dinosauri alla Faina dei “Miei stupidi intenti”: cinque cose da fare nel weekend",
+      "url": "https://www.lastampa.it/torino/rubriche/fuori-programma/2026/12/16/news/cosa_fare_dinosauri_faina_paese_natale-15828746/",
+      "excerpt": "Cinque cose da fare nel weekend del 19 dicembre",
+      "publishedAt": "2026-12-16T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Un balzo nella esplorazione dei nostri neuroni di scorta",
+      "url": "https://www.lastampa.it/speciale/scienza/il-cielo/2026/12/16/news/un_balzo_nella_esplorazione_dei_nostri_neuroni_di_scorta-15828072/",
+      "excerpt": "Il gruppo di neuroscienziati guidato a Torino da Luca Bonfanti sta scoprendo il ruolo di cellule cerebrali “immature” che si attivano in condizioni di stress. Forse aiuteranno a contrastare malattie come Alzheimer e Parkinson",
+      "publishedAt": "2026-12-16T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dal Cenacolo di Leonardo a Pompei, perché nel 2027 i musei costano fino al 67% in più",
+      "url": "https://www.lastampa.it/cronaca/2026/12/16/news/cenacolo_leonardo_pompei_2027_museo_costa_fino_67_in_piu-15828939/",
+      "excerpt": "Il ministero: da noi linee guida, prezzi decisi dai singoli direttori. L’esperto: «Inflazione e spese fisse molto alte»",
+      "publishedAt": "2026-12-16T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Lapo Elkann: una casa rifugio per le donne vittime di violenza",
+      "url": "https://www.lastampa.it/economia/speciali/la-stampa-per-voi/2026/12/16/news/lapo_elkann_a_novara_un_rifugio_per_le_donne_vittime_di_violenza-15828957/",
+      "excerpt": "Presentato il primo progetto in Italia della Fondazione Laps",
+      "publishedAt": "2026-12-16T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Minaccia la ex: “Finisci su una sedia a rotelle”. I pm: “Condannate Omar Favaro a 7 anni”",
+      "url": "https://www.lastampa.it/torino/2026/12/16/news/minaccia_la_ex_finisci_su_una_sedia_a_rotelle_i_pm_condannate_omar_favaro_a_7_anni-15828961/",
+      "excerpt": "Processo nei confronti dell’assassino di Novi Ligure per maltrattamenti e violenza sessuale",
+      "publishedAt": "2026-12-16T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Indagine su chi spiava Malagò in Figc. E lui pensa al Coni per la rivincita",
+      "url": "https://www.lastampa.it/sport/2026/12/16/news/figc_malago_cimici_indagine-15828989/",
+      "excerpt": "Due “cimici” trovate nell’ufficio presidenziale in tempi diversi: la Procura di Roma è in azione. L’ex commissario riparte come membro del Cio e punta su Bianchedi per spodestare Buonfiglio",
+      "publishedAt": "2026-12-16T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Da Palazzo Madama a Casa Agnelli: l’ultimo giorno della Ditta Dosio, corniciai a Torino per 178 anni",
+      "url": "https://www.lastampa.it/torino/2026/12/16/news/ultimo_giorno_ditta_dosio_corniceria-15828927/",
+      "excerpt": "Le serrande di via XX Settembre si abbassano per sempre con un brindisi di saluto: «Siamo parte della storia della città»",
+      "publishedAt": "2026-12-16T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "“Così faccio rivivere i dinosauri”: a Torino il mago di Jurassic World",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/16/news/a_torino_il_mago_di_jurassic_world_cosi_faccio_rivivere_i_dinosauri-15828947/",
+      "excerpt": "Lo specialista degli effetti Glen McIntosh ospite alla Mole per la mostra sugli animali divenuti star dello schermo",
+      "publishedAt": "2026-12-16T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Alessandra Mastronardi: “Il ministero dell’amore va in crisi, quante risate sul set con Pif”",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/16/news/alessandra_mastronardi_il_ministero_dell_amore_va_in_crisi_quante_risate_sul_set_con_pif-15828815/",
+      "excerpt": "L’attrice protagonista su Prime della nuova commedia degli autori di “Boris”",
+      "publishedAt": "2026-12-16T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Carramba, che vita! Raffaella in mostra",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/16/news/carramba_che_vita_raffaella_in_mostra-15828786/",
+      "excerpt": "A Roma un’esposizione con costumi, foto, documenti, e le lettere private di Andreotti, Morandi, Zero",
+      "publishedAt": "2026-12-16T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "I nuovi collegamenti da Nord a Sud previsti da Ferrovie dello Stato: la mappa e le date",
+      "url": "https://www.lastampa.it/economia/2026/12/16/news/i_nuovi_collegamenti_da_nord_a_sud_previsti_da_ferrovie_dello_stato_la_mappa_e_le_date-15828655/",
+      "excerpt": "Dalla Brescia–Verona–Vicenza alla Napoli–Bari, passando per il Terzo Valico e la nuova stazione di Firenze Belfiore: le principali opere del piano 2027-2031 e le scadenze previste",
+      "publishedAt": "2026-12-16T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "In Piemonte 141 Comuni “rifiuti free”. Ma a Torino è allarme per la differenziata",
+      "url": "https://www.lastampa.it/torino/2026/12/16/news/raccolta_differenziata_piemonte_comuni_rifiuti_free_legambiente-15828907/",
+      "excerpt": "Legambiente svela i dati delle città più virtuose. Bilancio in chiaroscuro: «Gli obiettivi regionali della raccolta sono lontani»",
+      "publishedAt": "2026-12-16T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Franco Zangari ucciso al Manhattan di Torino, il figlio Giuseppe: “Il pub resterà una famiglia”",
+      "url": "https://www.lastampa.it/torino/2026/12/16/news/zangari_ucciso_manhattan_pub_riapre-15828812/",
+      "excerpt": "Pronto a riaprire il locale di Torino dov’è avvenuto l’omicidio: «Riapriamo per noi, per i dipendenti e per chi ha voluto bene a mio padre»",
+      "publishedAt": "2026-12-16T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Condono, ritocchi alle pensioni, bonus mamme e Tfr: tutte le misure nella manovra",
+      "url": "https://www.lastampa.it/economia/2026/12/16/news/manovra_condono_pensioni_bonus_mamme_tfr-15828919/",
+      "excerpt": "Stop a FdI che voleva ampliare le maglie della sanatoria. I proprietari in media dovranno sborsare duemila euro in più",
+      "publishedAt": "2026-12-15T22:30:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Elsa Fornero: “Sulle pensioni un intervento senza visione, porterà solo ad assegni più bassi”",
+      "url": "https://www.lastampa.it/economia/2026/12/16/news/elsa_fornero_e_un_intervento_senza_visione_portera_ad_assegni_piu_bassi-15828924/",
+      "excerpt": "L’ex ministra: per aiutare il Paese bisogna creare lavoro, non favorire l’uscita",
+      "publishedAt": "2026-12-15T22:30:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Imu, oggi ultimo giorno per pagare: le regole e le sanzioni per chi non rispetta la scadenza",
+      "url": "https://www.lastampa.it/tuttosoldi/2026/12/16/news/imu_saldo_2026_scadenza_pagamento_sanzioni-15828423/",
+      "excerpt": "Cosa succede anche per la Tari: i ritardi nei pagamenti implicano multe e interessi",
+      "publishedAt": "2026-12-15T22:30:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Missili russi su Kiev durante il G20: 7 morti. Zelensky: “Se Putin si ferma, io lascio”",
+      "url": "https://www.lastampa.it/esteri/2026/12/16/diretta/guerra_russia_ucraina_news_oggi-15828992/",
+      "excerpt": "Zelensky oggi a Parigi. Scambio di prigionieri tra Mosca e Kiev, è il più numeroso dal 2022",
+      "publishedAt": "2026-12-15T22:02:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Incidente domestico a Ozzano Monferrato, morto un bambino di 8 anni",
+      "url": "https://www.lastampa.it/alessandria/2026/12/15/news/morto_bambino_8_anni_ozzano_monferrato-15828963/",
+      "excerpt": "L’episodio nel tardo pomeriggio del 15 dicembre, in base alle prime informazioni il piccolo sarebbe stato vittima di un incidente domestico. Le indagini sono in corso, inutile il trasferimento in elisoccorso all’Infantile di Alessandria",
+      "publishedAt": "2026-12-15T21:03:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Meloni sconfessa Trump: “È Putin a non ballare il tango della pace. E avrei invitato Zelensky”",
+      "url": "https://www.lastampa.it/esteri/2026/12/15/news/meloni_sconfessa_trump_e_putin_a_non_ballare_il_tango_della_pace_e_avrei_invitato_zelensky-15828912/",
+      "excerpt": "Un successo di Le Pen e delle destre Ue potrebbe far mancare gli aiuti a Kiev. Ma la Premier rassicura: «Lo dicevano anche di me, non è stato così».",
+      "publishedAt": "2026-12-15T20:05:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La figlia di Meloni (fan di KPop) e il disegno per i coreani",
+      "url": "https://www.lastampa.it/esteri/2026/12/15/news/la_figlia_di_meloni_fan_di_kpop_e_il_disegno_per_i_coreani-15828856/",
+      "excerpt": "La bambina ha scritto al presidente: «Ciao Lee e Kim Hea Kyoung, mi chiamo Ginevra e amo il vostro Paese»",
+      "publishedAt": "2026-12-15T19:22:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La Ducati festeggia i 5 Mondiali. Marquez: “Dall’ultima gara ho dormito solo un paio di notti”",
+      "url": "https://www.lastampa.it/sport/2026/12/15/news/la_ducati_festeggia_i_5_mondiali_marquez_dall_ultima_gara_ho_dormito_solo_un_paio_di_notti-15828725/",
+      "excerpt": "Bologna celebra i record della Rossa, il campione: «Costretto a smettere per il problema alla vista, ora mi serve tempo per capire cosa farò in futuro»",
+      "publishedAt": "2026-12-15T18:02:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Savona, malori al centro commerciale Città sul Mare: nove in ospedale tra cui due bambini",
+      "url": "https://www.lastampa.it/savona/2026/12/15/news/savona_malori_alla_citta_sul_mare_otto_in_ospedale_tra_cui_due_bambini-15828548/",
+      "excerpt": "Una ventina di persone ha accusato un malessere improvviso al centro commerciale di corso Vittorio Veneto. In trecento sono stati fatti evacuare dall’edificio",
+      "publishedAt": "2026-12-15T15:23:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Andrea Ruscica e Maria Sole Barbieri, chi sono gli imprenditori del digitale vittime della rapina",
+      "url": "https://www.lastampa.it/cronaca/2026/12/15/news/rapina_milano_chi_sono_andrea_ruscica_maria_sole_barbieri-15828464/",
+      "excerpt": "Andrea Ruscica è un imprenditore e manager attivo nel settore dell'Information Technology e della trasformazione digitale. Maria Sole Barbieri è una personal trainer certificata, fondatrice e CEO di MSB Training",
+      "publishedAt": "2026-12-15T13:56:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Val Senales, bambino di 11 anni muore in un incidente sulle piste da sci: stava sciando con il padre",
+      "url": "https://www.lastampa.it/cronaca/2026/12/15/news/val_senales_bambino_11_anni_morto_piste_sci-15828467/",
+      "excerpt": "La vittima avrebbe perso il controllo degli sci superando le reti di protezione. Due anni fa, nello stesso comprensorio, perse la vita la sciatrice azzurra Matilde Lorenzi",
+      "publishedAt": "2026-12-15T13:56:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il video choc dell'assalto di Milano: Maria Sole Barbieri aggredita e legata nella palestra di casa",
+      "url": "https://www.lastampa.it/cronaca/2026/12/15/video/rapina_a_milano_il_video_dellassalto_maria_sole_barbieri_aggredita_e_legata_nella_palestra_di_casa-15828445/",
+      "excerpt": "Un'aggressione fulminea mentre la donna di 38 anni si trovava nel locale palestra della sua abitazione in zona San Siro a Milano. Il filmato delle telecamere di sorveglianza privata è stati pubblicato sul profilo Instagram dell'imprenditrice che insieme al marito di 61 anni e ai due figli è stata sequestrata ieri e rap",
+      "publishedAt": "2026-12-15T13:30:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Milano, raid dei rapinatori incappucciati: imprenditori legati in casa insieme ai figli, bottino da 2 milioni",
       "url": "https://www.lastampa.it/cronaca/2026/12/15/news/milano_rapina_in_casa_coppia_imprenditori_sequestrata-15828398/",
-      "excerpt": "È successo in una villa nella zona di San Siro, a Milano",
+      "excerpt": "Colpo milionario in una villa di Milano. Vittime un manager e la moglie influencer. Ora è caccia al commando",
       "publishedAt": "2026-12-15T11:44:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Strage di Pioltello, confermata l’assoluzione per gli ex vertici di Rfi",
-      "url": "https://www.lastampa.it/cronaca/2026/12/15/news/strage_pioltello_sentenza_appello_assoluzioni_capo_manutentori-15828355/",
-      "excerpt": "La Corte d’Appello di Milano ha confermato le assoluzioni dell’ex amministratore delegato di Rfi Maurizio Gentile e degli ex dirigenti Umberto Lebruto e Vincenzo Macello",
-      "publishedAt": "2026-12-15T11:04:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -46,41 +235,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Papa Leone XIV contro l’IA militare: “Accelera i conflitti e riduce le valutazioni umane”",
-      "url": "https://www.lastampa.it/cronaca/2026/12/15/news/papa_leone_xiv_ai_militare_giornata_mondiale_pace_2027-15828308/",
-      "excerpt": "Mentre il G20 a Miami delinea i nuovi scenari globali tra rivoluzioni tecnologiche e guerre da fermare il Papa lancia il suo appello per la 60° Giornata Mondiale della Pace che si celebrerà il 1° gennaio 2027 sul tema: “Disarmare la tecnica, servire la pace. La politica come responsabilità preventiva”",
-      "publishedAt": "2026-12-15T10:13:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Taranto, il clan famigliare contro l’anziana uccisa e chiusa nella botola: indagate figlia e nipote",
-      "url": "https://www.lastampa.it/cronaca/2026/12/15/news/taranto_omicidio_antonia_prete_tre_indagati_figlia_vittima-15828293/",
-      "excerpt": "Salgono così a tre le persone coinvolte nell’inchiesta: oltre alla donna, sono indagati sua figlia minorenne, nipote dell’anziana, e il fidanzato di quest’ultima",
-      "publishedAt": "2026-12-15T09:56:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Mattarella: “L’aggressione russa a Kiev minaccia il futuro dell’Europa, rischio escalation”",
-      "url": "https://www.lastampa.it/esteri/2026/12/15/news/mattarella_ambasciatori_roma_ue_ucraina_politica-15828270/",
-      "excerpt": "Il presidente della Repubblica alla Conferenza della Farnesina: «Il diritto internazionale è una premessa agli ordinamenti nazionali e non un accessorio»",
-      "publishedAt": "2026-12-15T09:23:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Germania, l’AfD annuncia: “Subito un ufficio remigrazione in Sassonia-Anhalt”",
-      "url": "https://www.lastampa.it/esteri/2026/12/15/news/germania_afd_ufficio_remigrazione_sassonia_anhalt-15828267/",
-      "excerpt": "Il leader di estrema destra Siegmund: «Vogliamo combattere l’immigrazione illegale». Lavoro obbligatorio per i richiedenti asilo, stretta sull’immigrazione irregolare e meno vincoli burocratici per le imprese: ecco i dettagli del piano",
-      "publishedAt": "2026-12-15T09:20:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Cimici nell’ufficio di Malagò in Figc: la Procura di Roma indaga per intercettazioni illecite",
-      "url": "https://www.lastampa.it/sport/2026/12/15/news/figc_cimici_ufficio_malago_indagine_procura_roma-15828264/",
-      "excerpt": "Il procedimento è al momento contro ignoti",
-      "publishedAt": "2026-12-15T09:14:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Sfreccia sul marciapiede in bici elettrica e rischia di travolgere un passeggino",
       "url": "https://www.lastampa.it/vercelli/2026/12/15/video/vercelli_bici_elettrica_sfiora_passeggino-15828261/",
       "excerpt": "Sfreccia sul marciapiede in sella a una bicicletta elettrica, facendo lo slalom tra adulti e bambini e rischiando di travolgere un passeggino. Succede a Vercelli, in corso Gastaldi, a pochi metri dalla stazione ferroviaria. A immortalare la scena sono state le telecamere di sorveglianza della pizzeria Acquapazza. A ris",
@@ -88,87 +242,17 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Lo Russo: “Presto piazza Carlo Felice senza auto, Torino merita un centro pedonale”",
-      "url": "https://www.lastampa.it/torino/2026/12/15/news/piazza_carlo_felice_pedonale_lo_russo-15828250/",
-      "excerpt": "Dopo la nuova via Roma, il sindaco ribadisce l’impegno per aumentare le zone off limits per le auto. Ospedali, «accelerare i tempi da Pellerina a Parco della Salute»",
-      "publishedAt": "2026-12-15T09:01:00Z",
+      "title": "La Juve sprofonda, ma Spalletti (per ora) non si tocca. E i tifosi invocano Conte",
+      "url": "https://www.lastampa.it/sport/2026/12/15/news/juve_spalletti_confermato_che_succede-15828253/",
+      "excerpt": "La dirigenza bianconera delusa e arrabbiata, per ora però sono esclusi ribaltoni. In giornata nuovi confronti con tecnico e squadra, non si esclude il ritiro fino alla partita di Roma",
+      "publishedAt": "2026-12-15T09:05:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "“La sfida globale del riso made in Vercelli. Più qualità e innovazione per competere”",
-      "url": "https://www.lastampa.it/economia/speciali/coltivare-il-futuro/2026/12/15/news/la_sfida_globale_del_riso_made_in_vercelli_piu_qualita_e_innovazione_per_competere-15828248/",
-      "excerpt": "Dagli Usa alla Malesia, metà del fatturato di Acquerello arriva dall’estero. L’ultima novità è il chicco invecchiato 8 anni",
-      "publishedAt": "2026-12-15T08:51:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "\"Ho 70 anni\": l'agente la colpisce ripetutamente col teaser, poi la donna crolla a terra",
-      "url": "https://www.lastampa.it/esteri/2026/12/15/video/ho_70_anni_lagente_la_colpisce_ripetutamente_col_teaser_poi_la_donna_crolla_a_terra-15828240/",
-      "excerpt": "Un controllo stradale finito con una donna a terra che fatica a respirare. È accaduto a Howe, in Oklahoma, dove l’agente Logan Ester ha usato spray al peperoncino e ripetutamente il taser contro Linda Mattox, 70 anni, fermata per un presunto eccesso di velocità e con la patente sospesa. \"Lasciatemi chiamare mio figlio\"",
-      "publishedAt": "2026-12-15T08:40:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Dopo Starlink spento in Ucraina, sorrisi e affettuosità tra Musk e Lavrov alla cena a Mar-a-Lago",
-      "url": "https://www.lastampa.it/esteri/2026/12/15/news/dopo_il_caso_starlink_spento_in_ucraina_sorrisi_e_affettuosita_tra_musk_e_lavrov_alla_cena_a_miami-15828205/",
-      "excerpt": "Un tavolino appartato di Mar-a-Lago. In cordialità e simpatia con il ministro degli Esteri russo anche il suo omologo americano Marco Rubio, l’inviato di Trump per le trattative con Mosca, Steve Witkoff. E Shivon Zilis, un’alta dirigente di Neuralink e madre di quattro dei figli di Musk",
-      "publishedAt": "2026-12-15T08:18:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Tre fratelli e la cascina sopra le colline: ecco la riscossa dell’olio piemontese",
-      "url": "https://www.lastampa.it/economia/speciali/coltivare-il-futuro/2026/12/15/news/tre_fratelli_e_la_cascina_sopra_le_colline_ecco_la_riscossa_dell_olio_piemontese-15828197/",
-      "excerpt": "L’azienda Santa Caterina conta duemila piante su sei ettari e punta a produrre fino a seimila litri all’anno",
-      "publishedAt": "2026-12-15T08:01:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Trump-Xi Jinping, incontri record: perché si vedono così spesso",
-      "url": "https://www.lastampa.it/esteri/2026/12/15/news/trump_xi_jinping_record_incontri_bilaterali_usa_cina-15828190/",
-      "excerpt": "Su Taiwan e dintorni la Cina spera di ottenere da Trump quel che difficilmente otterrebbe da un altro presidente americano, in attesa del XXI congresso del Partito comunista",
-      "publishedAt": "2026-12-15T07:57:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Condono edilizio, ecco il testo finale: chi può accedere alla sanatoria e quanto costa",
-      "url": "https://www.lastampa.it/economia/2026/12/15/news/condono_edilizio_vecchie_pratiche_sanatoria_requisiti_costi-15828153/",
-      "excerpt": "Si riaprono le vecchie pratiche del 1985, 1994 e 2003. Domande entro il 31 dicembre 2027, contributo medio di 2 mila euro e silenzio-assenso dopo 12 o 24 mesi, salvo cause ostative",
-      "publishedAt": "2026-12-15T07:38:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "G20 a Miami, alla cena di gala Trump stupisce tutti con granchio reale e branzino in salsa bordolese",
-      "url": "https://www.lastampa.it/sapore/2026/12/15/news/g20_miami_menu_cena_gala_trump_granchio_reale_branzino-15828062/",
-      "excerpt": "A Mar-a-Lago ingredienti della cucina americana con tecniche francesi: così TheDonald sorprende a tavola i big della terra",
-      "publishedAt": "2026-12-15T07:06:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Pensioni, Quota 64 entra in manovra: chi potrà uscire dal lavoro in anticipo e da quando",
+      "title": "Pensioni, arriva Quota 64: chi potrà uscire dal lavoro in anticipo e con quali costi. Le simulazioni",
       "url": "https://www.lastampa.it/economia/2026/12/15/news/pensioni_quota_64_manovra_requisiti_da_quando-15828050/",
-      "excerpt": "La misura sarà introdotta in via sperimentale per il 2027: richiesti 39 anni di contributi per gli uomini e 38 per le donne. Domande entro il 30 aprile, prime uscite dal 1° maggio. Assegni ridotti anche del 20%",
+      "excerpt": "La misura sarà introdotta in via sperimentale per il 2027: richiesti 39 anni di contributi per gli uomini e 38 per le donne. Domande entro il 30 aprile, prime uscite dal 1° maggio. La Cgil: assegni ridotti del 10-17%",
       "publishedAt": "2026-12-15T07:02:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Firenze, Ken Loach e il progetto delle cargo bike degli operai della Gkn",
-      "url": "https://www.lastampa.it/cronaca/2026/12/15/news/firenze_ken_loach_operai_gkn_progetto_cargo_bike-15828021/",
-      "excerpt": "Dopo il tentativo di chiusura da parte della proprietà nel 2021 e la cassa integrazione, un centinaio di dipendenti della fabbrica sogna la rinascita con delle biciclette speciali",
-      "publishedAt": "2026-12-15T06:38:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il testamento di Warren Buffett: 160 miliardi in beneficenza, l'1% a famiglia e amici",
-      "url": "https://www.lastampa.it/economia/2026/12/15/news/warren_buffett_testamento_eredita_160_miliardi-15828004/",
-      "excerpt": "Quasi 160 miliardi di dollari saranno destinate a organizzazioni benefiche. Alla seconda moglie 100 milioni da investire, ai tre figli 20 milioni ciascuno",
-      "publishedAt": "2026-12-15T06:33:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "È morto Raoni Metuktire, grande difensore dell’Amazzonia: Lula proclama tre giorni di lutto",
-      "url": "https://www.lastampa.it/esteri/2026/12/15/news/raoni_metuktire_leader_indigeno_lula_tre_giorni_lutto-15827993/",
-      "excerpt": "Il capo indigeno del popolo Kayapó aveva 94 anni. Per oltre mezzo secolo si è battuto contro la deforestazione e per i diritti delle popolazioni originarie. La collaborazione con Sting lo portò all’attenzione internazionale",
-      "publishedAt": "2026-12-15T06:20:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -179,115 +263,31 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Merz a muso duro contro Lavrov al G20: la domanda del cancelliere e il sorrisetto del russo",
-      "url": "https://www.lastampa.it/esteri/2026/12/15/video/merz_lavrov_g20_miami_scontro_russia_ucraina_putin_reazione_sorriso-15827967/",
-      "excerpt": "Faccia a faccia al G20 di Miami tra il cancelliere tedesco Friedrich Merz e il ministro degli Esteri russo Sergej Lavrov. Dopo il videointervento di Vladimir Putin, Merz prende la parola e si rivolge direttamente al capo della diplomazia di Mosca: «Quanti soldati russi avete intenzione di sacrificare per questa guerra ",
-      "publishedAt": "2026-12-15T05:56:00Z",
+      "title": "Due dipendenti con la bronchite cronica per aver respirato guano di piccione: condannato il datore di lavoro",
+      "url": "https://www.lastampa.it/vercelli/2026/12/14/news/guano_di_piccione_vercelli_ascensori_malattie_professionali-15827605/",
+      "excerpt": "La giudice lo ha condannato anche al pagamento di provvisionali per 9 e 5 mila euro; assolta come responsabile civile la ditta",
+      "publishedAt": "2026-12-14T16:40:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Merz a Lavrov al G20: “Quanti soldati volete veder morire ancora? Non dite che combattete i nazisti”",
-      "url": "https://www.lastampa.it/esteri/2026/12/15/news/miami_g20_merz_contro_lavrov_soldai_morti_no_nazisti_ucraina-15827953/",
-      "excerpt": "Al vertice dei leader di Miami il duro discorso del cancelliere rivolto al ministro degli Esteri russo. L’imbarazzo dell’uomo di Putin",
-      "publishedAt": "2026-12-15T05:17:00Z",
+      "title": "I tatuaggi rischiano di tradirlo ai controlli russi: veterano ucraino portato in salvo con un drone",
+      "url": "https://www.lastampa.it/esteri/2026/12/14/video/veterano_ucraino_salvato_drone_tatuaggi_controlli_russi-15827429/",
+      "excerpt": "Sospeso a una fune sotto un drone, attraverso il Dnipro: così i militari della 34esima brigata di fanteria di marina ucraina “Borysfen” raccontano di aver evacuato Denys, un ex paracadutista rimasto a Oleshky, nella parte della regione di Kherson occupata dalla Russia. Secondo il portavoce della brigata, l’uomo aveva c",
+      "publishedAt": "2026-12-14T13:30:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "L’Ai di Musk non fa dormire i vicini. Lui alza un muro antirumore di 20 metri",
-      "url": "https://www.lastampa.it/economia/2026/12/15/news/elon_musk_sta_costruendo_un_muro_di_20_metri_contro_il_rumore_dei_suoi_datacenter-15827772/",
-      "excerpt": "In Mississippi una barriera, alta quanto un palazzo di sei piani, proverà a schermare il frastuono della centrale che alimenta i suoi impianti per l’IA. I residenti fanno causa. L’efficacia resta da dimostrare.",
-      "publishedAt": "2026-12-15T04:00:00Z",
+      "title": "“Gesù era un immigrato, Giuseppe sarebbe arrestato dall’Ice”: la predica di Talarico che sfida Trump",
+      "url": "https://www.lastampa.it/esteri/2026/12/14/video/james_talarico_predica_natale_gesu_immigrati_trump_ice_texas-15827373/",
+      "excerpt": "«Non si può celebrare il Natale e perseguitare gli immigrati». James Talarico, senatore democratico eletto in Texas, critica le politiche migratorie dell’amministrazione Trump durante una predica alla Fort Bend Church di Sugar Land, alle porte di Houston. Richiamando il racconto evangelico della fuga in Egitto, immagin",
+      "publishedAt": "2026-12-14T11:31:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Spalletti e il disastro Juve: “Ormai diventa difficile dare spiegazioni”",
-      "url": "https://www.lastampa.it/sport/2026/12/15/news/spalletti_monza__ormai_diventa_difficile_dare_spiegazioni-15827934/",
-      "excerpt": "Il tecnico torna in discussione. Attacca la squadra: «Non riusciamo a mantenere il ritmo partita»",
-      "publishedAt": "2026-12-15T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Jalisse, il mistero di una vittoria che non è mai stata perdonata",
-      "url": "https://www.lastampa.it/plus/rubriche/society/2026/12/15/news/jalisse_vittoria_sanremo_29_anni_esclusione_eurovision-15827601/",
-      "excerpt": "Trent'anni dopo il trionfo di Sanremo e 29 anni di porte sbattute in faccia, Alessandra Drusian e Fabio Ricci sono ancora lì, a inseguire il palco dell'Ariston. Una storia di ostinazione, snobismo e rivincita che oggi conquista anche i social",
-      "publishedAt": "2026-12-15T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Corleone si ribella ai “mafia tour”. Il sindaco: “Multe ai turisti che vanno sulle tombe dei boss”",
-      "url": "https://www.lastampa.it/cronaca/2026/12/14/news/corleone_si_ribella_ai_mafia_tour_il_sindaco_i_turisti_vanno_sulle_tombe_dei_boss_veri-15827575/",
-      "excerpt": "Nell’entroterra palermitano la cittadina che diede il nome al Padrino di Coppola, ospita i sepolcri di Riina, Provenzano, Liggio e Navarra. Ora si pensa ad ammende fino a 500 euro per chi visita quei morti",
-      "publishedAt": "2026-12-15T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Da Schlein e Conte spettacolo indecoroso: abbandonano l’Ucraina per ambizioni personali",
-      "url": "https://www.lastampa.it/politica/2026/12/15/news/calenda_da_schlein_e_conte_spettacolo_indecoroso_abbandonano_l_ucraina_per_ambizioni_personali-15827867/",
-      "excerpt": "Il leader di Azione: «L’ex premier pensa solo a Palazzo Chigi»",
-      "publishedAt": "2026-12-15T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Carlo Galliera, portiere campione del mondo a 17 anni: “Il mio lago lontano e niente discoteche, ma non mi pesa”",
-      "url": "https://www.lastampa.it/verbano-cusio-ossola/2026/12/15/news/carlo_galliera_il_mio_lago_lontano_e_niente_discoteche_non_mi_pesa_e_il_prezzo_di_un_sogno-15827808/",
-      "excerpt": "Il portiere dell’ Under 17 campione del mondo: «Ho lasciato Stresa per giocare nell’Inter, che emozione in Qatar»",
-      "publishedAt": "2026-12-15T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Seghe, coltelli, bisturi, “pinze cavapalle”: la collezione nascosta della chirurgia di guerra",
-      "url": "https://www.lastampa.it/torino/2026/12/15/news/collezione_nascosta_chirurgia_guerra-15827802/",
-      "excerpt": "Al Museo di Anatomia umana oltre 200 strumenti non esposti documentano le guerre ottocentesche in Italia e in Francia",
-      "publishedAt": "2026-12-15T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Torino, abusata a 13 anni nel minimarket: l’aggressore finisce in carcere",
-      "url": "https://www.lastampa.it/torino/2026/12/15/news/torino_abuso_sessuale_13enne_minimarket_cassazione_carcere-15827887/",
-      "excerpt": "La Cassazione dà via libera all’arresto del negoziante indagato per violenza sessuale. La scarcerazione da parte del gip aveva innescato la protesta della premier Meloni",
-      "publishedAt": "2026-12-15T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Tubercolosi, Covid, Hiv: all’Amedeo di Savoia un super laboratorio per lo studio di virus e batteri",
-      "url": "https://www.lastampa.it/torino/2026/12/15/news/amedeo_di_savoia_laboratori_ospedale_comunita-15827788/",
-      "excerpt": "È dotato di apparecchi e sistemi di contenimento. Inaugurati anche la nuova terapia intensiva e l’ospedale di comunità",
-      "publishedAt": "2026-12-15T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Giovane ucciso a Bra, la mamma Naima El Gouz: “Dolore insopportabile, nessuno mi restituirà Momo”",
-      "url": "https://www.lastampa.it/cuneo/2026/12/15/news/giovane_ucciso_a_bra_naima_el_gouz_questo_dolore_e_insopportabile_nessuno_mi_restituira_momo-15827881/",
-      "excerpt": "La madre del giovane accoltellato: «Una ferita che non si può capire»",
-      "publishedAt": "2026-12-15T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il bello impossibile",
-      "url": "https://www.lastampa.it/speciale/cultura/fuoriclasse/2026/12/15/news/il_bello_impossibile-15827038/",
-      "excerpt": "Basta una foto del proprio viso. Pochi secondi e arriva il verdetto: un punteggio (mettiamo 5,8 su 10), un elenco di difetti (simmetria, mascella, inclinazione degli occhi) e un piano a ...",
-      "publishedAt": "2026-12-15T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Come nell’arte giapponese di riparare le ceramiche diamo valore alle crepe",
-      "url": "https://www.lastampa.it/speciale/cultura/fuoriclasse/2026/12/15/news/come_nell_arte_giapponese_di_riparare_le_ceramiche_diamo_valore_alle_crepe-15827231/",
-      "excerpt": "A 17 anni, tra i banchi della quarta superiore, ti accorgi in fretta di quanto sia faticoso inseguire ciò che sembra sempre \"a posto\". Sui social il feed è pieno di immagini ...",
-      "publishedAt": "2026-12-15T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Io e Bart, un legame senza fine: con lui ho imparato a rallentare",
-      "url": "https://www.lastampa.it/speciale/cultura/fuoriclasse/2026/12/15/news/io_e_bart_un_legame_senza_fine_con_lui_ho_imparato_a_rallentare-15827261/",
-      "excerpt": "Io sono un sibling e so bene che dietro ogni parola e ogni gesto di mio fratello c’è un universo intero che chiede solo di essere compreso. Non tutte ...",
-      "publishedAt": "2026-12-15T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Noi scout e un sabato di raccolta: la solidarietà non ha calendario",
-      "url": "https://www.lastampa.it/speciale/cultura/fuoriclasse/2026/12/15/news/noi_scout_e_un_sabato_di_raccolta_la_solidarieta_non_ha_calendario-15827290/",
-      "excerpt": "L’appuntamento è fissato per le 8,30 davanti al centro commerciale, quindi, anche questo sabato, ci siamo svegliati con gli stessi orari della scuola. È nuvoloso e la temperatura è ...",
-      "publishedAt": "2026-12-15T03:00:00Z",
+      "title": "Littizzetto, la letterina a Mentana dopo l’addio a La7: \"Signor Fagnani, che belva si sente?\"",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/14/video/littizzetto_letterina_mentana_dopo_addio_la7-15827288/",
+      "excerpt": "Tra battute e riconoscenza, Luciana Littizzetto dedica la sua letterina a Enrico Mentana nella puntata del 13 dicembre di Che tempo che fa, il programma di Fabio Fazio sul Nove. La comica torinese ripercorre la carriera del giornalista, dalle celebri maratone elettorali alle sfuriate in diretta, rendendo omaggio alla s",
+      "publishedAt": "2026-12-14T08:54:00Z",
       "dateEvidence": "feed:published"
     }
   ],
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.72
+  "durationSeconds": 0.75
 }

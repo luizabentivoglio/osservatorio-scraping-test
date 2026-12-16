@@ -4,12 +4,33 @@
   "sourceId": "regione-lombardia",
   "originUrl": "https://www.regione.lombardia.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-15T14:29:29.721577Z",
+  "collectedAt": "2026-12-16T07:13:16.930908Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lombardianotizie.online/feed/",
   "items": [
+    {
+      "title": "Con Cabina di regia delle acque Lombardia punta su programmazione",
+      "url": "https://www.lombardianotizie.online/cabina-regia-acque-lombardia/",
+      "excerpt": "Sertori: la nuova realtà segnerà per la Regione un deciso cambio di passo Beduschi: le sfide saranno anticipo colturale e Tecniche di evoluzione assistita The post Con Cabina di regia delle acque Lombardia punta su programmazione appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-15T17:52:10Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La prima edizione del Forum della Cucina Tipica Lombarda",
+      "url": "https://www.lombardianotizie.online/forum-cucina-tipica-lombarda/",
+      "excerpt": "Parte il percorso di attuazione della legge regionale The post La prima edizione del Forum della Cucina Tipica Lombarda appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-15T16:37:12Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il bilancio dei controlli dell’operazione Smart sulle strade lombarde",
+      "url": "https://www.lombardianotizie.online/smart-lombardia-bilancio/",
+      "excerpt": "La Russa: prevenzione anche contro il gioco d’azzardo con 494 ispezioni The post Il bilancio dei controlli dell’operazione Smart sulle strade lombarde appeared first on Lombardia Notizie Online .",
+      "publishedAt": "2026-12-15T15:24:21Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "‘Generazione Impresa’, Guidesi a Monza: diamo voce ai protagonisti",
       "url": "https://www.lombardianotizie.online/generazione-impresa-monza/",
@@ -20,15 +41,8 @@
     {
       "title": "Fiera di Lonato del Garda (BS), dal 15 al 17 gennaio la 69ª edizione",
       "url": "https://www.lombardianotizie.online/fiera-lonato-del-garda/",
-      "excerpt": "Beduschi: valorizziamo il territorio. Massari: occasione di promozione The post Fiera di Lonato del Garda (BS), dal 15 al 17 gennaio la 69ª edizione appeared first on Lombardia Notizie Online .",
+      "excerpt": "Beduschi: valorizziamo il territorio; Massari: occasione di promozione The post Fiera di Lonato del Garda (BS), dal 15 al 17 gennaio la 69ª edizione appeared first on Lombardia Notizie Online .",
       "publishedAt": "2026-12-15T13:48:17Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "LNotizie-Foto/Video. Prima edizione del Forum della Cucina Tipica Lombarda, Fontana: valorizziamo patrimonio straordinario per l’economia e l’identità dei territori",
-      "url": "https://www.lombardianotizie.online/forum-cucina-tipica-lombarda/",
-      "excerpt": "Parte il percorso di attuazione della legge regionale che promuove le eccellenze enogastronomiche della Lombardia (LNotizie – Milano, 15 dic) Dai pizzoccheri ai tortelli di zucca, dalla cassoeula ai casoncelli passando per i risotti: la Cucina Tipica Lombarda come elemento culturale e risorsa economica dei territori. U",
-      "publishedAt": "2026-12-15T13:37:12Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -275,20 +289,6 @@
       "excerpt": "Beduschi: obiettivo comune rafforzare l'autoapprovvigionamento The post Tavolo Carne bovina al Masaf sinergico all’azione della Lombardia appeared first on Lombardia Notizie Online .",
       "publishedAt": "2026-12-10T16:43:26Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Ammessi 130 progetti a bando Area Sportiva Giovani su attività outdoor",
-      "url": "https://www.lombardianotizie.online/bando-area-sportiva-giovani/",
-      "excerpt": "Picchi: iniziative utili come leva di socialità e antidoto al degrado The post Ammessi 130 progetti a bando Area Sportiva Giovani su attività outdoor appeared first on Lombardia Notizie Online .",
-      "publishedAt": "2026-12-10T16:02:22Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Regione sostiene i presepi lombardi, 22 i progetti finanziati",
-      "url": "https://www.lombardianotizie.online/finanziamento-progetti-presepi-lombardia/",
-      "excerpt": "Caruso: sosteniamo le comunità che tramandano nostre tradizioni cristiane The post Regione sostiene i presepi lombardi, 22 i progetti finanziati appeared first on Lombardia Notizie Online .",
-      "publishedAt": "2026-12-10T15:28:51Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -306,5 +306,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 6.87
+  "durationSeconds": 7.94
 }

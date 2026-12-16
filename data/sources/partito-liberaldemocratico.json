@@ -4,12 +4,19 @@
   "sourceId": "partito-liberaldemocratico",
   "originUrl": "https://partitoliberaldemocratico.com/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-15T14:29:18.408668Z",
+  "collectedAt": "2026-12-16T07:13:06.584534Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Lettera aperta a sostegno del progetto Liberaldemocratico. Link nelle stories",
+      "url": "https://partitoliberaldemocratico.com/lettera-aperta-a-sostegno-del-progetto-liberaldemocratico-link-nelle-stories/",
+      "excerpt": "Lettera aperta a sostegno del progetto Liberaldemocratico. Link nelle stories Partito Liberaldemocratico",
+      "publishedAt": "2026-12-15T13:04:33Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "La Sterzata Liberale francese sta iniziando, aiutaci a costruirla anche in Itali",
       "url": "https://partitoliberaldemocratico.com/la-sterzata-liberale-francese-sta-iniziando-aiutaci-a-costruirla-anche-in-itali/",
@@ -30,13 +37,6 @@
       "excerpt": "Salutiamo oggi 3 segretari regionali (su 18) e 13 segretari provinciali (su 75) Partito Liberaldemocratico",
       "publishedAt": "2026-12-11T11:50:58Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Cosa proponiamo noi del Partito Liberaldemocratico sulle , per la prossima legis",
-      "url": "https://partitoliberaldemocratico.com/cosa-proponiamo-noi-del-partito-liberaldemocratico-sulle-per-la-prossima-legis/",
-      "excerpt": "Cosa proponiamo noi del Partito Liberaldemocratico sulle , per la prossima legis Partito Liberaldemocratico",
-      "publishedAt": "2026-12-10T08:58:22Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -49,6 +49,10 @@
       "status": 200
     },
     {
+      "url": "https://partitoliberaldemocratico.com/lettera-aperta-a-sostegno-del-progetto-liberaldemocratico-link-nelle-stories/",
+      "status": 200
+    },
+    {
       "url": "https://partitoliberaldemocratico.com/la-sterzata-liberale-francese-sta-iniziando-aiutaci-a-costruirla-anche-in-itali/",
       "status": 200
     },
@@ -58,10 +62,6 @@
     },
     {
       "url": "https://partitoliberaldemocratico.com/salutiamo-oggi-3-segretari-regionali-su-18-e-13-segretari-provinciali-su-75/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/cosa-proponiamo-noi-del-partito-liberaldemocratico-sulle-per-la-prossima-legis/",
       "status": 200
     },
     {
@@ -91,5 +91,5 @@
   "candidateCount": 9,
   "datedCount": 4,
   "listingUrl": "https://partitoliberaldemocratico.com/",
-  "durationSeconds": 3.76
+  "durationSeconds": 3.78
 }

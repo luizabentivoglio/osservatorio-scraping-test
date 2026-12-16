@@ -4,7 +4,7 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-15T14:29:15.851546Z",
+  "collectedAt": "2026-12-16T07:13:04.336423Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
@@ -13,7 +13,7 @@
     {
       "title": "Vertice G20 di Miami",
       "url": "https://www.governo.it/it/articolo/vertice-g20-di-miami/33280",
-      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, partecipa al Vertice dei Capi di Stato e di Governo del G20, che si tiene a Miami il 14 e 15 dicembre, sotto la Presidenza degli Stati Uniti d’America.",
+      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, ha partecipato al Vertice dei Capi di Stato e di Governo del G20, tenutosi a Miami il 14 e 15 dicembre sotto la presidenza degli Stati Uniti d'America.",
       "publishedAt": "2026-12-15T11:56:20Z",
       "dateEvidence": "feed:published"
     },
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.17
+  "durationSeconds": 30.16
 }

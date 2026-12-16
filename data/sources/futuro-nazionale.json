@@ -4,7 +4,7 @@
   "sourceId": "futuro-nazionale",
   "originUrl": "https://futuronazionale.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-15T14:28:54.364156Z",
+  "collectedAt": "2026-12-16T07:12:47.003928Z",
   "status": "error",
   "diagnosticCode": "robots_unavailable",
   "method": "html",
@@ -19,5 +19,5 @@
   "message": "robots.txt non verificabile",
   "httpStatus": null,
   "failedUrl": "https://futuronazionale.it/",
-  "durationSeconds": 0.51
+  "durationSeconds": 0.52
 }

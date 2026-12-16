@@ -4,12 +4,19 @@
   "sourceId": "istituto-bruno-leoni",
   "originUrl": "https://www.brunoleoni.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-15T14:29:02.311209Z",
+  "collectedAt": "2026-12-16T07:12:52.646372Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "La gestione pubblica è un’autostrada verso l’inferno",
+      "url": "https://www.brunoleoni.it/la-gestione-pubblica-e-unautostrada-verso-linferno/",
+      "excerpt": "Il governo nazionale e quelli regionali dovrebbero prendersi una pausa di riflessione",
+      "publishedAt": "2026-12-15T21:13:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Anche la Bce aumenterà i tassi",
       "url": "https://www.brunoleoni.it/anche-la-bce-aumentera-i-tassi/",
@@ -46,7 +53,7 @@
       "status": 200
     },
     {
-      "url": "https://www.brunoleoni.it/patrimoniale-la-paghera-anche-stavolta-il-ceto-medio/",
+      "url": "https://www.brunoleoni.it/la-gestione-pubblica-e-unautostrada-verso-linferno/",
       "status": 200
     },
     {
@@ -66,7 +73,7 @@
       "status": 200
     }
   ],
-  "message": "3 notizie recenti con data verificata; copertura parziale.",
+  "message": "4 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.brunoleoni.it/articoli/",
@@ -78,5 +85,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.brunoleoni.it/",
-  "durationSeconds": 6.09
+  "durationSeconds": 6.01
 }

@@ -4,7 +4,7 @@
   "sourceId": "pagella-politica",
   "originUrl": "https://pagellapolitica.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-15T14:29:15.545067Z",
+  "collectedAt": "2026-12-16T07:13:04.325422Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -25,6 +25,20 @@
       "dateEvidence": "html:post-date"
     },
     {
+      "title": "L’intelligenza artificiale di Fratelli d’Italia mette in discussione i risultati del governo",
+      "url": "https://pagellapolitica.it/articoli/intelligenza-artificiale-fratelli-italia-sirio",
+      "excerpt": "Il partito di Meloni ha presentato Sirio, un assistente AI per «smontare la propaganda dell’opposizione», ma...",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
+      "title": "Tra AfD e la destra italiana non è tutto rose e fiori",
+      "url": "https://pagellapolitica.it/articoli/rapporti-destra-italiana-afd",
+      "excerpt": "Tra vecchie alleanze e prese di distanza, i recenti risultati del partito tedesco hanno fatto riemergere le...",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
       "title": "A che punto siamo con il divieto dei social per i minori",
       "url": "https://pagellapolitica.it/articoli/italia-divieto-social-minori",
       "excerpt": "Nel nuovo decreto “Sicurezza” ci sono norme sull’uso dei social per i giovani e anche l’UE sta discutendo nuove...",
@@ -35,20 +49,6 @@
       "title": "Le comunicazioni di Meloni in Parlamento alla prova del fact-checking",
       "url": "https://pagellapolitica.it/articoli/comunicazioni-meloni-parlamento-fact-checking",
       "excerpt": "Dal nuovo bilancio europeo all’immigrazione, abbiamo verificato nove dichiarazioni della presidente del Consiglio...",
-      "publishedAt": "2026-12-10T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Conte sbaglia: non tutti i Paesi europei hanno abolito la patrimoniale",
-      "url": "https://pagellapolitica.it/articoli/conte-patrimoniale-paesi-ue",
-      "excerpt": "Diversi Stati l’hanno cancellata negli ultimi decenni, ma altri continuano ad applicarla. E l’Ungheria ha appena...",
-      "publishedAt": "2026-12-10T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Tutte le volte che il centrosinistra ha proposto di introdurre il congedo paritario",
-      "url": "https://pagellapolitica.it/articoli/proposte-centrosinistra-congedo-paritario",
-      "excerpt": "Dall’insediamento del governo Meloni all’ultima legge di Bilancio, i partiti di opposizione hanno presentato almeno...",
       "publishedAt": "2026-12-10T00:00:00Z",
       "dateEvidence": "html:post-date"
     }
@@ -71,19 +71,19 @@
       "status": 200
     },
     {
+      "url": "https://pagellapolitica.it/articoli/intelligenza-artificiale-fratelli-italia-sirio",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/rapporti-destra-italiana-afd",
+      "status": 200
+    },
+    {
       "url": "https://pagellapolitica.it/articoli/italia-divieto-social-minori",
       "status": 200
     },
     {
       "url": "https://pagellapolitica.it/articoli/comunicazioni-meloni-parlamento-fact-checking",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/conte-patrimoniale-paesi-ue",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/proposte-centrosinistra-congedo-paritario",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 6,
   "datedCount": 6,
   "listingUrl": "https://pagellapolitica.it/articoli",
-  "durationSeconds": 8.73
+  "durationSeconds": 7.25
 }

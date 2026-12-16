@@ -4,118 +4,12 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-15T14:29:01.598734Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "rss",
-  "feedUrl": "https://www.ilnotiziario.net/feed/",
-  "items": [
-    {
-      "title": "Cormano, il parco Borrelli si prepara a cambiare volto, in arrivo nuovi spazi sportivi",
-      "url": "https://www.ilnotiziario.net/cormano-il-parco-borrelli-si-prepara-a-cambiare-volto-in-arrivo-nuovi-spazi-sportivi/",
-      "excerpt": "Cormano, il parco Borrelli si prepara a cambiare volto, in arrivo nuovi spazi sportivi Un piccolo campetto da calcio, con tanto...",
-      "publishedAt": "2026-12-15T12:52:29Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Varedo, intrusione in un Suv nella notte, un arresto",
-      "url": "https://www.ilnotiziario.net/varedo-intrusione-in-un-suv-nella-notte-un-arresto/",
-      "excerpt": "Varedo, intrusione in un Suv nella notte, un arresto Un allarme nel cuore della notte ha richiamato l’attenzione dei...",
-      "publishedAt": "2026-12-15T07:42:57Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Concorso docenti 2027, oltre 6.100 cattedre in Lombardia: la mappa dei posti da Infanzia a Superiori, scadenze e requisiti",
-      "url": "https://www.ilnotiziario.net/concorso-docenti-2027-oltre-6-100-cattedre-in-lombardia-la-mappa-dei-posti-da-infanzia-a-superiori-scadenze-e-requisiti/",
-      "excerpt": "È la Lombardia a fare la parte del leone nel nuovo concorso ordinario per docenti 2027 bandito dal Ministero...",
-      "publishedAt": "2026-12-15T07:03:13Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Sciopero e serrata aziendale, supermercati Carrefour chiusi il 23 e 24 dicembre a Saronno, Limbiate e Paderno Dugnano",
-      "url": "https://www.ilnotiziario.net/sciopero-carrefour-saronno-limbiate-paderno/",
-      "excerpt": "Sarà una vigilia di Natale complicata per la spesa alimentare nell’area tra il Saronnese, la Brianza e il Nord Milano. I...",
-      "publishedAt": "2026-12-15T06:50:28Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Paderno Dugnano, allarme truffa via SMS: “Non chiamate quei falsi numeri del Comune”",
-      "url": "https://www.ilnotiziario.net/paderno-dugnano-allarme-truffa-via-sms-non-chiamate-quei-falsi-numeri-del-comune/",
-      "excerpt": "A Paderno Dugnano scatta l’allarme contro la truffa via SMS che invita a chiamare numeri strani attribuiti al Comune....",
-      "publishedAt": "2026-12-14T15:02:32Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Rho: Data center, l’Osservatorio ai consiglieri: “Fermate il progetto”",
-      "url": "https://www.ilnotiziario.net/rho-data-center-losservatorio-ai-consiglieri-fermate-il-progetto/",
-      "excerpt": "L’osservatorio data center chiede, tramite un documento protocollato nei giorni scorsi in Comune, l’annullamento del...",
-      "publishedAt": "2026-12-14T14:47:33Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Parco delle Groane, 50 anni di storia, Solaro celebra il suo polmone verde",
-      "url": "https://www.ilnotiziario.net/parco-delle-groane-50-anni-di-storia-solaro-celebra-il-suo-polmone-verde/",
-      "excerpt": "Parco delle Groane, 50 anni di storia, Solaro celebra il suo polmone verde Cinquant’anni di tutela ambientale,...",
-      "publishedAt": "2026-12-14T14:38:18Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Garbagnate, il ricordo di Valentino Colia diventa un dono per i neonati dell’ospedale",
-      "url": "https://www.ilnotiziario.net/garbagnate-il-ricordo-di-valentino-colia-diventa-un-dono-per-i-neonati-dellospedale/",
-      "excerpt": "L’associazione “Vale per sempre”, fondata dai genitori di Valentino, 15enne travolto e ucciso a Garbagnate nel luglio 2023, ha...",
-      "publishedAt": "2026-12-14T13:53:38Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Ospedale San Gerardo di Monza, tecnologia 3D in sala operatoria per un caso ortopedico raro",
-      "url": "https://www.ilnotiziario.net/ospedale-san-gerardo-di-monza-tecnologia-3d-in-sala-operatoria-per-un-caso-ortopedico-raro-2/",
-      "excerpt": "Ospedale San Gerardo di Monza, tecnologia 3D in sala operatoria per un caso ortopedico raro Un grave incidente in montagna aveva...",
-      "publishedAt": "2026-12-14T13:20:54Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Monza, presidio rafforzato nelle aree della movida: scattano due denunce",
-      "url": "https://www.ilnotiziario.net/monza-presidio-rafforzato-nelle-aree-della-movida-scattano-due-denunce/",
-      "excerpt": "Monza, presidio rafforzato nelle aree della movida: scattano due denunce Controlli rafforzati a Monza tra il centro cittadino, la...",
-      "publishedAt": "2026-12-14T09:49:17Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Tentato scippo in un parcheggio a Saronno: donna soccorsa, un uomo denunciato",
-      "url": "https://www.ilnotiziario.net/tentato-scippo-in-un-parcheggio-a-saronno-donna-soccorsa-un-uomo-denunciato/",
-      "excerpt": "Tentato scippo in un parcheggio a Saronno: donna soccorsa, un uomo denunciato Avrebbe cercato di strappare la borsa a una donna,...",
-      "publishedAt": "2026-12-14T08:43:50Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Trenord, con l’orario invernale più fermate per Garbagnate e Cormano-Cusano, torna regolare la linea per Cadorna",
-      "url": "https://www.ilnotiziario.net/trenord-con-lorario-invernale-piu-fermate-per-garbagnate-e-cormano-cusano-torna-regolare-la-linea-per-cadorna/",
-      "excerpt": "Scatta la riorganizzazione del servizio ferroviario suburbano nell’area metropolitana milanese con l’entrata in vigore del...",
-      "publishedAt": "2026-12-14T07:57:13Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Social in down, problemi per Instagram, Facebook e WhatsApp",
-      "url": "https://www.ilnotiziario.net/social-in-down-problemi-per-instagram-facebook-e-whatsapp/",
-      "excerpt": "Mattinata di disservizi per diversi social network. Dalle prime ore di oggi, lunedì 14 dicembre, numerosi utenti stanno...",
-      "publishedAt": "2026-12-14T07:27:59Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Bollate dal Comune indicazioni su come comportarsi con colonie feline, cani e fauna selvatica",
-      "url": "https://www.ilnotiziario.net/bollate-dal-comune-indicazioni-su-come-comportarsi-con-colonie-feline-cani-e-fauna-selvatica/",
-      "excerpt": "Bollate, dalle colonie feline ai cani, fino alla fauna selvatica: dal Comune le indicazioni su come ci si deve comportare. Un...",
-      "publishedAt": "2026-12-13T16:16:10Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Novate, Pole dance: Ilaria, la fragilità diventa danza e vince il titolo",
-      "url": "https://www.ilnotiziario.net/novate-pole-dance-ilaria-la-fragilita-diventa-danza-e-vince-il-titolo/",
-      "excerpt": "Novate, Pole dance: Ilaria, la fragilità diventa danza e vince il titolo. Una coreografia intensa e profondamente personale,...",
-      "publishedAt": "2026-12-13T14:32:05Z",
-      "dateEvidence": "feed:published"
-    }
-  ],
+  "collectedAt": "2026-12-16T07:12:51.950165Z",
+  "status": "blocked",
+  "diagnosticCode": "access_restricted",
+  "method": "html",
+  "feedUrl": null,
+  "items": [],
   "attempts": [
     {
       "url": "https://www.ilnotiziario.net/robots.txt",
@@ -123,9 +17,11 @@
     },
     {
       "url": "https://www.ilnotiziario.net/feed/",
-      "status": 200
+      "status": 403
     }
   ],
-  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.23
+  "message": "HTTP 403: accesso limitato dalla fonte",
+  "httpStatus": 403,
+  "failedUrl": "https://www.ilnotiziario.net/feed/",
+  "durationSeconds": 0.7
 }

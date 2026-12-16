@@ -4,7 +4,7 @@
   "sourceId": "dc-rotondi",
   "originUrl": "https://dcconrotondi.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-15T14:28:46.240866Z",
+  "collectedAt": "2026-12-16T07:12:33.253433Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
@@ -23,13 +23,6 @@
       "excerpt": "Dal sito ilfoglio.it – Leggi l’articolo originale di Riccardo Carlino “Gli ultimi democristiani vogliono fermarmi, ma mi aspettavo la vittoria. Sono pronto a cento passi indietro per riunire i democristiani. Mi piacerebbe portarli a determinare un bis di Giorgia Meloni”, dice il deputato che ricorda: “Per quel simbolo ",
       "publishedAt": "2026-12-02T16:43:11Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "TG1 ore 20.00 del 01.12.2026",
-      "url": "https://dcconrotondi.it/3496/news/tg1-ore-20-00-del-01-12-2026/",
-      "excerpt": "Servizio del TG1 sulla contesa legale sul nome e sul simbolo storico della Democrazia Cristiana",
-      "publishedAt": "2026-12-01T20:56:24Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -47,5 +40,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 15.12
+  "durationSeconds": 14.57
 }

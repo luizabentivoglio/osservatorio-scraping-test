@@ -4,7 +4,7 @@
   "sourceId": "corte-conti",
   "originUrl": "https://www.corteconti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-15T14:28:42.614424Z",
+  "collectedAt": "2026-12-16T07:12:30.590085Z",
   "status": "no_feed",
   "diagnosticCode": "parsing_error",
   "method": "crawl4ai",
@@ -20,7 +20,7 @@
       "status": 200
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=81f5aa11-7ab4-4445-9814-adbd299ee8ef",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=63f2b8b3-979c-41f4-ab88-818ca3e041fa",
       "status": 200
     },
     {
@@ -44,7 +44,7 @@
       "status": 200
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=81f5aa11-7ab4-4445-9814-adbd299ee8ef",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=63f2b8b3-979c-41f4-ab88-818ca3e041fa",
       "status": 200
     },
     {
@@ -71,7 +71,7 @@
   "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
   "candidateSamples": [
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=81f5aa11-7ab4-4445-9814-adbd299ee8ef",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=63f2b8b3-979c-41f4-ab88-818ca3e041fa",
       "title": "11-13/11 CONVEGNO DI STUDI “GIUSTIZIA AL SERVIZIO DEL PAESE - STATO COSTITUZIONALE E ISTITUZIONI DI GARANZIA” Leggi di più",
       "h1": "Corte dei conti",
       "dates": []
@@ -110,5 +110,5 @@
   "candidateCount": 12,
   "datedCount": 0,
   "listingUrl": "https://www.corteconti.it/",
-  "durationSeconds": 4.35
+  "durationSeconds": 4.39
 }

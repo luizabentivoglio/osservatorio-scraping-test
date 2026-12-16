@@ -4,12 +4,19 @@
   "sourceId": "wwf",
   "originUrl": "https://www.wwf.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-15T14:29:37.593046Z",
+  "collectedAt": "2026-12-16T07:13:24.874310Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Nuove banconote euro, la natura diventa simbolo dell’Europa",
+      "url": "https://www.wwf.it/pandanews/wwf-life/nuove-banconote-euro-la-natura-diventa-simbolo-delleuropa/",
+      "excerpt": "Tutte e sei le specie di uccelli raffigurate sulle future banconote sono presenti nelle Oasi del WWF Italia",
+      "publishedAt": "2026-12-15T14:42:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Il cenone del WWF per fare un regalo anche al Pianeta",
       "url": "https://www.wwf.it/pandanews/ambiente/cenone-wwf-per-il-pianeta/",
@@ -44,13 +51,6 @@
       "excerpt": "Un nuovo record che segnala quanto rapidamente il pianeta stia entrando in una fase di riscaldamento sempre più pericolosa",
       "publishedAt": "2026-12-10T11:46:42Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Crimini di natura: uccelli, lupi e specie protette pagano il prezzo più alto in Italia",
-      "url": "https://www.wwf.it/pandanews/animali/crimini-di-natura-uccelli-lupi-e-specie-protette-pagano-il-prezzo-piu-alto-in-italia/",
-      "excerpt": "In occasione della Giornata internazionale dei Diritti degli Animali, il WWF lancia il nuovo report STOP CRIMINI DI NATURA",
-      "publishedAt": "2026-12-10T10:03:19Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -60,6 +60,10 @@
     },
     {
       "url": "https://www.wwf.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/wwf-life/nuove-banconote-euro-la-natura-diventa-simbolo-delleuropa/",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://www.wwf.it/pandanews/clima/novembre-2026-da-record-il-primo-mese-con-una-temperatura-media-oltre-i-2c/",
       "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/crimini-di-natura-uccelli-lupi-e-specie-protette-pagano-il-prezzo-piu-alto-in-italia/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.wwf.it/",
-  "durationSeconds": 5.44
+  "durationSeconds": 4.16
 }

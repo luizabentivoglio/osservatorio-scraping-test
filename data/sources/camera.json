@@ -4,7 +4,7 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-15T14:28:28.305803Z",
+  "collectedAt": "2026-12-16T07:12:17.190869Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -12,44 +12,44 @@
   "items": [
     {
       "title": "Decreti autotrasporto, agricoltura e pesca e Campi Flegrei",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64972",
-      "excerpt": "Alle 14 l'esame del disegno di legge di conversione, con modificazioni, del decreto 23 ottobre 2026...",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65017",
+      "excerpt": "In Aula alle 9,30 le dichiarazioni di voto e la votazione finale del diisegno di legge di convers...",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Rischio idrogeologico, audizione Pecoraro Scanio - Mercoledì alle 8.30 diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64979",
+      "excerpt": "Mercoledì 16 dicembre, alle ore 8.30, presso l’aula del III piano di Palazzo San Macuto, la Commi...",
       "publishedAt": "2026-12-15T00:00:00Z",
       "dateEvidence": "html:publication-label"
     },
     {
-      "title": "Svolgimento di interpellanze e di una interrogazione",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64977",
-      "excerpt": "Nella seduta di martedì 15 dicembre ha avuto luogo lo svolgimento di interpellanze e di una interro...",
+      "title": "Esteri, interrogazioni a risposta immediata – Ministero degli Affari esteri e della Cooperazione internazionale - Mercoledì alle 8.30 diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64978",
+      "excerpt": "Mercoledì 16 dicembre, alle ore 8.30, la Commissione Esteri svolge interrogazioni a risposta immed...",
       "publishedAt": "2026-12-15T00:00:00Z",
       "dateEvidence": "html:publication-label"
     },
     {
-      "title": "Proroga del termine di presentazione di manifestazioni di interesse per la nomina dell'Organismo per la parità",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64959",
-      "excerpt": "Ai sensi dell'articolo 3 del decreto legislativo 7 maggio 2026, n. 91, il Presidente e i quattro com...",
-      "publishedAt": "2026-12-14T00:00:00Z",
+      "title": "Criminalità organizzata, sicurezza e carceri: stato dell'arte e proposte di soluzione - Mercoledì alle 9.30 diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64980",
+      "excerpt": "Mercoledì 16 dicembre, alle ore 9.30, presso la Sala del Refettorio di Palazzo San Macuto si svolge...",
+      "publishedAt": "2026-12-15T00:00:00Z",
       "dateEvidence": "html:publication-label"
     },
     {
-      "title": "Assemblea ex parlamentari: omaggio ai soci novantenni - Saluto di Mulè",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64968",
-      "excerpt": "Martedì 15 dicembre, alle ore 9.30, presso l'Aula dei Gruppi parlamentari si è svolta l'Assemble...",
-      "publishedAt": "2026-12-14T00:00:00Z",
+      "title": "Premio Luigi Broglio - Mercoledì alle 10 diretta webtv – Messaggio di Fontana",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64981",
+      "excerpt": "Domani, mercoledì 16 dicembre, alle ore 10, presso la Sala della Regina di Montecitorio, si svolge ...",
+      "publishedAt": "2026-12-15T00:00:00Z",
       "dateEvidence": "html:publication-label"
     },
     {
-      "title": "David Rossi, audizione del giornalista David Taddei",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64930",
-      "excerpt": "Martedì 15 dicembre, alle ore 10.30, presso l’aula del IV piano di Palazzo San Macuto, la Commiss...",
-      "publishedAt": "2026-12-14T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Audizioni su codice amministrazione digitale",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64932",
-      "excerpt": "Martedì 15 dicembre, la Commissione Affari costituzionali ha svolto le seguenti audizioni nell’a...",
-      "publishedAt": "2026-12-14T00:00:00Z",
+      "title": "Audizioni su riforma codice protezione civile – Mercoledì e giovedì diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64984",
+      "excerpt": "La Commissione Ambiente svolge le seguenti audizioni nell’ambito dell’esame dello schema di dec...",
+      "publishedAt": "2026-12-15T00:00:00Z",
       "dateEvidence": "html:publication-label"
     }
   ],
@@ -63,27 +63,27 @@
       "status": 200
     },
     {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64972",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65017",
       "status": 200
     },
     {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64977",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64979",
       "status": 200
     },
     {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64959",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64978",
       "status": 200
     },
     {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64968",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64980",
       "status": 200
     },
     {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64930",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64981",
       "status": 200
     },
     {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64932",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-64984",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
-  "durationSeconds": 4.22
+  "durationSeconds": 4.23
 }

@@ -4,20 +4,12 @@
   "sourceId": "forza-italia",
   "originUrl": "https://forzaitalia.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-15T14:28:53.960108Z",
+  "collectedAt": "2026-12-16T07:12:46.109710Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "IL POPOLARISMO È IL FUTURO DELL’EUROPA E DELL’ITALIA",
-      "url": "https://forzaitalia.it/il-popolarismo-e-il-futuro-delleuropa-e-dellitalia/",
-      "excerpt": "Il Popolarismo è il Futuro dell’Europa e dell’Italia (pdf)",
-      "publishedAt": "2026-12-01T16:01:55Z",
-      "dateEvidence": "jsonld:datePublished"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://forzaitalia.it/robots.txt",
@@ -44,7 +36,7 @@
       "status": 200
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "0 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://forzaitalia.it/eventi/consiglionazionale/",
@@ -56,5 +48,5 @@
   "candidateCount": 4,
   "datedCount": 3,
   "listingUrl": "https://forzaitalia.it/",
-  "durationSeconds": 3.2
+  "durationSeconds": 3.25
 }
