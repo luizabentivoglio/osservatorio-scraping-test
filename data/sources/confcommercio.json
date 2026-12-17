@@ -4,7 +4,7 @@
   "sourceId": "confcommercio",
   "originUrl": "https://www.confcommercio.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-17T02:51:28.529281Z",
+  "collectedAt": "2026-12-17T13:49:01.758322Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -62,7 +62,7 @@
       "status": 200
     },
     {
-      "url": "https://www.confcommercio.it/notizie/mercatini-natale",
+      "url": "https://www.confcommercio.it/notizie/imposta-soggiorno",
       "status": 200
     }
   ],
@@ -102,5 +102,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.confcommercio.it/",
-  "durationSeconds": 4.23
+  "durationSeconds": 6.24
 }

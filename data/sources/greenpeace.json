@@ -4,12 +4,19 @@
   "sourceId": "greenpeace",
   "originUrl": "https://www.greenpeace.org/italy/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-17T02:51:46.700843Z",
+  "collectedAt": "2026-12-17T13:49:23.021305Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Cacique Raoni: il custode della foresta che è diventato eterno",
+      "url": "https://www.greenpeace.org/italy/storia/32514/cacique-raoni-il-custode-della-foresta-che-e-diventato-eterno/",
+      "excerpt": "Raoni è stato una delle più importanti figure di riferimento indigene nella storia del Brasile e un punto di riferimento morale a livello mondiale.",
+      "publishedAt": "2026-12-17T08:38:48Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "I nostri maxi pacchi regalo con le immagini di incendi e alluvioni per il governo Meloni: «Chi inquina deve pagare!»",
       "url": "https://www.greenpeace.org/italy/storia/32480/i-nostri-maxi-pacchi-regalo-con-le-immagini-di-incendi-e-alluvioni-per-il-governo-meloni-chi-inquina-deve-pagare/",
@@ -28,6 +35,10 @@
       "status": 200
     },
     {
+      "url": "https://www.greenpeace.org/italy/storia/32514/cacique-raoni-il-custode-della-foresta-che-e-diventato-eterno/",
+      "status": 200
+    },
+    {
       "url": "https://www.greenpeace.org/italy/storia/32480/i-nostri-maxi-pacchi-regalo-con-le-immagini-di-incendi-e-alluvioni-per-il-governo-meloni-chi-inquina-deve-pagare/",
       "status": 200
     },
@@ -37,10 +48,6 @@
     },
     {
       "url": "https://www.greenpeace.org/italy/storia/32432/plastica-e-pesca-minacce-tartarughe-delfini-e-cetacei/",
-      "status": 200
-    },
-    {
-      "url": "https://www.greenpeace.org/italy/storia/32383/gli-allevamenti-intensivi-sono-una-merda-in-azione/",
       "status": 200
     },
     {
@@ -60,7 +67,7 @@
       "status": 200
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "2 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.greenpeace.org/italy/cosa-puoi-fare-tu/firma-le-petizioni/",
@@ -72,5 +79,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.greenpeace.org/italy/",
-  "durationSeconds": 4.69
+  "durationSeconds": 4.66
 }

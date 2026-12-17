@@ -4,12 +4,40 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-17T02:51:51.712263Z",
+  "collectedAt": "2026-12-17T13:49:28.137356Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "Si stava meglio quando si stava peggio",
+      "url": "https://www.ilnotiziario.net/si-stava-meglio-quando-si-stava-peggio/",
+      "excerpt": "Si stava meglio quando si stava peggio. Così diciamo a volte noi che abbiamo una certa età e guardiamo al mondo dei giovani di...",
+      "publishedAt": "2026-12-17T10:04:10Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Spaccio di droga a Seveso, arrestato un 22enne di Seregno con cocaina e hashish",
+      "url": "https://www.ilnotiziario.net/seveso-arrestato-22enne-seregno-spaccio-cocaina-hashish/",
+      "excerpt": "Un controllo notturno del territorio si è concluso con un arresto per spaccio nella tarda serata di sabato 5 dicembre. I...",
+      "publishedAt": "2026-12-17T09:52:28Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Lissone, scambio sospetto davanti a un carabiniere, scatta l’arresto",
+      "url": "https://www.ilnotiziario.net/lissone-scambio-sospetto-davanti-a-un-carabiniere-scatta-larresto/",
+      "excerpt": "Lissone, scambio sospetto davanti a un carabiniere, scatta l’arresto Un controllo nato dall’attenzione di un...",
+      "publishedAt": "2026-12-17T07:55:23Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Nerviano: Ubriaco alla guida alle 9 del mattino e senza revisione",
+      "url": "https://www.ilnotiziario.net/nerviano-ubriaco-alla-guida-alle-9-del-mattino-e-senza-revisione/",
+      "excerpt": "Guida in stato di ebbrezza già alle nove del mattino e due revisioni saltate: è il bilancio del controllo eseguito nella...",
+      "publishedAt": "2026-12-17T07:13:07Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Como, vendeva sui social capi sospettati di contraffazione, oltre 500 articoli sequestrati",
       "url": "https://www.ilnotiziario.net/como-vendeva-sui-social-capi-sospettati-di-contraffazione-oltre-500-articoli-sequestrati/",
@@ -86,34 +114,6 @@
       "excerpt": "È la Lombardia a fare la parte del leone nel nuovo concorso ordinario per docenti 2027 bandito dal Ministero...",
       "publishedAt": "2026-12-15T07:03:13Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Sciopero e serrata aziendale, supermercati Carrefour chiusi il 23 e 24 dicembre a Saronno, Limbiate e Paderno Dugnano",
-      "url": "https://www.ilnotiziario.net/sciopero-carrefour-saronno-limbiate-paderno/",
-      "excerpt": "Sarà una vigilia di Natale complicata per la spesa alimentare nell’area tra il Saronnese, la Brianza e il Nord Milano. I...",
-      "publishedAt": "2026-12-15T06:50:28Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Paderno Dugnano, allarme truffa via SMS: “Non chiamate quei falsi numeri del Comune”",
-      "url": "https://www.ilnotiziario.net/paderno-dugnano-allarme-truffa-via-sms-non-chiamate-quei-falsi-numeri-del-comune/",
-      "excerpt": "A Paderno Dugnano scatta l’allarme contro la truffa via SMS che invita a chiamare numeri strani attribuiti al Comune....",
-      "publishedAt": "2026-12-14T15:02:32Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Rho: Data center, l’Osservatorio ai consiglieri: “Fermate il progetto”",
-      "url": "https://www.ilnotiziario.net/rho-data-center-losservatorio-ai-consiglieri-fermate-il-progetto/",
-      "excerpt": "L’osservatorio data center chiede, tramite un documento protocollato nei giorni scorsi in Comune, l’annullamento del...",
-      "publishedAt": "2026-12-14T14:47:33Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Parco delle Groane, 50 anni di storia, Solaro celebra il suo polmone verde",
-      "url": "https://www.ilnotiziario.net/parco-delle-groane-50-anni-di-storia-solaro-celebra-il-suo-polmone-verde/",
-      "excerpt": "Parco delle Groane, 50 anni di storia, Solaro celebra il suo polmone verde Cinquant’anni di tutela ambientale,...",
-      "publishedAt": "2026-12-14T14:38:18Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.94
+  "durationSeconds": 1.21
 }

@@ -4,12 +4,26 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-17T02:52:04.421582Z",
+  "collectedAt": "2026-12-17T13:49:40.583694Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.governo.it/feed/rss",
   "items": [
+    {
+      "title": "Dipendenze, il Sottosegretario Mantovano in udienza da Papa Leone XIV con una delegazione governativa",
+      "url": "https://www.governo.it/it/articolo/incontro-con-papa-leone-xiv/33311",
+      "excerpt": "Il Sottosegretario alla Presidenza del Consiglio, Alfredo Mantovano, è stato ricevuto questa mattina in udienza da Sua Santità Papa Leone XIV, insieme a una delegazione governativa. Al centro dell'udienza, alla quale hanno partecipato anche gli operatori impegnati nella prevenzione e nel recupero dalla tossicodipendenz",
+      "publishedAt": "2026-12-17T11:00:08Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Avviso procedura selettiva SNA del 17 giugno 2026: elenco dei candidati idonei",
+      "url": "https://www.governo.it/it/articolo/avviso-procedura-selettiva-sna-del-17-giugno-2026-elenco-dei-candidati-idonei/33310",
+      "excerpt": "Pubblicato sul sito InPA, l'elenco relativo ai n. 14 candidati operanti a tempo determinato presso la SNA risultati idonei all’esito della procedura indetta con DSG 17 giugno 2026 per l’assunzione a tempo pieno e indeterminato da inquadrare nella categoria B, posizione economica F3, dei ruoli del personale non dirigenz",
+      "publishedAt": "2026-12-17T09:39:05Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Consiglio europeo del 16 dicembre",
       "url": "https://www.governo.it/it/articolo/consiglio-europeo-del-16-dicembre/33306",
@@ -65,20 +79,6 @@
       "excerpt": "Esprimo il mio cordoglio e quello del Governo italiano per le vittime e la vicinanza ai numerosi feriti causati dalle violente esplosioni avvenute a Barič, in Serbia. Il nostro pensiero va ai familiari delle vittime, alle persone coinvolte e a tutti i soccorritori impegnati senza sosta nelle operazioni di soccorso e as",
       "publishedAt": "2026-12-12T14:17:44Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Comunicato stampa del Consiglio dei Ministri n. 202",
-      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-202/33276",
-      "excerpt": "Il Consiglio dei Ministri si è riunito venerdì 11 dicembre 2026, alle ore 12.29 a Palazzo Chigi, sotto la presidenza del Presidente Giorgia Meloni. Segretario, il Sottosegretario alla Presidenza Alfredo Mantovano. ٠٠٠٠٠",
-      "publishedAt": "2026-12-11T18:13:53Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Consiglio dei Ministri n. 202",
-      "url": "https://www.governo.it/it/articolo/consiglio-dei-ministri-n-202/33274",
-      "excerpt": "Si è svolta, a Palazzo Chigi, la riunione del Consiglio dei Ministri. Nel comunicato stampa i provvedimenti approvati.",
-      "publishedAt": "2026-12-11T10:06:37Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.1
+  "durationSeconds": 30.12
 }

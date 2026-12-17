@@ -4,12 +4,19 @@
   "sourceId": "oxfam",
   "originUrl": "https://www.oxfamitalia.org/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-17T02:52:00.689599Z",
+  "collectedAt": "2026-12-17T13:49:37.870760Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Acqua potabile: diritto negato per miliardi di persone",
+      "url": "https://www.oxfamitalia.org/acqua-potabile-nel-mondo/",
+      "excerpt": "Una persona su quattro non ha acqua potabile sicura. Dove manca, perché e cosa comporta per salute e diritti. I dati e il lavoro di Oxfam.”",
+      "publishedAt": "2026-12-16T07:00:52Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "TRA LE MAGLIE DELL’ACCOGLIENZA",
       "url": "https://www.oxfamitalia.org/tra-le-maglie-dellaccoglienza/",
@@ -49,6 +56,10 @@
       "status": 200
     },
     {
+      "url": "https://www.oxfamitalia.org/acqua-potabile-nel-mondo/",
+      "status": 200
+    },
+    {
       "url": "https://www.oxfamitalia.org/tra-le-maglie-dellaccoglienza/",
       "status": 200
     },
@@ -67,16 +78,12 @@
     {
       "url": "https://www.oxfamitalia.org/la-terra-ci-chiama-il-5-dicembre-scendiamo-in-piazza/",
       "status": 200
-    },
-    {
-      "url": "https://www.oxfamitalia.org/violenza-di-genere/",
-      "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "message": "5 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 8,
   "datedCount": 6,
   "listingUrl": "https://www.oxfamitalia.org/news/",
-  "durationSeconds": 3.88
+  "durationSeconds": 4.82
 }

@@ -4,12 +4,19 @@
   "sourceId": "iai",
   "originUrl": "https://www.iai.it/it",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-17T02:51:47.042839Z",
+  "collectedAt": "2026-12-17T13:49:23.368955Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Non è il momento di tagliare la difesa comune",
+      "url": "https://www.iai.it/it/pubblicazioni/c05/non-e-il-momento-di-tagliare-la-difesa-comune",
+      "excerpt": "Dopo l’invasione russa dell’Ucraina nel 2022, i leader UE riuniti a Versailles concordarono di investire di più nella difesa del continente, puntando anche su capacità militari sviluppate in collaborazione, che nessuno Stato membro potrebbe permettersi da solo.",
+      "publishedAt": "2026-12-17T12:00:00Z",
+      "dateEvidence": "html:publication-time"
+    },
     {
       "title": "The G20’s Make-or-Break Moment",
       "url": "https://www.iai.it/it/pubblicazioni/c05/g20s-make-or-break-moment",
@@ -23,20 +30,6 @@
       "excerpt": "The EU-India FTA and CBAM hit Indian steel. A small tariff goes, a charge of about 23 per cent comes.The first model to run the two together finds no conflict: the EU-India FTA keeps its gains, emissions do not rise.Each policy was assessed on its own.",
       "publishedAt": "2026-12-14T12:00:00Z",
       "dateEvidence": "html:publication-time"
-    },
-    {
-      "title": "Italy and Spain after Sánchez: The Limits of Rapprochement",
-      "url": "https://www.iai.it/it/pubblicazioni/c05/italy-and-spain-after-sanchez-limits-rapprochement",
-      "excerpt": "Spain’s electoral outcome opens up prospects for closer political relations with Italy, given the ideological convergence between Meloni and both Feijóo and Abascal.However, longstanding national priorities that led to tensions between Rome and Madrid in the past will not disappear.In the Med",
-      "publishedAt": "2026-12-03T12:00:00Z",
-      "dateEvidence": "html:publication-time"
-    },
-    {
-      "title": "Buying European in EU Public Procurement",
-      "url": "https://www.iai.it/it/pubblicazioni/c05/buying-european-eu-public-procurement",
-      "excerpt": "The Public Procurement Act and the Industrial Accelerator Act mark a welcome shift: the EU is starting to use public procurement and public funding as tools of industrial policy, with “made in Europe” criteria at their core.However, sector-specific rules survive alongside the new horizontal framework, undermining the c",
-      "publishedAt": "2026-12-03T12:00:00Z",
-      "dateEvidence": "html:publication-time"
     }
   ],
   "attempts": [
@@ -46,6 +39,10 @@
     },
     {
       "url": "https://www.iai.it/it/pubblicazioni/lista/iai-commentaries",
+      "status": 200
+    },
+    {
+      "url": "https://www.iai.it/it/pubblicazioni/c05/non-e-il-momento-di-tagliare-la-difesa-comune",
       "status": 200
     },
     {
@@ -67,16 +64,12 @@
     {
       "url": "https://www.iai.it/it/pubblicazioni/c05/tale-two-shores-eu-uk-reset-between-brexit-and-brejoin",
       "status": 200
-    },
-    {
-      "url": "https://www.iai.it/it/pubblicazioni/c05/blue-tsunami-same-waters-us-foreign-policy-after-midterms",
-      "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "message": "3 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.iai.it/it/pubblicazioni/lista/iai-commentaries",
-  "durationSeconds": 4.94
+  "durationSeconds": 4.81
 }

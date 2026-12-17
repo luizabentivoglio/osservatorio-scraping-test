@@ -4,17 +4,17 @@
   "sourceId": "breaking-italy",
   "originUrl": "https://breakingitaly.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-17T02:51:20.282400Z",
+  "collectedAt": "2026-12-17T13:48:56.008424Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "La Corte penale internazionale ha chiesto aiuto all’Europa",
-      "url": "https://breakingitaly.it/newsletter/la-corte-penale-internazionale-ha-chiesto-aiuto-alleuropa",
-      "excerpt": "La Corte penale internazionale ha chiesto aiuto all’Europa",
-      "publishedAt": "2026-12-16T00:00:00Z",
+      "title": "Israele ha colpito una missione ONU in Siria uccidendo quattro caschi blu",
+      "url": "https://breakingitaly.it/newsletter/israele-ha-colpito-una-missione-onu-in-siria-uccidendo-quattro-caschi-blu",
+      "excerpt": "Israele ha colpito una missione ONU in Siria uccidendo quattro caschi blu",
+      "publishedAt": "2026-12-17T00:00:00Z",
       "dateEvidence": "html:newsletter-publication"
     }
   ],
@@ -32,7 +32,7 @@
       "status": 200
     },
     {
-      "url": "https://breakingitaly.it/newsletter/la-corte-penale-internazionale-ha-chiesto-aiuto-alleuropa",
+      "url": "https://breakingitaly.it/newsletter/israele-ha-colpito-una-missione-onu-in-siria-uccidendo-quattro-caschi-blu",
       "status": 200
     },
     {
@@ -96,5 +96,5 @@
   "candidateCount": 12,
   "datedCount": 1,
   "listingUrl": "https://breakingitaly.it/",
-  "durationSeconds": 5.17
+  "durationSeconds": 5.11
 }

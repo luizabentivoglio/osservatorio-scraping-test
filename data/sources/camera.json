@@ -4,23 +4,37 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-17T02:51:21.616002Z",
+  "collectedAt": "2026-12-17T13:48:56.661388Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "La legge 24/2017: la forza dei princìpi e le prospettive di riforma - Giovedì alle 10 diretta webtv",
+      "title": "Il 19 dicembre la Camera dei deputati dedica il suo Concerto di Natale alla ricerca",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65097",
+      "excerpt": "L'Aula della Camera ospiterà - sabato 19 dicembre alle 17 - il Concerto di Natale per la ricerca, ...",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Decreti Anac e bollette - Legge di bilancio",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65096",
+      "excerpt": "In Aula alle 13.30 le seguenti discussioni generali: disegno di legge di conversione del decreto 6 n...",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "La legge 24/2017: la forza dei princìpi e le prospettive di riforma",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65045",
-      "excerpt": "Giovedì 17 dicembre, alle ore 10, presso la Sala del Refettorio di Palazzo San Macuto si svolge il ...",
+      "excerpt": "Giovedì 17 dicembre, alle ore 10, presso la Sala del Refettorio di Palazzo San Macuto si è svolto...",
       "publishedAt": "2026-12-16T00:00:00Z",
       "dateEvidence": "html:publication-label"
     },
     {
-      "title": "Dopo il Pnrr verso l'Europa 2028 - 2034 - Il futuro della formazione professionale - Giovedì alle 11 diretta webtv - Saluto di Trancassini",
+      "title": "Dopo il Pnrr verso l'Europa 2028 - 2034 - Il futuro della formazione professionale - Saluto di Trancassini",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65041",
-      "excerpt": "Giovedì 17 dicembre, alle ore 11, presso la Sala della Regina di Montecitorio si svolge il convegno...",
+      "excerpt": "Giovedì 17 dicembre, alle ore 11, presso la Sala della Regina di Montecitorio si è svolto il conv...",
       "publishedAt": "2026-12-16T00:00:00Z",
       "dateEvidence": "html:publication-label"
     },
@@ -37,20 +51,6 @@
       "excerpt": "Giovedì 17 dicembre, alle ore 14, presso l’aula del III piano di Palazzo San Macuto, il Comitato ...",
       "publishedAt": "2026-12-16T00:00:00Z",
       "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Scambio di auguri tra Presidente Fontana e Stampa parlamentare - Giovedì alle 15 diretta webtv con lis",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65038",
-      "excerpt": "Giovedì 17 dicembre, alle ore 15, presso l'Aula dei Gruppi parlamentari, si svolge il tradizionale ...",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Wallet europeo, Identità digitale, IA e competenze: semplificare il futuro, valorizzando il ruolo delle Agenzie di Pratiche Amministrative - Giovedì alle 15 diretta webtv",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65044",
-      "excerpt": "Giovedì 17 dicembre, alle ore 15, presso la Sala della Regina di Montecitorio si svolge il convegno...",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "dateEvidence": "html:publication-label"
     }
   ],
   "attempts": [
@@ -60,6 +60,14 @@
     },
     {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65097",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65096",
       "status": 200
     },
     {
@@ -77,14 +85,6 @@
     {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65043",
       "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65038",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65044",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
-  "durationSeconds": 3.98
+  "durationSeconds": 4.15
 }
