@@ -4,7 +4,7 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-16T20:04:52.645463Z",
+  "collectedAt": "2026-12-17T02:52:04.421582Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
@@ -13,7 +13,7 @@
     {
       "title": "Consiglio europeo del 16 dicembre",
       "url": "https://www.governo.it/it/articolo/consiglio-europeo-del-16-dicembre/33306",
-      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, è a Bruxelles per prendere parte al Consiglio europeo.",
+      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, ha partecipato a Bruxelles al Consiglio europeo.",
       "publishedAt": "2026-12-16T17:04:48Z",
       "dateEvidence": "feed:published"
     },
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.19
+  "durationSeconds": 30.1
 }

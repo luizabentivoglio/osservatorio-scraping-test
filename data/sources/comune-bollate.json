@@ -4,7 +4,7 @@
   "sourceId": "comune-bollate",
   "originUrl": "https://comune.bollate.mi.it/it/news",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-16T20:04:09.362746Z",
+  "collectedAt": "2026-12-17T02:51:25.597395Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -46,10 +46,10 @@
       "dateEvidence": "html:news-date-label"
     },
     {
-      "title": "IMU, aggiornamento sulle scadenze",
-      "url": "https://comune.bollate.mi.it/it/news/imu",
+      "title": "Polizia Locale, tre interventi sul territorio",
+      "url": "https://comune.bollate.mi.it/it/news/polizia-locale-2094902",
       "excerpt": "Sito ufficiale Comune di Bollate",
-      "publishedAt": "2026-12-09T00:00:00Z",
+      "publishedAt": "2026-12-07T00:00:00Z",
       "dateEvidence": "html:news-date-label"
     }
   ],
@@ -83,7 +83,7 @@
       "status": 200
     },
     {
-      "url": "https://comune.bollate.mi.it/it/news/imu",
+      "url": "https://comune.bollate.mi.it/it/news/polizia-locale-2094902",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comune.bollate.mi.it/it/news",
-  "durationSeconds": 4.58
+  "durationSeconds": 4.11
 }

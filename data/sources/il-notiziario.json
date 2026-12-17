@@ -4,20 +4,128 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-16T20:04:39.979465Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
+  "collectedAt": "2026-12-17T02:51:51.712263Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://www.ilnotiziario.net/feed/",
+  "items": [
+    {
+      "title": "Como, vendeva sui social capi sospettati di contraffazione, oltre 500 articoli sequestrati",
+      "url": "https://www.ilnotiziario.net/como-vendeva-sui-social-capi-sospettati-di-contraffazione-oltre-500-articoli-sequestrati/",
+      "excerpt": "Como, vendeva sui social capi sospettati di contraffazione, oltre 500 articoli sequestrati Pubblicizzava abbigliamento e...",
+      "publishedAt": "2026-12-16T16:31:04Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cani guida, a Limbiate i Lions ora formano anche poliziotti a 4 zampe",
+      "url": "https://www.ilnotiziario.net/cani-guida-a-limbiate-i-lions-ora-formano-anche-poliziotti-a-4-zampe/",
+      "excerpt": "Cani guida, a Limbiate i Lions ora formano anche poliziotti a 4 zampe La scuola dei cani guida dei Lions di Limbiate amplia la...",
+      "publishedAt": "2026-12-16T15:28:53Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Incendio tetto abitazione a Paderno Dugnano",
+      "url": "https://www.ilnotiziario.net/incendio-tetto-abitazione-a-paderno-dugnano/",
+      "excerpt": "Incendio a Paderno Dugnano, 7 mezzi dei Vigili del fuoco intervenuti nella zona di via Coti Zelati. L’emergenza è scattata poco...",
+      "publishedAt": "2026-12-16T13:38:16Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Tra semafori e traffico spunta il gregge: le pecore tornano a pascolare nei campi di Arese verso Castellazzo",
+      "url": "https://www.ilnotiziario.net/tra-semafori-e-traffico-spunta-il-gregge-le-pecore-tornano-a-pascolare-nei-campi-di-arese-verso-castellazzo/",
+      "excerpt": "Un quadro d’altri tempi, quasi sospeso nella bruma invernale, che irrompe all’improvviso nella quotidianità fatta di clacson,...",
+      "publishedAt": "2026-12-16T10:50:28Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Odori tra Solaro e Ceriano Laghetto, 25 residenti firmano un esposto in Procura",
+      "url": "https://www.ilnotiziario.net/odori-tra-solaro-e-ceriano-laghetto-25-residenti-firmano-un-esposto-in-procura/",
+      "excerpt": "Venticinque firmatari residenti tra Solaro e Ceriano Laghetto, hanno presentato un esposto-segnalazione collettivo alla Procura...",
+      "publishedAt": "2026-12-16T09:45:35Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Sciopero Decathlon sabato 19 dicembre: mobilitazione a Saronno, Rescaldina e Merlata, presidio a Cairoli",
+      "url": "https://www.ilnotiziario.net/sciopero-decathlon-sabato-19-dicembre-mobilitazione-a-saronno-rescaldina-e-merlata-presidio-a-cairoli/",
+      "excerpt": "A pochi giorni dal Natale, il commercio nella fascia tra il Saronnese, l’Alto Milanese e il Nord Milano si prepara a...",
+      "publishedAt": "2026-12-16T06:45:24Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rapina in casa a Milano, sei persone sequestrate a San Siro: il video dell’assalto sui social – VIDEO",
+      "url": "https://www.ilnotiziario.net/rapina-in-casa-a-milano-sei-persone-sequestrate-a-san-siro-il-video-dellassalto-sui-social-video/",
+      "excerpt": "Rapina in casa a Milano, sei persone sequestrate, il video sui social: è questo il quadro choc del colpo messo a segno nel tardo...",
+      "publishedAt": "2026-12-15T17:35:22Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cormano, alcoltest nella notte: tre conducenti ubriachi e una denuncia",
+      "url": "https://www.ilnotiziario.net/cormano-alcoltest-nella-notte-tre-conducenti-ubriachi-e-una-denuncia/",
+      "excerpt": "Cormano, alcoltest nella notte: tre conducenti ubriachi e una denuncia Una denuncia per guida in stato di ebbrezza, 4 patenti...",
+      "publishedAt": "2026-12-15T14:55:19Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cormano, il parco Borrelli si prepara a cambiare volto, in arrivo nuovi spazi sportivi",
+      "url": "https://www.ilnotiziario.net/cormano-il-parco-borrelli-si-prepara-a-cambiare-volto-in-arrivo-nuovi-spazi-sportivi/",
+      "excerpt": "Cormano, il parco Borrelli si prepara a cambiare volto, in arrivo nuovi spazi sportivi Un piccolo campetto da calcio, con tanto...",
+      "publishedAt": "2026-12-15T12:52:29Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Varedo, intrusione in un Suv nella notte, un arresto",
+      "url": "https://www.ilnotiziario.net/varedo-intrusione-in-un-suv-nella-notte-un-arresto/",
+      "excerpt": "Varedo, intrusione in un Suv nella notte, un arresto Un allarme nel cuore della notte ha richiamato l’attenzione dei...",
+      "publishedAt": "2026-12-15T07:42:57Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Concorso docenti 2027, oltre 6.100 cattedre in Lombardia: la mappa dei posti da Infanzia a Superiori, scadenze e requisiti",
+      "url": "https://www.ilnotiziario.net/concorso-docenti-2027-oltre-6-100-cattedre-in-lombardia-la-mappa-dei-posti-da-infanzia-a-superiori-scadenze-e-requisiti/",
+      "excerpt": "È la Lombardia a fare la parte del leone nel nuovo concorso ordinario per docenti 2027 bandito dal Ministero...",
+      "publishedAt": "2026-12-15T07:03:13Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Sciopero e serrata aziendale, supermercati Carrefour chiusi il 23 e 24 dicembre a Saronno, Limbiate e Paderno Dugnano",
+      "url": "https://www.ilnotiziario.net/sciopero-carrefour-saronno-limbiate-paderno/",
+      "excerpt": "Sarà una vigilia di Natale complicata per la spesa alimentare nell’area tra il Saronnese, la Brianza e il Nord Milano. I...",
+      "publishedAt": "2026-12-15T06:50:28Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Paderno Dugnano, allarme truffa via SMS: “Non chiamate quei falsi numeri del Comune”",
+      "url": "https://www.ilnotiziario.net/paderno-dugnano-allarme-truffa-via-sms-non-chiamate-quei-falsi-numeri-del-comune/",
+      "excerpt": "A Paderno Dugnano scatta l’allarme contro la truffa via SMS che invita a chiamare numeri strani attribuiti al Comune....",
+      "publishedAt": "2026-12-14T15:02:32Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rho: Data center, l’Osservatorio ai consiglieri: “Fermate il progetto”",
+      "url": "https://www.ilnotiziario.net/rho-data-center-losservatorio-ai-consiglieri-fermate-il-progetto/",
+      "excerpt": "L’osservatorio data center chiede, tramite un documento protocollato nei giorni scorsi in Comune, l’annullamento del...",
+      "publishedAt": "2026-12-14T14:47:33Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Parco delle Groane, 50 anni di storia, Solaro celebra il suo polmone verde",
+      "url": "https://www.ilnotiziario.net/parco-delle-groane-50-anni-di-storia-solaro-celebra-il-suo-polmone-verde/",
+      "excerpt": "Parco delle Groane, 50 anni di storia, Solaro celebra il suo polmone verde Cinquant’anni di tutela ambientale,...",
+      "publishedAt": "2026-12-14T14:38:18Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
   "attempts": [
     {
       "url": "https://www.ilnotiziario.net/robots.txt",
-      "status": 403
+      "status": 200
+    },
+    {
+      "url": "https://www.ilnotiziario.net/feed/",
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://www.ilnotiziario.net/robots.txt",
-  "durationSeconds": 0.63
+  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+  "durationSeconds": 0.94
 }

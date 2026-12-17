@@ -4,20 +4,93 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-16T20:04:05.127296Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
+  "collectedAt": "2026-12-17T02:51:21.616002Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "trafilatura",
   "feedUrl": null,
-  "items": [],
+  "items": [
+    {
+      "title": "La legge 24/2017: la forza dei princìpi e le prospettive di riforma - Giovedì alle 10 diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65045",
+      "excerpt": "Giovedì 17 dicembre, alle ore 10, presso la Sala del Refettorio di Palazzo San Macuto si svolge il ...",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Dopo il Pnrr verso l'Europa 2028 - 2034 - Il futuro della formazione professionale - Giovedì alle 11 diretta webtv - Saluto di Trancassini",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65041",
+      "excerpt": "Giovedì 17 dicembre, alle ore 11, presso la Sala della Regina di Montecitorio si svolge il convegno...",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Traguardi e strategie per l'industria nautica - Giovedì alle 11.30 diretta webtv - Messaggio di Fontana",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65042",
+      "excerpt": "Giovedì 17 dicembre, alle ore 11.30, presso l'Aula dei Gruppi parlamentari della Camera si svolge i...",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Schengen, audizione prefetta Rabuano – Giovedì alle 14 diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65043",
+      "excerpt": "Giovedì 17 dicembre, alle ore 14, presso l’aula del III piano di Palazzo San Macuto, il Comitato ...",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Scambio di auguri tra Presidente Fontana e Stampa parlamentare - Giovedì alle 15 diretta webtv con lis",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65038",
+      "excerpt": "Giovedì 17 dicembre, alle ore 15, presso l'Aula dei Gruppi parlamentari, si svolge il tradizionale ...",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Wallet europeo, Identità digitale, IA e competenze: semplificare il futuro, valorizzando il ruolo delle Agenzie di Pratiche Amministrative - Giovedì alle 15 diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65044",
+      "excerpt": "Giovedì 17 dicembre, alle ore 15, presso la Sala della Regina di Montecitorio si svolge il convegno...",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    }
+  ],
   "attempts": [
     {
       "url": "https://comunicazione.camera.it/robots.txt",
-      "status": 403
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65045",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65041",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65042",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65043",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65038",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65044",
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://comunicazione.camera.it/robots.txt",
-  "durationSeconds": 0.29
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
+  "candidateSamples": [],
+  "candidateCount": 12,
+  "datedCount": 6,
+  "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
+  "durationSeconds": 3.98
 }

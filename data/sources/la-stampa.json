@@ -4,12 +4,82 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-16T20:04:44.261586Z",
+  "collectedAt": "2026-12-17T02:51:56.066294Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
+    {
+      "title": "Emanuela Maccarani: “Pensavo al bene della ritmica, non sono crudele. Per le ragazze rifarei tutto”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/17/news/emanuela_maccarani_ginnastica_ritmica_intervista_farfalle-15830039/",
+      "excerpt": "L’ex pluri-medagliata direttrice tecnica delle azzurre ora in Russia: «Sono le nostre eterne rivali, ma anche la mia prima fonte di ispirazione. Come va il settore? Sto sulla sponda e aspetto»",
+      "publishedAt": "2026-12-16T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cannavaro: la Juve uscirà dalla crisi, Gattuso in vetta non mi stupisce. L’Italia deve incentivare i vivai",
+      "url": "https://www.lastampa.it/sport/2026/12/17/news/fabio_cannavaro_juve_calcio_italiano_intervista-15830025/",
+      "excerpt": "Il campione del mondo 2006: “Il mio Uzbekistan è giovane, io ci credo”",
+      "publishedAt": "2026-12-16T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Manovra, sanità in rivolta: niente aumenti per medici e infermieri",
+      "url": "https://www.lastampa.it/economia/2026/12/17/news/manovra_proteste_medici_infermieri_aumento-15829994/",
+      "excerpt": "Sindacati e associazioni scrivono a Mattarella: siamo rimasti inascoltati. L’approdo in Aula slitta a domenica. Ciriani: “Le banche pagano di più”",
+      "publishedAt": "2026-12-16T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Scheletri e uova giurassiche, alla Mole i dinosauri che hanno incantato il cinema",
+      "url": "https://www.lastampa.it/torino/2026/12/17/news/mostra_dinosauri_museo_cinema_torino-15829907/",
+      "excerpt": "Viaggio tra i cimeli in mostra al Museo del Cinema di Torino",
+      "publishedAt": "2026-12-16T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La storia del Mediterraneo riscritta dagli 8 mila grattacieli dell’Età del Bronzo",
+      "url": "https://www.lastampa.it/cultura/2026/12/17/news/nuraghe_sardegna_mostra_milano-15829933/",
+      "excerpt": "A Milano fino al 7 marzo una mostra immersiva alla scoperta della civiltà dei nuraghe",
+      "publishedAt": "2026-12-16T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Zelensky a Bruxelles ringrazia l’Europa: “L’invito a Mosca? È solo una trappola”",
+      "url": "https://www.lastampa.it/esteri/2026/12/17/news/zelensky_bruxelles_europa_mosca_macron-15830010/",
+      "excerpt": "Il leader ucraino partecipa al Consiglio Ue dopo l’esclusione dal G20 di Miami: «Siamo noi a volere la pace». Discussione sul nuovo prestito da 45 miliardi. Maxi scambio di prigionieri alla frontiera con la Bielorussia",
+      "publishedAt": "2026-12-16T22:30:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "L’Ue replica a Trump: “Noi con Kiev”. E Zelensky lo attacca: “Sta dalla parte della Russia”",
+      "url": "https://www.lastampa.it/esteri/2026/12/17/diretta/guerra_russia_ucraina_news_oggi-15830063/",
+      "excerpt": "Costa ha garantito che l’Ue resterà al fianco dell’Ucraina “per tutto il tempo necessario”",
+      "publishedAt": "2026-12-16T22:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Via libera Ue a De Cos alla Bce, l'investitura alla vigilia del terzo rialzo dei tassi",
+      "url": "https://www.lastampa.it/economia/2026/12/16/news/de_cos_bce_terzo_rialzo_tassi-15830058/",
+      "excerpt": "Il Consiglio europeo nomina lo spagnolo presidente dall'8 febbraio, con Boone dal 4 gennaio e Brunnermeier dal primo giugno. Giovedì Francoforte pronta a portare i tassi al 2,75% contro un'inflazione tenace",
+      "publishedAt": "2026-12-16T21:27:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Napoli eliminato dalla Coppa Italia, la Fiorentina vince ai rigori e va ai quarti. Allegri in bilico",
+      "url": "https://www.lastampa.it/sport/2026/12/16/news/napoli_fiorentina_coppa_italia_gol_highlights-15830056/",
+      "excerpt": "Gol di Njie e Favasuli, i tempi regolamentari finiscono 1-1. Rissa nel finale, espulsi McTominay e Viery",
+      "publishedAt": "2026-12-16T21:20:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Aliscafo contro gli scogli a Ponza, quattro feriti. Gravi due componenti dell’equipaggio",
+      "url": "https://www.lastampa.it/cronaca/2026/12/16/news/aliscafo_contro_gli_scogli_a_ponza_quattro_feriti_un_componente_dell_equipaggio_e_grave-15829942/",
+      "excerpt": "Gli abitanti: «Prima un forte boato, poi sono partiti gli allarmi»",
+      "publishedAt": "2026-12-16T19:20:00Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Il 15% di Armani a L’Oreal, Essilux ed eredi. Mossa “in linea con visione del fondatore”",
       "url": "https://www.lastampa.it/economia/2026/12/16/news/vende_15_armani_a_l_oreal_essilux_eredi-15829802/",
@@ -32,9 +102,9 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Garlasco, Garofano in procura a Pavia: “Io e i miei collaboratori abbiamo sempre agito onestamente”",
+      "title": "Garlasco, Garofano scarica Marino: “Non sapevo dei test se no sarei intervenuto”",
       "url": "https://www.lastampa.it/cronaca/2026/12/16/news/garlasco_garofano_interrogato_procura_pavia-15829620/",
-      "excerpt": "L’ex generale del Ris ha chiesto di essere ascoltato: i giudici non gli hanno fatto domande, lasciando spazio alle sue dichiarazioni. Il legale: “La procura non è in grado di formalizzare un’accusa provvisoria”",
+      "excerpt": "L’ex numero uno del Ris davanti ai pm di Pavia: «Il capitano che analizzò la bici di Stasi agiva in autonomia»",
       "publishedAt": "2026-12-16T16:07:00Z",
       "dateEvidence": "feed:published"
     },
@@ -43,13 +113,6 @@
       "url": "https://www.lastampa.it/speciale/sport/formula-1/2026/12/16/news/ferrari_vigna_allontana_horner_non_cerchiamo_grandi_nomi-15829603/",
       "excerpt": "Rivola sempre favorito per il dopo Vasseur. La nuova monoposto verrà svelata il 17 febbraio e si chiamerà SF-27",
       "publishedAt": "2026-12-16T16:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "G20, la rivincita di Miami: la città sempre più casa di vip e aziende. E cresce la ricchezza",
-      "url": "https://www.lastampa.it/esteri/2026/12/16/news/g20_rivincita_miami_vip_aziende_ricchezza_trump-15829600/",
-      "excerpt": "Vicino ci sono Mar-a-Lago e Doral e sempre più politici e grandi dell'economia decidono di abitare in Florida",
-      "publishedAt": "2026-12-16T15:55:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -130,13 +193,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Conte riaccende l’emozione bianconera: “La Juve mi ha cambiato la vita” Video",
-      "url": "https://www.lastampa.it/sport/2026/12/16/news/conte_riaccende_l_emozione_bianconera_la_juve_mi_ha_cambiato_la_vita-15829342/",
-      "excerpt": "Il tecnico pugliese ha ricevuto il premio speciale “Torino nel cuore” tra commozione per il passato e suggestioni sul futuro. Con Spalletti in difficoltà di risultati, il nome del “capitano” accende la piazza",
-      "publishedAt": "2026-12-16T10:28:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Energia, l’allarme della Iea: “Lo shock non è finito, la crisi rischia di durare anche nel 2027”",
       "url": "https://www.lastampa.it/energie/2026/12/16/news/energia_l_allarme_della_iea_lo_shock_non_e_finito_la_crisi_rischia_di_durare_anche_nel_2027-15829294/",
       "excerpt": "La chiusura dello stretto di Hormuz ha provocato la più grave minaccia alla sicurezza energetica della storia, superando gli shock petroliferi degli anni Settanta. Birol: la guerra ridisegna i mercati globali e accelera la corsa alle rinnovabili, al nucleare e all’elettrificazione",
@@ -148,20 +204,6 @@
       "url": "https://www.lastampa.it/torino/2026/12/16/news/askatasuna_sorveglianza_sara_munari-15829276/",
       "excerpt": "Secondo l’accusa gli interventi al megafono durante le manifestazioni avrebbero contribuito alle condotte violente",
       "publishedAt": "2026-12-16T09:48:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Cagliari, fine dell’era Giulini: la sua Mimeta Holding cede il club a una cordata di investitori Usa",
-      "url": "https://www.lastampa.it/economia/2026/12/16/news/cagliari_addio_giulini_mimeta_holding_investitori_usa-15829267/",
-      "excerpt": "Dopo più di dodici anni, il presidente del club sardo dà l’addio al calcio: la sua holding cede il 50% più un’azione a Cagliari Holdings Lp",
-      "publishedAt": "2026-12-16T09:38:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Salvini spacca il centrodestra: “Stop armi a Kiev”. E attacca Zelensky: “Esportare il conflitto non aiuta”",
-      "url": "https://www.lastampa.it/politica/2026/12/16/news/crosetto_arma_cyber_attacchi_hacker_salvini_stop_armi_ucraina-15829264/",
-      "excerpt": "Il leader della Lega riapre lo scontro nella maggioranza sugli aiuti militari all’Ucraina. Crosetto: «Ora un’arma cyber contro gli hacker». Il ministro della Difesa vuole accelerare sulla sicurezza informatica e frena sugli investimenti per i carri armati",
-      "publishedAt": "2026-12-16T09:36:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -207,13 +249,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Serve arte nelle periferie",
-      "url": "https://www.lastampa.it/torino/2026/12/16/news/patrizia_sandretto_arte_periferie-15829009/",
-      "excerpt": "La sua fondazione promuove l’arte da trent’anni: «Aiuta a sviluppare il pensiero critico»",
-      "publishedAt": "2026-12-16T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Quel mitico Sanremo del 1997 a casa di Luca (cari Jalisse, attenti a cosa desiderate)",
       "url": "https://www.lastampa.it/rubriche/2026/12/16/news/quel_mitico_sanremo_del_1997_a_casa_di_luca_cari_jalisse_attenti_a_cosa_desiderate-15828510/",
       "excerpt": "A riascoltarlo oggi, il Festival di Sanremo del 1997 è stato uno dei più belli degli ultimi trent’anni. Alla fine è passato alla storia fondamentalmente per la vittoria dei Jalisse, ma ...",
@@ -235,16 +270,16 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "MrBeast al Colosseo, ma la cultura è un’infrastruttura: proteggiamola dalle svendite agli youtuber",
-      "url": "https://www.lastampa.it/cultura/2026/12/16/news/la_cultura_e_un_infrastruttura_impariamo_a_proteggerlasenza_svendite_agli_youtuber-15828582/",
-      "excerpt": "Le “nostre bellezze” sempre più richieste per scenografie, set, pubblicità e grandi eventi. Il saggio di Ghia, “Governare l’immaginario” è una risposta perfetta al caso di MrBeast al Colosseo",
+      "title": "Serve arte nelle periferie",
+      "url": "https://www.lastampa.it/torino/2026/12/16/news/patrizia_sandretto_arte_periferie-15829009/",
+      "excerpt": "La sua fondazione promuove l’arte da trent’anni: «Aiuta a sviluppare il pensiero critico»",
       "publishedAt": "2026-12-16T03:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "I nuovi collegamenti da Nord a Sud previsti da Ferrovie dello Stato: la mappa e le date",
-      "url": "https://www.lastampa.it/economia/2026/12/16/news/i_nuovi_collegamenti_da_nord_a_sud_previsti_da_ferrovie_dello_stato_la_mappa_e_le_date-15828655/",
-      "excerpt": "Dalla Brescia–Verona–Vicenza alla Napoli–Bari, passando per il Terzo Valico e la nuova stazione di Firenze Belfiore: le principali opere del piano 2027-2031 e le scadenze previste",
+      "title": "MrBeast al Colosseo, ma la cultura è un’infrastruttura: proteggiamola dalle svendite agli youtuber",
+      "url": "https://www.lastampa.it/cultura/2026/12/16/news/la_cultura_e_un_infrastruttura_impariamo_a_proteggerlasenza_svendite_agli_youtuber-15828582/",
+      "excerpt": "Le “nostre bellezze” sempre più richieste per scenografie, set, pubblicità e grandi eventi. Il saggio di Ghia, “Governare l’immaginario” è una risposta perfetta al caso di MrBeast al Colosseo",
       "publishedAt": "2026-12-16T03:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -253,41 +288,6 @@
       "url": "https://www.lastampa.it/torino/2026/12/16/news/zangari_ucciso_manhattan_pub_riapre-15828812/",
       "excerpt": "Pronto a riaprire il locale di Torino dov’è avvenuto l’omicidio: «Riapriamo per noi, per i dipendenti e per chi ha voluto bene a mio padre»",
       "publishedAt": "2026-12-16T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il presidente ucraino Zelensky atteso al Consiglio europeo",
-      "url": "https://www.lastampa.it/esteri/2026/12/16/diretta/guerra_russia_ucraina_news_oggi-15828992/",
-      "excerpt": "Confermato lo scambio di 502 prigionieri. Missili russi su Kiev: 7 morti. Fabbrica esplosa in Serbia: stava per esportare munizioni in Ucraina",
-      "publishedAt": "2026-12-15T22:02:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "G20, il muso duro di Meloni contro Putin e il nervosismo con Trump",
-      "url": "https://www.lastampa.it/esteri/2026/12/15/video/g20_miami_meloni_putin_trump_ucraina_dazi-15828346/",
-      "excerpt": "Cosa rispondere a Vladimir Putin se sostiene davanti al mondo intero che in Ucraina non è in corso un'invasione? Niente di più che la verità. Mettendo in fila i fatti. Chiamando le cose con il loro nome. Giorgia Meloni tiene gli occhi fissi sul discorso, stampato nel solito formato A5, sulle frasi che ha corretto all'u",
-      "publishedAt": "2026-12-15T11:02:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "\"Ho 70 anni\": l'agente la colpisce ripetutamente col teaser, poi la donna crolla a terra",
-      "url": "https://www.lastampa.it/esteri/2026/12/15/video/ho_70_anni_lagente_la_colpisce_ripetutamente_col_teaser_poi_la_donna_crolla_a_terra-15828240/",
-      "excerpt": "Un controllo stradale finito con una donna a terra che fatica a respirare. È accaduto a Howe, in Oklahoma, dove l’agente Logan Ester ha usato spray al peperoncino e ripetutamente il taser contro Linda Mattox, 70 anni, fermata per un presunto eccesso di velocità e con la patente sospesa. \"Lasciatemi chiamare mio figlio\"",
-      "publishedAt": "2026-12-15T08:40:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Cristina Donà: \"Sempre più donne a Sanremo? Giusto, ma ci mancano gli spazi per fare musica\"",
-      "url": "https://www.lastampa.it/spettacoli/2026/12/15/video/sanremo_77_cristina_dona_intervista-15827976/",
-      "excerpt": "A pochi giorni dall’annuncio dei 23 nomi in gara a Sanremo 2027, abbiamo parlato con la cantautrice Cristina Donà della presenza femminile al Festival e, più in generale, nel panorama musicale italiano. Una percentuale in crescita, che deve però fare i conti con un problema comune a chi fa musica: la carenza di spazi i",
-      "publishedAt": "2026-12-15T06:09:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "“Chi sei?”. “Un giornalista”: accerchiato e preso a pugni dagli ultrà prima del derby",
-      "url": "https://www.lastampa.it/cronaca/2026/12/14/video/roma_derby_lazio_roma_aggressione_giornalista_klaus_davi_ultra_stadio_olimpico-15826985/",
-      "excerpt": "«Chi sei?». «Sono un giornalista». Poi l’aggressione. È quanto racconta Klaus Davi, accerchiato da un gruppo di ultrà romanisti fuori dallo stadio Olimpico di Roma, prima del derby Lazio-Roma del 13 dicembre. Il giornalista, che stava cercando di intervistare un esponente della tifoseria organizzata, riferisce di aver ",
-      "publishedAt": "2026-12-14T05:53:00Z",
       "dateEvidence": "feed:published"
     }
   ],
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.74
+  "durationSeconds": 0.69
 }
