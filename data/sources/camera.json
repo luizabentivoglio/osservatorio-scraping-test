@@ -4,7 +4,7 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-17T13:48:56.661388Z",
+  "collectedAt": "2026-12-17T19:22:57.817768Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -25,30 +25,30 @@
       "dateEvidence": "html:publication-label"
     },
     {
+      "title": "80 anni dopo...il Patto è ancora valido? - Venerdì alle 10.30 diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65101",
+      "excerpt": "Venerdì 18 dicembre, alle ore 10.30, presso la Sala della Regina di Montecitorio si svolge il conve...",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "I leader della Destra - Venerdì alle 16.30 diretta webtv - Saluto di Rampelli",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65102",
+      "excerpt": "Venerdì 18 dicembre, alle ore 16.30, presso la Sala della Regina di Montecitorio si svolge la prese...",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Monna Lisa: una nuova luce sul capolavoro di Leonardo - Venerdì alle 17.30 diretta webtv - Saluto di Rampelli",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65103",
+      "excerpt": "Venerdì 18 dicembre, alle ore 17.30, presso la Sala Aldo Moro di Montecitorio si svolge il convegno...",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
       "title": "La legge 24/2017: la forza dei princìpi e le prospettive di riforma",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65045",
       "excerpt": "Giovedì 17 dicembre, alle ore 10, presso la Sala del Refettorio di Palazzo San Macuto si è svolto...",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Dopo il Pnrr verso l'Europa 2028 - 2034 - Il futuro della formazione professionale - Saluto di Trancassini",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65041",
-      "excerpt": "Giovedì 17 dicembre, alle ore 11, presso la Sala della Regina di Montecitorio si è svolto il conv...",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Traguardi e strategie per l'industria nautica - Giovedì alle 11.30 diretta webtv - Messaggio di Fontana",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65042",
-      "excerpt": "Giovedì 17 dicembre, alle ore 11.30, presso l'Aula dei Gruppi parlamentari della Camera si svolge i...",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Schengen, audizione prefetta Rabuano – Giovedì alle 14 diretta webtv",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65043",
-      "excerpt": "Giovedì 17 dicembre, alle ore 14, presso l’aula del III piano di Palazzo San Macuto, il Comitato ...",
       "publishedAt": "2026-12-16T00:00:00Z",
       "dateEvidence": "html:publication-label"
     }
@@ -71,19 +71,19 @@
       "status": 200
     },
     {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65101",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65102",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65103",
+      "status": 200
+    },
+    {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65045",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65041",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65042",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65043",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
-  "durationSeconds": 4.15
+  "durationSeconds": 3.88
 }

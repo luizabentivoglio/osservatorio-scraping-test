@@ -4,12 +4,26 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-17T13:49:40.583694Z",
+  "collectedAt": "2026-12-17T19:23:47.090400Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.governo.it/feed/rss",
   "items": [
+    {
+      "title": "Conversazione telefonica con il Primo Ministro dello Stato di Israele",
+      "url": "https://www.governo.it/it/articolo/conversazione-telefonica-con-il-primo-ministro-dello-stato-di-israele/33318",
+      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, ha avuto oggi una conversazione telefonica con il Primo Ministro dello Stato di Israele, Gadi Eisenkot, al quale ha rinnovato le più sincere congratulazioni per l’importante responsabilità assunta.",
+      "publishedAt": "2026-12-17T19:19:31Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Ex Ilva, tavolo di confronto tra Governo e Organizzazioni sindacali",
+      "url": "https://www.governo.it/it/articolo/ex-ilva-tavolo-di-confronto-tra-governo-e-organizzazioni-sindacali/33316",
+      "excerpt": "Si è tenuto oggi a Palazzo Chigi il tavolo di confronto tra Governo e Organizzazioni sindacali sull’ex Ilva, presieduto dal Sottosegretario alla Presidenza del Consiglio, Alfredo Mantovano. Durante l’incontro, il Governo ha confermato la proposta, da parte dei Commissari straordinari, di avviare una trattativa in esclu",
+      "publishedAt": "2026-12-17T18:10:04Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Dipendenze, il Sottosegretario Mantovano in udienza da Papa Leone XIV con una delegazione governativa",
       "url": "https://www.governo.it/it/articolo/incontro-con-papa-leone-xiv/33311",
@@ -65,20 +79,6 @@
       "excerpt": "Nell’ambito della partecipazione al Vertice G20 di Miami il Presidente del Consiglio, Giorgia Meloni, ha incontrato il Primo Ministro giapponese, Sanae Takaichi. Le due Leader hanno adottato una dichiarazione congiunta sui progressi del Partenariato strategico speciale, da loro lanciato nel gennaio 2026.",
       "publishedAt": "2026-12-14T14:57:40Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Terra dei Fuochi, riunione della cabina di regia",
-      "url": "https://www.governo.it/it/articolo/terra-dei-fuochi-riunione-della-cabina-di-regia/33279",
-      "excerpt": "Si è svolta a Palazzo Chigi la 12 a riunione della cabina di regia, coordinata dal Sottosegretario alla Presidenza del Consiglio Alfredo Mantovano, dedicata alle attività di contrasto alla gestione illecita dei rifiuti, alla bonifica e al recupero dei territori inquinati nell’area della Terra dei Fuochi.",
-      "publishedAt": "2026-12-14T10:02:52Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Esplosioni in Serbia, il cordoglio del Presidente Meloni per le vittime di Barič",
-      "url": "https://www.governo.it/it/articolo/esplosioni-avvenute-bari-serbia-il-cordoglio-del-presidente-meloni/33277",
-      "excerpt": "Esprimo il mio cordoglio e quello del Governo italiano per le vittime e la vicinanza ai numerosi feriti causati dalle violente esplosioni avvenute a Barič, in Serbia. Il nostro pensiero va ai familiari delle vittime, alle persone coinvolte e a tutti i soccorritori impegnati senza sosta nelle operazioni di soccorso e as",
-      "publishedAt": "2026-12-12T14:17:44Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.12
+  "durationSeconds": 30.09
 }

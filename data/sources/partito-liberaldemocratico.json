@@ -4,12 +4,26 @@
   "sourceId": "partito-liberaldemocratico",
   "originUrl": "https://partitoliberaldemocratico.com/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-17T13:49:43.222947Z",
+  "collectedAt": "2026-12-17T19:23:47.659299Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Alcuni nostri giovani ci spiegano cosa significa per loro “Sterzata Liberale”. S",
+      "url": "https://partitoliberaldemocratico.com/alcuni-nostri-giovani-ci-spiegano-cosa-significa-per-loro-sterzata-liberale-s/",
+      "excerpt": "Alcuni nostri giovani ci spiegano cosa significa per loro “Sterzata Liberale”. S Partito Liberaldemocratico",
+      "publishedAt": "2026-12-17T11:09:30Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Abbiamo una cosa da dire agli amici di @azione.it",
+      "url": "https://partitoliberaldemocratico.com/abbiamo-una-cosa-da-dire-agli-amici-di-azione-it/",
+      "excerpt": "Abbiamo una cosa da dire agli amici di @azione.it Partito Liberaldemocratico",
+      "publishedAt": "2026-12-16T19:59:07Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Hai una domanda di condono ferma da decenni? Non sei l’unico: ce ne sono 4,3 mil",
       "url": "https://partitoliberaldemocratico.com/hai-una-domanda-di-condono-ferma-da-decenni-non-sei-lunico-ce-ne-sono-43-mil/",
@@ -23,20 +37,6 @@
       "excerpt": "Perché la patrimoniale proposta dal campo largo è una pessima idea. In meno di 3 Partito Liberaldemocratico",
       "publishedAt": "2026-12-15T19:38:44Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Lettera aperta a sostegno del progetto Liberaldemocratico. Link nelle stories",
-      "url": "https://partitoliberaldemocratico.com/lettera-aperta-a-sostegno-del-progetto-liberaldemocratico-link-nelle-stories/",
-      "excerpt": "Lettera aperta a sostegno del progetto Liberaldemocratico. Link nelle stories Partito Liberaldemocratico",
-      "publishedAt": "2026-12-15T13:04:33Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "La Sterzata Liberale francese sta iniziando, aiutaci a costruirla anche in Itali",
-      "url": "https://partitoliberaldemocratico.com/la-sterzata-liberale-francese-sta-iniziando-aiutaci-a-costruirla-anche-in-itali/",
-      "excerpt": "La Sterzata Liberale francese sta iniziando, aiutaci a costruirla anche in Itali Partito Liberaldemocratico",
-      "publishedAt": "2026-12-14T08:35:32Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -49,19 +49,19 @@
       "status": 200
     },
     {
+      "url": "https://partitoliberaldemocratico.com/alcuni-nostri-giovani-ci-spiegano-cosa-significa-per-loro-sterzata-liberale-s/",
+      "status": 200
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/abbiamo-una-cosa-da-dire-agli-amici-di-azione-it/",
+      "status": 200
+    },
+    {
       "url": "https://partitoliberaldemocratico.com/hai-una-domanda-di-condono-ferma-da-decenni-non-sei-lunico-ce-ne-sono-43-mil/",
       "status": 200
     },
     {
       "url": "https://partitoliberaldemocratico.com/perche-la-patrimoniale-proposta-dal-campo-largo-e-una-pessima-idea-in-meno-di-3/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/lettera-aperta-a-sostegno-del-progetto-liberaldemocratico-link-nelle-stories/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/la-sterzata-liberale-francese-sta-iniziando-aiutaci-a-costruirla-anche-in-itali/",
       "status": 200
     },
     {
@@ -91,5 +91,5 @@
   "candidateCount": 9,
   "datedCount": 4,
   "listingUrl": "https://partitoliberaldemocratico.com/",
-  "durationSeconds": 3.59
+  "durationSeconds": 12.3
 }

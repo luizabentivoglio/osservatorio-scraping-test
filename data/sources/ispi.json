@@ -4,20 +4,26 @@
   "sourceId": "ispi",
   "originUrl": "https://www.ispionline.it/it",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-17T13:49:25.236443Z",
-  "status": "blocked",
-  "diagnosticCode": "robots_disallowed",
-  "method": "html",
-  "feedUrl": null,
+  "collectedAt": "2026-12-17T19:23:27.091305Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://www.ispionline.it/it/feed",
   "items": [],
   "attempts": [
     {
       "url": "https://www.ispionline.it/robots.txt",
       "status": 200
+    },
+    {
+      "url": "https://www.ispionline.it/it",
+      "status": 200
+    },
+    {
+      "url": "https://www.ispionline.it/it/feed",
+      "status": 200
     }
   ],
-  "message": "Percorso escluso da robots.txt",
-  "httpStatus": null,
-  "failedUrl": "https://www.ispionline.it/it",
-  "durationSeconds": 0.59
+  "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
+  "durationSeconds": 1.48
 }

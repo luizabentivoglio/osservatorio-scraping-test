@@ -4,7 +4,7 @@
   "sourceId": "emergency",
   "originUrl": "https://www.emergency.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-17T13:49:13.753592Z",
+  "collectedAt": "2026-12-17T19:23:16.739996Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -15,6 +15,13 @@
       "url": "https://www.emergency.it/blog/articoli/anche-durante-la-guerra-garantire-cure-di-base-e-possibile/",
       "excerpt": "Anche durante la guerra, garantire cure di base è possibile. Un articolo pubblicato su “The Lancet Primary Care”, una delle più autorevoli riviste scientifiche internazionali in ambito medico-sanitario, analizza il modello di assistenza sanitaria di base che sviluppiamo in Ucraina. Ho incontrato molte persone che erano",
       "publishedAt": "2026-12-16T10:45:15Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Kurdistan iracheno: il programma di formazione dei tecnici ortopedici etiopi",
+      "url": "https://www.emergency.it/blog/dai-progetti/kurdistan-iracheno-il-programma-di-formazione-dei-tecnici-ortopedici-etiopi/",
+      "excerpt": "Kurdistan iracheno: il programma di formazione dei tecnici ortopedici etiopi La disabilità è una delle conseguenze più visibili e durature della guerra. Ferite, amputazioni e traumi, mine e ordigni – anche a decenni di distanza dalla fine dei combattimenti – possono compromettere in modo permanente la vita quotidiana d",
+      "publishedAt": "2026-12-04T14:19:03Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -32,14 +39,6 @@
       "status": 200
     },
     {
-      "url": "https://www.emergency.it/blog/articoli/uganda-inaugurato-building-joy-un-nuovo-parco-giochi-per-i-pazienti-del-nostro-ospedale/",
-      "status": 200
-    },
-    {
-      "url": "https://www.emergency.it/comunicati-stampa/life-support-soccorre-38-persone-nel-mediterraneo-centrale/",
-      "status": 200
-    },
-    {
       "url": "https://www.emergency.it/panettone/",
       "status": 200
     },
@@ -50,16 +49,18 @@
     {
       "url": "https://www.emergency.it/io-obietto/",
       "status": 200
+    },
+    {
+      "url": "https://www.emergency.it/tessera/",
+      "status": 200
+    },
+    {
+      "url": "https://www.emergency.it/blog/dai-progetti/kurdistan-iracheno-il-programma-di-formazione-dei-tecnici-ortopedici-etiopi/",
+      "status": 200
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "2 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
-    {
-      "url": "https://www.emergency.it/comunicati-stampa/life-support-soccorre-38-persone-nel-mediterraneo-centrale/",
-      "title": "Life Support soccorre 38 persone nel Mediterraneo Centrale",
-      "h1": "Life Support soccorre 38 persone nel Mediterraneo Centrale",
-      "dates": []
-    },
     {
       "url": "https://www.emergency.it/panettone/",
       "title": "“Un Panettone Fatto per Bene”",
@@ -77,10 +78,16 @@
       "title": "“io obietto”: firma la LIP per il diritto all’obiezione di coscienza alla guerra",
       "h1": null,
       "dates": []
+    },
+    {
+      "url": "https://www.emergency.it/tessera/",
+      "title": "Fai la Tessera di EMERGENCY",
+      "h1": "Tessera di EMERGENCY",
+      "dates": []
     }
   ],
-  "candidateCount": 11,
+  "candidateCount": 10,
   "datedCount": 2,
   "listingUrl": "https://www.emergency.it/",
-  "durationSeconds": 7.41
+  "durationSeconds": 6.95
 }

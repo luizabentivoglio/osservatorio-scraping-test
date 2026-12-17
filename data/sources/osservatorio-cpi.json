@@ -4,19 +4,12 @@
   "sourceId": "osservatorio-cpi",
   "originUrl": "https://osservatoriocpi.unicatt.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-17T13:49:34.594975Z",
+  "collectedAt": "2026-12-17T19:23:42.271295Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
-    {
-      "title": "I tempi biblici degli investimenti ferroviari",
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-tempi-biblici-degli-investimenti-ferroviari.html",
-      "excerpt": "La legge di bilancio per il 2027 destina 5,4 miliardi alle ferrovie, quasi la metà per completare grandi opere già avviate. Nonostante gli investimenti ferroviari abbiano raggiunto i livelli più alti degli ultimi anni, le opere procedono molto più lentamente del previsto: per i sette grandi progetti esaminati il ritard",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "dateEvidence": "html:article-header"
-    },
     {
       "title": "Quanto varrebbe la mia pensione se non ci fossero stati i tagli all’indicizzazione negli ultimi anni?",
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/quanto-varrebbe-la-mia-pensione-se-non-ci-fossero-stati-i-tagli-all-indicizzazione-negli-ultimi-anni.html",
@@ -63,10 +56,6 @@
       "status": 200
     },
     {
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-tempi-biblici-degli-investimenti-ferroviari.html",
-      "status": 200
-    },
-    {
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/quanto-varrebbe-la-mia-pensione-se-non-ci-fossero-stati-i-tagli-all-indicizzazione-negli-ultimi-anni.html",
       "status": 200
     },
@@ -87,10 +76,16 @@
       "status": 200
     }
   ],
-  "message": "6 notizie recenti con data verificata; copertura parziale.",
+  "message": "5 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
-  "datedCount": 6,
+  "datedCount": 5,
   "listingUrl": "https://osservatoriocpi.unicatt.it/pubblicazioni.html",
-  "durationSeconds": 5.97
+  "durationSeconds": 5.39,
+  "attemptErrors": [
+    {
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-tempi-biblici-degli-investimenti-ferroviari.html",
+      "code": "connection_error"
+    }
+  ]
 }

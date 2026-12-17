@@ -4,20 +4,303 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-17T13:49:30.755346Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
+  "collectedAt": "2026-12-17T19:23:34.186178Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
+  "items": [
+    {
+      "title": "Clark Gable torna a recitare 66 anni dopo la morte, il progetto della casa di produzione israeliana",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/17/news/clark_gable_microserie_the_king_of_hollywood-15830780/",
+      "excerpt": "Dal 17 dicembre il protagonista di “Via col vento” sarà il volto di una microserie in 20 episodi, con il consenso degli eredi. E dopo la serie è già annunciato un lungometraggio",
+      "publishedAt": "2026-12-17T17:11:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Volo Roma-Tel Aviv rientra a Fiumicino. Trovata una torcia sospetta nella borsa del copilota",
+      "url": "https://www.lastampa.it/cronaca/2026/12/17/news/volo_roma-tel_aviv_rientra_a_fiumicino_trovato_oggetto_sospetto_nella_borsa_del_copilota-15830776/",
+      "excerpt": "L’aereo della Wizz Air è rientrato dopo mezz’ora per precauzione",
+      "publishedAt": "2026-12-17T17:09:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "L'annuncio in aula: “Scacco matto Presidente”",
+      "url": "https://www.lastampa.it/esteri/2026/12/17/video/epstein_files_la_camera_sfida_trump_415_voti_contro_il_veto_alla_legge_sulla_trasparenza-15830728/",
+      "excerpt": "Con 415 voti favorevoli e cinque contrari, la Camera dei rappresentanti degli Stati Uniti, a maggioranza repubblicana, ha votato per superare il veto di Donald Trump alla legge sulla trasparenza dei documenti sul caso Jeffrey Epstein. Repubblicani e democratici hanno sostenuto il provvedimento, bloccato dal presidente ",
+      "publishedAt": "2026-12-17T16:48:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Si calano dal palazzo, sfondano la finestra e salvano l'ostaggio: il blitz della polizia ripreso dalle bodycam",
+      "url": "https://www.lastampa.it/video/dai-social/2026/12/17/video/si_calano_dal_palazzo_sfondano_la_finestra_e_salvano_lostaggio_il_blitz_della_polizia_ripreso_dalle_bodycam-15830654/",
+      "excerpt": "Si calano lungo la facciata del palazzo con le corde e raggiungono la finestra dell’appartamento al settimo piano: così gli agenti del Gate, il reparto speciale della polizia militare di San Paolo, intervengono per liberare una persona tenuta sotto minaccia di un coltello. L’operazione, documentata anche dalle bodycam,",
+      "publishedAt": "2026-12-17T15:49:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Terzo valico, Rixi contro le Fs: inaccettabile il rinvio al 2030",
+      "url": "https://www.lastampa.it/economia/2026/12/17/news/terzo_valico_rixi_contro_le_fs_inaccettabile_il_rinvio_al_2030-15830587/",
+      "excerpt": "Lettera aperta del Viceministro ai Trasporti: «le Ferrovie non sono una società privata, i suoi piani devono essere coerenti con le strategie del governo». Nel mirino il nuovo piano industriale presentato martedì. «Ogni ritardo ha un costo enorme»",
+      "publishedAt": "2026-12-17T14:36:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Carlo Cracco, il figlio Cesare preferisce il Conad al ristorante del padre",
+      "url": "https://www.lastampa.it/cronaca/2026/12/17/news/carlo_cracco_il_figlio_cesare_preferisce_il_conad_al_ristorante_del_padre-15830585/",
+      "excerpt": "La moglie Rosa Fanti ha condiviso con ironia sui social la risposta del figlio dodicenne",
+      "publishedAt": "2026-12-17T14:35:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "TikTok, la multa Ue di 1,9 miliardi è la conferma che siamo dentro un'emergenza cognitiva",
+      "url": "https://www.lastampa.it/rubriche/il-capitale/2026/12/17/news/l_intelligenza_perduta-15830563/",
+      "excerpt": "La maxi multa dell’Europa a Tiktok è la conferma che siamo dentro una emergenza cognitiva: qualche modesta proposta per combatterla",
+      "publishedAt": "2026-12-17T14:16:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Kappa FuturFestival 2027: Skrillex, Charlotte de Witte e Solomun tra i primi nomi",
+      "url": "https://www.lastampa.it/torino/2026/12/17/news/kappa_futurfestival_torino_primi_artisti_lineup-15830531/",
+      "excerpt": "La quattordicesima edizione dal 2 al 4 luglio al Parco Dora di Torino. Nel primo annuncio anche Fisher, Nina Kraviz e Steve Angello",
+      "publishedAt": "2026-12-17T13:53:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Morta dopo il parto nel Trevigiano: cinque medici indagati",
+      "url": "https://www.lastampa.it/cronaca/2026/12/17/news/conegliano_morta_dopo_il_parto_cinque_medici_indagati-15830490/",
+      "excerpt": "Disposta l'autopsia sul corpo della donna deceduta all'ospedale di Conegliano",
+      "publishedAt": "2026-12-17T13:30:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "\"C’è l’allarme aereo\", ma la polizia lo ferma per il rosso: il boato interrompe la discussione",
+      "url": "https://www.lastampa.it/esteri/2026/12/17/video/kiev_passa_con_il_rosso_durante_lallarme_antiaereo_la_polizia_lo_ferma_poi_arriva_il_missile-15830484/",
+      "excerpt": "Un controllo stradale durante un attacco russo a Kiev si trasforma in una surreale discussione, interrotta dal boato di un'esplosione. È accaduto il 15 dicembre nel quartiere Podil, dove il blogger ucraino Maksym Nadtochiy è stato fermato dagli agenti per essere passato con il semaforo rosso. L'automobilista ha giustif",
+      "publishedAt": "2026-12-17T13:25:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Google, accordo da un miliardo di dollari: le scuole potranno usare la ricerca senza Gemini",
+      "url": "https://www.lastampa.it/tech/2026/12/17/news/google_accordo_da_un_miliardo_di_dollari_le_scuole_potranno_usare_la_ricerca_senza_gemini-15830453/",
+      "excerpt": "Intesa con la Federal Trade Commission sulla privacy dei minori: nei prossimi mesi scuole e famiglie potranno scegliere una versione di Google senza risposte generate dall’AI",
+      "publishedAt": "2026-12-17T12:58:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Altra rapina a Milano, addetti di una gioielleria immobilizzati da una banda: bottino da un milione",
+      "url": "https://www.lastampa.it/cronaca/2026/12/17/news/milano_rapina_gioielleria_centro_bottino_un_milione-15830442/",
+      "excerpt": "I ladri sono scappati con 60 tra orologi, gioielli in oro e pietre preziose",
+      "publishedAt": "2026-12-17T12:40:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Ai domiciliari fa un video sui social contro l’indagine. Così il tiktoker Paky Kore va in carcere",
+      "url": "https://www.lastampa.it/cuneo/2026/12/17/news/derubo_anziana_bene_vagienna_carcere_il_tiktoker_paky_kore-15830435/",
+      "excerpt": "Arrestato per aver truffato un’anziana di Bene Vagienna. Non poteva comunicare con l’esterno",
+      "publishedAt": "2026-12-17T12:25:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Bce, l’ultima stretta di Lagarde: tassi d’interesse a quota 2,75% prima della staffetta con De Cos",
+      "url": "https://www.lastampa.it/economia/2026/12/17/news/bce_stretta_tassi_lagarde_inflazione_euro-15830415/",
+      "excerpt": "Il Consiglio direttivo chiude l’anno compatto contro prezzi ostinati e rinvia al 2028 il ritorno al target. Senza impegni rigidi, la partita decisiva passa al nuovo presidente",
+      "publishedAt": "2026-12-17T12:15:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Bce, aumentano i tassi: dai mutui ai prestiti per l’auto, quanto ci costeranno i rincari nel 2027",
+      "url": "https://www.lastampa.it/economia/2026/12/17/news/bce_rialzo_tassi_mutui_2027_aumento_rate-15830385/",
+      "excerpt": "Il rialzo di 25 punti base deciso dalla Bce può costare fino a 300 euro in più all’anno a chi ha un mutuo a tasso variabile. A rischio rincari anche i nuovi prestiti personali e i finanziamenti per l’auto. Cala del 6% la capacità di acquisto immobiliare delle famiglie",
+      "publishedAt": "2026-12-17T12:15:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Vigile investito a Imola, il papà di Kimi Antonelli dal giudice: “Caso già archiviato, chiariremo”",
+      "url": "https://www.lastampa.it/sport/2026/12/17/news/marco_antonelli_papa_kimi_processo_vigile_gp_imola-15830406/",
+      "excerpt": "La vicenda risale al 2025, durante il Gp di Imola. Il padre del campione di Formula 1 accusato di lesioni e resistenza. Il caso sembrava archiviato",
+      "publishedAt": "2026-12-17T12:05:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Paris torna re in Val Gardena, battuto Odermatt. Terzo Casse. È grande Italia",
+      "url": "https://www.lastampa.it/sport/2026/12/17/news/sci_val_gardena_dominik_paris_vince_odermatt_casse-15830380/",
+      "excerpt": "Sorpresa sulla Saslong. Prova stupenda, precede lo svizzero Marco Odermatt e l’altro azzurro Mattia Casse",
+      "publishedAt": "2026-12-17T11:47:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Ponza, aliscafo si schianta contro gli scogli: le immagini della nave che affonda",
+      "url": "https://www.lastampa.it/cronaca/2026/12/17/video/ponza_aliscafo_schianto_scogli-15830375/",
+      "excerpt": "Un aliscafo della compagnia Laziomar, il Rigel, si è schiantato contro lo Scoglio Rosso nella serata del 16 dicembre, a circa 200 metri dall'imboccatura del porto di Ponza. L'imbarcazione, proveniente da Napoli, non aveva passeggeri a bordo, ma soltanto i sette membri dell'equipaggio, tutti evacuati dopo l'incidente. S",
+      "publishedAt": "2026-12-17T11:43:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Crosetto: “Gli aiuti per l’Ucraina fermi alla dogana”. E il M5S stoppa Avs sulle armi a Kiev",
+      "url": "https://www.lastampa.it/politica/2026/12/17/news/aiuti_ucraina_crosetto_m5s_armi_kiev-15830361/",
+      "excerpt": "Il ministro della Difesa: «Moriremo di burocrazia». Conte: «Il campo progressista rappresenti anche chi è contrario agli armamenti»",
+      "publishedAt": "2026-12-17T11:37:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Medy Cartier, il trapper condannato a 7 anni per violenza sessuale su una ragazza di 15 anni",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/17/news/medy_cartier_trapper_condannato_violenza_sessuale_minore-15830359/",
+      "excerpt": "La sentenza del Tribunale di Bologna: dovrà risarcire la vittima con 40 mila euro. All’epoca dei fatti era agli arresti domiciliari",
+      "publishedAt": "2026-12-17T11:30:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Ricercatori, festaioli e figli dei fiori. Ecco le “tribù” del turismo enogastronomico",
+      "url": "https://www.lastampa.it/sapore/2026/12/17/news/turismo_enogastronomico_2026_tribu_viaggiatori-15829504/",
+      "excerpt": "Gli “edonisti” frequentano le stellate e i food truck, gli intellettuali amano scoprire le produzioni locali a piedi o in bicicletta. Il Rapporto 2026 racconta come cambiano gusti, spesa e aspettative dei viaggiatori",
+      "publishedAt": "2026-12-17T10:01:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La prossima rivoluzione informatica: con Skydive l’AI manda in pensione file, cartelle e scrivania",
+      "url": "https://www.lastampa.it/tech/2026/12/17/news/skydive_quando_dici_al_mac_cosa_fare_e_l_ai_comincia_prima_che_tu_abbia_finito-15830294/",
+      "excerpt": "Il nuovo strumento di OpenAI vede lo schermo e usa le app in tempo reale: è velocissimo e permette a chiunque di usare anche programmi e piattaforme che non conosce",
+      "publishedAt": "2026-12-17T09:29:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Ucraina, Sikorski: \"La guerra potrebbe finire in cinque minuti, ma l'esercito inganna Putin\"",
+      "url": "https://www.lastampa.it/esteri/2026/12/17/video/ucraina_sikorski_putin_esercito_russo_guerra-15830278/",
+      "excerpt": "«La guerra potrebbe finire in cinque minuti». Intervistato da Francesca Paci per La Stampa, il vicepremier e ministro degli Esteri polacco Rados?aw Sikorski spiega perché, a suo giudizio, la fine del conflitto in Ucraina dipenda dalla volontà di Vladimir Putin. Il capo della diplomazia di Varsavia cita il generale Vale",
+      "publishedAt": "2026-12-17T08:56:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il palloncino degli sposi svizzeri vola per 400 chilometri fino a Cassano Spinola",
+      "url": "https://www.lastampa.it/alessandria/2026/12/17/news/palloncino_ballonflug_sposi_svizzeri_cassano_spinola-15830276/",
+      "excerpt": "La tradizione del “Ballonflug” ha portato il bigliettino della coppia fino al giardino di una famiglia del Novese, che ha poi riscritto agli autori",
+      "publishedAt": "2026-12-17T08:52:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Follia russa: ragazzine arruolate online per adescare i soldati ucraini e ucciderli, 60 vittime",
+      "url": "https://www.lastampa.it/esteri/2026/12/17/news/ucraina_ragazze_adescate_online_avvelenamento_soldati_inchiesta_bbc-15830242/",
+      "excerpt": "L’inchiesta della Bbc: schierate adolescenti fragili. La psicologa forense: «Mosca molto abile nello sfruttare la vulnerabilità degli adolescenti»",
+      "publishedAt": "2026-12-17T08:30:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Presunta frode sui fondi Ue, perquisita la sede di Vox a Madrid",
+      "url": "https://www.lastampa.it/esteri/2026/12/17/news/vox_madrid_perquisizione_presunta_frode_fondi_ue-15830211/",
+      "excerpt": "Nel mirino della Procura europea i contratti degli assistenti parlamentari del partito spagnolo di estrema destra. Chiesta la revoca dell’immunità di Jorge Buxadé e di tre eurodeputati dell’AfD",
+      "publishedAt": "2026-12-17T08:01:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Alassio, yacht brucia e affonda al largo: tre persone salvate in mare. Oggi ispezioni aeree",
+      "url": "https://www.lastampa.it/savona/2026/12/17/news/alassio_yacht_brucia_e_affonda_al_largo_tre_persone_salvate_in_mare_oggi_ispezioni_aeree-15830197/",
+      "excerpt": "Dopo l'affondamento dello yacht, la Capitaneria di porto sta monitorando l'area fin da ieri per capire se vi siano tracce di inquinamento, che al momento non risultano confermate",
+      "publishedAt": "2026-12-17T07:38:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "I segreti di “Jeffreyland”, la rete di sesso e potere di Epstein. Così provò ad avvicinare Elon Musk",
+      "url": "https://www.lastampa.it/esteri/2026/12/17/news/jeffreyland_jeffrey_epstein_rete_potere_elon_musk-15830195/",
+      "excerpt": "L’inchiesta del New York Times su 27mila carte federali: nessuna «lista dei clienti», ma un sistema in cui il finanziere usava giovani donne come esca per arrivare ai potenti",
+      "publishedAt": "2026-12-17T07:36:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Schianto nella notte a Roma: morti un 21enne e un 23enne, tre feriti",
+      "url": "https://www.lastampa.it/cronaca/2026/12/17/news/incidente_san_paolo_via_baldelli_due_morti_tre_feriti-15830141/",
+      "excerpt": "Una Fiat Panda si è scontrata con un camion, all’incrocio tra via Baldelli e via Civita",
+      "publishedAt": "2026-12-17T06:41:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Banksy colpisce ancora, ecco il significato della sua nuova enigmatica opera",
+      "url": "https://www.lastampa.it/esteri/2026/12/17/video/banksy_nuova_opera_significato-15830137/",
+      "excerpt": "Una mongolfiera gialla con un grande sorriso, impigliata tra i cavi dell'alta tensione, mentre intorno le persone fuggono in uno scenario di distruzione. È la nuova opera di Banksy, realizzata sulla parete esterna di un negozio di Newport, in Galles. Lo street artist ha rivendicato il murale il 16 dicembre su Instagram",
+      "publishedAt": "2026-12-17T06:37:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Non solo le pulizie, ma anche la riabilitazione dei pazienti. In ospedale debuttano i robot umanoidi",
+      "url": "https://www.lastampa.it/cronaca/2026/12/17/news/robot_umanoidi_ospedali-15830126/",
+      "excerpt": "La sperimentazione al Gaslini e al policlinico San Martino di Genova",
+      "publishedAt": "2026-12-17T06:15:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Otto incidenti mortali al giorno. Ecco perché le città sono più pericolose delle autostrade",
+      "url": "https://www.lastampa.it/cronaca/2026/12/17/news/sicurezza_stradale_8_incidenti_mortali_al_giorno-15830112/",
+      "excerpt": "Secondo i dati Istat e Aci, aumenta il numero degli scontri, ma le vittime sono in calo. Lombardia maglia nera",
+      "publishedAt": "2026-12-17T05:44:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Caso Epstein, il Congresso Usa vota contro il veto di Trump sulla divulgazione di nuovi documenti",
+      "url": "https://www.lastampa.it/esteri/2026/12/17/news/epstein_files_arriva_il_veto_di_trump_stop_in_extremis_alla_pubblicazione_di_milioni_di_carte-15830102/",
+      "excerpt": "Schiaffo al presidente, dopo la Camera anche il Senato annulla il veto: i repubblicani si schierano con i Dem. La contromossa della Casa Bianca: «Approvare una carta dei diritti per le vittime di Epstein»",
+      "publishedAt": "2026-12-17T05:16:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Milano, caccia alla banda della rapina a casa di Maria Sole Barbieri",
+      "url": "https://www.lastampa.it/cronaca/2026/12/17/news/e_caccia_alla_banda_della_rapina_l_influencer_con_quei_video_un_milione_di_visualizzazioni-15829987/",
+      "excerpt": "Milano, il manager Ruscica: «Mi stavano cercando e mi hanno trovato»",
+      "publishedAt": "2026-12-17T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Quella rapina così vera da sembrare falsa",
+      "url": "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/17/news/quella_rapina_cosi_vera_da_sembrare_falsa-15829927/",
+      "excerpt": "Nel processo di uniformazione della vita all’arte non c’è solo la temuta e nebbiosa intelligenza artificiale, che fa dubitare se quello che vediamo sia vero o meno (e a volte neanche ci ...",
+      "publishedAt": "2026-12-17T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il Cremlino evoca di nuovo l’atomica, ma arretra sulle sue linee rosse",
+      "url": "https://www.lastampa.it/esteri/2026/12/17/news/cremlino_atomica_arsenale_nucleare_putin_linee_rosse_russia_ucraina_guerra-15829953/",
+      "excerpt": "Svaniscono il no a truppe occidentali in territorio ucraino e il tetto alle forze armate di Kiev",
+      "publishedAt": "2026-12-17T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Putin accetti l’offerta di Zelensky e la guerra finisce in 5 minuti",
+      "url": "https://www.lastampa.it/esteri/2026/12/17/news/radosaw_sikorski_putin_accetti_l_offerta_di_volodymyr_puo_chiudere_la_guerra_in_cinque_minuti-15830003/",
+      "excerpt": "Il ministro di Varsavia: «Raid in Libia? Kiev ha il diritto di difendersi ovunque, ma non irriti gli amici»",
+      "publishedAt": "2026-12-17T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "El Niño verso il picco, il Pacifico mai così caldo dal 1950: gli effetti sull’Italia e sul clima del 2027",
+      "url": "https://www.lastampa.it/plus/rubriche/questione-di-tempo/2026/12/16/news/el_nino_picco_pacifico_caldo_record_effetti_clima_2027-15828228/",
+      "excerpt": "Tra dicembre e gennaio il fenomeno dovrebbe raggiungere la massima intensità: ecco le proiezioni definitive per l’Europa",
+      "publishedAt": "2026-12-17T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Marina Cuollo: “Tutto quello che Heidi non ci ha insegnato sulla disabilità”",
+      "url": "https://www.lastampa.it/plus/rubriche/fuori-stereotipo/2026/12/17/news/marina_cuollo_intervista_disabilita_heidi_stereotipi-15822646/",
+      "excerpt": "La scrittrice rivendica la libertà di ridere, desiderare e vivere senza dover essere un esempio per nessuno",
+      "publishedAt": "2026-12-17T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La psicoterapia breve? È un gioco strategico win-win",
+      "url": "https://www.lastampa.it/speciale/scienza/il-cielo/2026/12/17/news/psicoterapia_breve_gioco_strategico_win-win_giorgio_nardone-15829538/",
+      "excerpt": "Giorgio Nardone ha riassunto in 77 stratagemmi altrettante ristrutturazioni mentali ispirate alla Scuola di Palo Alto (California) cresciuta intorno a Jackson, Bateson, Waltzawick, Erikson e Weakland",
+      "publishedAt": "2026-12-17T03:00:00Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
   "attempts": [
     {
       "url": "https://www.lastampa.it/robots.txt",
-      "status": 403
+      "status": 200
+    },
+    {
+      "url": "https://www.lastampa.it/rss/copertina.xml",
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://www.lastampa.it/robots.txt",
-  "durationSeconds": 0.27
+  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+  "durationSeconds": 0.67
 }

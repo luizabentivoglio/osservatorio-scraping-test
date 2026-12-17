@@ -4,12 +4,19 @@
   "sourceId": "istat",
   "originUrl": "https://www.istat.it/",
   "configuredFeedUrl": "https://www.istat.it/feed/",
-  "collectedAt": "2026-12-17T13:49:26.834725Z",
+  "collectedAt": "2026-12-17T19:23:29.600815Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.istat.it/feed/",
   "items": [
+    {
+      "title": "Bilancio demografico mensile – settembre 2026",
+      "url": "https://www.istat.it/sistema-informativo-6/bilancio-demografico-mensile-settembre-2026/",
+      "excerpt": "Al 30 settembre 2026 la popolazione residente in Italia ammonta a 58.922.710 unità, in aumento di 15mila unità rispetto all’inizio dell’anno (+0,3 per mille abitanti)",
+      "publishedAt": "2026-12-17T13:54:03Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Matrimoni, unioni civili, separazioni e divorzi – Anno 2025",
       "url": "https://www.istat.it/comunicato-stampa/matrimoni-unioni-civili-separazioni-e-divorzi-anno-2025/",
@@ -72,13 +79,6 @@
       "excerpt": "L'utilizzo dell'Intelligenza Artificiale nelle imprese con almeno 10 addetti registra nel 2026 una ulteriore e rilevante crescita: in un anno la quota di imprese utilizzatrici passa dal 16,4% al 29,5%",
       "publishedAt": "2026-12-15T13:32:22Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Investimenti del PNRR e indicatori statistici di contesto",
-      "url": "https://www.istat.it/comunicato-stampa/investimenti-del-pnrr-e-indicatori-statistici-di-contesto/",
-      "excerpt": "Istat e Ragioneria Generale dello Stato rinnovano l’aggiornamento online della dashboard per l’analisi del PNRR",
-      "publishedAt": "2026-12-15T10:00:39Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -92,5 +92,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 2.76
+  "durationSeconds": 2.64
 }

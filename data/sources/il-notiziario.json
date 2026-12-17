@@ -4,12 +4,26 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-17T13:49:28.137356Z",
+  "collectedAt": "2026-12-17T19:23:30.080614Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "Due arresti a Cormano per la sparatoria di Gallarate: fermati i presunti complici dell’agguato",
+      "url": "https://www.ilnotiziario.net/due-arresti-a-cormano-per-la-sparatoria-di-gallarate-fermati-i-presunti-complici-dellagguato/",
+      "excerpt": "Due arresti a Cormano per la sparatoria in strada di qualche giorno fa a Gallarate. Svolta nelle indagini sulla sparatoria...",
+      "publishedAt": "2026-12-17T15:00:08Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Auto piomba sui mercatini di Natale a Varese, sfiorata la tragedia in piazza",
+      "url": "https://www.ilnotiziario.net/auto-piomba-sui-mercatini-di-natale-a-varese-sfiorata-la-tragedia-in-piazza/",
+      "excerpt": "Auto piomba sui mercatini di Natale, sfiorata la tragedia nel cuore della città. È accaduto questa mattina, giovedì 17 dicembre,...",
+      "publishedAt": "2026-12-17T14:04:18Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Si stava meglio quando si stava peggio",
       "url": "https://www.ilnotiziario.net/si-stava-meglio-quando-si-stava-peggio/",
@@ -100,20 +114,6 @@
       "excerpt": "Cormano, il parco Borrelli si prepara a cambiare volto, in arrivo nuovi spazi sportivi Un piccolo campetto da calcio, con tanto...",
       "publishedAt": "2026-12-15T12:52:29Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Varedo, intrusione in un Suv nella notte, un arresto",
-      "url": "https://www.ilnotiziario.net/varedo-intrusione-in-un-suv-nella-notte-un-arresto/",
-      "excerpt": "Varedo, intrusione in un Suv nella notte, un arresto Un allarme nel cuore della notte ha richiamato l’attenzione dei...",
-      "publishedAt": "2026-12-15T07:42:57Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Concorso docenti 2027, oltre 6.100 cattedre in Lombardia: la mappa dei posti da Infanzia a Superiori, scadenze e requisiti",
-      "url": "https://www.ilnotiziario.net/concorso-docenti-2027-oltre-6-100-cattedre-in-lombardia-la-mappa-dei-posti-da-infanzia-a-superiori-scadenze-e-requisiti/",
-      "excerpt": "È la Lombardia a fare la parte del leone nel nuovo concorso ordinario per docenti 2027 bandito dal Ministero...",
-      "publishedAt": "2026-12-15T07:03:13Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.21
+  "durationSeconds": 15.65
 }
