@@ -4,12 +4,26 @@
   "sourceId": "wwf",
   "originUrl": "https://www.wwf.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T08:51:42.120957Z",
+  "collectedAt": "2026-12-18T16:32:22.808067Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Caccia, sulla tortora dal collare il TAR Toscana dà ragione alle associazioni",
+      "url": "https://www.wwf.it/pandanews/animali/caccia-toscana-tortora-dal-collare/",
+      "excerpt": "La tortora selvatica, specie migratrice in forte declino, è facilmente confondibile con quella dal collare",
+      "publishedAt": "2026-12-18T10:23:47Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "No al condono edilizio e al meccanismo del silenzio assenso",
+      "url": "https://www.wwf.it/pandanews/ambiente/no-al-condono-edilizio-e-al-meccanismo-del-silenzio-assenso/",
+      "excerpt": "Insieme ad altre associazioni lanciamo un appello alla Presidente del Consiglio Giorgia Meloni, chiedendo di stralciare il condono edilizio",
+      "publishedAt": "2026-12-18T10:05:18Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Lupi avvelenati in Abruzzo, WWF: passi importanti contro il bracconaggio",
       "url": "https://www.wwf.it/pandanews/animali/lupi-avvelenati-in-abruzzo-wwf/",
@@ -37,20 +51,6 @@
       "excerpt": "Sarà importante informarsi sulla provenienza del pescato, occhio alle taglie e non disdegniamo il granchio blu",
       "publishedAt": "2026-12-14T13:49:36Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Operazione Pettirosso dei Carabinieri: duro colpo al bracconaggio nelle Prealpi",
-      "url": "https://www.wwf.it/pandanews/ambiente/emergenze/operazione-pettirosso-carabinieri/",
-      "excerpt": "Nelle Prealpi lombardo-venete sequestrati quasi 3.000 uccelli e centinaia di trappole per la cattura, un giro d'affari illecito da oltre 100.000 euro",
-      "publishedAt": "2026-12-11T13:45:48Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Il nuovo condono edilizio sarebbe una vergogna italiana",
-      "url": "https://www.wwf.it/pandanews/ambiente/il-nuovo-condono-edilizio-sarebbe-una-vergogna-italiana/",
-      "excerpt": "Gli italiani non hanno bisogno di nuovi condoni, ma di tutela del territorio, rispetto della legge e rapidità dell’azione amministrativa",
-      "publishedAt": "2026-12-11T10:27:52Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -60,6 +60,14 @@
     },
     {
       "url": "https://www.wwf.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/animali/caccia-toscana-tortora-dal-collare/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/ambiente/no-al-condono-edilizio-e-al-meccanismo-del-silenzio-assenso/",
       "status": 200
     },
     {
@@ -77,14 +85,6 @@
     {
       "url": "https://www.wwf.it/pandanews/ambiente/cenone-wwf-per-il-pianeta/",
       "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/ambiente/emergenze/operazione-pettirosso-carabinieri/",
-      "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/ambiente/il-nuovo-condono-edilizio-sarebbe-una-vergogna-italiana/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.wwf.it/",
-  "durationSeconds": 3.92
+  "durationSeconds": 6.15
 }

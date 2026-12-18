@@ -4,7 +4,7 @@
   "sourceId": "emergency",
   "originUrl": "https://www.emergency.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T08:50:56.743938Z",
+  "collectedAt": "2026-12-18T16:31:30.983526Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -15,13 +15,6 @@
       "url": "https://www.emergency.it/blog/articoli/anche-durante-la-guerra-garantire-cure-di-base-e-possibile/",
       "excerpt": "Anche durante la guerra, garantire cure di base è possibile. Un articolo pubblicato su “The Lancet Primary Care”, una delle più autorevoli riviste scientifiche internazionali in ambito medico-sanitario, analizza il modello di assistenza sanitaria di base che sviluppiamo in Ucraina. Ho incontrato molte persone che erano",
       "publishedAt": "2026-12-16T10:45:15Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Kurdistan iracheno: il programma di formazione dei tecnici ortopedici etiopi",
-      "url": "https://www.emergency.it/blog/dai-progetti/kurdistan-iracheno-il-programma-di-formazione-dei-tecnici-ortopedici-etiopi/",
-      "excerpt": "Kurdistan iracheno: il programma di formazione dei tecnici ortopedici etiopi La disabilità è una delle conseguenze più visibili e durature della guerra. Ferite, amputazioni e traumi, mine e ordigni – anche a decenni di distanza dalla fine dei combattimenti – possono compromettere in modo permanente la vita quotidiana d",
-      "publishedAt": "2026-12-04T14:19:03Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -59,7 +52,7 @@
       "status": 200
     }
   ],
-  "message": "2 notizie recenti con data verificata; copertura parziale.",
+  "message": "1 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.emergency.it/panettone/",
@@ -89,5 +82,5 @@
   "candidateCount": 10,
   "datedCount": 2,
   "listingUrl": "https://www.emergency.it/",
-  "durationSeconds": 9.72
+  "durationSeconds": 7.1
 }

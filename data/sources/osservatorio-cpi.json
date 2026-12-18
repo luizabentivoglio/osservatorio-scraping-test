@@ -4,12 +4,19 @@
   "sourceId": "osservatorio-cpi",
   "originUrl": "https://osservatoriocpi.unicatt.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T08:51:18.283058Z",
+  "collectedAt": "2026-12-18T16:31:55.049067Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Imposta di successione: come cambiarla?",
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/imposta-di-successione-come-cambiarla.html",
+      "excerpt": "In linea di principio, un aumento dell’imposta di successione può essere una buona misura per redistribuire la ricchezza, dato che in Italia l’imposta è caratterizzata da aliquote basse e franchigie elevate. Un dibattito sul suo potenziamento non può prescindere da una ridiscussione del sistema di esenzioni e del catas",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "dateEvidence": "html:article-header"
+    },
     {
       "title": "I tempi biblici degli investimenti ferroviari",
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-tempi-biblici-degli-investimenti-ferroviari.html",
@@ -42,6 +49,10 @@
       "status": 200
     },
     {
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/imposta-di-successione-come-cambiarla.html",
+      "status": 200
+    },
+    {
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-tempi-biblici-degli-investimenti-ferroviari.html",
       "status": 200
     },
@@ -60,16 +71,12 @@
     {
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/europa-in-declino-cosa-ci-dicono-gli-indicatori-di-benessere.html",
       "status": 200
-    },
-    {
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-bassi-salari-produttivita-contratti-pirata-e-ruolo-dei-sindacati.html",
-      "status": 200
     }
   ],
-  "message": "3 notizie recenti con data verificata; copertura parziale.",
+  "message": "4 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://osservatoriocpi.unicatt.it/pubblicazioni.html",
-  "durationSeconds": 5.4
+  "durationSeconds": 7.94
 }

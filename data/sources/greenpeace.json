@@ -4,24 +4,24 @@
   "sourceId": "greenpeace",
   "originUrl": "https://www.greenpeace.org/italy/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T08:51:05.613632Z",
+  "collectedAt": "2026-12-18T16:31:35.937893Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "Nel 2026 abbiamo fatto sentire la nostra voce",
+      "url": "https://www.greenpeace.org/italy/storia/32520/nel-2026-abbiamo-fatto-sentire-la-nostra-voce/",
+      "excerpt": "Un anno di lotte, mobilitazioni e vittorie importanti.",
+      "publishedAt": "2026-12-18T08:54:21Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
       "title": "Cacique Raoni: il custode della foresta che è diventato eterno",
       "url": "https://www.greenpeace.org/italy/storia/32514/cacique-raoni-il-custode-della-foresta-che-e-diventato-eterno/",
       "excerpt": "Raoni è stato una delle più importanti figure di riferimento indigene nella storia del Brasile e un punto di riferimento morale a livello mondiale.",
       "publishedAt": "2026-12-17T08:38:48Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "I nostri maxi pacchi regalo con le immagini di incendi e alluvioni per il governo Meloni: «Chi inquina deve pagare!»",
-      "url": "https://www.greenpeace.org/italy/storia/32480/i-nostri-maxi-pacchi-regalo-con-le-immagini-di-incendi-e-alluvioni-per-il-governo-meloni-chi-inquina-deve-pagare/",
-      "excerpt": "Attiviste e attivisti hanno depositato due maxi pacchi regalo nei pressi di Palazzo Chigi e vicino il Palazzo del Senato con un messaggio per il governo.",
-      "publishedAt": "2026-12-04T11:49:51Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -35,6 +35,10 @@
       "status": 200
     },
     {
+      "url": "https://www.greenpeace.org/italy/storia/32520/nel-2026-abbiamo-fatto-sentire-la-nostra-voce/",
+      "status": 200
+    },
+    {
       "url": "https://www.greenpeace.org/italy/storia/32514/cacique-raoni-il-custode-della-foresta-che-e-diventato-eterno/",
       "status": 200
     },
@@ -44,10 +48,6 @@
     },
     {
       "url": "https://www.greenpeace.org/italy/storia/25276/regali-solidali-natale/",
-      "status": 200
-    },
-    {
-      "url": "https://www.greenpeace.org/italy/storia/32432/plastica-e-pesca-minacce-tartarughe-delfini-e-cetacei/",
       "status": 200
     },
     {
@@ -79,5 +79,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.greenpeace.org/italy/",
-  "durationSeconds": 4.63
+  "durationSeconds": 4.93
 }

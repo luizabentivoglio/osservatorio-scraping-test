@@ -4,38 +4,38 @@
   "sourceId": "istituto-bruno-leoni",
   "originUrl": "https://www.brunoleoni.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T08:51:10.962031Z",
+  "collectedAt": "2026-12-18T16:31:45.883626Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "I ricchi finiti al rogo",
+      "url": "https://www.brunoleoni.it/i-ricchi-finiti-al-rogo/",
+      "excerpt": "Meritocrazia, diseguaglianza, invidia. Glossario dell'odio per i super ricchi",
+      "publishedAt": "2026-12-18T09:22:27Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "L’ancien régime dei privilegi acquisiti",
+      "url": "https://www.brunoleoni.it/lancien-regime-dei-privilegi-acquisiti/",
+      "excerpt": "Davvero le disuguaglianze sono la cifra della nostra epoca?",
+      "publishedAt": "2026-12-18T09:19:37Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Il governo Meloni annacqua la exit tax",
+      "url": "https://www.brunoleoni.it/il-governo-meloni-annacqua-la-exit-tax/",
+      "excerpt": "La tassa si applicherà solo a chi abbandona l'Italia per spostarsi nelle giurisdizioni elencate nella \"lista nera\" UE",
+      "publishedAt": "2026-12-18T09:19:17Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
       "title": "La gestione pubblica è un’autostrada verso l’inferno",
       "url": "https://www.brunoleoni.it/la-gestione-pubblica-e-unautostrada-verso-linferno/",
       "excerpt": "Il governo nazionale e quelli regionali dovrebbero prendersi una pausa di riflessione",
       "publishedAt": "2026-12-15T21:13:00Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Anche la Bce aumenterà i tassi",
-      "url": "https://www.brunoleoni.it/anche-la-bce-aumentera-i-tassi/",
-      "excerpt": "La Fed ha alzato i tassi di interesse di un quarto di punto. Giovedì prossimo toccherà alla Bce fare le sue scelte",
-      "publishedAt": "2026-12-15T10:56:49Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Quanto farà risparmiare davvero il nuovo decreto bollette",
-      "url": "https://www.brunoleoni.it/quanto-fara-risparmiare-davvero-il-nuovo-decreto-bollette/",
-      "excerpt": "e perché scegliere tra tariffa fissa e indicizzata è come fare un mutuo",
-      "publishedAt": "2026-12-15T10:38:52Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Dove va il liberalismo: Leo Strauss e l’attualità della ribellione liberale",
-      "url": "https://www.brunoleoni.it/dove-va-il-liberalismo-leo-strauss-e-lattualita-della-ribellione-liberale/",
-      "excerpt": "La critica radicale allo Stato assoluto e al potere sovrano è oggi ancora urgente di fronte a Big Tech, organismi internazionali e immigrazione illimitata",
-      "publishedAt": "2026-12-14T11:17:36Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -61,15 +61,15 @@
       "status": 200
     },
     {
-      "url": "https://www.brunoleoni.it/anche-la-bce-aumentera-i-tassi/",
+      "url": "https://www.brunoleoni.it/i-ricchi-finiti-al-rogo/",
       "status": 200
     },
     {
-      "url": "https://www.brunoleoni.it/quanto-fara-risparmiare-davvero-il-nuovo-decreto-bollette/",
+      "url": "https://www.brunoleoni.it/lancien-regime-dei-privilegi-acquisiti/",
       "status": 200
     },
     {
-      "url": "https://www.brunoleoni.it/dove-va-il-liberalismo-leo-strauss-e-lattualita-della-ribellione-liberale/",
+      "url": "https://www.brunoleoni.it/il-governo-meloni-annacqua-la-exit-tax/",
       "status": 200
     }
   ],
@@ -85,5 +85,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.brunoleoni.it/",
-  "durationSeconds": 5.33
+  "durationSeconds": 6.67
 }

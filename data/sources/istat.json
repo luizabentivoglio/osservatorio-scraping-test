@@ -4,12 +4,54 @@
   "sourceId": "istat",
   "originUrl": "https://www.istat.it/",
   "configuredFeedUrl": "https://www.istat.it/feed/",
-  "collectedAt": "2026-12-18T08:51:09.270216Z",
+  "collectedAt": "2026-12-18T16:31:42.981915Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.istat.it/feed/",
   "items": [
+    {
+      "title": "Temperatura e precipitazione dei comuni capoluogo di provincia – Anno 2024 e Serie storica 2006-2024",
+      "url": "https://www.istat.it/tavole-di-dati/temperatura-e-precipitazione-dei-comuni-capoluogo-di-provincia-anno-2024-e-serie-storica-2006-2024/",
+      "excerpt": "Il Clima nelle città Capoluogo di Provincia - Temperatura e precipitazione Anno 2024 e Serie Storica 2006-2024",
+      "publishedAt": "2026-12-18T11:30:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dati meteoclimatici nelle città – Anni 1971-2024",
+      "url": "https://www.istat.it/comunicato-stampa/dati-meteoclimatici-nelle-citta-anni-1971-2024/",
+      "excerpt": "Nel 2024, la temperatura media dei capoluoghi di regione segna un’anomalia di quasi +1,8°C rispetto ai valori del trentennio climatico di riferimento 1981-2010 (Normale Climatologica - CLINO)",
+      "publishedAt": "2026-12-18T11:02:25Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Estrazioni di risorse minerali non energetiche e acque minerali naturali",
+      "url": "https://www.istat.it/sistema-informativo-6/estrazioni-di-risorse-minerali-non-energetiche-e-acque-minerali-naturali/",
+      "excerpt": "Pubblicati su IstatData i dati relativi all'anno 2024",
+      "publishedAt": "2026-12-18T10:01:04Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Produzione nelle costruzioni – Ottobre 2026",
+      "url": "https://www.istat.it/comunicato-stampa/produzione-nelle-costruzioni-ottobre-2026/",
+      "excerpt": "Ad ottobre 2026 l’indice della produzione nelle costruzioni aumenta dello 0,6% su settembre e diminuisce dell'1,8% su base annua.",
+      "publishedAt": "2026-12-18T10:00:56Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Fatturato dell’industria e dei servizi – Ottobre 2026",
+      "url": "https://www.istat.it/comunicato-stampa/fatturato-dellindustria-e-dei-servizi-ottobre-2026/",
+      "excerpt": "A ottobre 2026, il fatturato dell’industria, corretto per gli effetti di calendario, registra un aumento in valore del 6,7% su ottobre 2025. Per il settore dei servizi si registra un incremento dell’1,4%",
+      "publishedAt": "2026-12-18T09:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Concorso pubblico a 46 posti di tecnologo di III livello professionale a tempo indeterminato (cod",
+      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
+      "excerpt": "Pubblicato sul Portale inPA l'esito delle prove orali del concorso pubblico per Tecnologo di III livello area G, sessione del 17 dicembre 2026",
+      "publishedAt": "2026-12-18T08:50:00Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Bilancio demografico mensile – settembre 2026",
       "url": "https://www.istat.it/sistema-informativo-6/bilancio-demografico-mensile-settembre-2026/",
@@ -32,52 +74,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Concorso pubblico a 46 posti di tecnologo di III livello professionale a tempo indeterminato (cod",
-      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
-      "excerpt": "Pubblicato sul Portale inPA il diario della prova orale del concorso pubblico per Tecnologo di III livello area E",
-      "publishedAt": "2026-12-17T10:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Popolazione residente e dinamica demografica – Anno 2025",
       "url": "https://www.istat.it/comunicato-stampa/popolazione-residente-e-dinamica-demografica-anno-2025/",
       "excerpt": "Al 31 dicembre 2025 la popolazione abitualmente dimorante in Italia conta 58.907.354 individui. Rispetto alla stessa data del 2024 si osserva un ulteriore lieve decremento di 36.110 unità, pari a -0,6 per mille",
       "publishedAt": "2026-12-17T09:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Concorso pubblico a 54 posti di ricercatore di III livello professionale a tempo indeterminato (cod",
-      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-54-posti-di-ricercatore-di-iii-livello-professionale-a-tempo-indeterminato-cod-ric-iii-2025/",
-      "excerpt": "Online l'esito delle prove orali del concorso pubblico per Ricercatore di III livello area E, sessione del 16 dicembre 2026",
-      "publishedAt": "2026-12-17T08:31:30Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Infografica disagio socio-economico – Bari",
-      "url": "https://www.istat.it/infografiche/infografica-disagio-socio-economico-bari/",
-      "excerpt": "Online le infografiche sul disagio socio-economico di Bari",
-      "publishedAt": "2026-12-17T08:30:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Commercio con l’estero e prezzi all’import – Ottobre 2026",
-      "url": "https://www.istat.it/comunicato-stampa/commercio-con-lestero-e-prezzi-allimport-ottobre-2026/",
-      "excerpt": "A ottobre 2026 export -0,9%, import +4,3%; prezzi all’import +2,7% su settembre",
-      "publishedAt": "2026-12-16T10:17:25Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Prezzi al consumo – Novembre 2026",
-      "url": "https://www.istat.it/comunicato-stampa/prezzi-al-consumo-novembre-2026/",
-      "excerpt": "A novembre 2026 indice per l'intera collettività (NIC) -0,4% su ottobre e +5,4% in un anno",
-      "publishedAt": "2026-12-16T09:01:27Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Imprese e ICT – Anno 2026",
-      "url": "https://www.istat.it/comunicato-stampa/imprese-e-ict-anno-2026/",
-      "excerpt": "L'utilizzo dell'Intelligenza Artificiale nelle imprese con almeno 10 addetti registra nel 2026 una ulteriore e rilevante crescita: in un anno la quota di imprese utilizzatrici passa dal 16,4% al 29,5%",
-      "publishedAt": "2026-12-15T13:32:22Z",
       "dateEvidence": "feed:published"
     }
   ],
@@ -92,5 +92,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 2.45
+  "durationSeconds": 2.9
 }

@@ -4,12 +4,26 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T08:51:23.378850Z",
+  "collectedAt": "2026-12-18T16:31:59.678412Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.governo.it/feed/rss",
   "items": [
+    {
+      "title": "Il messaggio di auguri per le festività del Sottosegretario Mantovano a DIS, AISE e AISI",
+      "url": "https://www.governo.it/it/articolo/il-messaggio-di-auguri-le-festivit-del-sottosegretario-alla-presidenza-alfredo-mantovano-al",
+      "excerpt": "Il messaggio di auguri per le festività del Sottosegretario alla Presidenza, Alfredo Mantovano, al Dipartimento delle informazioni per la sicurezza (DIS), all’Agenzia informazioni e sicurezza esterna (AISE) e all’Agenzia informazioni e sicurezza interna (AISI)",
+      "publishedAt": "2026-12-18T17:20:55Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Naufragio a Lampedusa, il cordoglio del Presidente Meloni",
+      "url": "https://www.governo.it/it/articolo/naufragio-lampedusa-il-cordoglio-del-presidente-meloni/33326",
+      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, esprime il proprio profondo cordoglio, personale e a nome del Governo, per le vittime del tragico naufragio avvenuto sugli scogli di Lampedusa. Ringrazia tutti coloro che, nonostante le condizioni meteorologiche avverse, hanno immediatamente attivato le ricerche dei dispersi",
+      "publishedAt": "2026-12-18T13:35:28Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Conversazione telefonica con il Primo Ministro dello Stato di Israele",
       "url": "https://www.governo.it/it/articolo/conversazione-telefonica-con-il-primo-ministro-dello-stato-di-israele/33318",
@@ -53,13 +67,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Vertice G20 di Miami",
-      "url": "https://www.governo.it/it/articolo/vertice-g20-di-miami/33280",
-      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, ha partecipato al Vertice dei Capi di Stato e di Governo del G20, tenutosi a Miami il 14 e 15 dicembre sotto la presidenza degli Stati Uniti d'America.",
-      "publishedAt": "2026-12-15T11:56:20Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Vertice G20 di Miami, incontro del Presidente Meloni con il Presidente dell’Uzbekistan",
       "url": "https://www.governo.it/it/articolo/vertice-g20-di-miami-incontro-del-presidente-meloni-con-il-presidente-dell-uzbekistan/33293",
       "excerpt": "A margine del Vertice G20 di Miami, il Presidente del Consiglio, Giorgia Meloni, ha avuto un incontro con il Presidente dell’Uzbekistan, Shavkat Mirziyoyev. Ampio spazio è stato dedicato alla cooperazione bilaterale quale seguito dell’intesa conclusa nel corso della visita del Presidente del Consiglio a Samarcanda nel ",
@@ -71,13 +78,6 @@
       "url": "https://www.governo.it/it/articolo/vertice-g20-di-miami-incontro-del-presidente-meloni-con-il-presidente-della-repubblica-di",
       "excerpt": "A margine del Vertice G20 di Miami, il Presidente del Consiglio Giorgia Meloni, ha incontrato il Presidente coreano Lee Jae Myung. I due leader hanno espresso soddisfazione per i progressi del Partenariato Strategico Speciale da loro annunciato in occasione della visita di Stato in Italia del Presidente Lee dello scors",
       "publishedAt": "2026-12-14T20:11:28Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Vertice G20 di Miami, incontro bilaterale Meloni-Takaichi",
-      "url": "https://www.governo.it/it/articolo/inocntro-bilaterale-meloni-takaichi/33283",
-      "excerpt": "Nell’ambito della partecipazione al Vertice G20 di Miami il Presidente del Consiglio, Giorgia Meloni, ha incontrato il Primo Ministro giapponese, Sanae Takaichi. Le due Leader hanno adottato una dichiarazione congiunta sui progressi del Partenariato strategico speciale, da loro lanciato nel gennaio 2026.",
-      "publishedAt": "2026-12-14T14:57:40Z",
       "dateEvidence": "feed:published"
     }
   ],
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.12
+  "durationSeconds": 30.18
 }

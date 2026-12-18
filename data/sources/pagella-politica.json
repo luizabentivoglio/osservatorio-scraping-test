@@ -4,12 +4,40 @@
   "sourceId": "pagella-politica",
   "originUrl": "https://pagellapolitica.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T08:51:22.195863Z",
+  "collectedAt": "2026-12-18T16:31:59.242322Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Valditara festeggia lo stop dei tagli alla scuola che aveva deciso il suo stesso governo",
+      "url": "https://pagellapolitica.it/articoli/valditara-tagli-personale-scuola",
+      "excerpt": "Il ministro dell’Istruzione ha celebrato la cancellazione del taglio di quasi 7 mila posti del personale scolastico...",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
+      "title": "Il governo continua a riscrivere la manovra come se niente fosse",
+      "url": "https://pagellapolitica.it/articoli/emendamenti-governo-legge-di-bilancio-2027",
+      "excerpt": "Pur non presentando più il “maxiemendamento”, l’esecutivo ha avanzato decine di proposte di modifica della legge di...",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
+      "title": "Sì, anche i partigiani hanno ricevuto armi dagli Alleati",
+      "url": "https://pagellapolitica.it/articoli/partigiani-armi-alleati",
+      "excerpt": "Il vicepresidente del Movimento 5 Stelle Stefano Patuanelli ha espresso dei dubbi al riguardo, ma le fonti storiche...",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
+      "title": "Che cosa potrebbe cambiare per le auto a diesel e benzina dal 2035",
+      "url": "https://pagellapolitica.it/articoli/auto-diesel-benzina-2035",
+      "excerpt": "Il Parlamento europeo ha votato per ridurre gli obblighi sulle emissioni a carico delle case automobilistiche, ma...",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
     {
       "title": "Come funziona il nuovo accordo tra i Popolari, Socialisti e Liberali",
       "url": "https://pagellapolitica.it/articoli/nuovo-accordo-popolari-socialisti-liberali",
@@ -23,34 +51,6 @@
       "excerpt": "Nel 2018, quando erano all’opposizione, Meloni e il suo partito avevano contestato la riapertura di una sanatoria...",
       "publishedAt": "2026-12-16T00:00:00Z",
       "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Galliani lavorava già da presidente della FIGC in Parlamento",
-      "url": "https://pagellapolitica.it/articoli/galliani-presidente-figc-parlamento",
-      "excerpt": "Dagli incentivi per gli stadi al ruolo dei tifosi nelle società, passando per i soldi delle scommesse, il senatore...",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Che cosa prevede l’accordo sul condono edilizio del governo Meloni",
-      "url": "https://pagellapolitica.it/articoli/condono-edilizio-2027",
-      "excerpt": "È stato presentato l’emendamento alla legge di Bilancio con cui l’esecutivo vuole rispondere a milioni di domande...",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Piantedosi esagera i meriti del governo sulla sicurezza",
-      "url": "https://pagellapolitica.it/articoli/piantedosi-atreju-esagera-sicurezza",
-      "excerpt": "Ospite di Atreju, il ministro dell’Interno ha parlato di diversi temi, dalla criminalità minorile ai centri in...",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Come saranno le nuove banconote in euro",
-      "url": "https://pagellapolitica.it/articoli/nuove-banconote-euro",
-      "excerpt": "La Banca centrale europea ha rivelato il design scelto tramite il voto di quasi 10 milioni di cittadini europei",
-      "publishedAt": "2026-12-14T00:00:00Z",
-      "dateEvidence": "html:post-date"
     }
   ],
   "attempts": [
@@ -63,27 +63,27 @@
       "status": 200
     },
     {
+      "url": "https://pagellapolitica.it/articoli/valditara-tagli-personale-scuola",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/emendamenti-governo-legge-di-bilancio-2027",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/partigiani-armi-alleati",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/auto-diesel-benzina-2035",
+      "status": 200
+    },
+    {
       "url": "https://pagellapolitica.it/articoli/nuovo-accordo-popolari-socialisti-liberali",
       "status": 200
     },
     {
       "url": "https://pagellapolitica.it/articoli/condono-edilizio-fratelli-italia",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/galliani-presidente-figc-parlamento",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/condono-edilizio-2027",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/piantedosi-atreju-esagera-sicurezza",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/nuove-banconote-euro",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 6,
   "datedCount": 6,
   "listingUrl": "https://pagellapolitica.it/articoli",
-  "durationSeconds": 5.17
+  "durationSeconds": 6.67
 }

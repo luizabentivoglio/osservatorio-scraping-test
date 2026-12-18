@@ -4,24 +4,31 @@
   "sourceId": "coldiretti",
   "originUrl": "https://www.coldiretti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T08:50:40.126041Z",
+  "collectedAt": "2026-12-18T16:31:10.283607Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "Natale: olio pugliese nei mercati di Campagna Amica del Nord",
+      "url": "https://www.coldiretti.it/economia/natale-olio-pugliese-nei-mercati-di-campagna-amica-del-nord-per-sostenere-i-produttori-in-crisi",
+      "excerpt": "Coldiretti e Campagna Amica portano l'extravergine 100% pugliese da Torino a Milano, Treviso, Aosta e Udine per sostenere i produttori",
+      "publishedAt": "2026-12-18T09:11:28Z",
+      "dateEvidence": "meta:article:published_time"
+    },
+    {
+      "title": "Olio extravergine, Coldiretti: stop Ue alle miscele di vergine",
+      "url": "https://www.coldiretti.it/economia/olio-extravergine-coldiretti-stop-ue-alle-miscele-di-vergine",
+      "excerpt": "Bruxelles vieta le miscele vendute come extravergine. Chiesti 150 milioni alla Regione Puglia per ritirare 35 milioni di litri",
+      "publishedAt": "2026-12-17T15:01:26Z",
+      "dateEvidence": "meta:article:published_time"
+    },
+    {
       "title": "PACE = PANE, 15mila agricoltori Coldiretti a San Pietro",
       "url": "https://www.coldiretti.it/economia/pace-pane-15mila-agricoltori-coldiretti-a-san-pietro",
       "excerpt": "L'appello degli agricoltori a Papa Leone XIV: i soldi del riarmo alla ricerca agricola, per il diritto al cibo e la salute dei cittadini",
       "publishedAt": "2026-12-13T08:39:33Z",
-      "dateEvidence": "meta:article:published_time"
-    },
-    {
-      "title": "Coldiretti in piazza San Pietro con Papa Leone XIV per la pace",
-      "url": "https://www.coldiretti.it/economia/coldiretti-in-piazza-san-pietro-con-papa-leone-xiv-per-la-pace",
-      "excerpt": "Domenica 13 dicembre in occasione dell'Angelus. Da Bruxelles a Roma per la pace, il disarmo e la democraticità del cibo",
-      "publishedAt": "2026-12-11T12:12:39Z",
       "dateEvidence": "meta:article:published_time"
     },
     {
@@ -60,10 +67,6 @@
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/coldiretti-in-piazza-san-pietro-con-papa-leone-xiv-per-la-pace",
-      "status": 200
-    },
-    {
       "url": "https://www.coldiretti.it/economia/proteine-artificiali-da-fitto-e-varhelyi-impegno-a-tenere-alta-lattenzione",
       "status": 200
     },
@@ -76,14 +79,18 @@
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/salute-al-forum-lo-scaffale-del-vero-made-in-italy-e-la-fabbrica-dei-malati",
+      "url": "https://www.coldiretti.it/economia/natale-olio-pugliese-nei-mercati-di-campagna-amica-del-nord-per-sostenere-i-produttori-in-crisi",
+      "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/olio-extravergine-coldiretti-stop-ue-alle-miscele-di-vergine",
       "status": 200
     }
   ],
-  "message": "5 notizie recenti con data verificata; copertura parziale.",
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.coldiretti.it/",
-  "durationSeconds": 8.58
+  "durationSeconds": 15.86
 }

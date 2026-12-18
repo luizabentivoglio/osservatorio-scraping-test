@@ -10,7 +10,7 @@
 | camera | ok | trafilatura | 6 | — |
 | cisl | blocked | html | 0 | robots_disallowed |
 | cnr | error | html | 0 | connection_error |
-| coldiretti | ok | trafilatura | 5 | — |
+| coldiretti | ok | trafilatura | 6 | — |
 | commissione-europea | blocked | html | 0 | rate_limited |
 | comune-bollate | ok | trafilatura | 6 | — |
 | confcommercio | ok | trafilatura | 3 | — |
@@ -21,20 +21,20 @@
 | corte-conti | no_feed | crawl4ai | 0 | parsing_error |
 | dc-rotondi | ok | rss | 2 | — |
 | demos-media | ok | trafilatura | 0 | — |
-| demos-partito | error | html | 0 | connection_error |
-| emergency | ok | trafilatura | 2 | — |
+| demos-partito | ok | rss | 0 | — |
+| emergency | ok | trafilatura | 1 | — |
 | eurostat | blocked | html | 0 | robots_disallowed |
 | factanza | blocked | html | 0 | access_restricted |
 | fanpage | blocked | html | 0 | access_restricted |
 | forza-italia | ok | trafilatura | 0 | — |
-| futuro-nazionale | ok | rss | 0 | — |
+| futuro-nazionale | error | html | 0 | robots_unavailable |
 | good-morning-italia | blocked | html | 0 | access_restricted |
 | greenpeace | ok | trafilatura | 2 | — |
 | hrw | blocked | html | 0 | access_restricted |
 | iai | ok | trafilatura | 3 | — |
 | il-fatto | blocked | html | 0 | robots_disallowed |
-| il-notiziario | blocked | html | 0 | access_restricted |
-| il-post | ok | trafilatura | 6 | — |
+| il-notiziario | ok | rss | 15 | — |
+| il-post | ok | trafilatura | 4 | — |
 | ingv | ok | rss | 2 | — |
 | ispi | ok | rss | 0 | — |
 | ispra | ok | rss | 0 | — |
@@ -48,7 +48,7 @@
 | libera | ok | html | 2 | — |
 | mef | ok | trafilatura | 1 | — |
 | msf | ok | trafilatura | 6 | — |
-| osservatorio-cpi | ok | trafilatura | 3 | — |
+| osservatorio-cpi | ok | trafilatura | 4 | — |
 | oxfam | ok | trafilatura | 5 | — |
 | pagella-politica | ok | trafilatura | 6 | — |
 | palazzo-chigi | ok | rss | 10 | — |
@@ -67,7 +67,7 @@
 | senato | no_feed | crawl4ai | 0 | parsing_error |
 | sud-chiama-nord | blocked | html | 0 | access_restricted |
 | svp | ok | trafilatura | 1 | — |
-| tgr-lombardia | no_feed | crawl4ai | 0 | parsing_error |
+| tgr-lombardia | ok | crawl4ai | 0 | — |
 | wwf | ok | trafilatura | 6 | — |
 
 Le date sono verificate nei feed o nei metadati di pubblicazione dei singoli articoli. Nessun dato personale dell’archivio è letto o pubblicato.

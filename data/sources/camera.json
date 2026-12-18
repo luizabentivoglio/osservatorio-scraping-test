@@ -4,19 +4,12 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T08:50:36.258816Z",
+  "collectedAt": "2026-12-18T16:31:05.715587Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
-    {
-      "title": "Il 19 dicembre la Camera dei deputati dedica il suo Concerto di Natale alla ricerca",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65097",
-      "excerpt": "L'Aula della Camera ospiterà - sabato 19 dicembre alle 17 - il Concerto di Natale per la ricerca, ...",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
     {
       "title": "Decreti Anac e bollette - Legge di bilancio",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65096",
@@ -25,14 +18,21 @@
       "dateEvidence": "html:publication-label"
     },
     {
-      "title": "80 anni dopo...il Patto è ancora valido? - Venerdì alle 10.30 diretta webtv",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65101",
-      "excerpt": "Venerdì 18 dicembre, alle ore 10.30, presso la Sala della Regina di Montecitorio si svolge il conve...",
+      "title": "Il 19 dicembre la Camera dei deputati dedica il suo Concerto di Natale alla ricerca",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65097",
+      "excerpt": "L'Aula della Camera ospiterà - sabato 19 dicembre alle 17 - il Concerto di Natale per la ricerca, ...",
       "publishedAt": "2026-12-17T00:00:00Z",
       "dateEvidence": "html:publication-label"
     },
     {
-      "title": "I leader della Destra - Venerdì alle 16.30 diretta webtv - Saluto di Rampelli",
+      "title": "80 anni dopo...il Patto è ancora valido?",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65101",
+      "excerpt": "Venerdì 18 dicembre, alle ore 10.30, presso la Sala della Regina di Montecitorio si è svolto il co...",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "I leader della Destra - Venerdì alle 16.30 diretta webtv",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65102",
       "excerpt": "Venerdì 18 dicembre, alle ore 16.30, presso la Sala della Regina di Montecitorio si svolge la prese...",
       "publishedAt": "2026-12-17T00:00:00Z",
@@ -63,11 +63,11 @@
       "status": 200
     },
     {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65097",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65096",
       "status": 200
     },
     {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65096",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65097",
       "status": 200
     },
     {
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
-  "durationSeconds": 3.87
+  "durationSeconds": 4.55
 }

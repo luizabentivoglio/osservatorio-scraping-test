@@ -4,17 +4,17 @@
   "sourceId": "confcommercio",
   "originUrl": "https://www.confcommercio.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T08:50:43.115773Z",
+  "collectedAt": "2026-12-18T16:31:11.603262Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Sul sito degli hotel il prezzo è nel 58% dei casi più basso rispetto alle online travel agency",
-      "url": "https://www.confcommercio.it/notizie/prezzo-camere-alberghi",
-      "excerpt": "Secondo una ricerca VistaLink il risparmio medio è del 13% rispetto a Booking o Expedia. Federalberghi: “invitiamo i viaggiatori a verificare sempre…",
-      "publishedAt": "2026-12-16T00:00:00Z",
+      "title": "Federalberghi: 19 milioni di italiani in viaggio per le feste, giro d’affari da 16,2 miliardi",
+      "url": "https://www.confcommercio.it/notizie/fedrealberghi-tecne",
+      "excerpt": "Federalberghi-Tecnè: 19 milioni in viaggio per le feste 2026, 91% in Italia e 16,2 miliardi di giro d’affari. Pesa il carovita.",
+      "publishedAt": "2026-12-18T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
@@ -46,7 +46,7 @@
       "status": 200
     },
     {
-      "url": "https://www.confcommercio.it/notizie/prezzo-camere-alberghi",
+      "url": "https://www.confcommercio.it/notizie/fedrealberghi-tecne",
       "status": 200
     },
     {
@@ -102,5 +102,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.confcommercio.it/",
-  "durationSeconds": 6.9
+  "durationSeconds": 16.65
 }

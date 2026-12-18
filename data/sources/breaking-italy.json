@@ -4,17 +4,17 @@
   "sourceId": "breaking-italy",
   "originUrl": "https://breakingitaly.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T08:50:35.632977Z",
+  "collectedAt": "2026-12-18T16:31:04.593422Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Israele ha colpito una missione ONU in Siria uccidendo quattro caschi blu",
-      "url": "https://breakingitaly.it/newsletter/israele-ha-colpito-una-missione-onu-in-siria-uccidendo-quattro-caschi-blu",
-      "excerpt": "Israele ha colpito una missione ONU in Siria uccidendo quattro caschi blu",
-      "publishedAt": "2026-12-17T00:00:00Z",
+      "title": "Il Congresso ha votato per scavalcare il veto imposto da Trump",
+      "url": "https://breakingitaly.it/newsletter/il-congresso-ha-votato-per-scavalcare-il-veto-imposto-da-trump",
+      "excerpt": "Il Congresso ha votato per scavalcare il veto imposto da Trump",
+      "publishedAt": "2026-12-18T00:00:00Z",
       "dateEvidence": "html:newsletter-publication"
     }
   ],
@@ -32,7 +32,7 @@
       "status": 200
     },
     {
-      "url": "https://breakingitaly.it/newsletter/israele-ha-colpito-una-missione-onu-in-siria-uccidendo-quattro-caschi-blu",
+      "url": "https://breakingitaly.it/newsletter/il-congresso-ha-votato-per-scavalcare-il-veto-imposto-da-trump",
       "status": 200
     },
     {
@@ -96,5 +96,5 @@
   "candidateCount": 12,
   "datedCount": 1,
   "listingUrl": "https://breakingitaly.it/",
-  "durationSeconds": 7.41
+  "durationSeconds": 5.69
 }
