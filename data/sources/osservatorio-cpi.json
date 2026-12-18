@@ -4,7 +4,7 @@
   "sourceId": "osservatorio-cpi",
   "originUrl": "https://osservatoriocpi.unicatt.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T16:31:55.049067Z",
+  "collectedAt": "2026-12-18T22:29:40.588001Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -14,6 +14,13 @@
       "title": "Imposta di successione: come cambiarla?",
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/imposta-di-successione-come-cambiarla.html",
       "excerpt": "In linea di principio, un aumento dell’imposta di successione può essere una buona misura per redistribuire la ricchezza, dato che in Italia l’imposta è caratterizzata da aliquote basse e franchigie elevate. Un dibattito sul suo potenziamento non può prescindere da una ridiscussione del sistema di esenzioni e del catas",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "dateEvidence": "html:article-header"
+    },
+    {
+      "title": "Raddoppia ancora la Tobin tax: chi la paga e con che effetti distorsivi?",
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/raddoppia-ancora-la-tobin-tax-chi-la-paga-e-con-che-effetti-distorsivi.html",
+      "excerpt": "Il disegno di legge di bilancio per il 2027 prevede, per il secondo anno consecutivo, il raddoppio delle aliquote dell’imposta sulle transazioni finanziarie (ITF). L’aumento grava sui risparmiatori e sulle imprese emittenti, per le quali diventa più costoso finanziarsi tramite capitale di rischio. La tassa penalizza in",
       "publishedAt": "2026-12-18T00:00:00Z",
       "dateEvidence": "html:article-header"
     },
@@ -53,6 +60,10 @@
       "status": 200
     },
     {
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/raddoppia-ancora-la-tobin-tax-chi-la-paga-e-con-che-effetti-distorsivi.html",
+      "status": 200
+    },
+    {
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-tempi-biblici-degli-investimenti-ferroviari.html",
       "status": 200
     },
@@ -67,16 +78,12 @@
     {
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/spesa-sanitaria-finanziamento-del-ssn-e-disavanzi-regionali.html",
       "status": 200
-    },
-    {
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/europa-in-declino-cosa-ci-dicono-gli-indicatori-di-benessere.html",
-      "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "message": "5 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://osservatoriocpi.unicatt.it/pubblicazioni.html",
-  "durationSeconds": 7.94
+  "durationSeconds": 6.34
 }

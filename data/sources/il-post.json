@@ -4,36 +4,43 @@
   "sourceId": "il-post",
   "originUrl": "https://www.ilpost.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T16:31:44.193896Z",
+  "collectedAt": "2026-12-18T22:29:30.918269Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Nell’amministrazione Trump si muove qualcosa su Cuba",
-      "url": "https://www.ilpost.it/2026/12/18/trump-cuba-minacce/?homepagePosition=0",
-      "excerpt": "Il presidente è tornato a minacciare interventi militari come non faceva da mesi, e continua la campagna di pressione degli Stati Uniti sull’isola",
-      "publishedAt": "2026-12-18T15:23:36Z",
+      "title": "Luigi Mangione è stato condannato a più di 35 anni di carcere",
+      "url": "https://www.ilpost.it/2026/12/18/luigi-mangione-condanna-stalking/?homepagePosition=0",
+      "excerpt": "Nel primo processo per l'omicidio di Brian Thompson: si è scusato con la famiglia della vittima e si è detto pentito",
+      "publishedAt": "2026-12-18T20:31:24Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Il comandante dell’aliscafo affondato a Ponza è indagato per naufragio colposo",
+      "url": "https://www.ilpost.it/2026/12/18/comandante-aliscafo-ponza-indagato-naufragio-colposo/?bitPosition=1",
+      "excerpt": "Il comandante dell’aliscafo affondato a Ponza è indagato per naufragio colposo Gaetano Carofano, comandante dell’aliscafo affondato all’isola di Ponza dopo aver sbattuto contro uno scoglio mercoledì sera, è indagato per naufragio colposo. Lo scrive Repubblica. Il comandante è una delle due persone rimaste ferite gravem",
+      "publishedAt": "2026-12-18T17:19:24Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "L’Antitrust ha avviato un’indagine su Enel per alcune condizioni previste dal contratto in caso di bollette non pagate",
-      "url": "https://www.ilpost.it/2026/12/18/antitrust-indagine-enel-condizioni-vessatorie/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/18/antitrust-indagine-enel-condizioni-vessatorie/?bitPosition=2",
       "excerpt": "L’Antitrust ha avviato un’indagine su Enel per alcune condizioni previste dal contratto in caso di bollette non pagate Venerdì l’Autorità Garante della Concorrenza e del Mercato (AGCM), nota anche come Antitrust, ha avviato un’indagine su Enel. Secondo l’autorità nel contratto che l’azienda fa firmare ai clienti ci son",
       "publishedAt": "2026-12-18T13:54:19Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "In Germania è stata creata una commissione per valutare se AfD possa essere dichiarata illegale",
-      "url": "https://www.ilpost.it/2026/12/18/germania-commissione-afd-illegale/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/18/germania-commissione-afd-illegale/?bitPosition=3",
       "excerpt": "In Germania è stata creata una commissione per valutare se AfD possa essere dichiarata illegale Il Bundesrat, la camera alta del parlamento tedesco, ha approvato la creazione di una commissione per valutare se ci sono le basi legali per proibire il partito di estrema destra Alternative für Deutschland (AfD). La commiss",
       "publishedAt": "2026-12-18T13:31:16Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "Matteo Berrettini non giocherà i prossimi Australian Open di tennis",
-      "url": "https://www.ilpost.it/2026/12/18/berrettini-australian-open-2027-rinuncia-infortunio-cos-ha/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/18/berrettini-australian-open-2027-rinuncia-infortunio-cos-ha/?bitPosition=4",
       "excerpt": "Matteo Berrettini non giocherà i prossimi Australian Open di tennis Il tennista italiano Matteo Berrettini ha comunicato oggi che non parteciperà agli Australian Open, il primo importante torneo della stagione tennistica, in programma nella seconda parte di gennaio. Berrettini ha scritto sui social che il suo infortuni",
       "publishedAt": "2026-12-18T11:21:14Z",
       "dateEvidence": "jsonld:datePublished"
@@ -49,34 +56,34 @@
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/18/trump-cuba-minacce/?homepagePosition=0",
+      "url": "https://www.ilpost.it/2026/12/18/luigi-mangione-condanna-stalking/?homepagePosition=0",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/05/15/cuba-missili-stati-uniti/?homepagePosition=0.1&referrerPost=3760108",
+      "url": "https://www.ilpost.it/2024/12/12/romanticizzazione-luigi-mangione/?homepagePosition=0.1&referrerPost=3760776",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/11/13/cuba-carburante-stati-uniti/?homepagePosition=0.2&referrerPost=3760108",
+      "url": "https://www.ilpost.it/2026/12/18/comandante-aliscafo-ponza-indagato-naufragio-colposo/?bitPosition=1",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/18/antitrust-indagine-enel-condizioni-vessatorie/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/18/antitrust-indagine-enel-condizioni-vessatorie/?bitPosition=2",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/18/germania-commissione-afd-illegale/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/18/germania-commissione-afd-illegale/?bitPosition=3",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/18/berrettini-australian-open-2027-rinuncia-infortunio-cos-ha/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/18/berrettini-australian-open-2027-rinuncia-infortunio-cos-ha/?bitPosition=4",
       "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "message": "5 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.ilpost.it/",
-  "durationSeconds": 3.75
+  "durationSeconds": 3.53
 }

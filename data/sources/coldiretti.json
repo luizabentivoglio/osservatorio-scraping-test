@@ -4,93 +4,15 @@
   "sourceId": "coldiretti",
   "originUrl": "https://www.coldiretti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T16:31:10.283607Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "trafilatura",
+  "collectedAt": "2026-12-18T22:28:59.376736Z",
+  "status": "error",
+  "diagnosticCode": "timeout",
+  "method": "html",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "Natale: olio pugliese nei mercati di Campagna Amica del Nord",
-      "url": "https://www.coldiretti.it/economia/natale-olio-pugliese-nei-mercati-di-campagna-amica-del-nord-per-sostenere-i-produttori-in-crisi",
-      "excerpt": "Coldiretti e Campagna Amica portano l'extravergine 100% pugliese da Torino a Milano, Treviso, Aosta e Udine per sostenere i produttori",
-      "publishedAt": "2026-12-18T09:11:28Z",
-      "dateEvidence": "meta:article:published_time"
-    },
-    {
-      "title": "Olio extravergine, Coldiretti: stop Ue alle miscele di vergine",
-      "url": "https://www.coldiretti.it/economia/olio-extravergine-coldiretti-stop-ue-alle-miscele-di-vergine",
-      "excerpt": "Bruxelles vieta le miscele vendute come extravergine. Chiesti 150 milioni alla Regione Puglia per ritirare 35 milioni di litri",
-      "publishedAt": "2026-12-17T15:01:26Z",
-      "dateEvidence": "meta:article:published_time"
-    },
-    {
-      "title": "PACE = PANE, 15mila agricoltori Coldiretti a San Pietro",
-      "url": "https://www.coldiretti.it/economia/pace-pane-15mila-agricoltori-coldiretti-a-san-pietro",
-      "excerpt": "L'appello degli agricoltori a Papa Leone XIV: i soldi del riarmo alla ricerca agricola, per il diritto al cibo e la salute dei cittadini",
-      "publishedAt": "2026-12-13T08:39:33Z",
-      "dateEvidence": "meta:article:published_time"
-    },
-    {
-      "title": "Proteine artificiali, da Fitto e Várhelyi impegno a tenere alta l’attenzione",
-      "url": "https://www.coldiretti.it/economia/proteine-artificiali-da-fitto-e-varhelyi-impegno-a-tenere-alta-lattenzione",
-      "excerpt": "Oltre duemila agricoltori in piazza a Bruxelles, presentato il manifesto con cinque priorità per agricoltura e salute",
-      "publishedAt": "2026-12-10T15:07:32Z",
-      "dateEvidence": "meta:article:published_time"
-    },
-    {
-      "title": "Cibo artificiale, Gesmundo: no al disegno orwelliano che vuole cancellare l’agricoltura",
-      "url": "https://www.coldiretti.it/economia/cibo-artificiale-gesmundo-no-al-disegno-orwelliano-che-vuole-cancellare-lagricoltura",
-      "excerpt": "Oltre 2mila agricoltori in piazza a Bruxelles contro la proteina artificiale di Solar Foods e un modello che minaccia le produzioni agricole",
-      "publishedAt": "2026-12-10T12:37:30Z",
-      "dateEvidence": "meta:article:published_time"
-    },
-    {
-      "title": "Coldiretti, in 2mila in piazza a Bruxelles per fermare la proteina artificiale che vuole uccidere l’agricoltura",
-      "url": "https://www.coldiretti.it/economia/coldiretti-in-2mila-in-piazza-a-bruxelles-per-fermare-la-proteina-artificiale-che-vuole-uccidere-lagricoltura",
-      "excerpt": "La protesta contro il progetto di Solar Foods che punta a sostituire le produzioni agricole con alimenti realizzati nei bioreattori",
-      "publishedAt": "2026-12-10T09:13:19Z",
-      "dateEvidence": "meta:article:published_time"
-    }
-  ],
-  "attempts": [
-    {
-      "url": "https://www.coldiretti.it/robots.txt",
-      "status": 404
-    },
-    {
-      "url": "https://www.coldiretti.it/",
-      "status": 200
-    },
-    {
-      "url": "https://www.coldiretti.it/economia/pace-pane-15mila-agricoltori-coldiretti-a-san-pietro",
-      "status": 200
-    },
-    {
-      "url": "https://www.coldiretti.it/economia/proteine-artificiali-da-fitto-e-varhelyi-impegno-a-tenere-alta-lattenzione",
-      "status": 200
-    },
-    {
-      "url": "https://www.coldiretti.it/economia/cibo-artificiale-gesmundo-no-al-disegno-orwelliano-che-vuole-cancellare-lagricoltura",
-      "status": 200
-    },
-    {
-      "url": "https://www.coldiretti.it/economia/coldiretti-in-2mila-in-piazza-a-bruxelles-per-fermare-la-proteina-artificiale-che-vuole-uccidere-lagricoltura",
-      "status": 200
-    },
-    {
-      "url": "https://www.coldiretti.it/economia/natale-olio-pugliese-nei-mercati-di-campagna-amica-del-nord-per-sostenere-i-produttori-in-crisi",
-      "status": 200
-    },
-    {
-      "url": "https://www.coldiretti.it/economia/olio-extravergine-coldiretti-stop-ue-alle-miscele-di-vergine",
-      "status": 200
-    }
-  ],
-  "message": "6 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [],
-  "candidateCount": 12,
-  "datedCount": 6,
-  "listingUrl": "https://www.coldiretti.it/",
-  "durationSeconds": 15.86
+  "items": [],
+  "attempts": [],
+  "message": "Timeout della fonte",
+  "httpStatus": null,
+  "failedUrl": "https://www.coldiretti.it/robots.txt",
+  "durationSeconds": 6.25
 }

@@ -4,93 +4,20 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T16:31:05.715587Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "trafilatura",
+  "collectedAt": "2026-12-18T22:28:59.115656Z",
+  "status": "blocked",
+  "diagnosticCode": "access_restricted",
+  "method": "html",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "Decreti Anac e bollette - Legge di bilancio",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65096",
-      "excerpt": "In Aula alle 13.30 le seguenti discussioni generali: disegno di legge di conversione del decreto 6 n...",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Il 19 dicembre la Camera dei deputati dedica il suo Concerto di Natale alla ricerca",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65097",
-      "excerpt": "L'Aula della Camera ospiterà - sabato 19 dicembre alle 17 - il Concerto di Natale per la ricerca, ...",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "80 anni dopo...il Patto è ancora valido?",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65101",
-      "excerpt": "Venerdì 18 dicembre, alle ore 10.30, presso la Sala della Regina di Montecitorio si è svolto il co...",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "I leader della Destra - Venerdì alle 16.30 diretta webtv",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65102",
-      "excerpt": "Venerdì 18 dicembre, alle ore 16.30, presso la Sala della Regina di Montecitorio si svolge la prese...",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Monna Lisa: una nuova luce sul capolavoro di Leonardo - Venerdì alle 17.30 diretta webtv - Saluto di Rampelli",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65103",
-      "excerpt": "Venerdì 18 dicembre, alle ore 17.30, presso la Sala Aldo Moro di Montecitorio si svolge il convegno...",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "La legge 24/2017: la forza dei princìpi e le prospettive di riforma",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65045",
-      "excerpt": "Giovedì 17 dicembre, alle ore 10, presso la Sala del Refettorio di Palazzo San Macuto si è svolto...",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://comunicazione.camera.it/robots.txt",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65096",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65097",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65101",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65102",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65103",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65045",
-      "status": 200
+      "status": 403
     }
   ],
-  "message": "6 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [],
-  "candidateCount": 12,
-  "datedCount": 6,
-  "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
-  "durationSeconds": 4.55
+  "message": "HTTP 403: accesso limitato dalla fonte",
+  "httpStatus": 403,
+  "failedUrl": "https://comunicazione.camera.it/robots.txt",
+  "durationSeconds": 0.23
 }

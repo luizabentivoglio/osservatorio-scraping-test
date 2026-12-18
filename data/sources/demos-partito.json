@@ -4,26 +4,15 @@
   "sourceId": "demos-partito",
   "originUrl": "https://www.democraziasolidale.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T16:31:28.516599Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "rss",
-  "feedUrl": "https://www.democraziasolidale.it/feed/",
+  "collectedAt": "2026-12-18T22:29:18.474772Z",
+  "status": "error",
+  "diagnosticCode": "connection_error",
+  "method": "html",
+  "feedUrl": null,
   "items": [],
-  "attempts": [
-    {
-      "url": "https://www.democraziasolidale.it/robots.txt",
-      "status": 200
-    },
-    {
-      "url": "https://www.democraziasolidale.it/",
-      "status": 200
-    },
-    {
-      "url": "https://www.democraziasolidale.it/feed/",
-      "status": 200
-    }
-  ],
-  "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 2.47
+  "attempts": [],
+  "message": "SSLError",
+  "httpStatus": null,
+  "failedUrl": "https://www.democraziasolidale.it/robots.txt",
+  "durationSeconds": 0.86
 }

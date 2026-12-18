@@ -4,17 +4,31 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T16:31:59.678412Z",
+  "collectedAt": "2026-12-18T22:29:43.685336Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.governo.it/feed/rss",
   "items": [
     {
+      "title": "Concorso per 130 unità di personale non dirigenziale a tempo indeterminato nei ruoli del Dipartimento della Protezione civile della PCM, di cui 90 unità nell’Area dei funzionari e 40 nell’Area degli assistenti (Portale inPA 30 dicembre 2025)",
+      "url": "https://www.governo.it/it/articolo/concorso-130-unit-di-personale-non-dirigenziale-tempo-indeterminato-nei-ruoli-del",
+      "excerpt": "Concorso pubblico, per titoli ed esami, per il reclutamento di un contingente complessivo di n. 130 unità di personale non dirigenziale a tempo indeterminato da inquadrare nei ruoli del Dipartimento della Protezione civile della Presidenza del Consiglio dei ministri, di cui n. 90 unità nell’Area dei funzionari e n. 40 ",
+      "publishedAt": "2026-12-18T17:21:56Z",
+      "dateEvidence": "feed:published"
+    },
+    {
       "title": "Il messaggio di auguri per le festività del Sottosegretario Mantovano a DIS, AISE e AISI",
       "url": "https://www.governo.it/it/articolo/il-messaggio-di-auguri-le-festivit-del-sottosegretario-alla-presidenza-alfredo-mantovano-al",
       "excerpt": "Il messaggio di auguri per le festività del Sottosegretario alla Presidenza, Alfredo Mantovano, al Dipartimento delle informazioni per la sicurezza (DIS), all’Agenzia informazioni e sicurezza esterna (AISE) e all’Agenzia informazioni e sicurezza interna (AISI)",
       "publishedAt": "2026-12-18T17:20:55Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Concorso pubblico per n. 130 unità di personale non dirigenziale, a tempo pieno e indeterminato, da inquadrare nei ruoli della PCM - Dipartimento per la trasformazione digitale, nella categoria A-F1 (Portale inPA il 12 giugno 2026)",
+      "url": "https://www.governo.it/it/articolo/concorso-pubblico-n-130-unit-di-personale-non-dirigenziale-tempo-pieno-e-indeterminato-da",
+      "excerpt": "Concorso pubblico, per titoli ed esami, per il reclutamento di un contingente complessivo di n. 130 unità di personale non dirigenziale, a tempo pieno e indeterminato, da inquadrare nei ruoli della Presidenza del Consiglio dei ministri - Dipartimento per la trasformazione digitale, nella categoria A, posizione economic",
+      "publishedAt": "2026-12-18T17:16:31Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -65,20 +79,6 @@
       "excerpt": "Procedura di selezione per gli sviluppi economici all’interno delle Categorie A e B per il personale appartenente ai ruoli della Presidenza del Consiglio dei ministri per l’anno 2026. Nomina della Commissione di valutazione.",
       "publishedAt": "2026-12-16T12:53:21Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Vertice G20 di Miami, incontro del Presidente Meloni con il Presidente dell’Uzbekistan",
-      "url": "https://www.governo.it/it/articolo/vertice-g20-di-miami-incontro-del-presidente-meloni-con-il-presidente-dell-uzbekistan/33293",
-      "excerpt": "A margine del Vertice G20 di Miami, il Presidente del Consiglio, Giorgia Meloni, ha avuto un incontro con il Presidente dell’Uzbekistan, Shavkat Mirziyoyev. Ampio spazio è stato dedicato alla cooperazione bilaterale quale seguito dell’intesa conclusa nel corso della visita del Presidente del Consiglio a Samarcanda nel ",
-      "publishedAt": "2026-12-14T22:15:31Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Vertice G20 di Miami, incontro del Presidente Meloni con il Presidente della Repubblica di Corea",
-      "url": "https://www.governo.it/it/articolo/vertice-g20-di-miami-incontro-del-presidente-meloni-con-il-presidente-della-repubblica-di",
-      "excerpt": "A margine del Vertice G20 di Miami, il Presidente del Consiglio Giorgia Meloni, ha incontrato il Presidente coreano Lee Jae Myung. I due leader hanno espresso soddisfazione per i progressi del Partenariato Strategico Speciale da loro annunciato in occasione della visita di Stato in Italia del Presidente Lee dello scors",
-      "publishedAt": "2026-12-14T20:11:28Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.18
+  "durationSeconds": 30.16
 }

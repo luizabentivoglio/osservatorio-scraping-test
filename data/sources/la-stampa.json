@@ -4,12 +4,68 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-18T16:31:47.253148Z",
+  "collectedAt": "2026-12-18T22:29:34.452678Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
+    {
+      "title": "L’Inter dilaga a Lecce e tiene il passo della Lazio",
+      "url": "https://www.lastampa.it/sport/2026/12/18/news/l_inter_dilaga_a_lecce_e_tiene_il_passo_della_lazio-15832099/",
+      "excerpt": "Finisce 5-1 per i nerazzurri: reduce da tre pari nelle ultime quattro con una difesa ballerina (24 reti subite in 15 gare) travolge i salentini e resta in scia della Lazio",
+      "publishedAt": "2026-12-18T20:55:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Ciclone Lazio, i ragazzi di Gattuso non si fermano più: Frosinone travolto 6-2",
+      "url": "https://www.lastampa.it/sport/2026/12/18/news/ciclone_lazio_i_ragazzi_di_gattuso_non_si_fermano_piu_frosinone_travolto_6-2-15832097/",
+      "excerpt": "Prova di forza e messaggio in chiave scudetto: soffre all'inizio, poi dilaga",
+      "publishedAt": "2026-12-18T20:49:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Vino, l’affondo di Lollobrigida: “Il settore è sotto attacco ma l’export sta resistendo”",
+      "url": "https://www.lastampa.it/economia/speciali/coltivare-il-futuro/2026/12/18/news/vino_l_affondo_di_lollobrigida_il_settore_e_sotto_attacco_ma_l_export_sta_resistendo-15832083/",
+      "excerpt": "Il ministro a Torino: «Boom di controlli. E la cucina italiana patrimonio Unesco porterà 18 milioni di turisti»",
+      "publishedAt": "2026-12-18T20:17:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Paolo De Castro: “Dop, oggi la sfida è globale Servono nuovi mercati e regole reciproche”",
+      "url": "https://www.lastampa.it/economia/speciali/coltivare-il-futuro/2026/12/18/news/paolo_de_castro_dop_oggi_la_sfida_e_globale_servono_nuovi_mercati_e_regole_reciproche-15832081/",
+      "excerpt": "Il presidente di Nomisma: «L’Italian sounding minaccia le nostre eccellenze. Il riso sotto pressione»",
+      "publishedAt": "2026-12-18T20:14:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Politica, aziende, esperti e territori: ecco il patto per il “Made in Italy”",
+      "url": "https://www.lastampa.it/economia/speciali/coltivare-il-futuro/2026/12/18/news/politica_aziende_esperti_e_territori_ecco_il_patto_per_il_made_in_italy-15832076/",
+      "excerpt": "L’evento del gruppo Sae alle Ogr di Torino dopo le tappe a Pavia e Ferrara. Cirio: basta penalizzare questo settore",
+      "publishedAt": "2026-12-18T20:11:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La doppia partita di Conte e l'orso russo",
+      "url": "https://www.lastampa.it/plus/2026/12/18/video/alessandro_de_angelis_maurizio_molinari_la_doppia_partita_di_conte_e_lorso_russo-15831853/",
+      "excerpt": "Il no alle armi a Kiev è il terreno sul quale Giuseppe Conte gioca una doppia partita: contendere a Elly Schlein la guida del campo largo e sfidare Giorgia Meloni contrapponendo pace e guerra. Alessandro De Angelis e Maurizio Molinari analizzano le divisioni dell’opposizione, le convergenze tra Conte e Matteo Salvini s",
+      "publishedAt": "2026-12-18T16:20:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dalle multe allo scudo penale per i medici: cosa prevede la bozza del Milleproroghe 2027",
+      "url": "https://www.lastampa.it/economia/2026/12/18/news/milleproroghe_multe_scudo_penale_ucraina_messina_2027-15831848/",
+      "excerpt": "Niente aumenti delle sanzioni stradali, assistenza sanitaria agli sfollati ucraini. Esperti Pnrr fino al 2029 e 60 milioni per le baraccopoli di Messina. Cosa prevede il testo atteso in Consiglio dei ministri",
+      "publishedAt": "2026-12-18T16:17:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Germania, avviata la Commissione per la messa al bando di Afd. Siegmund: “Attacco alla democrazia”",
+      "url": "https://www.lastampa.it/esteri/2026/12/18/news/germania_avviato_gruppo_di_lavoro_federale_per_la_messa_al_bando_di_afd-15831829/",
+      "excerpt": "L’obiettivo del Bundersrat, la camera alta del Parlamento, è valutare possibili passi legali contro il partito di estrema destra. Ma il ministro dell’Interno vuole bloccare il lavoro sul nascere",
+      "publishedAt": "2026-12-18T16:02:00Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Ucraina, Schlein in pressing su Conte per l'accordo. Avs: \"Basta gare di pacifismo\"",
       "url": "https://www.lastampa.it/politica/2026/12/18/news/ucraina-schlein-conte-accordo-armi-kiev-scontro-avs-15831763/",
@@ -18,23 +74,23 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "New York, attesa la sentenza per Luigi Mangione: rischia l’ergastolo",
+      "title": "Luigi Mangione evita l’ergastolo: condannato a più di 35 anni per l’omicidio di Brian Thompson",
       "url": "https://www.lastampa.it/esteri/2026/12/18/news/luigi_mangione_sentenza_oggi-15831753/",
-      "excerpt": "L'accusa chiede il carcere a vita per l’assassinio del Ceo di UnitedHealthcare, Brian Thompson. La difesa punta a una condanna a 25 anni",
+      "excerpt": "In aula il 28enne ha chiesto scusa ai familiari: «Provo davvero empatia per voi. Le mie scuse sono sincere». La giudice: «Storia di una sofferenza immensa»",
       "publishedAt": "2026-12-18T14:35:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Askatasuna, un anno dopo lo sgombero: il corteo a Torino, timori per gli scontri. La diretta",
+      "title": "Aska, 500 in corteo: bottiglie e razzi contro la polizia, che respinge con i lacrimogeni/ video",
       "url": "https://www.lastampa.it/torino/2026/12/18/diretta/askatasuna_torino_passeggiata_resistente_proteste-15831737/",
-      "excerpt": "Alle 18 il ritrovo in piazza Santa Giulia, nel cuore di Vanchiglia. Il percorso non è stato comunicato alla questura: timori per possibili scontri. Tutti gli aggiornamenti in tempo reale",
+      "excerpt": "I disordini vicino all'immobile di corso Regina Margherita 47, presidiato con grate antisommossa da agenti delle forze dell'ordine, mezzi e un idrante, sono durati una ventina di minuti",
       "publishedAt": "2026-12-18T14:27:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Il governo riapre il condono del 2003, seconda chance per chi è rimasto escluso",
+      "title": "Manovra, salta la riapertura del condono edilizio del 2003: ritirato l’emendamento di FdI",
       "url": "https://www.lastampa.it/economia/2026/12/18/news/il_governo_riapre_il_condono_del_2003_seconda_chance_per_chi_e_rimasto_escluso-15831715/",
-      "excerpt": "Riformulato un emendamento di Fdi. La sanatoria riguarda tutte le Regioni, non solo la Campania. Si può fare domanda per gli abusi fino al 31 marzo 2003.",
+      "excerpt": "La proposta della deputata Imma Vietri avrebbe consentito di sanare gli abusi commessi entro il 31 marzo 2003. Campania e Marche le regioni maggiormente interessate",
       "publishedAt": "2026-12-18T14:01:00Z",
       "dateEvidence": "feed:published"
     },
@@ -53,17 +109,17 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Savona, resta chiuso il centro commerciale dei veleni. L’ordinanza del sindaco su Città sul Mare",
-      "url": "https://www.lastampa.it/savona/2026/12/18/news/savona_il_centro_commerciale_citta_sul_mare_resta_chiuso_ordinanza_del_sindaco_russo-15831703/",
-      "excerpt": "I vigili del fuoco hanno prelevato campioni per le analisi. Il Comune impone verifiche tecniche, interventi di bonifica e una relazione che certifichi la piena sicurezza prima della riapertura",
-      "publishedAt": "2026-12-18T13:45:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Epstein Files, la repubblicana Mace sfida Trump: \"È da codardi proteggere chi stupra i bambini\"",
       "url": "https://www.lastampa.it/esteri/2026/12/18/video/epstein_files_mace_sfida_trump-15831701/",
       "excerpt": "Duro intervento alla Camera dei rappresentanti della repubblicana Nancy Mace contro Donald Trump, che aveva posto il veto sulla legge volta a ottenere la pubblicazione di ulteriori documenti relativi al caso Jeffrey Epstein. La deputata della Carolina del Sud ha accusato il Dipartimento di Giustizia di aver oscurato i ",
       "publishedAt": "2026-12-18T13:38:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Vacanza cancellata dal Covid, l’agenzia dovrà restituire 1.440 euro: dopo sei anni arriva il rimborso per il viaggio a Seul",
+      "url": "https://www.lastampa.it/viaggi/mondo/2026/12/18/news/vacanza_cancellata_covid_rimborso-15831694/",
+      "excerpt": "La pandemia e le restrizioni del 2020 avevano impedito loro di partire, ma ottenere indietro il denaro si era trasformato in una lunga battaglia. Ora il giudice di pace ha dato loro ragione: ...",
+      "publishedAt": "2026-12-18T13:31:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -74,24 +130,17 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Francia, la campagna per l’Eliseo si gioca al cenone di Natale",
-      "url": "https://www.lastampa.it/esteri/2026/12/18/news/francia_la_campagna_per_l_eliseo_si_gioca_al_cenone_di_natale-15831625/",
-      "excerpt": "Da Mélenchon ad Attal, i candidati alle presidenziali del 2027 preparano giochi e argomenti per portare la politica alle riunioni di famiglia",
-      "publishedAt": "2026-12-18T11:16:00Z",
+      "title": "GPT-6.3 Astra legge il labiale e indovina i PIN? Non è proprio così",
+      "url": "https://www.lastampa.it/tech/2026/12/18/news/gpt-63_astra_legge_il_labiale_e_indovina_i_pin_che_cosa_regge_alla_prova-15831664/",
+      "excerpt": "Alcuni filmati virali attribuiscono al modello di OpenAI capacità sorprendenti, ma i test sul labiale e sui codici di sblocco non le confermano",
+      "publishedAt": "2026-12-18T13:11:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Bertinotti durissimo su Conte e Schlein: \"Possono battere Meloni ma solo per disperazione\"",
-      "url": "https://www.lastampa.it/politica/2026/12/18/video/fausto_bertinotti_conte_schlein_meloni_elezioni-15831627/",
-      "excerpt": "«Può essere che ci riescano, ma solo per disperazione». Fausto Bertinotti non esclude che Giuseppe Conte ed Elly Schlein possano vincere le elezioni e contendere Palazzo Chigi a Giorgia Meloni, ma critica duramente la loro proposta politica. Intervistato da Myrta Merlino per Myrta Confidential, l'ex presidente della Ca",
-      "publishedAt": "2026-12-18T11:16:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Causa contro Grok, l’Ai di X avrebbe spinto un uomo al gioco e al suicidio. È la prima volta",
-      "url": "https://www.lastampa.it/esteri/2026/12/18/news/causa_contro_grok_usa_ai_musk_x_uomo_suicidio-15831614/",
-      "excerpt": "Fatti iniziati nel 2025. L’uomo si è tolto la vita il 4 maggio 2026",
-      "publishedAt": "2026-12-18T10:52:00Z",
+      "title": "Nevica sulla vetta del Mottarone",
+      "url": "https://www.lastampa.it/verbano-cusio-ossola/2026/12/18/video/nevica_sulla_vetta_del_mottarone-15831643/",
+      "excerpt": "Nevica in vetta al Mottarone. Dalla notte tra giovedì e venerdì fiocchi sulla vetta.",
+      "publishedAt": "2026-12-18T12:15:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -113,20 +162,6 @@
       "url": "https://www.lastampa.it/torino/2026/12/18/news/studente_torino_voleva_uccidere_ragazza_conosciuta_online_arresto-15831578/",
       "excerpt": "Arrestato fuori dall’università frequentata dalla giovane",
       "publishedAt": "2026-12-18T10:20:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Auguri di Natale alle famiglie reali? Ecco la guida anti-gaffe con gli indirizzi a cui scrivere",
-      "url": "https://www.lastampa.it/cultura/2026/12/18/news/auguri_natale_famiglie_reali_indirizzi_galateo-15831568/",
-      "excerpt": "È un fenomeno globale. Ogni dicembre gli uffici postali di mezzo mondo vengono letteralmente sommersi da buste indirizzate a palazzi reali, castelli e dimore storiche",
-      "publishedAt": "2026-12-18T10:06:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il Natale porta anche l’influenza stagionale: “In poche ore i sintomi, il Covid è più graduale”",
-      "url": "https://www.lastampa.it/cronaca/2026/12/18/news/influenza_natale_sintomi_covid_picco_pregliasco-15831560/",
-      "excerpt": "Le avvertenze del virologo Fabrizio Pregliasco: «Il picco sarà appena dopo l’Epifania»",
-      "publishedAt": "2026-12-18T09:55:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -158,13 +193,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Manovra, più militari per Strade Sicure con i soldi delle missioni internazionali",
-      "url": "https://www.lastampa.it/politica/2026/12/18/news/manovra_strade_sicure_militari_sicurezza_citta-15831482/",
-      "excerpt": "Il gioco delle bandierine della Lega: sulla sicurezza ottiene il risultato (10 mila unità nel 2027), ma sulle armi a Kiev dovrà accontentarsi di una mediazione",
-      "publishedAt": "2026-12-18T08:33:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "“Avengers: Doomsday”, la reunion dei supereroi",
       "url": "https://www.lastampa.it/spettacoli/2026/12/18/news/avengers_doomsday_la_distruzione_creatrice_dei_supereroi-15831445/",
       "excerpt": "Il nuovo film Marvel al cinema dal 16 dicembre: tantissimi i personaggi, per un fan è sempre interessante vederli, come vecchi amici dopo tanto tempo",
@@ -186,9 +214,9 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Gommone di migranti contro una scogliera a Lampedusa: 16 morti, è strage di donne e bambini/ Video",
+      "title": "Gommone di migranti contro una scogliera a Lampedusa: 15 morti, è strage di donne e bambini/ Video",
       "url": "https://www.lastampa.it/cronaca/2026/12/18/news/lampedusa_gommone_migranti_scogliera_quattro_morti-15831376/",
-      "excerpt": "Strage in mare, continuano le ricerche dei superstiti. In salvo 32 persone",
+      "excerpt": "Strage in mare, continuano le ricerche dei superstiti. In salvo 32 persone. Aperta un’indagine per naufragio colposo",
       "publishedAt": "2026-12-18T06:41:00Z",
       "dateEvidence": "feed:published"
     },
@@ -214,13 +242,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Alpi, nevicate in pista. E nel fine settimana aprono gli ultimi comprensori",
-      "url": "https://www.lastampa.it/cronaca/2026/12/18/news/alpi_nevicate_pista_impianti_aperti-15831113/",
-      "excerpt": "Precipitazioni sopra i 1200-1400 metri. In Piemonte dovrebbero partire gli impianti a Domobianca, Prali e Bielmonte, in Valle d’Aosta a Brusson, Antagnod e Gressoney-Saint-Jean",
-      "publishedAt": "2026-12-18T05:19:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Ucraina, prove d’intesa con Meloni. Ma Salvini rilancia: il testo cambi",
       "url": "https://www.lastampa.it/politica/2026/12/18/news/decreto_aiuti_ucraina_meloni_salvini-15831106/",
       "excerpt": "Entro l’anno il via libera al decreto cornice del 2027. Crosetto: accontenterà tutti. La Lega chiede lo stop all’invio di armi fino alle elezioni e che venga coinvolto il Parlamento",
@@ -235,13 +256,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Perso il controllo degli uomini di fiducia: adesso Trump finisce sotto assedio",
-      "url": "https://www.lastampa.it/esteri/2026/12/18/news/perso_il_controllo_degli_uomini_di_fiducia_adesso_trump_finisce_sotto_assedio-15830892/",
-      "excerpt": "Quattrocentoquindici a cinque alla Camera dei Rappresentanti, novantotto a uno al Senato. Nell’America lacerata dalla politica, dove ci si divide sempre su ...",
-      "publishedAt": "2026-12-18T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Andrea Fissore, il dj che abbatte i muri: “Da Torino a Vienna la mia musica come strumento di inclusione”",
       "url": "https://www.lastampa.it/torino/2026/12/18/news/andrea_fissore_dj_torino_vienna_pedagogia-15830721/",
       "excerpt": "Le serate Anni 90 nei capannoni torinesi, i successi internazionali, gli Spiral Tribe e la pedagogia dell'hip-hop: «Sperimento note e beat contro il disagio giovanile»",
@@ -249,9 +263,9 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Alemany allo Stadium accende il mercato: Atletico su Varela, la Juve non molla Sorloth. E David...",
-      "url": "https://www.lastampa.it/plus/rubriche/il-mercato-non-si-ferma-mai/2026/12/18/news/alemany_allo_stadium_accende_il_mercato_atletico_su_varela_la_juve_non_molla_sorloth_e_david-15830998/",
-      "excerpt": "Il ds dei Colchoneros a Torino per Juve-Monza, anche Simeone vuole il centravanti portoghese. Si infiamma la sfida ai bianconeri, con Spalletti che spinge per il gigante norvegese. E a Madrid può restare David",
+      "title": "Il panettone che vale il viaggio: dieci indirizzi per farsi un regalo",
+      "url": "https://www.lastampa.it/sapore/2026/12/17/news/panettoni_artigianali_migliori_prezzi_dove_trovarli_citta-15827481/",
+      "excerpt": "Dalla mortadella al Negroni, dal Parmigiano di sessanta mesi all'acqua di mare, il dolce cambia veste e sconfina nel salato. Quali assaggiare",
       "publishedAt": "2026-12-18T03:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -259,20 +273,6 @@
       "title": "I Santamarea e la \"scuola\" siciliana: Levante la prof che piange. Per Battiato un ruolo speciale",
       "url": "https://www.lastampa.it/spettacoli/2026/12/18/video/santamarea_scuola_siciliana_levante_battiato-15830431/",
       "excerpt": "Ospiti della seconda puntata di Futura, il format de La Stampa in cui andiamo alla ricerca dei nuovi talenti musicali, i Santamarea giocano con noi a immaginare una scuola siciliana popolata da colleghi musicisti. Chi sarebbero i professori e chi i compagni di classe? Levante sarebbe «quella prof sensibile che ti legge",
-      "publishedAt": "2026-12-18T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Barolo, tortellini e romanticismo: il New York Times promuove l’Italianità a tavola",
-      "url": "https://www.lastampa.it/plus/rubriche/fuori-menu/2026/12/18/news/italianita_vino_new_york_times_eric_asimov_andrea_lonardi-15830683/",
-      "excerpt": "Il critico Eric Asimov tra i libri dell’anno consiglia “Italianity” di Andrea Lonardi e Jessica Dupuy. Il volume suggerito anche da Jancis Robinson per la ricchezza dei racconti e lo spirito italiano",
-      "publishedAt": "2026-12-18T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La scoperta: Shakespeare era un classico già in vita",
-      "url": "https://www.lastampa.it/cultura/2026/12/18/news/shakespeare_classico_in_vita-15830656/",
-      "excerpt": "Una dottoranda giapponese ha scoperto su un brogliaccio manoscritto redatto da studenti di legge fra Cinque e Seicento almeno sette citazioni del Bardo da usare nelle arringhe: e anteriori al 1616, anno della sua morte",
       "publishedAt": "2026-12-18T03:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.05
+  "durationSeconds": 0.77
 }
