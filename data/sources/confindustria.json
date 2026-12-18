@@ -4,7 +4,7 @@
   "sourceId": "confindustria",
   "originUrl": "https://www.confindustria.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-17T19:23:07.882522Z",
+  "collectedAt": "2026-12-18T01:48:31.469922Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -36,13 +36,6 @@
       "url": "https://www.confindustria.it/comunicati-stampa/ets-bdi-confindustria-e-medef-ai-leader-europei-e-nazionali-rivedere-la-riforma-per-sostenere-la-competitivita-industriale",
       "excerpt": "Roma/Bruxelles, 7 dicembre 2026 – Servono ulteriori interventi affinché la riduzione delle emissioni avvenga “attraverso gli investimenti e la trasformazione industriale, anziché mediante la contrazione della produzione, la delocalizzazione delle attività produttive e l’aumento delle importazioni”. Così i Presidenti di",
       "publishedAt": "2026-12-07T00:00:00Z",
-      "dateEvidence": "html:press-release-header"
-    },
-    {
-      "title": "AL VIA DA BARI IL ROADSHOW GSE-CONFINDUSTRIA PER LA TRANSIZIONE ENERGETICA E LA COMPETITIVITÀ DELLE IMPRESE",
-      "url": "https://www.confindustria.it/comunicati-stampa/al-via-da-bari-il-roadshow-gse-confindustria-per-la-transizione-energetica-e-la-competitivita-delle-imprese",
-      "excerpt": "Bari, 4 dicembre 2026 – Rafforzare la competitività del sistema produttivo italiano, favorire gli investimenti nelle fonti rinnovabili e nell’efficienza energetica e accompagnare le imprese nell’accesso agli strumenti per contrastare la volatilità dei costi dell’energia. Con questi obiettivi ha preso il via oggi, da Ba",
-      "publishedAt": "2026-12-04T00:00:00Z",
       "dateEvidence": "html:press-release-header"
     }
   ],
@@ -80,10 +73,10 @@
       "status": 200
     }
   ],
-  "message": "5 notizie recenti con data verificata; copertura parziale.",
+  "message": "4 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.confindustria.it/comunicati-stampa",
-  "durationSeconds": 4.31
+  "durationSeconds": 4.27
 }

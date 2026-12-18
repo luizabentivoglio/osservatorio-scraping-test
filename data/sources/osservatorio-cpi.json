@@ -4,12 +4,19 @@
   "sourceId": "osservatorio-cpi",
   "originUrl": "https://osservatoriocpi.unicatt.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-17T19:23:42.271295Z",
+  "collectedAt": "2026-12-18T01:49:03.779087Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "I tempi biblici degli investimenti ferroviari",
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-tempi-biblici-degli-investimenti-ferroviari.html",
+      "excerpt": "La legge di bilancio per il 2027 destina 5,4 miliardi alle ferrovie, quasi la metà per completare grandi opere già avviate. Nonostante gli investimenti ferroviari abbiano raggiunto i livelli più alti degli ultimi anni, le opere procedono molto più lentamente del previsto: per i sette grandi progetti esaminati il ritard",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "dateEvidence": "html:article-header"
+    },
     {
       "title": "Quanto varrebbe la mia pensione se non ci fossero stati i tagli all’indicizzazione negli ultimi anni?",
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/quanto-varrebbe-la-mia-pensione-se-non-ci-fossero-stati-i-tagli-all-indicizzazione-negli-ultimi-anni.html",
@@ -23,27 +30,6 @@
       "excerpt": "L’Ufficio Parlamentare di Bilancio presenta aspetti molto positivi nel confronto con le altre istituzioni fiscali indipendenti dei Paesi avanzati, ma, secondo una recente valutazione dell’OCSE, ci sono ampi margini di miglioramento in termini di impatto comunicativo e di rilevanza nel dibattito pubblico.",
       "publishedAt": "2026-12-11T00:00:00Z",
       "dateEvidence": "html:article-header"
-    },
-    {
-      "title": "Spesa sanitaria, finanziamento del SSN e disavanzi regionali",
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/spesa-sanitaria-finanziamento-del-ssn-e-disavanzi-regionali.html",
-      "excerpt": "Il dibattito sull’adeguatezza del finanziamento del Servizio sanitario nazionale (SSN) si è intensificato con la presentazione del disegno di legge di bilancio per il 2027. Il divario tra spesa sanitaria pubblica e finanziamento ordinario non misura i disavanzi regionali, la cui evoluzione merita un attento monitoraggi",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "dateEvidence": "html:article-header"
-    },
-    {
-      "title": "Europa in declino? Cosa ci dicono gli indicatori di benessere",
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/europa-in-declino-cosa-ci-dicono-gli-indicatori-di-benessere.html",
-      "excerpt": "Negli ultimi anni, la performance economica dell’Unione Europea, misurata attraverso il Pil, è stata debole nel confronto internazionale. Il quadro cambia considerando gli indicatori di benessere dei cittadini: rispetto agli Stati Uniti, l’UE registra risultati migliori in 9 dei 12 indicatori analizzati, con un vantagg",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "dateEvidence": "html:article-header"
-    },
-    {
-      "title": "I bassi salari: produttività, contratti pirata e ruolo dei sindacati",
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-bassi-salari-produttivita-contratti-pirata-e-ruolo-dei-sindacati.html",
-      "excerpt": "Gli interventi degli ultimi mesi sul lavoro, dal decreto 1° maggio all’accordo interconfederale del 12 novembre, puntano a contrastare i cosiddetti “contratti pirata” e a definire i criteri del “salario giusto”. Le cause dei bassi salari vanno però cercate altrove: nei ritardi nei rinnovi dei CCNL e nella difficoltà de",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "dateEvidence": "html:article-header"
     }
   ],
   "attempts": [
@@ -53,6 +39,10 @@
     },
     {
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni.html",
+      "status": 200
+    },
+    {
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-tempi-biblici-degli-investimenti-ferroviari.html",
       "status": 200
     },
     {
@@ -76,16 +66,10 @@
       "status": 200
     }
   ],
-  "message": "5 notizie recenti con data verificata; copertura parziale.",
+  "message": "3 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
-  "datedCount": 5,
+  "datedCount": 6,
   "listingUrl": "https://osservatoriocpi.unicatt.it/pubblicazioni.html",
-  "durationSeconds": 5.39,
-  "attemptErrors": [
-    {
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-tempi-biblici-degli-investimenti-ferroviari.html",
-      "code": "connection_error"
-    }
-  ]
+  "durationSeconds": 6.8
 }

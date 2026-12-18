@@ -4,7 +4,7 @@
   "sourceId": "commissione-europea",
   "originUrl": "https://commission.europa.eu/news-and-media_en",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-17T19:23:02.257601Z",
+  "collectedAt": "2026-12-18T01:48:26.303911Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -51,6 +51,30 @@
       "title": "News from Commission Departments",
       "h1": "News",
       "dates": [
+        {
+          "tag": "time",
+          "class": [],
+          "text": "17 December 2026",
+          "datetime": "2026-12-17T12:00:00Z"
+        },
+        {
+          "tag": "time",
+          "class": [],
+          "text": "16 December 2026",
+          "datetime": "2026-12-16T12:00:00Z"
+        },
+        {
+          "tag": "time",
+          "class": [],
+          "text": "15 December 2026",
+          "datetime": "2026-12-15T12:00:00Z"
+        },
+        {
+          "tag": "time",
+          "class": [],
+          "text": "11 December 2026",
+          "datetime": "2026-12-11T12:00:00Z"
+        },
         {
           "tag": "div",
           "class": [
@@ -129,30 +153,6 @@
           "class": [],
           "text": "17 December 2026",
           "datetime": "2026-12-17T12:00:00Z"
-        },
-        {
-          "tag": "time",
-          "class": [],
-          "text": "17 December 2026",
-          "datetime": "2026-12-17T12:00:00Z"
-        },
-        {
-          "tag": "time",
-          "class": [],
-          "text": "17 December 2026",
-          "datetime": "2026-12-17T12:00:00Z"
-        },
-        {
-          "tag": "time",
-          "class": [],
-          "text": "17 December 2026",
-          "datetime": "2026-12-17T12:00:00Z"
-        },
-        {
-          "tag": "time",
-          "class": [],
-          "text": "17 December 2026",
-          "datetime": "2026-12-17T12:00:00Z"
         }
       ]
     },
@@ -172,5 +172,5 @@
   "candidateCount": 4,
   "datedCount": 1,
   "listingUrl": "https://commission.europa.eu/news-and-media_en",
-  "durationSeconds": 2.85
+  "durationSeconds": 3.02
 }
