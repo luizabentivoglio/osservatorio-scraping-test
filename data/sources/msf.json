@@ -4,12 +4,19 @@
   "sourceId": "msf",
   "originUrl": "https://www.medicisenzafrontiere.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T01:49:01.558007Z",
+  "collectedAt": "2026-12-18T08:51:16.288171Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Nord Kivu/RDC: 3 nuovi attacchi contro strutture sanitarie supportate da MSF, tra cui centro di cura per Ebola",
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/nord-kivu-rdc-3-nuovi-attacchi-contro-strutture-sanitarie-supportate-msf-tra-cui-centro-cura-ebola/",
+      "excerpt": "Medici Senza Frontiere condanna gli attacchi con bombe molotov contro strutture sanitarie avvenuti ieri, 16 dicembre, a Beni, nel Nord Kivu: 2 attacchi incendiari contro il centro di cura per l’Ebola di MSF e 1 attacco a un altro centro sanitario supportato dall’organizzazione. È la terza volta in soli 40 giorni che lo",
+      "publishedAt": "2026-12-17T15:38:14Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Nasce SHIFT, il think tank di MSF in Italia per “ripensare l’azione umanitaria”",
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/nasce-shift-think-tank-msf-italia-per-ripensare-azione-umanitaria/",
@@ -44,13 +51,6 @@
       "excerpt": "Oltre 12.000 persone migranti sono state assistite dai team di Medici Senza Frontiere a Dakar, in Senegal, e a Nouadhibou, in Mauritania in soli 2 mesi, dal 1° ottobre a fine novembre. Assistenza medica e umanitaria sulla rotta migratoria atlantica Le 12.000 persone, tra cui 969 donne e 980 minori, stavano tentando di ",
       "publishedAt": "2026-12-09T16:38:20Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Gaza, MSF: “Disidratazione, diarrea, scabbia, malattie infettive: accesso all’acqua utilizzato come arma contro la popolazione”",
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/gaza-msf-disidratazione-diarrea-scabbia-malattie-infettive-accesso-acqua-utilizzato-arma-contro-popolazione/",
-      "excerpt": "L’85% delle famiglie a Gaza non ha un accesso sicuro e sufficiente all’acqua ma Israele continua a bloccare l’ingresso di forniture essenziali. Il blocco israeliano rende impossibile riparare le infrastrutture idriche danneggiate Chiediamo a Israele di porre fine al blocco sull’ingresso di forniture essenziali per l’ac",
-      "publishedAt": "2026-12-07T14:12:04Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -60,6 +60,10 @@
     },
     {
       "url": "https://www.medicisenzafrontiere.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/nord-kivu-rdc-3-nuovi-attacchi-contro-strutture-sanitarie-supportate-msf-tra-cui-centro-cura-ebola/",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/rotta-atlantica-msf-2-mesi-assistite-oltre-12-000-persone-senegal-mauritania/",
       "status": 200
-    },
-    {
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/gaza-msf-disidratazione-diarrea-scabbia-malattie-infettive-accesso-acqua-utilizzato-arma-contro-popolazione/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.medicisenzafrontiere.it/",
-  "durationSeconds": 3.93
+  "durationSeconds": 3.81
 }

@@ -4,7 +4,7 @@
   "sourceId": "cnr",
   "originUrl": "https://www.cnr.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T01:48:32.856380Z",
+  "collectedAt": "2026-12-18T08:50:47.122520Z",
   "status": "error",
   "diagnosticCode": "connection_error",
   "method": "html",
@@ -14,7 +14,7 @@
   "message": "SSLError",
   "httpStatus": null,
   "failedUrl": "https://www.cnr.it/robots.txt",
-  "durationSeconds": 0.85,
+  "durationSeconds": 0.86,
   "attemptErrors": [
     {
       "url": "https://www.cnr.it/it/news/rss",

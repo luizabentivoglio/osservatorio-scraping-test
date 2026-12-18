@@ -4,38 +4,52 @@
   "sourceId": "il-post",
   "originUrl": "https://www.ilpost.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T01:48:55.175680Z",
+  "collectedAt": "2026-12-18T08:51:10.371852Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Un volo Wizz Air da Roma a Tel Aviv è rientrato dopo mezz’ora per una torcia in cabina di pilotaggio",
-      "url": "https://www.ilpost.it/2026/12/17/aereo-roma-tel-aviv-rientrato/?bitPosition=1",
-      "excerpt": "Un volo Wizz Air da Roma a Tel Aviv è rientrato dopo mezz’ora per una torcia in cabina di pilotaggio Giovedì pomeriggio un volo della compagnia aerea Wizz Air diretto a Tel Aviv è rientrato all’aeroporto di Fiumicino, a Roma. Lo ha deciso il comandante, dopo aver trovato nella borsa del copilota una torcia che secondo ",
-      "publishedAt": "2026-12-17T18:02:44Z",
+      "title": "La Germania ha partecipato per la prima volta a un’esercitazione militare francese che simulava un attacco nucleare",
+      "url": "https://www.ilpost.it/2026/12/18/francia-germania-esercitazioni-congiunte-deterrenza-nucleare/?bitPosition=1",
+      "excerpt": "La Germania ha partecipato per la prima volta a un’esercitazione militare francese che simulava un attacco nucleare Martedì alcuni soldati tedeschi hanno partecipato a un’esercitazione militare delle forze armate francesi che simulava un attacco nucleare. Sebbene i soldati tedeschi fossero presenti solo come osservator",
+      "publishedAt": "2026-12-18T07:26:06Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "Per la prima volta dagli anni Trenta più persone hanno lasciato gli Stati Uniti di quelle che ci si sono trasferite",
-      "url": "https://www.ilpost.it/2026/12/17/stati-uniti-saldo-migratorio/?bitPosition=2",
-      "excerpt": "Per la prima volta dagli anni Trenta più persone hanno lasciato gli Stati Uniti di quelle che ci si sono trasferite Negli Stati Uniti il saldo migratorio è stato negativo per la prima volta dagli anni Trenta: significa che più persone hanno lasciato il paese di quelle che ci si sono stabilite. È in gran parte una conse",
-      "publishedAt": "2026-12-17T17:23:33Z",
+      "title": "È stato respinto il ricorso contro il sequestro di parte del carcere di Sollicciano, e il vice capo del DAP è stato indagato",
+      "url": "https://www.ilpost.it/2026/12/18/sollicciano-respinto-ricorso-contro-sequestro-massimo-parisi-vice-capo-dap-indagato/?bitPosition=2",
+      "excerpt": "È stato respinto il ricorso contro il sequestro di parte del carcere di Sollicciano, e il vice capo del DAP è stato indagato La procura di Firenze ha iscritto nel registro degli indagati Massimo Parisi, vice capo del Dipartimento dell’amministrazione penitenziaria (DAP), che dipende dal ministero della Giustizia: è acc",
+      "publishedAt": "2026-12-18T07:15:41Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Le prime ribellioni dei Repubblicani contro Trump",
+      "url": "https://www.ilpost.it/2026/12/18/repubblicani-trump-ribellioni/?homepagePosition=0",
+      "excerpt": "Sui casi Epstein e Nvidia: mostrano che il controllo del presidente sul suo partito sta diminuendo",
+      "publishedAt": "2026-12-18T06:47:18Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Il Congresso degli Stati Uniti ha approvato una legge per vietare importazione, vendita e produzione di auto cinesi fino al 2042",
+      "url": "https://www.ilpost.it/2026/12/18/congresso-stati-uniti-divieto-importazione-vendita-produzione-auto-cinesi/?bitPosition=3",
+      "excerpt": "Il Congresso degli Stati Uniti ha approvato una legge per vietare importazione, vendita e produzione di auto cinesi fino al 2042 Il Congresso degli Stati Uniti ha approvato il “Connected Vehicle Security Act”, un provvedimento pensato per proteggere il settore automobilistico nazionale. L’obiettivo, condiviso sia dai D",
+      "publishedAt": "2026-12-18T06:30:25Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Un’altra audizione pesante al Senato sul caso Nvidia",
+      "url": "https://www.ilpost.it/2026/12/17/unaltra-audizione-pesante-al-senato-sul-caso-nvidia/?homepagePosition=0.2&referrerPost=3760650",
+      "excerpt": "Democratici e Repubblicani hanno accusato il segretario al Commercio Howard Lutnick di negligenza, lui si è difeso in modo poco convincente",
+      "publishedAt": "2026-12-17T16:25:23Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "Il veto di Trump sugli “Epstein Files” è stato ribaltato dal Congresso",
-      "url": "https://www.ilpost.it/2026/12/17/stati-uniti-camera-supera-veto-trump-epstein-files/?homepagePosition=0",
+      "url": "https://www.ilpost.it/2026/12/17/stati-uniti-camera-supera-veto-trump-epstein-files/?homepagePosition=0.1&referrerPost=3760650",
       "excerpt": "È stato respinto a larghissima maggioranza, anche dai Repubblicani",
       "publishedAt": "2026-12-17T15:52:57Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Il pilota spagnolo di MotoGP Raúl Fernández sarà il sostituto di Marc Márquez alla Ducati",
-      "url": "https://www.ilpost.it/2026/12/17/motogp-eaul-fernandez-sara-il-sostituto-di-marc-marquez-in-ducati/?bitPosition=3",
-      "excerpt": "Il pilota spagnolo di MotoGP Raúl Fernández sarà il sostituto di Marc Márquez alla Ducati Giovedì la Ducati ha confermato che il pilota spagnolo Raúl Fernández sarà il sostituto di Marc Márquez per la prossima stagione di MotoGP. Márquez, uno dei piloti più forti di sempre, si era ritirato a sorpresa alla fine dello sc",
-      "publishedAt": "2026-12-17T15:41:14Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -49,31 +63,31 @@
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/17/stati-uniti-camera-supera-veto-trump-epstein-files/?homepagePosition=0",
+      "url": "https://www.ilpost.it/2026/12/18/repubblicani-trump-ribellioni/?homepagePosition=0",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2025/11/19/storia-documenti-epstein-trump/?homepagePosition=0.1&referrerPost=3760301",
+      "url": "https://www.ilpost.it/2026/12/17/stati-uniti-camera-supera-veto-trump-epstein-files/?homepagePosition=0.1&referrerPost=3760650",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/02/09/caos-sovraccarico-epstein-files/?homepagePosition=0.2&referrerPost=3760301",
+      "url": "https://www.ilpost.it/2026/12/17/unaltra-audizione-pesante-al-senato-sul-caso-nvidia/?homepagePosition=0.2&referrerPost=3760650",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/17/aereo-roma-tel-aviv-rientrato/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/18/francia-germania-esercitazioni-congiunte-deterrenza-nucleare/?bitPosition=1",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/17/stati-uniti-saldo-migratorio/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/18/sollicciano-respinto-ricorso-contro-sequestro-massimo-parisi-vice-capo-dap-indagato/?bitPosition=2",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/17/motogp-eaul-fernandez-sara-il-sostituto-di-marc-marquez-in-ducati/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/18/congresso-stati-uniti-divieto-importazione-vendita-produzione-auto-cinesi/?bitPosition=3",
       "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
