@@ -4,7 +4,7 @@
   "sourceId": "regione-lombardia",
   "originUrl": "https://www.regione.lombardia.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T22:29:56.675890Z",
+  "collectedAt": "2026-12-19T01:43:57.776089Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
@@ -306,5 +306,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 7.58
+  "durationSeconds": 4.7
 }

@@ -24,7 +24,7 @@
       "status": 429
     }
   ],
-  "message": "HTTP 429: accesso limitato dalla fonte",
+  "message": "HTTP 429: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
   "candidateSamples": [],
   "httpStatus": 429,
   "failedUrl": "https://commission.europa.eu/news-and-media/highlighted-news_en",

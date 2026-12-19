@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T22:30:13.847020+00:00",
+  "generatedAt": "2026-12-19T01:44:16.668684+00:00",
   "sourceCount": 67,
   "ok": 34,
-  "items": 211,
+  "items": 210,
   "results": [
     {
       "sourceId": "amnesty",
@@ -20,7 +20,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -30,17 +30,17 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
     },
     {
       "sourceId": "banca-italia",
-      "status": "error",
+      "status": "blocked",
       "method": "html",
-      "diagnosticCode": "robots_unavailable",
-      "message": "robots.txt non verificabile",
+      "diagnosticCode": "robots_disallowed",
+      "message": "Percorso escluso da robots.txt",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -60,7 +60,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -70,7 +70,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "robots_disallowed",
-      "message": "Percorso escluso da robots.txt",
+      "message": "Percorso escluso da robots.txt; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -100,7 +100,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "rate_limited",
-      "message": "HTTP 429: accesso limitato dalla fonte",
+      "message": "HTTP 429: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -120,10 +120,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "3 notizie recenti con data verificata; copertura parziale.",
+      "message": "2 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 5,
-      "itemCount": 3
+      "itemCount": 2
     },
     {
       "sourceId": "confindustria",
@@ -140,7 +140,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -161,7 +161,7 @@
       "method": "crawl4ai",
       "diagnosticCode": "parsing_error",
       "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
-      "candidateCount": 1,
+      "candidateCount": 2,
       "datedCount": 0,
       "itemCount": 0
     },
@@ -200,7 +200,7 @@
       "status": "error",
       "method": "html",
       "diagnosticCode": "connection_error",
-      "message": "SSLError",
+      "message": "ConnectionError",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -220,7 +220,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "robots_disallowed",
-      "message": "Percorso escluso da robots.txt",
+      "message": "Percorso escluso da robots.txt; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -240,7 +240,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -290,7 +290,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -310,7 +310,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "robots_disallowed",
-      "message": "Percorso escluso da robots.txt",
+      "message": "Percorso escluso da robots.txt; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -320,7 +320,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -350,7 +350,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -410,7 +410,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -510,7 +510,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -560,7 +560,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -590,7 +590,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -620,7 +620,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "robots_disallowed",
-      "message": "Percorso escluso da robots.txt",
+      "message": "Percorso escluso da robots.txt; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -640,7 +640,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0

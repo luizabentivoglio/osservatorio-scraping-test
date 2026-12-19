@@ -4,7 +4,7 @@
   "sourceId": "svp",
   "originUrl": "https://www.svp.eu/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T22:30:00.803150Z",
+  "collectedAt": "2026-12-19T01:44:01.078708Z",
   "status": "error",
   "diagnosticCode": "timeout",
   "method": "html",
@@ -14,5 +14,5 @@
   "message": "Timeout della fonte",
   "httpStatus": null,
   "failedUrl": "https://www.svp.eu/robots.txt",
-  "durationSeconds": 6.07
+  "durationSeconds": 6.05
 }

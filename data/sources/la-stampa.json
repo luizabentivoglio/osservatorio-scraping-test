@@ -4,12 +4,26 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-18T22:29:34.452678Z",
+  "collectedAt": "2026-12-19T01:43:37.624932Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
+    {
+      "title": "Epstein, i due ricatti più temuti da Trump: le foto con le donne e le paure di Melania",
+      "url": "https://www.lastampa.it/esteri/2026/12/19/news/epstein_trump_melania_servizi_russi_escort_modelle_ricatti-15832050/",
+      "excerpt": "Il timore della Casa Bianca sui nuovi files che potrebbero essere in mano ai servizi russi",
+      "publishedAt": "2026-12-18T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Tre mercantili centrati da droni in Romania, nel Mar Nero. Raid russo a Zhytomyr",
+      "url": "https://www.lastampa.it/esteri/2026/12/19/diretta/guerra_russia_ucraina_news_oggi-15832134/",
+      "excerpt": "Zelensky: «Spero in un ulteriore scambio di prigionieri durante il cessate il fuoco per le festività natalizie e di Capodanno»",
+      "publishedAt": "2026-12-18T22:12:00Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "L’Inter dilaga a Lecce e tiene il passo della Lazio",
       "url": "https://www.lastampa.it/sport/2026/12/18/news/l_inter_dilaga_a_lecce_e_tiene_il_passo_della_lazio-15832099/",
@@ -172,13 +186,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "File Epstein, la sfida che fa tremare Washington: tra sesso e potere, cosa resta negli archivi",
-      "url": "https://www.lastampa.it/esteri/2026/12/18/news/trump_epstein_files_pubblicazione_ricorsi_congresso-15831527/",
-      "excerpt": "Il veto di Trump scavalcato e il dossier che scotta: le carte arriveranno a puntate, tra ricorsi e resa dei conti al Campidoglio",
-      "publishedAt": "2026-12-18T09:13:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Ponte di Crimea, nuovo massiccio attacco ucraino: le immagini delle esplosioni",
       "url": "https://www.lastampa.it/esteri/2026/12/18/video/ponte_crimea_bombardamento_immagini-15831529/",
       "excerpt": "Nuovo attacco nella notte del 18 dicembre contro il ponte di Kerch, l'infrastruttura che collega la Russia alla Crimea, annessa da Mosca nel 2014. Il video mostra le esplosioni durante il bombardamento. La notizia dell'attacco è stata confermata dal governatore della Crimea nominato da Mosca, Sergei Aksyonov, che ha an",
@@ -282,13 +289,6 @@
       "excerpt": "In procura la testimonianza della figlia di Negica Stojkova, colpita con undici coltellate",
       "publishedAt": "2026-12-18T03:00:00Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Scorie nucleari nella ex Acna, esplode la polemica tra il ministro Pichetto e il sindaco di Cengio",
-      "url": "https://www.lastampa.it/savona/2026/12/18/news/ipotesi_scorie_nucleari_nella_ex_acna_esplode_la_polemica_tra_il_ministro_e_il_sindaco_di_cengio-15830673/",
-      "excerpt": "Il titolare del dicastero dell’Ambiente suggerisce di agganciare la candidatura di Genova all’Agenzia per la sicurezza del settore al deposito dei rifiuti radioattivi",
-      "publishedAt": "2026-12-18T03:00:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.77
+  "durationSeconds": 0.79
 }

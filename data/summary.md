@@ -5,7 +5,7 @@
 | amnesty | ok | trafilatura | 3 | — |
 | ap-news | blocked | html | 0 | access_restricted |
 | azione | blocked | html | 0 | access_restricted |
-| banca-italia | error | html | 0 | robots_unavailable |
+| banca-italia | blocked | html | 0 | robots_disallowed |
 | breaking-italy | ok | trafilatura | 1 | — |
 | camera | blocked | html | 0 | access_restricted |
 | cisl | blocked | html | 0 | robots_disallowed |
@@ -13,7 +13,7 @@
 | coldiretti | error | html | 0 | timeout |
 | commissione-europea | blocked | html | 0 | rate_limited |
 | comune-bollate | ok | trafilatura | 6 | — |
-| confcommercio | ok | trafilatura | 3 | — |
+| confcommercio | ok | trafilatura | 2 | — |
 | confindustria | ok | trafilatura | 4 | — |
 | consiglio-ue | blocked | html | 0 | access_restricted |
 | copernicus | error | html | 0 | invalid_url |
