@@ -4,17 +4,45 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-19T15:38:10.732807Z",
+  "collectedAt": "2026-12-19T21:43:47.622362Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
     {
-      "title": "Aggressioni in minicar a Roma, il sedicenne trasferito dalla comunità al carcere minorile",
-      "url": "https://www.lastampa.it/cronaca/2026/12/19/news/aggressioni_in_minicar_a_roma_il_sedicenne_trasferito_dalla_comunita_al_carcere_minorile-15832480/",
-      "excerpt": "Il ragazzo, indagato con un diciassettenne per le aggressioni di ottobre, è stato portato a Casal del Marmo: avrebbe tenuto comportamenti violenti nella struttura di Viterbo",
-      "publishedAt": "2026-12-19T14:13:00Z",
+      "title": "Cade mentre scala una cascata di ghiaccio: il salvataggio senza elicottero dura 4 ore",
+      "url": "https://www.lastampa.it/aosta/2026/12/19/video/cade_mentre_scala_una_cascata_di_ghiaccio_il_salvataggio_senza_elicottero_dura_4_ore-15832758/",
+      "excerpt": "Un intervento durato quasi quattro ore per portare in salvo una scalatrice italiana, caduta mentre si arrampicava sulla cascata di ghiaccio Thriller a Gressoney-La-Trinité, in Valle d'Aosta. Le condizioni meteorologiche hanno impedito l'impiego dell'elicottero, costringendo il Soccorso alpino valdostano a intervenire v",
+      "publishedAt": "2026-12-19T18:10:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Pulisc, poi Nico Paz: Milan-Como finisce pari. Gila ko esce in barella e in lacrime",
+      "url": "https://www.lastampa.it/sport/2026/12/19/news/pulisc_poi_nico_paz_finisce_in_parita_la_sfida_tra_milan_e_como-15832747/",
+      "excerpt": "Termina 1-1 la sfida di San Siro, rossoneri pericolosi nel finale",
+      "publishedAt": "2026-12-19T18:03:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dedelate e il video della scalata proibita alla piramide di Giza: arrestato ed espulso dall'Egitto",
+      "url": "https://www.lastampa.it/esteri/2026/12/19/video/dedelate_scalata_piramide_giza_video_arresto_espulsione_egitto-15832668/",
+      "excerpt": "Dopo il Duomo di Milano, la cupola di San Gaudenzio a Novara e il teatro Ariston di Sanremo, Dedelate ha preso di mira le piramidi di Giza. Questa volta, però, la scalata ha avuto conseguenze per il climber lombardo di 20 anni. Secondo quanto annunciato dal ministro egiziano del Turismo e delle Antichità, Sherif Fathy,",
+      "publishedAt": "2026-12-19T17:01:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Innerhofer: “Il segreto della mia longevità? Una sana follia. Brignone coraggiosa a smettere”",
+      "url": "https://www.lastampa.it/sport/2026/12/19/news/innerhofer_il_segreto_della_mia_longevita_una_sana_follia_brignone_coraggiosa_a_smettere-15832641/",
+      "excerpt": "L’azzurro in pista a 42 anni: “Voglio ancora un podio. Lavoro sodo, il giorno di Natale parto per Bormio, dove si gareggerà in discesa”. E su Sinner: “Tornerà più forte di prima”",
+      "publishedAt": "2026-12-19T16:46:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Maltrattamenti al micronido: sequestrato un asilo a Fossano, tre maestre ai domiciliari",
+      "url": "https://www.lastampa.it/cuneo/2026/12/19/news/presunti_maltrattamenti_al_micronido_sequestrato_un_asilo_a_fossano-15832493/",
+      "excerpt": "Tre maestre del micronido «Biribimbi» di Fossano sono agli arresti domiciliari dopo essere finite al centro di un’inchiesta su presunti maltrattamenti a scuola. Il gip ...",
+      "publishedAt": "2026-12-19T14:45:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -46,13 +74,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Ossessionato da una ragazza va a Milano per ucciderla, il giudice: “Valutiamo disturbo psichiatrico”",
-      "url": "https://www.lastampa.it/cronaca/2026/12/19/news/ossessionato_ragazza_milano_ucciderla_giudice_disturbo_psichiatrico-15832386/",
-      "excerpt": "Tra gli atti di indagine c’è anche un referto medico delle Molinette di Torino: il giovane studente aveva parlato della “voce” che gli diceva di fare del male",
-      "publishedAt": "2026-12-19T12:22:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Neve nel Cuneese, oltre 30 centimetri prima di Natale: lo spettacolo delle piste imbiancate",
       "url": "https://www.lastampa.it/cuneo/2026/12/19/video/neve_nel_cuneese_oltre_30_centimetri_prima_di_natale_lo_spettacolo_delle_piste_imbiancate-15832383/",
       "excerpt": "La neve è tornata a imbiancare le montagne del Cuneese nella notte tra giovedì 17 e venerdì 18 dicembre. Le precipitazioni sono state particolarmente abbondanti nelle località sciistiche, con accumuli superiori ai 30 centimetri in alcune zone. Una buona notizia per i comprensori in vista delle festività natalizie. Nell",
@@ -60,45 +81,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Manovra, cambia l’exit tax: come sarà la tassa sui ricchi che si trasferiscono nei paradisi fiscali",
-      "url": "https://www.lastampa.it/economia/2026/12/19/news/manovra_cambia_l_exit_tax-15832375/",
-      "excerpt": "Tra le novità: dagli 800mila euro di patrimonio finanziario previsti inizialmente si passa a una soglia di 2 milioni di plusvalenze latenti e altri redditi finanziari non ancora realizzati. Cambi da 6 a 8 anni su 10 il requisito della residenza fiscale in Italia",
-      "publishedAt": "2026-12-19T11:54:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "L’Aquila, riapre la cattedrale 17 anni dopo il terremoto",
-      "url": "https://www.lastampa.it/cronaca/2026/12/19/news/riapre_la_cattedrale_dell_aquila_17_anni_dopo_il_terremoto-15832370/",
-      "excerpt": "Il cardinale Parolin restituisce ai fedeli la chiesa madre della città: la dedicazione del nuovo altare con le reliquie di Karol Wojtyla",
-      "publishedAt": "2026-12-19T11:41:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Coppa del Mondo, annullata per maltempo la discesa in Val Gardena. Stop anche al superG di St. Moritz",
-      "url": "https://www.lastampa.it/sport/2026/12/19/news/sci_coppa_del_mondo_annullata_per_maltempo_la_discesa_libera_in_val_gardena-15832364/",
-      "excerpt": "Cancellato anche il superG di St. Moritz",
-      "publishedAt": "2026-12-19T11:24:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Studenti di montagna senza scuole, ogni anno perdono un mese per gli spostamenti",
-      "url": "https://www.lastampa.it/cuneo/2026/12/19/news/studenti_montagna_scuole_perdono_un_mese_per_gli_spostamenti-15832356/",
-      "excerpt": "Il 30% dei comuni italiani privi di istituti pubblici si trova in Piemonte: gli studenti costretti a fare i pendolari",
-      "publishedAt": "2026-12-19T11:10:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Il naufragio di Lampedusa e la convenzione Onu sui migranti mai ratificata: il paradosso dell’Italia",
       "url": "https://www.lastampa.it/cronaca/2026/12/19/news/il_naufragio_di_lampedusa_e_la_convenzione_onu_sui_migranti_mai_ratificata_il_paradosso_dell_italia-15832349/",
       "excerpt": "La tragedia, in cui hanno perso la vita almeno 19 persone, è avvenuta proprio nel giorno in cui si celebra la Giornata internazionale dei migranti",
       "publishedAt": "2026-12-19T10:52:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "F1: il popolo di Kimi Antonelli a Imola, festa per il campione del mondo",
-      "url": "https://www.lastampa.it/sport/2026/12/19/news/f1_il_popolo_di_kimi_antonelli_a_imola_festa_per_il_campione_del_mondo-15832327/",
-      "excerpt": "La mattinata nebbiosa non spaventa i tifosi del pilota, migliaia nell'autodromo",
-      "publishedAt": "2026-12-19T10:21:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -116,13 +102,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Ghiaccio fuso, erosione e caduta massi: “Ora il clima minaccia i rifugi d’alta quota”",
-      "url": "https://www.lastampa.it/nord-ovest/2026/12/19/news/ghiaccio_fuso_permafrost_frane_clima_minaccia_rifugi_alta_quota-15832308/",
-      "excerpt": "Il monitoraggio realizzato con Cnr e Istituto di Geoscienze sulle strutture oltre i 2.800 metri: una su tre è considerata a rischio. La denuncia del Cai",
-      "publishedAt": "2026-12-19T10:06:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Lavoratori pagati 6,50 all’ora e alloggi senza riscaldamento. Indagine su azienda agricola cuneese",
       "url": "https://www.lastampa.it/cuneo/2026/12/19/news/lavoratori_sottopagati_azienda_agricola_controllo_giudiziario-15832284/",
       "excerpt": "L’indagine scattata dopo la morte di un dipendente straniero. La gestione della società sotto controllo giudiziario",
@@ -134,13 +113,6 @@
       "url": "https://www.lastampa.it/cultura/2026/12/19/news/se_tradire_le_aspettative_significa_vivere_e_trovare_la_giusta_strada-15832278/",
       "excerpt": "Recalcati, storia intima dello psichiatra e scrittore",
       "publishedAt": "2026-12-19T09:31:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Google, il principale ricercatore si dimette e avverte: “Rischiamo una Chernobyl dell’IA”",
-      "url": "https://www.lastampa.it/tech/2026/12/19/news/google_il_principale_ricercatore_si_dimette_e_avverte_rischiamo_una_chernobyl_dell_ia-15832271/",
-      "excerpt": "Neel Nanda era entrato nell’azienda nel 2023. «Penso che l'intero settore stia facendo qualcosa di estremamente rischioso»",
-      "publishedAt": "2026-12-19T09:20:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -165,24 +137,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Gianni Rivera torna a casa per i 75 anni della Don Bosco Alessandria, il suo primo club",
-      "url": "https://www.lastampa.it/alessandria/2026/12/19/news/rivera_alessandria_don_bosco_ritorno_a_casa-15832213/",
-      "excerpt": "Il Pallone d’oro sarà presente oggi, 19 dicembre, per celebrare l’anniversario della squadra di calcio in cui ha esordito",
-      "publishedAt": "2026-12-19T08:03:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Lampedusa, trovati altri corpi fra cui due bimbi: 19 i morti. Piantedosi: “Non stiamo sbagliando nulla”",
       "url": "https://www.lastampa.it/cronaca/2026/12/19/news/lampedusa_altra_notte_di_sbarchi_soccorsi_quattro_gommoni_negli_hotspot_oltre_400_migranti-15832211/",
       "excerpt": "Sbarcati nella notte altri quattro gommoni. Il ministro: «Nessuna sottovalutazione, è stata una tragedia»",
       "publishedAt": "2026-12-19T08:01:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Manovra, FdI e Fi stoppano la legge Crimi: i contributi all’editoria non saranno azzerati",
-      "url": "https://www.lastampa.it/politica/2026/12/19/news/manovra_l_1_della_web_tax_andra_al_fondo_per_l_editoria-15832194/",
-      "excerpt": "Approvato un emendamento di FdI e FI che cancella i tagli previsti dal 2027. E l’1% della web tax, 6,3 milioni annui, andrà al Fondo per l’editoria",
-      "publishedAt": "2026-12-19T07:19:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -193,24 +151,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "L’asfalto cede all’improvviso: un’enorme voragine si apre in una strada di Brooklyn",
-      "url": "https://www.lastampa.it/esteri/2026/12/19/video/new_york_brooklyn_voragine_strada_rottura_conduttura_idrica_sunset_park-15832180/",
-      "excerpt": "Una gigantesca voragine si è aperta venerdì 18 dicembre nel quartiere di Sunset Park, a Brooklyn, dopo la rottura di una conduttura idrica. Le riprese aeree mostrano il cedimento dell’asfalto all’incrocio tra la Fourth Avenue e la 49esima strada. Le autorità hanno evacuato quattro edifici, coinvolgendo 30 persone, e re",
-      "publishedAt": "2026-12-19T06:12:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Cade all’indietro sulla scala mobile dell’aeroporto: i riflessi fulminei dell’agente",
       "url": "https://www.lastampa.it/video/socialnews/2026/12/19/video/india_aeroporto_goa_passeggero_cade_scala_mobile_agente_salvataggio-15832173/",
       "excerpt": "Un intervento tempestivo. Il 14 dicembre, all’aeroporto di Goa, in India, un passeggero diretto a Mumbai perde l’equilibrio e cade all’indietro mentre sale su una scala mobile. Un agente della Central Industrial Security Force (CISF) si accorge dell’incidente, aziona il pulsante di arresto d’emergenza e raggiunge l’uom",
       "publishedAt": "2026-12-19T05:57:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Seduta fiume notturna, sì alla manovra. Tutte le novità: dal silenzio assenso a quota 64. Meloni: nessun nuovo condono",
-      "url": "https://www.lastampa.it/politica/2026/12/19/news/manovra_via_libera_a_quota_64_in_via_sperimentale_da_maggio_condono_si_al_silenzio-assenso-15832159/",
-      "excerpt": "Dalle pensioni alla Difesa, dal fisco alla ricerca: le ultime modifiche alla legge di Bilancio prima dell’approdo in Aula, previsto per domenica alle 16. Meloni: nessun condono per nuovi abusi, solo ordine dove altri finsero di non vedere",
-      "publishedAt": "2026-12-19T05:23:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -228,30 +172,9 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Idroelettrico, il fronte del Nord sfida il governo: Regioni pronte al ricorso sulle concessioni",
-      "url": "https://www.lastampa.it/economia/2026/12/18/news/idroelettrico_nord_consulta_regioni_pronte_ricorso-15832047/",
-      "excerpt": "Anche Fontana (Lombardia) contro il governo: “Un esproprio intervenire, no al centralismo”",
-      "publishedAt": "2026-12-19T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Juve, Spalletti o Conte? Zampini: \"C'è solo un motivo per cambiare allenatore\"",
-      "url": "https://www.lastampa.it/sport/2026/12/19/video/juve_spalletti_conte_zampini_cambio_allenatore-15831722/",
-      "excerpt": "«Io non amo i cambi di allenatore». Massimo Zampini, avvocato, scrittore e autore del libro Cosa rischia la Juve (Baldini e Castoldi), intervistato da Roberto Pavanello e Nicola Balice per La Stampa, parla del futuro della panchina bianconera, tra la permanenza di Luciano Spalletti e l'ipotesi di un ritorno di Antonio ",
-      "publishedAt": "2026-12-19T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Le vite sospese sulle falde avvelenate. “Quel polo chimico è la nostra Eternit”",
       "url": "https://www.lastampa.it/cronaca/2026/12/19/news/vite_sospese_falde_avvelenate_quel_polo_chimico_e_la_nostra_eternit-15832086/",
       "excerpt": "A Spinetta Marengo, nell’Alessandrino, tumori superiori del 19% rispetto alla media regionale",
-      "publishedAt": "2026-12-19T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Scontro sui ritardi del Terzo valico. Salvini chiama Rixi, il Pd lo attacca",
-      "url": "https://www.lastampa.it/economia/2026/12/19/news/scontro_sui_ritardi_del_terzo_valico_salvini_chiama_rixi_il_pd_attacca-15832061/",
-      "excerpt": "Il ministro delle Infrastrutture si confronta con il suo vice e l’ad delle Fs: presto un incontro per chiarire l’equivoco",
       "publishedAt": "2026-12-19T03:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -289,6 +212,83 @@
       "excerpt": "C’era anche una quarta educatrice coinvolta nell’inchiesta e per la donna la Procura di Vercelli ha chiesto l’archiviazione",
       "publishedAt": "2026-12-19T03:00:00Z",
       "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Epstein, i due ricatti più temuti da Trump: le foto con le ragazze nude e le paure di Melania",
+      "url": "https://www.lastampa.it/esteri/2026/12/19/news/epstein_trump_melania_servizi_russi_escort_modelle_ricatti-15832050/",
+      "excerpt": "Il timore della Casa Bianca sui nuovi files che potrebbero contenere nuove immagini e video, e potrebbero già essere in mano ai servizi russi",
+      "publishedAt": "2026-12-18T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Tre mercantili colpiti da droni russi nel Mar Nero, Bucarest ne abbatte uno. Macron: “Mosca vuole l'escalation”",
+      "url": "https://www.lastampa.it/esteri/2026/12/19/diretta/guerra_russia_ucraina_news_oggi-15832134/",
+      "excerpt": "ll Servizio di sicurezza ucraino ha identificato il sospettato dell’attentato terroristico avvenuto nel centro di Kiev l'11 dicembre in cui sono rimasti uccisi tre militari delle Forze armate. Tajani: «Condanno ogni azione contro gli alleati»",
+      "publishedAt": "2026-12-18T22:12:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Vino, l’affondo di Lollobrigida: “Il settore è sotto attacco ma l’export sta resistendo”",
+      "url": "https://www.lastampa.it/economia/speciali/coltivare-il-futuro/2026/12/18/news/vino_l_affondo_di_lollobrigida_il_settore_e_sotto_attacco_ma_l_export_sta_resistendo-15832083/",
+      "excerpt": "Il ministro a Torino: «Boom di controlli. E la cucina italiana patrimonio Unesco porterà 18 milioni di turisti»",
+      "publishedAt": "2026-12-18T20:17:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Paolo De Castro: “Dop, oggi la sfida è globale. Servono nuovi mercati e regole reciproche”",
+      "url": "https://www.lastampa.it/economia/speciali/coltivare-il-futuro/2026/12/18/news/paolo_de_castro_dop_oggi_la_sfida_e_globale_servono_nuovi_mercati_e_regole_reciproche-15832081/",
+      "excerpt": "Il presidente di Nomisma: «L’Italian sounding minaccia le nostre eccellenze. Il riso sotto pressione»",
+      "publishedAt": "2026-12-18T20:14:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Politica, aziende, esperti e territori: ecco il patto per il “Made in Italy”",
+      "url": "https://www.lastampa.it/economia/speciali/coltivare-il-futuro/2026/12/18/news/politica_aziende_esperti_e_territori_ecco_il_patto_per_il_made_in_italy-15832076/",
+      "excerpt": "L’evento del gruppo Sae alle Ogr di Torino dopo le tappe a Pavia e Ferrara. Cirio: basta penalizzare questo settore",
+      "publishedAt": "2026-12-18T20:11:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La doppia partita di Conte e l'orso russo",
+      "url": "https://www.lastampa.it/plus/2026/12/18/video/alessandro_de_angelis_maurizio_molinari_la_doppia_partita_di_conte_e_lorso_russo-15831853/",
+      "excerpt": "Il no alle armi a Kiev è il terreno sul quale Giuseppe Conte gioca una doppia partita: contendere a Elly Schlein la guida del campo largo e sfidare Giorgia Meloni contrapponendo pace e guerra. Alessandro De Angelis e Maurizio Molinari analizzano le divisioni dell’opposizione, le convergenze tra Conte e Matteo Salvini s",
+      "publishedAt": "2026-12-18T16:20:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Germania, avviata la Commissione per la messa al bando di Afd. Siegmund: “Attacco alla democrazia”",
+      "url": "https://www.lastampa.it/esteri/2026/12/18/news/germania_avviato_gruppo_di_lavoro_federale_per_la_messa_al_bando_di_afd-15831829/",
+      "excerpt": "L’obiettivo del Bundersrat, la camera alta del Parlamento, è valutare possibili passi legali contro il partito di estrema destra. Ma il ministro dell’Interno vuole bloccare il lavoro sul nascere",
+      "publishedAt": "2026-12-18T16:02:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Epstein Files, la repubblicana Mace sfida Trump: \"È da codardi proteggere chi stupra i bambini\"",
+      "url": "https://www.lastampa.it/esteri/2026/12/18/video/epstein_files_mace_sfida_trump-15831701/",
+      "excerpt": "Duro intervento alla Camera dei rappresentanti della repubblicana Nancy Mace contro Donald Trump, che aveva posto il veto sulla legge volta a ottenere la pubblicazione di ulteriori documenti relativi al caso Jeffrey Epstein. La deputata della Carolina del Sud ha accusato il Dipartimento di Giustizia di aver oscurato i ",
+      "publishedAt": "2026-12-18T13:38:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Vacanza cancellata dal Covid, l’agenzia dovrà restituire 1.440 euro: dopo sei anni arriva il rimborso per il viaggio a Seul",
+      "url": "https://www.lastampa.it/viaggi/mondo/2026/12/18/news/vacanza_cancellata_covid_rimborso-15831694/",
+      "excerpt": "La pandemia e le restrizioni del 2020 avevano impedito loro di partire, ma ottenere indietro il denaro si era trasformato in una lunga battaglia. Ora il giudice di pace ha dato loro ragione: ...",
+      "publishedAt": "2026-12-18T13:31:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "GPT-6.3 Astra legge il labiale e indovina i PIN? Non è proprio così",
+      "url": "https://www.lastampa.it/tech/2026/12/18/news/gpt-63_astra_legge_il_labiale_e_indovina_i_pin_che_cosa_regge_alla_prova-15831664/",
+      "excerpt": "Alcuni filmati virali attribuiscono al modello di OpenAI capacità sorprendenti, ma i test sul labiale e sui codici di sblocco non le confermano",
+      "publishedAt": "2026-12-18T13:11:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Tom Valent, l’uomo che da 40 anni insegna a essere Babbo Natale",
+      "url": "https://www.lastampa.it/esteri/2026/12/18/news/tom_valent_scuola_babbo_natale_michigan-15831405/",
+      "excerpt": "Dal cantiere in Michigan alla guida della Charles W. Howard Santa Claus School, la più antica accademia al mondo per aspiranti portatori di doni e magia: il “preside” forma 300 allievi l’anno tra giocattoli in legno, segreti del Polo Nord e l’arte dell’“Ho! Ho! Ho!”. E non esce mai dal personaggio",
+      "publishedAt": "2026-12-18T07:10:00Z",
+      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.79
+  "durationSeconds": 0.66
 }

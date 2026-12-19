@@ -4,52 +4,52 @@
   "sourceId": "il-post",
   "originUrl": "https://www.ilpost.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-19T15:38:06.870158Z",
+  "collectedAt": "2026-12-19T21:43:45.449921Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Il governo vuole creare una riserva alimentare in caso di guerre o crisi",
-      "url": "https://www.ilpost.it/2026/12/19/riserva-alimentare-nazionale-legge-di-bilancio-2027/?homepagePosition=0",
-      "excerpt": "Una norma molto delicata è stata inserita all'ultimo e senza discussioni nella legge di bilancio, con tante questioni da chiarire",
-      "publishedAt": "2026-12-19T14:34:34Z",
+      "title": "A Tel Aviv i sostenitori di Netanyahu hanno di nuovo bloccato l’autostrada",
+      "url": "https://www.ilpost.it/2026/12/19/proteste-israele-governo-eisenkot-tel-aviv/?homepagePosition=0",
+      "excerpt": "È la seconda manifestazione contro il nuovo governo di Gadi Eisenkot in una settimana: ci sono stati scontri con la polizia e sei agenti sono rimasti feriti",
+      "publishedAt": "2026-12-19T20:09:33Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "La Romania ha accusato la Russia di avere colpito tre navi mercantili nelle sue acque territoriali",
-      "url": "https://www.ilpost.it/2026/12/19/navi-mercantili-colpite-droni-mar-nero-romania/?bitPosition=1",
-      "excerpt": "La Romania ha accusato la Russia di avere colpito tre navi mercantili nelle sue acque territoriali Il presidente della Romania, Nicușor Dan, ha accusato la Russia di avere colpito venerdì tre navi mercantili nelle proprie acque territoriali nel mar Nero, vicino al confine con l’Ucraina. Dan ha detto che sulla base dell",
-      "publishedAt": "2026-12-19T14:01:47Z",
+      "title": "Anthropic vuole limitare Claude per evitare che acceleri lo sviluppo delle AI",
+      "url": "https://www.ilpost.it/2026/12/19/anthropic-limitazione-sviluppo-intelligenza-artificiale/?bitPosition=1",
+      "excerpt": "Anthropic vuole limitare Claude per evitare che acceleri lo sviluppo delle AI La società statunitense Anthropic, famosa per il chatbot Claude, ha deciso di limitare le capacità dei suoi modelli più avanzati, in modo che non possano essere usati per costruire nuove intelligenze artificiali (AI). A partire dal prossimo m",
+      "publishedAt": "2026-12-19T15:26:42Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "L’Ucraina ha incriminato un uomo per l’attentato in cui fu ucciso il generale Serhii Sirchenko",
+      "url": "https://www.ilpost.it/2026/12/19/indagini-attentato-morte-importante-generale-ucraino/?bitPosition=2",
+      "excerpt": "L’Ucraina ha incriminato un uomo per l’attentato in cui fu ucciso il generale Serhii Sirchenko Sabato i servizi segreti ucraini (SBU) hanno comunicato di aver incriminato un uomo di 66 anni con l’accusa di aver compiuto l’attentato in cui lo scorso 11 dicembre era stato ucciso il generale Serhii Sirchenko, l’ufficiale ",
+      "publishedAt": "2026-12-19T15:07:06Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "Due persone sono morte a Livorno nell’incendio del loro appartamento",
-      "url": "https://www.ilpost.it/2026/12/19/incendio-livorno-uomo-donna-morti/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/19/incendio-livorno-uomo-donna-morti/?bitPosition=3",
       "excerpt": "Due persone sono morte a Livorno nell’incendio del loro appartamento Sabato un uomo di 74 anni e una donna di 67, marito e moglie, sono morti a causa di un incendio nel loro appartamento in un condominio in centro a Livorno. L’incendio è rimasto circoscritto ed è stato spento dai vigili del fuoco, intervenuti su segnal",
       "publishedAt": "2026-12-19T09:05:27Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "Il governo francese ha approvato la legge di bilancio evitando una crisi",
-      "url": "https://www.ilpost.it/2026/12/19/approvazione-legge-bilancio-francia/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/19/approvazione-legge-bilancio-francia/?bitPosition=4",
       "excerpt": "Il governo francese ha approvato la legge di bilancio evitando una crisi Venerdì in Francia è stata approvata definitivamente la legge di bilancio, che autorizza le spese dello stato per il 2027. Era dal 2023 che la legge di bilancio non veniva approvata entro la fine dell’anno. Quest’anno il governo di centrodestra di",
       "publishedAt": "2026-12-19T08:16:32Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "Anche quest’anno con la legge di bilancio ci si è ridotti all’ultimo",
-      "url": "https://www.ilpost.it/2026/12/19/ritardo-legge-bilancio-condono/?homepagePosition=0.1&referrerPost=3760743",
-      "excerpt": "Una lunga e travagliata discussione in commissione Bilancio alla Camera è durata quasi tutta la notte: va approvato tutto entro fine anno",
-      "publishedAt": "2026-12-19T07:06:27Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Alle isole Fiji è stato esteso lo stato di calamità nazionale per la grave siccità dovuta a El Niño",
-      "url": "https://www.ilpost.it/2026/12/19/alle-isole-fiji-e-stato-esteso-lo-stato-di-calamita-nazionale-per-la-grave-siccita-dovuta-a-el-nino/?bitPosition=4",
-      "excerpt": "Alle isole Fiji è stato esteso lo stato di calamità nazionale per la grave siccità dovuta a El Niño Il governo delle isole Fiji ha prorogato di altri 30 giorni lo stato di calamità nazionale che aveva dichiarato a novembre, a causa della grave siccità provocata da El Niño. Secondo le ultime stime, 29 delle 44 principal",
-      "publishedAt": "2026-12-19T05:37:05Z",
+      "title": "Che Medio Oriente lascia Netanyahu",
+      "url": "https://www.ilpost.it/2026/12/16/che-medio-oriente-lascia-netanyahu/?homepagePosition=0.1&referrerPost=3761684",
+      "excerpt": "Ora che Gadi Eisenkot è diventato il nuovo primo ministro d’Israele, dovrà affrontare l’esito di anni di guerre e sofferenze, e non sarà un compito facile",
+      "publishedAt": "2026-12-16T12:52:48Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -63,27 +63,27 @@
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/19/riserva-alimentare-nazionale-legge-di-bilancio-2027/?homepagePosition=0",
+      "url": "https://www.ilpost.it/2026/12/19/proteste-israele-governo-eisenkot-tel-aviv/?homepagePosition=0",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/19/ritardo-legge-bilancio-condono/?homepagePosition=0.1&referrerPost=3760743",
+      "url": "https://www.ilpost.it/2026/12/16/che-medio-oriente-lascia-netanyahu/?homepagePosition=0.1&referrerPost=3761684",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/19/navi-mercantili-colpite-droni-mar-nero-romania/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/19/anthropic-limitazione-sviluppo-intelligenza-artificiale/?bitPosition=1",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/19/incendio-livorno-uomo-donna-morti/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/19/indagini-attentato-morte-importante-generale-ucraino/?bitPosition=2",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/19/approvazione-legge-bilancio-francia/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/19/incendio-livorno-uomo-donna-morti/?bitPosition=3",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/19/alle-isole-fiji-e-stato-esteso-lo-stato-di-calamita-nazionale-per-la-grave-siccita-dovuta-a-el-nino/?bitPosition=4",
+      "url": "https://www.ilpost.it/2026/12/19/approvazione-legge-bilancio-francia/?bitPosition=4",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.ilpost.it/",
-  "durationSeconds": 3.86
+  "durationSeconds": 3.54
 }

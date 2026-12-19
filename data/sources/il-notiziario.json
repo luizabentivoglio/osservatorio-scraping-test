@@ -4,12 +4,19 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-19T15:38:06.674726Z",
+  "collectedAt": "2026-12-19T21:43:45.126562Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "Paderno, blackout per oltre 120 appartamenti in centro: probabile scoppio nella cabina elettrica",
+      "url": "https://www.ilnotiziario.net/paderno-blackout-per-oltre-120-appartamenti-in-centro-probabile-scoppio-nella-cabina-elettrica/",
+      "excerpt": "Ci sarebbero almeno 120 appartamenti al buio in centro a Paderno Dugnano dopo il guasto a una cabina elettrica di via Montessori....",
+      "publishedAt": "2026-12-19T20:32:48Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Cislago, una nuova materna statale: inaugurato il plesso “Rita Levi Montalcini”",
       "url": "https://www.ilnotiziario.net/cislago-una-nuova-materna-statale-inaugurato-il-plesso-rita-levi-montalcini/",
@@ -107,13 +114,6 @@
       "excerpt": "IL NOTIZIARIO È IN EDICOLA E ONLINE! 📰 Torna in edicola e online il nuovo numero del nostro settimanale con fatti, notizie di...",
       "publishedAt": "2026-12-18T06:28:14Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Due arresti a Cormano per la sparatoria di Gallarate: fermati i presunti complici dell’agguato",
-      "url": "https://www.ilnotiziario.net/due-arresti-a-cormano-per-la-sparatoria-di-gallarate-fermati-i-presunti-complici-dellagguato/",
-      "excerpt": "Due arresti a Cormano per la sparatoria in strada di qualche giorno fa a Gallarate. Svolta nelle indagini sulla sparatoria...",
-      "publishedAt": "2026-12-17T15:00:08Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 2.11
+  "durationSeconds": 1.13
 }
