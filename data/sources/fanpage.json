@@ -4,7 +4,7 @@
   "sourceId": "fanpage",
   "originUrl": "https://www.fanpage.it/",
   "configuredFeedUrl": "https://www.fanpage.it/feed/",
-  "collectedAt": "2026-12-18T22:29:22.472056Z",
+  "collectedAt": "2026-12-19T08:39:07.460928Z",
   "status": "blocked",
   "diagnosticCode": "access_restricted",
   "method": "html",
@@ -16,8 +16,8 @@
       "status": 403
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
+  "message": "HTTP 403: accesso limitato dalla fonte",
   "httpStatus": 403,
   "failedUrl": "https://www.fanpage.it/robots.txt",
-  "durationSeconds": 0.25
+  "durationSeconds": 0.23
 }

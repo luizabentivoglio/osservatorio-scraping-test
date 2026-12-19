@@ -4,24 +4,143 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-19T01:43:37.624932Z",
+  "collectedAt": "2026-12-19T08:39:18.727262Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
     {
-      "title": "Epstein, i due ricatti più temuti da Trump: le foto con le donne e le paure di Melania",
+      "title": "Condannato per odio razziale Enrico Forzese, il possibile candidato di Vannacci per le Comunali 2027",
+      "url": "https://www.lastampa.it/torino/2026/12/19/news/enrico_forzese_condanna_odio_razziale-15832197/",
+      "excerpt": "Assolto dall’apologia di fascismo. La difesa di Futuro Nazionale",
+      "publishedAt": "2026-12-19T07:22:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Auto si ribalta nella notte a Carignano, morti tre giovani dai 16 ai 19 anni. Chi sono",
+      "url": "https://www.lastampa.it/torino/2026/12/19/news/carignano_incidente_stradale_giovani_morti-15832187/",
+      "excerpt": "L’incidente lungo una rotonda poco prima delle 2, nessun altro veicolo coinvolto, Feriti altri due ragazzi, gravi in ospedale",
+      "publishedAt": "2026-12-19T06:19:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "L’asfalto cede all’improvviso: un’enorme voragine si apre in una strada di Brooklyn",
+      "url": "https://www.lastampa.it/esteri/2026/12/19/video/new_york_brooklyn_voragine_strada_rottura_conduttura_idrica_sunset_park-15832180/",
+      "excerpt": "Una gigantesca voragine si è aperta venerdì 18 dicembre nel quartiere di Sunset Park, a Brooklyn, dopo la rottura di una conduttura idrica. Le riprese aeree mostrano il cedimento dell’asfalto all’incrocio tra la Fourth Avenue e la 49esima strada. Le autorità hanno evacuato quattro edifici, coinvolgendo 30 persone, e re",
+      "publishedAt": "2026-12-19T06:12:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Seduta fiume notturna, sì alla manovra. Tutte le novità: dal silenzio assenso a quota 64 all'1% della web tax al fondo per l'editoria",
+      "url": "https://www.lastampa.it/politica/2026/12/19/news/manovra_via_libera_a_quota_64_in_via_sperimentale_da_maggio_condono_si_al_silenzio-assenso-15832159/",
+      "excerpt": "Dalle pensioni alla Difesa, dal fisco alla ricerca: le ultime modifiche alla legge di Bilancio prima dell’approdo in Aula, previsto per domenica alle 16",
+      "publishedAt": "2026-12-19T05:23:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Manovra, la partita del condono: lo stop del Colle e la mossa di Palazzo Chigi. Cosa resta",
+      "url": "https://www.lastampa.it/economia/2026/12/19/news/manovra_2027_condono_edilizio_stop_quirinale_silenzio_assenso-15832065/",
+      "excerpt": "Le proteste delle opposizioni e lo stop del Quirinale riferito da fonti parlamentari spingono il governo a ritirare la riapertura della sanatoria del 2003. Passa il silenzio assenso sulle vecchie pratiche. E nella maratona notturna della manovra si profilano nuove sorprese",
+      "publishedAt": "2026-12-19T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Idroelettrico, il fronte del Nord sfida il governo: Regioni pronte al ricorso sulle concessioni",
+      "url": "https://www.lastampa.it/economia/2026/12/18/news/idroelettrico_nord_consulta_regioni_pronte_ricorso-15832047/",
+      "excerpt": "Anche Fontana (Lombardia) contro il governo: “Un esproprio intervenire, no al centralismo”",
+      "publishedAt": "2026-12-19T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Naufragio a Lampedusa, le urla dei genitori e Ahmed che non si dà pace: “Ho perso la mia famiglia”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/19/news/naufragio_a_lampedusa_le_urla_dei_genitori_e_ahmed_che_non_si_da_pace_ho_perso_la_mia_famiglia-15832093/",
+      "excerpt": "L’allarme dei superstiti dato casa per casa. Gli operatori che li assistono: “Sono sotto choc”. E quel bambino con la felpa “speranza”",
+      "publishedAt": "2026-12-19T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Lampedusa, gli elicotteri, le sirene e quelle bare senza nome: l’incubo di un’altra Cutro",
+      "url": "https://www.lastampa.it/cronaca/2026/12/19/news/lampedusa_gli_elicotteri_le_sirene_e_quelle_bare_senza_nome_l_incubo_di_un_altra_cutro-15832089/",
+      "excerpt": "Una donna rimasta in acqua un’ora e mezza ha perso la figlia. Gli abitanti sgomenti al cimitero",
+      "publishedAt": "2026-12-19T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Nel Sud Sudan abbandonato, dove un bambino su dieci non arriva ai cinque anni",
+      "url": "https://www.lastampa.it/esteri/2026/12/19/news/sud_sudan_usaid_fame_bambini_aiuti_internazionali_cuamm-15832021/",
+      "excerpt": "Lo stop degli aiuti Usa condanna il Paese più povero del mondo",
+      "publishedAt": "2026-12-19T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Garlasco, i legali di Sempio tra carte strappate e paura: “Dove ci siamo infilati per 5 mila euro?”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/19/news/garlasco_i_legali_di_sempio_paura_5_mila_euro-15832056/",
+      "excerpt": "Soldani indagato nell’inchiesta sull’accordo per l’archiviazione. «Ho distrutto il telefono, poi sono andato a denunciare dicendo il falso»",
+      "publishedAt": "2026-12-19T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "David Tavano, le dieci lettere e quella cartella chiamata “Crisi”: anatomia di uno stalker",
+      "url": "https://www.lastampa.it/torino/2026/12/19/news/david_tavano_le_dieci_lettere_e_quella_cartella_chiamata_crisi_anatomia_di_un_ossessione-15832005/",
+      "excerpt": "Un 27enne torinese arrestato all’università di Pavia. Cercava la ragazza conosciuta online, aveva un coltello",
+      "publishedAt": "2026-12-19T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Colosimo: “Il dossier mafia appalti accelerò le stragi. Non do giudizi sull’operato di Caselli”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/19/news/colosimo_il_dossier_mafia_appalti_accelero_le_stragi_non_do_giudizi_sull_operato_di_caselli-15831990/",
+      "excerpt": "Dopo le polemiche sulla bozza di relazione della commissione Antimafia, parla la presidente: «La moglie di Borsellino raccontò che sosteneva la contiguità tra boss e pezzi deviati dello Stato»",
+      "publishedAt": "2026-12-19T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Le vite sospese sulle falde avvelenate. “Quel polo chimico è la nostra Eternit”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/19/news/vite_sospese_falde_avvelenate_quel_polo_chimico_e_la_nostra_eternit-15832086/",
+      "excerpt": "A Spinetta Marengo, nell’Alessandrino, tumori superiori del 19% rispetto alla media regionale",
+      "publishedAt": "2026-12-19T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dedelate, dal Duomo di Milano alle piramidi di Giza: “Mi tremavano le gambe, rischiavo il carcere”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/19/news/dedelate_dal_duomo_di_milano_alle_piramidi_di_giza_mi_tremavano_le_gambe_rischiavo_il_carcere-15831960/",
+      "excerpt": "Il climber lombardo, 20 anni: «La cosa che mi faceva stringere la gola per l'ansia erano i cani, che continuavano ad abbaiare e ad avvicinarsi a me»",
+      "publishedAt": "2026-12-19T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Juve, Spalletti o Conte? Zampini: \"C'è solo un motivo per cambiare allenatore\"",
+      "url": "https://www.lastampa.it/sport/2026/12/19/video/juve_spalletti_conte_zampini_cambio_allenatore-15831722/",
+      "excerpt": "«Io non amo i cambi di allenatore». Massimo Zampini, avvocato, scrittore e autore del libro Cosa rischia la Juve (Baldini e Castoldi), intervistato da Roberto Pavanello e Nicola Balice per La Stampa, parla del futuro della panchina bianconera, tra la permanenza di Luciano Spalletti e l'ipotesi di un ritorno di Antonio ",
+      "publishedAt": "2026-12-19T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Antonacci: “Da giovane ero un cavallo pazzo. Mi chiamavano Mustang. Iris mi ha cambiato la vita”",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/19/news/antonacci_da_giovane_ero_un_cavallo_pazzo_mi_chiamavano_mustang_iris_mi_ha_cambiato_la_vita-15831971/",
+      "excerpt": "Il cantautore in tour per i trent’anni del pezzo: “È diventata una canzone di tutti”",
+      "publishedAt": "2026-12-19T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Epstein, i due ricatti più temuti da Trump: le foto con le ragazze nude e le paure di Melania",
       "url": "https://www.lastampa.it/esteri/2026/12/19/news/epstein_trump_melania_servizi_russi_escort_modelle_ricatti-15832050/",
-      "excerpt": "Il timore della Casa Bianca sui nuovi files che potrebbero essere in mano ai servizi russi",
+      "excerpt": "Il timore della Casa Bianca sui nuovi files che potrebbero contenere nuove immagini e video, e potrebbero già essere in mano ai servizi russi",
       "publishedAt": "2026-12-18T23:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Tre mercantili centrati da droni in Romania, nel Mar Nero. Raid russo a Zhytomyr",
+      "title": "Tre mercantili centrati da droni in Romania, nello spazio Nato. Raid russo a Zhytomyr",
       "url": "https://www.lastampa.it/esteri/2026/12/19/diretta/guerra_russia_ucraina_news_oggi-15832134/",
       "excerpt": "Zelensky: «Spero in un ulteriore scambio di prigionieri durante il cessate il fuoco per le festività natalizie e di Capodanno»",
       "publishedAt": "2026-12-18T22:12:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il Mottarone si veste di bianco: mezzo metro di neve a pochi giorni dal Natale",
+      "url": "https://www.lastampa.it/verbano-cusio-ossola/2026/12/18/video/neve_al_mottarone_gia_toccata_quota_mezzo_metro-15832114/",
+      "excerpt": "Neve sulle montagne del Verbano-Cusio-Ossola a pochi giorni dal Natale. La perturbazione, arrivata nella notte tra giovedì 17 e venerdì 18 dicembre, interessa l’intero territorio provinciale, con nevicate soprattutto in quota. Sul Mottarone, nel pomeriggio di venerdì, il manto nevoso aveva già raggiunto i 50 centimetri",
+      "publishedAt": "2026-12-18T21:28:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -67,20 +186,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Dalle multe allo scudo penale per i medici: cosa prevede la bozza del Milleproroghe 2027",
-      "url": "https://www.lastampa.it/economia/2026/12/18/news/milleproroghe_multe_scudo_penale_ucraina_messina_2027-15831848/",
-      "excerpt": "Niente aumenti delle sanzioni stradali, assistenza sanitaria agli sfollati ucraini. Esperti Pnrr fino al 2029 e 60 milioni per le baraccopoli di Messina. Cosa prevede il testo atteso in Consiglio dei ministri",
-      "publishedAt": "2026-12-18T16:17:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Germania, avviata la Commissione per la messa al bando di Afd. Siegmund: “Attacco alla democrazia”",
-      "url": "https://www.lastampa.it/esteri/2026/12/18/news/germania_avviato_gruppo_di_lavoro_federale_per_la_messa_al_bando_di_afd-15831829/",
-      "excerpt": "L’obiettivo del Bundersrat, la camera alta del Parlamento, è valutare possibili passi legali contro il partito di estrema destra. Ma il ministro dell’Interno vuole bloccare il lavoro sul nascere",
-      "publishedAt": "2026-12-18T16:02:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Ucraina, Schlein in pressing su Conte per l'accordo. Avs: \"Basta gare di pacifismo\"",
       "url": "https://www.lastampa.it/politica/2026/12/18/news/ucraina-schlein-conte-accordo-armi-kiev-scontro-avs-15831763/",
       "excerpt": "La segretaria del Pd non vuole ultimatum né strappi, ma il leader M5S resta irremovibile sul no alle armi a Kiev, anche difensive. Fratoianni e Bonelli richiamano gli alleati all’unità",
@@ -88,38 +193,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Luigi Mangione evita l’ergastolo: condannato a più di 35 anni per l’omicidio di Brian Thompson",
-      "url": "https://www.lastampa.it/esteri/2026/12/18/news/luigi_mangione_sentenza_oggi-15831753/",
-      "excerpt": "In aula il 28enne ha chiesto scusa ai familiari: «Provo davvero empatia per voi. Le mie scuse sono sincere». La giudice: «Storia di una sofferenza immensa»",
-      "publishedAt": "2026-12-18T14:35:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Aska, 500 in corteo: bottiglie e razzi contro la polizia, che respinge con i lacrimogeni/ video",
       "url": "https://www.lastampa.it/torino/2026/12/18/diretta/askatasuna_torino_passeggiata_resistente_proteste-15831737/",
       "excerpt": "I disordini vicino all'immobile di corso Regina Margherita 47, presidiato con grate antisommossa da agenti delle forze dell'ordine, mezzi e un idrante, sono durati una ventina di minuti",
       "publishedAt": "2026-12-18T14:27:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Manovra, salta la riapertura del condono edilizio del 2003: ritirato l’emendamento di FdI",
-      "url": "https://www.lastampa.it/economia/2026/12/18/news/il_governo_riapre_il_condono_del_2003_seconda_chance_per_chi_e_rimasto_escluso-15831715/",
-      "excerpt": "La proposta della deputata Imma Vietri avrebbe consentito di sanare gli abusi commessi entro il 31 marzo 2003. Campania e Marche le regioni maggiormente interessate",
-      "publishedAt": "2026-12-18T14:01:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Lampedusa, la rabbia di Bartolo: “Che diritto abbiamo di fare morire queste persone, questi bimbi?”",
-      "url": "https://www.lastampa.it/cronaca/2026/12/18/news/pietro_bartolo_strage_migranti_mare_lampedusa-15831709/",
-      "excerpt": "Il medico che ha curato e salvato centinaia di migranti quando era responsabile del presidio sanitario dell’isola, è un fiume in piena di furia e dolore dopo l’ennesima strage del Mediterraneo",
-      "publishedAt": "2026-12-18T13:58:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "“Picchiato e legato coi cavi del pc”, il racconto del dottor Preite dopo la rapina a Lanzo Torinese/ Il video racconto",
-      "url": "https://www.lastampa.it/torino/2026/12/18/news/lanzo_torinese_fabrizio_preite_medico_rapina_racconto-15831706/",
-      "excerpt": "«Ho dei pazienti che aspettano». Il medico di famiglia è già tornato al lavoro nel suo studio",
-      "publishedAt": "2026-12-18T13:54:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -151,59 +228,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Nevica sulla vetta del Mottarone",
-      "url": "https://www.lastampa.it/verbano-cusio-ossola/2026/12/18/video/nevica_sulla_vetta_del_mottarone-15831643/",
-      "excerpt": "Nevica in vetta al Mottarone. Dalla notte tra giovedì e venerdì fiocchi sulla vetta.",
-      "publishedAt": "2026-12-18T12:15:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Crosetto e il rapporto personale con Meloni: \"Ecco cosa è cambiato da quando siamo al governo\"",
-      "url": "https://www.lastampa.it/politica/2026/12/18/video/guido_crosetto_giorgia_meloni_amicizia-15831608/",
-      "excerpt": "«Ormai parliamo solo più di problemi». Guido Crosetto racconta come gli impegni di governo abbiano cambiato il rapporto personale con Giorgia Meloni. Intervistato da Myrta Merlino per Myrta Confidential, il ministro della Difesa spiega che tra i due non è venuta meno la franchezza, anche quando emergono divergenze. A m",
-      "publishedAt": "2026-12-18T10:39:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il legale di Sempio e il cellulare gettato prima dei controlli: “Per 5 mila euro dove ci siamo infilati”",
-      "url": "https://www.lastampa.it/cronaca/2026/12/18/news/garlasco_avvocato_sempio_cellulare_perquisizione_intercettazione-15831581/",
-      "excerpt": "Le intercettazioni incastrano Federico Soldani indagato nell'inchiesta per i presunti pagamenti ricevuti nel 2017 per garantire l'archiviazione di Andrea nell'indagine per l'omicidio di Chiara Poggi",
-      "publishedAt": "2026-12-18T10:21:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Da Torino a Milano per uccidere la ragazza conosciuta online: “Mi dispiace ma devo farlo”",
-      "url": "https://www.lastampa.it/torino/2026/12/18/news/studente_torino_voleva_uccidere_ragazza_conosciuta_online_arresto-15831578/",
-      "excerpt": "Arrestato fuori dall’università frequentata dalla giovane",
-      "publishedAt": "2026-12-18T10:20:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Buon compleanno, Alberto Tomba. La leggenda compie 60 anni, con lui lo sci divenne show",
+      "title": "Buon compleanno, Alberto Tomba. La leggenda compie 60 anni, con lui lo sci divenne show Video",
       "url": "https://www.lastampa.it/sport/2026/12/18/news/alberto_tomba_60_anni_sci_televisione-15831543/",
       "excerpt": "È stato un precursore dello sport moderno, capace di unire eccellenza agonistica, spettacolo e comunicazione. Per lui si fermò anche il Festival di Sanremo",
       "publishedAt": "2026-12-18T09:24:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Ponte di Crimea, nuovo massiccio attacco ucraino: le immagini delle esplosioni",
-      "url": "https://www.lastampa.it/esteri/2026/12/18/video/ponte_crimea_bombardamento_immagini-15831529/",
-      "excerpt": "Nuovo attacco nella notte del 18 dicembre contro il ponte di Kerch, l'infrastruttura che collega la Russia alla Crimea, annessa da Mosca nel 2014. Il video mostra le esplosioni durante il bombardamento. La notizia dell'attacco è stata confermata dal governatore della Crimea nominato da Mosca, Sergei Aksyonov, che ha an",
-      "publishedAt": "2026-12-18T09:13:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Miracolo di Natale in Piemonte, bambino di 9 anni salvato dai medici grazie alla staffetta da record",
-      "url": "https://www.lastampa.it/asti/2026/12/18/news/miracolo_di_natale_in_piemonte_bambino_di_9_anni_salvato_grazie_alla_staffetta_da_record-15831505/",
-      "excerpt": "Il giovanissimo, affetto da una patologia cardiaca, si era presentato con i genitori al pronto soccorso di Asti ed è stato trasportato in poco tempo al Regina Margherita di Torino",
-      "publishedAt": "2026-12-18T08:52:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "“Avengers: Doomsday”, la reunion dei supereroi",
-      "url": "https://www.lastampa.it/spettacoli/2026/12/18/news/avengers_doomsday_la_distruzione_creatrice_dei_supereroi-15831445/",
-      "excerpt": "Il nuovo film Marvel al cinema dal 16 dicembre: tantissimi i personaggi, per un fan è sempre interessante vederli, come vecchi amici dopo tanto tempo",
-      "publishedAt": "2026-12-18T07:50:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -228,20 +256,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Sembrano cipolle, ma non lo sono: la scoperta della polizia spagnola porta a 6 arresti",
-      "url": "https://www.lastampa.it/esteri/2026/12/18/video/spagna_cocaina_cipolla_scoperta_polizia-15831339/",
-      "excerpt": "A prima vista sembrano comuni cipolle, ma basta inciderle con un coltello per scoprire cosa nascondono. La polizia spagnola ha sequestrato circa 100 chili di cocaina occultati all'interno di riproduzioni realistiche di cipolle, mescolate a 20 tonnellate di ortaggi veri. Il carico, partito dal porto di Barcellona e dest",
-      "publishedAt": "2026-12-18T06:15:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Scaccianeve, galaverna, avvezione: conoscete le parole dell’inverno?",
-      "url": "https://www.lastampa.it/rubriche/il-respiro-delle-alpi/2026/12/18/news/scaccianeve_galaverna_avvezione_parole_inverno-15831318/",
-      "excerpt": "Lunedì, con il solstizio, inizia la stagione più fredda. Che ha un vocabolario preciso per raccontare tutti i suoi fenomeni. Ecco quale",
-      "publishedAt": "2026-12-18T06:04:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Gianfranco Stevanin, il serial killer veneto che faceva a pezzi le sue vittime",
       "url": "https://www.lastampa.it/plus/rubriche/coordinate-criminali/2026/12/18/news/gianfranco_stevanin_serial_killer_veneto_a_pezzi_vittime-15831120/",
       "excerpt": "Arrestato dopo che una donna è riuscita a scappare da lui, restò in carcere perché furono trovati corpi nel suo terreno. Si trova ancora detenuto",
@@ -253,13 +267,6 @@
       "url": "https://www.lastampa.it/politica/2026/12/18/news/decreto_aiuti_ucraina_meloni_salvini-15831106/",
       "excerpt": "Entro l’anno il via libera al decreto cornice del 2027. Crosetto: accontenterà tutti. La Lega chiede lo stop all’invio di armi fino alle elezioni e che venga coinvolto il Parlamento",
       "publishedAt": "2026-12-18T05:12:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Manovra: bollo sui conti correnti, incentivi under 30 ed exit tax, ecco le ultime novità fiscali",
-      "url": "https://www.lastampa.it/economia/2026/12/18/news/manovra_bollo_sui_conti_correnti_incentivi_under_30_ed_exit_tax_ecco_le_ultime_novita_fiscali-15830890/",
-      "excerpt": "Stangata su imprese e condomini: più che raddoppiata l’imposta sui conti bancari. Nuovi sgravi Irpef per i neo assunti, sale la soglia della tassa per chi trasferisce all’estero la residenza fiscale. Stop al turismo odontoiatrico extra Ue",
-      "publishedAt": "2026-12-18T03:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -277,17 +284,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "I Santamarea e la \"scuola\" siciliana: Levante la prof che piange. Per Battiato un ruolo speciale",
-      "url": "https://www.lastampa.it/spettacoli/2026/12/18/video/santamarea_scuola_siciliana_levante_battiato-15830431/",
-      "excerpt": "Ospiti della seconda puntata di Futura, il format de La Stampa in cui andiamo alla ricerca dei nuovi talenti musicali, i Santamarea giocano con noi a immaginare una scuola siciliana popolata da colleghi musicisti. Chi sarebbero i professori e chi i compagni di classe? Levante sarebbe «quella prof sensibile che ti legge",
-      "publishedAt": "2026-12-18T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "“Le chiedeva sempre soldi. Dicevo a mamma di lasciarlo finché lui l’ha uccisa”",
-      "url": "https://www.lastampa.it/cuneo/2026/12/18/news/femminicidio_dogliani_negica_stojkova_figlia-15830968/",
-      "excerpt": "In procura la testimonianza della figlia di Negica Stojkova, colpita con undici coltellate",
-      "publishedAt": "2026-12-18T03:00:00Z",
+      "title": "“Hamas lasci tutte le armi. Israele abbandoni la Striscia e segua il piano dell’Onu”",
+      "url": "https://www.lastampa.it/esteri/2026/12/18/news/tony_blair_hamas_gaza_israele_palestina_londra-15830953/",
+      "excerpt": "L’ex premier britannico: «Meloni sta facendo bene, è pragmatica»",
+      "publishedAt": "2026-12-17T23:00:00Z",
       "dateEvidence": "feed:published"
     }
   ],
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.79
+  "durationSeconds": 0.76
 }

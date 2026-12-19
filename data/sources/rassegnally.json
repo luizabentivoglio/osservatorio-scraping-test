@@ -4,93 +4,20 @@
   "sourceId": "rassegnally",
   "originUrl": "https://rassegnally.substack.com/",
   "configuredFeedUrl": "https://rassegnally.substack.com/feed",
-  "collectedAt": "2026-12-19T01:43:57.106331Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "rss",
-  "feedUrl": "https://rassegnally.substack.com/feed",
-  "items": [
-    {
-      "title": "Comunque, la nuova legge sugli Epstein file è entrata in vigore senza la firma di Trump",
-      "url": "https://rassegnally.substack.com/p/comunque-la-nuova-legge-sugli-epstein",
-      "excerpt": "È una delle 2 notizie di oggi",
-      "publishedAt": "2026-12-18T18:22:58Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Comunque, la Camera americana ha ribaltato il veto di Trump sui file di Epstein",
-      "url": "https://rassegnally.substack.com/p/comunque-la-camera-americana-ha-ribaltato",
-      "excerpt": "È una delle 2 notizie di oggi",
-      "publishedAt": "2026-12-17T18:18:11Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Comunque, il G20 si è chiuso senza mai nominare l'Ucraina",
-      "url": "https://rassegnally.substack.com/p/comunque-il-g20-si-e-chiuso-senza",
-      "excerpt": "È una delle 2 notizie di oggi",
-      "publishedAt": "2026-12-16T17:32:28Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Comunque, il Parlamento europeo ha votato per ammorbidire lo stop alle auto a benzina e diesel dal 2035",
-      "url": "https://rassegnally.substack.com/p/comunque-il-parlamento-europeo-ha",
-      "excerpt": "È una delle 2 notizie di oggi",
-      "publishedAt": "2026-12-15T17:56:34Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Comunque, al G20 Meloni ha risposto a Putin sull'Ucraina",
-      "url": "https://rassegnally.substack.com/p/comunque-al-g20-meloni-ha-risposto",
-      "excerpt": "È una delle 4 notizie di oggi",
-      "publishedAt": "2026-12-14T19:20:42Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "L’Euro digitale, spiegato dall’inizio",
-      "url": "https://rassegnally.substack.com/p/leuro-digitale-spiegato-dallinizio",
-      "excerpt": "Ma prima: di chi sono i soldi che abbiamo in banca? E cosa succede quando paghiamo un caffè con la carta?",
-      "publishedAt": "2026-12-14T06:10:30Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Comunque, Israele ha un governo senza Netanyahu",
-      "url": "https://rassegnally.substack.com/p/comunque-israele-ha-un-governo-senza",
-      "excerpt": "È una delle 2 notizie di oggi",
-      "publishedAt": "2026-12-11T18:00:41Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Comunque, Israele sta votando la fiducia al governo Eisenkot",
-      "url": "https://rassegnally.substack.com/p/comunque-israele-sta-votando-la-fiducia",
-      "excerpt": "È una delle 2 notizie di oggi",
-      "publishedAt": "2026-12-10T17:34:40Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Comunque, per la prima volta dal 1945 l’estrema destra guida un Land tedesco",
-      "url": "https://rassegnally.substack.com/p/comunque-per-la-prima-volta-dal-1945",
-      "excerpt": "È una delle 3 notizie di oggi",
-      "publishedAt": "2026-12-09T18:03:17Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Crittografia, AI e quantum: pronti a capirci qualcosa?",
-      "url": "https://rassegnally.substack.com/p/crittografia-ai-e-quantum-pronti",
-      "excerpt": "Partiamo da Giulio Cesare e arriviamo a capire gli annunci di Anthropic e OpenAI su possibili debolezze dei lucchetti di internet",
-      "publishedAt": "2026-12-07T06:10:28Z",
-      "dateEvidence": "feed:published"
-    }
-  ],
+  "collectedAt": "2026-12-19T08:39:42.123381Z",
+  "status": "blocked",
+  "diagnosticCode": "access_restricted",
+  "method": "html",
+  "feedUrl": null,
+  "items": [],
   "attempts": [
     {
       "url": "https://rassegnally.substack.com/robots.txt",
-      "status": 200
-    },
-    {
-      "url": "https://rassegnally.substack.com/feed",
-      "status": 200
+      "status": 403
     }
   ],
-  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.65
+  "message": "HTTP 403: accesso limitato dalla fonte",
+  "httpStatus": 403,
+  "failedUrl": "https://rassegnally.substack.com/robots.txt",
+  "durationSeconds": 0.07
 }

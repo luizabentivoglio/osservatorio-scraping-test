@@ -4,45 +4,52 @@
   "sourceId": "il-post",
   "originUrl": "https://www.ilpost.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-19T01:43:33.995082Z",
+  "collectedAt": "2026-12-19T08:39:16.678331Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Luigi Mangione è stato condannato a più di 35 anni di carcere",
-      "url": "https://www.ilpost.it/2026/12/18/luigi-mangione-condanna-stalking/?homepagePosition=0",
-      "excerpt": "Nel primo processo per l'omicidio di Brian Thompson: si è scusato con la famiglia della vittima e si è detto pentito",
-      "publishedAt": "2026-12-18T20:31:24Z",
+      "title": "Venerdì tre navi mercantili sono state colpite da droni al largo della Romania, nel mar Nero",
+      "url": "https://www.ilpost.it/2026/12/19/navi-mercantili-colpite-droni-mar-nero-romania/?bitPosition=1",
+      "excerpt": "Venerdì tre navi mercantili sono state colpite da droni al largo della Romania, nel mar Nero Venerdì tre navi mercantili sono state colpite da droni al largo delle coste della Romania, nel mar Nero, vicino al confine con l’Ucraina. Una delle navi, la petroliera Oris Sofi registrata a Panama, ha preso fuoco e 13 dei 14 ",
+      "publishedAt": "2026-12-19T06:55:47Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Cosa sappiamo del naufragio di Lampedusa",
+      "url": "https://www.ilpost.it/2026/12/19/lampedusa-naufragio-ricostruzioni/?homepagePosition=0",
+      "excerpt": "Sono morte otto donne e sette bambini, il gommone si è schiantato sugli scogli: non è chiaro perché non sia stato soccorso",
+      "publishedAt": "2026-12-19T06:52:32Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Alle isole Fiji è stato esteso lo stato di calamità nazionale per la grave siccità dovuta a El Niño",
+      "url": "https://www.ilpost.it/2026/12/19/alle-isole-fiji-e-stato-esteso-lo-stato-di-calamita-nazionale-per-la-grave-siccita-dovuta-a-el-nino/?bitPosition=2",
+      "excerpt": "Alle isole Fiji è stato esteso lo stato di calamità nazionale per la grave siccità dovuta a El Niño Il governo delle isole Fiji ha prorogato di altri 30 giorni lo stato di calamità nazionale che aveva dichiarato a novembre, a causa della grave siccità provocata da El Niño. Secondo le ultime stime, 29 delle 44 principal",
+      "publishedAt": "2026-12-19T05:37:05Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "Il comandante dell’aliscafo affondato a Ponza è indagato per naufragio colposo",
-      "url": "https://www.ilpost.it/2026/12/18/comandante-aliscafo-ponza-indagato-naufragio-colposo/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/18/comandante-aliscafo-ponza-indagato-naufragio-colposo/?bitPosition=3",
       "excerpt": "Il comandante dell’aliscafo affondato a Ponza è indagato per naufragio colposo Gaetano Carofano, comandante dell’aliscafo affondato all’isola di Ponza dopo aver sbattuto contro uno scoglio mercoledì sera, è indagato per naufragio colposo. Lo scrive Repubblica. Il comandante è una delle due persone rimaste ferite gravem",
       "publishedAt": "2026-12-18T17:19:24Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "L’Antitrust ha avviato un’indagine su Enel per alcune condizioni previste dal contratto in caso di bollette non pagate",
-      "url": "https://www.ilpost.it/2026/12/18/antitrust-indagine-enel-condizioni-vessatorie/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/18/antitrust-indagine-enel-condizioni-vessatorie/?bitPosition=4",
       "excerpt": "L’Antitrust ha avviato un’indagine su Enel per alcune condizioni previste dal contratto in caso di bollette non pagate Venerdì l’Autorità Garante della Concorrenza e del Mercato (AGCM), nota anche come Antitrust, ha avviato un’indagine su Enel. Secondo l’autorità nel contratto che l’azienda fa firmare ai clienti ci son",
       "publishedAt": "2026-12-18T13:54:19Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "In Germania è stata creata una commissione per valutare se AfD possa essere dichiarata illegale",
-      "url": "https://www.ilpost.it/2026/12/18/germania-commissione-afd-illegale/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/18/germania-commissione-afd-illegale/?bitPosition=5",
       "excerpt": "In Germania è stata creata una commissione per valutare se AfD possa essere dichiarata illegale Il Bundesrat, la camera alta del parlamento tedesco, ha approvato la creazione di una commissione per valutare se ci sono le basi legali per proibire il partito di estrema destra Alternative für Deutschland (AfD). La commiss",
       "publishedAt": "2026-12-18T13:31:16Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Matteo Berrettini non giocherà i prossimi Australian Open di tennis",
-      "url": "https://www.ilpost.it/2026/12/18/berrettini-australian-open-2027-rinuncia-infortunio-cos-ha/?bitPosition=4",
-      "excerpt": "Matteo Berrettini non giocherà i prossimi Australian Open di tennis Il tennista italiano Matteo Berrettini ha comunicato oggi che non parteciperà agli Australian Open, il primo importante torneo della stagione tennistica, in programma nella seconda parte di gennaio. Berrettini ha scritto sui social che il suo infortuni",
-      "publishedAt": "2026-12-18T11:21:14Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -56,34 +63,34 @@
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/18/luigi-mangione-condanna-stalking/?homepagePosition=0",
+      "url": "https://www.ilpost.it/2026/12/19/lampedusa-naufragio-ricostruzioni/?homepagePosition=0",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2024/12/12/romanticizzazione-luigi-mangione/?homepagePosition=0.1&referrerPost=3760776",
+      "url": "https://www.ilpost.it/2026/12/19/navi-mercantili-colpite-droni-mar-nero-romania/?bitPosition=1",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/18/comandante-aliscafo-ponza-indagato-naufragio-colposo/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/19/alle-isole-fiji-e-stato-esteso-lo-stato-di-calamita-nazionale-per-la-grave-siccita-dovuta-a-el-nino/?bitPosition=2",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/18/antitrust-indagine-enel-condizioni-vessatorie/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/18/comandante-aliscafo-ponza-indagato-naufragio-colposo/?bitPosition=3",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/18/germania-commissione-afd-illegale/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/18/antitrust-indagine-enel-condizioni-vessatorie/?bitPosition=4",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/18/berrettini-australian-open-2027-rinuncia-infortunio-cos-ha/?bitPosition=4",
+      "url": "https://www.ilpost.it/2026/12/18/germania-commissione-afd-illegale/?bitPosition=5",
       "status": 200
     }
   ],
-  "message": "5 notizie recenti con data verificata; copertura parziale.",
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.ilpost.it/",
-  "durationSeconds": 3.63
+  "durationSeconds": 3.53
 }

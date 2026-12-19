@@ -4,37 +4,20 @@
   "sourceId": "factanza",
   "originUrl": "https://weeklypills.substack.com/",
   "configuredFeedUrl": "https://weeklypills.substack.com/feed",
-  "collectedAt": "2026-12-19T01:43:26.134873Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "rss",
-  "feedUrl": "https://weeklypills.substack.com/feed",
-  "items": [
-    {
-      "title": "Le macerie di Gaza raggiungono l’Italia?",
-      "url": "https://weeklypills.substack.com/p/le-macerie-di-gaza-raggiungono-litalia",
-      "excerpt": "Tra macerie nei porti dalla provenienza sospetta, fine di poteri quasi ventennali, e ritorni dell’estrema destra, buona settimana con le Weekly Pills!",
-      "publishedAt": "2026-12-12T08:01:57Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Anche la Spagna svolta a destra",
-      "url": "https://weeklypills.substack.com/p/anche-la-spagna-svolta-a-destra",
-      "excerpt": "Tra nuove virate a destra, armi su voli di linea e attacchi in centro città, buona settimana con le Weekly Pills!",
-      "publishedAt": "2026-12-05T08:01:48Z",
-      "dateEvidence": "feed:published"
-    }
-  ],
+  "collectedAt": "2026-12-19T08:39:07.407797Z",
+  "status": "blocked",
+  "diagnosticCode": "access_restricted",
+  "method": "html",
+  "feedUrl": null,
+  "items": [],
   "attempts": [
     {
       "url": "https://weeklypills.substack.com/robots.txt",
-      "status": 200
-    },
-    {
-      "url": "https://weeklypills.substack.com/feed",
-      "status": 200
+      "status": 403
     }
   ],
-  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.88
+  "message": "HTTP 403: accesso limitato dalla fonte",
+  "httpStatus": 403,
+  "failedUrl": "https://weeklypills.substack.com/robots.txt",
+  "durationSeconds": 0.05
 }

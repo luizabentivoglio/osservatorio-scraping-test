@@ -4,20 +4,93 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-18T22:28:59.115656Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
+  "collectedAt": "2026-12-19T08:38:41.822398Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "trafilatura",
   "feedUrl": null,
-  "items": [],
+  "items": [
+    {
+      "title": "Moby Prince, audizione lunedì alle 11 - Diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65130",
+      "excerpt": "Lunedì 21 dicembre, alle ore 11, presso l'Aula del IV piano di Palazzo San Macuto, la Commissione p...",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Audizioni su codice protezione civile - Lunedì alle 13.40 diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65137",
+      "excerpt": "Lunedì 21 dicembre, alle ore 13.40, la Commissione Ambiente svolge le seguenti audizioni nell’amb...",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Audizione su codice disabilità e inclusione persone sorde - Lunedì alle 15 diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65135",
+      "excerpt": "Lunedì 21 dicembre, alle ore 15, la Commissione Affari sociali svolge l'audizione di Maurizio Borgo...",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Emergenza covid, audizione Rossi, rettore Opera Metropolitana Siena - Lunedì alle 17.30 diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65139",
+      "excerpt": "Lunedì 21 dicembre, alle ore 17.30, presso l'Aula del II piano di Palazzo San Macuto, la Commission...",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Decreti Anac e bollette - Legge di bilancio",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65096",
+      "excerpt": "In Aula alle 13.30 le seguenti discussioni generali: disegno di legge di conversione del decreto 6 n...",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Il 19 dicembre la Camera dei deputati dedica il suo Concerto di Natale alla ricerca",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65097",
+      "excerpt": "L'Aula della Camera ospiterà - sabato 19 dicembre alle 17 - il Concerto di Natale per la ricerca, ...",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    }
+  ],
   "attempts": [
     {
       "url": "https://comunicazione.camera.it/robots.txt",
-      "status": 403
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65130",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65137",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65135",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65139",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65096",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65097",
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
-  "httpStatus": 403,
-  "failedUrl": "https://comunicazione.camera.it/robots.txt",
-  "durationSeconds": 0.23
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
+  "candidateSamples": [],
+  "candidateCount": 12,
+  "datedCount": 6,
+  "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
+  "durationSeconds": 3.86
 }

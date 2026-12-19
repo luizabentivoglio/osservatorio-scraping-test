@@ -4,12 +4,118 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-18T22:29:30.896311Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
+  "collectedAt": "2026-12-19T08:39:16.298741Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://www.ilnotiziario.net/feed/",
+  "items": [
+    {
+      "title": "Rho, una seconda caserma per trenta nuovi carabinieri",
+      "url": "https://www.ilnotiziario.net/rho-una-seconda-caserma-per-trenta-nuovi-carabinieri/",
+      "excerpt": "Rho, una seconda caserma per accogliere trenta nuovi carabinieri. La città sarà più sicura grazie all’arrivo di 30 nuovi...",
+      "publishedAt": "2026-12-19T07:54:10Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Arese, spray urticante in classe: emergenza al liceo Fontana",
+      "url": "https://www.ilnotiziario.net/arese-spray-urticante-in-classe-emergenza-al-liceo-fontana/",
+      "excerpt": "Arese, spray urticante in classe: emergenza al liceo Fontana. Momenti di paura giovedì mattina, all’interno del liceo artistico...",
+      "publishedAt": "2026-12-19T07:17:11Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Eventi week-end: Arriva il Natale tra concerti, bancarelle, presepi viventi e solidarietà",
+      "url": "https://www.ilnotiziario.net/eventi-week-end-arriva-il-natale-tra-concerti-bancarelle-presepi-viventi-e-solidarieta/",
+      "excerpt": "Per gli eventi del week-end arriva il Natale tra concerti, bancarelle, presepi viventi e tanta solidarietà. In una suggestiva...",
+      "publishedAt": "2026-12-18T15:35:03Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Limbiate, sbaglia strada e incastra l’autobus Atm 165 contro il panificio: centro paralizzato",
+      "url": "https://www.ilnotiziario.net/limbiate-sbaglia-strada-e-incastra-lautobus-atm-165-contro-il-panificio-centro-paralizzato/",
+      "excerpt": "A Limbiate, autobus Atm sbaglia strada e si incastra alla rotonda, centro paralizzato. Pomeriggio di caos e disagi pesanti nel...",
+      "publishedAt": "2026-12-18T15:21:56Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Tre brasiliani, un israeliano e 2 milioni di droga nelle valigie: arrestati a Malpensa",
+      "url": "https://www.ilnotiziario.net/brasiliani-israeliano-droga-valigie-malpensa/",
+      "excerpt": "Un nervosismo sospetto davanti ai varchi di controllo, poi la scoperta di doppi fondi e borsoni colmi di droga. È così che si è...",
+      "publishedAt": "2026-12-18T14:26:41Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Seveso, scappa dai carabinieri, inseguimento e arresto per un 19enne con droga e sfollagente.",
+      "url": "https://www.ilnotiziario.net/seveso-scappa-dai-carabinieri-inseguimento-e-arresto-per-un-19enne-con-droga-e-sfollagente/",
+      "excerpt": "Fuga tra le vie cittadine di Seveso, prova a scappare dai carabinieri ma finisce in arresto per droga. tentativo di dileguarsi a...",
+      "publishedAt": "2026-12-18T13:29:40Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Agenzia Digitale Metropolitana: al via la rete dell’innovazione per i Comuni del territorio",
+      "url": "https://www.ilnotiziario.net/agenzia-digitale-metropolitana-al-via-la-rete-dellinnovazione-per-i-comuni-del-territorio/",
+      "excerpt": "Firmato a Palazzo Isimbardi l’atto costitutivo: 52 Comuni soci fondatori insieme alla Città metropolitana di Milano. Servizi...",
+      "publishedAt": "2026-12-18T08:00:06Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Andrea, campione del mondo di calcio; tre incendi di case in pochi giorni – ANTEPRIMA",
+      "url": "https://www.ilnotiziario.net/andrea-campione-del-mondo-di-calcio-tre-incendi-di-case-in-pochi-giorni-anteprima/",
+      "excerpt": "IL NOTIZIARIO È IN EDICOLA E ONLINE! 📰 Torna in edicola e online il nuovo numero del nostro settimanale con fatti, notizie di...",
+      "publishedAt": "2026-12-18T06:28:14Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Due arresti a Cormano per la sparatoria di Gallarate: fermati i presunti complici dell’agguato",
+      "url": "https://www.ilnotiziario.net/due-arresti-a-cormano-per-la-sparatoria-di-gallarate-fermati-i-presunti-complici-dellagguato/",
+      "excerpt": "Due arresti a Cormano per la sparatoria in strada di qualche giorno fa a Gallarate. Svolta nelle indagini sulla sparatoria...",
+      "publishedAt": "2026-12-17T15:00:08Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Auto piomba sui mercatini di Natale a Varese, sfiorata la tragedia in piazza",
+      "url": "https://www.ilnotiziario.net/auto-piomba-sui-mercatini-di-natale-a-varese-sfiorata-la-tragedia-in-piazza/",
+      "excerpt": "Auto piomba sui mercatini di Natale, sfiorata la tragedia nel cuore della città. È accaduto questa mattina, giovedì 17 dicembre,...",
+      "publishedAt": "2026-12-17T14:04:18Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Si stava meglio quando si stava peggio",
+      "url": "https://www.ilnotiziario.net/si-stava-meglio-quando-si-stava-peggio/",
+      "excerpt": "Si stava meglio quando si stava peggio. Così diciamo a volte noi che abbiamo una certa età e guardiamo al mondo dei giovani di...",
+      "publishedAt": "2026-12-17T10:04:10Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Spaccio di droga a Seveso, arrestato un 22enne di Seregno con cocaina e hashish",
+      "url": "https://www.ilnotiziario.net/seveso-arrestato-22enne-seregno-spaccio-cocaina-hashish/",
+      "excerpt": "Un controllo notturno del territorio si è concluso con un arresto per spaccio nella tarda serata di sabato 5 dicembre. I...",
+      "publishedAt": "2026-12-17T09:52:28Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Lissone, scambio sospetto davanti a un carabiniere, scatta l’arresto",
+      "url": "https://www.ilnotiziario.net/lissone-scambio-sospetto-davanti-a-un-carabiniere-scatta-larresto/",
+      "excerpt": "Lissone, scambio sospetto davanti a un carabiniere, scatta l’arresto Un controllo nato dall’attenzione di un...",
+      "publishedAt": "2026-12-17T07:55:23Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Nerviano: Ubriaco alla guida alle 9 del mattino e senza revisione",
+      "url": "https://www.ilnotiziario.net/nerviano-ubriaco-alla-guida-alle-9-del-mattino-e-senza-revisione/",
+      "excerpt": "Guida in stato di ebbrezza già alle nove del mattino e due revisioni saltate: è il bilancio del controllo eseguito nella...",
+      "publishedAt": "2026-12-17T07:13:07Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Como, vendeva sui social capi sospettati di contraffazione, oltre 500 articoli sequestrati",
+      "url": "https://www.ilnotiziario.net/como-vendeva-sui-social-capi-sospettati-di-contraffazione-oltre-500-articoli-sequestrati/",
+      "excerpt": "Como, vendeva sui social capi sospettati di contraffazione, oltre 500 articoli sequestrati Pubblicizzava abbigliamento e...",
+      "publishedAt": "2026-12-16T16:31:04Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
   "attempts": [
     {
       "url": "https://www.ilnotiziario.net/robots.txt",
@@ -17,11 +123,9 @@
     },
     {
       "url": "https://www.ilnotiziario.net/feed/",
-      "status": 403
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
-  "httpStatus": 403,
-  "failedUrl": "https://www.ilnotiziario.net/feed/",
-  "durationSeconds": 1.27
+  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+  "durationSeconds": 1.37
 }

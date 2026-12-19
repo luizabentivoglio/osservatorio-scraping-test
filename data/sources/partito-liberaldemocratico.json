@@ -4,92 +4,20 @@
   "sourceId": "partito-liberaldemocratico",
   "originUrl": "https://partitoliberaldemocratico.com/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-19T01:43:48.141202Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "trafilatura",
+  "collectedAt": "2026-12-19T08:39:29.835742Z",
+  "status": "blocked",
+  "diagnosticCode": "robots_disallowed",
+  "method": "html",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "La Commissione sulla transizione demografica ha fotografato bene il problema: 44",
-      "url": "https://partitoliberaldemocratico.com/la-commissione-sulla-transizione-demografica-ha-fotografato-bene-il-problema-44/",
-      "excerpt": "La Commissione sulla transizione demografica ha fotografato bene il problema: 44 Partito Liberaldemocratico",
-      "publishedAt": "2026-12-18T10:12:23Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Alcuni nostri giovani ci spiegano cosa significa per loro “Sterzata Liberale”. S",
-      "url": "https://partitoliberaldemocratico.com/alcuni-nostri-giovani-ci-spiegano-cosa-significa-per-loro-sterzata-liberale-s/",
-      "excerpt": "Alcuni nostri giovani ci spiegano cosa significa per loro “Sterzata Liberale”. S Partito Liberaldemocratico",
-      "publishedAt": "2026-12-17T11:09:30Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Abbiamo una cosa da dire agli amici di @azione.it",
-      "url": "https://partitoliberaldemocratico.com/abbiamo-una-cosa-da-dire-agli-amici-di-azione-it/",
-      "excerpt": "Abbiamo una cosa da dire agli amici di @azione.it Partito Liberaldemocratico",
-      "publishedAt": "2026-12-16T19:59:07Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Hai una domanda di condono ferma da decenni? Non sei l’unico: ce ne sono 4,3 mil",
-      "url": "https://partitoliberaldemocratico.com/hai-una-domanda-di-condono-ferma-da-decenni-non-sei-lunico-ce-ne-sono-43-mil/",
-      "excerpt": "Hai una domanda di condono ferma da decenni? Non sei l’unico: ce ne sono 4,3 mil Partito Liberaldemocratico",
-      "publishedAt": "2026-12-16T15:32:41Z",
-      "dateEvidence": "jsonld:datePublished"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://partitoliberaldemocratico.com/robots.txt",
       "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/la-commissione-sulla-transizione-demografica-ha-fotografato-bene-il-problema-44/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/alcuni-nostri-giovani-ci-spiegano-cosa-significa-per-loro-sterzata-liberale-s/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/abbiamo-una-cosa-da-dire-agli-amici-di-azione-it/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/hai-una-domanda-di-condono-ferma-da-decenni-non-sei-lunico-ce-ne-sono-43-mil/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/proposte/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/tesseramento/",
-      "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [
-    {
-      "url": "https://partitoliberaldemocratico.com/proposte/",
-      "title": "Le Nostre Campagne",
-      "h1": "Proposte concrete",
-      "dates": []
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/tesseramento/",
-      "title": "Tesseramento",
-      "h1": "T e s s e r a m e n t o",
-      "dates": []
-    }
-  ],
-  "candidateCount": 9,
-  "datedCount": 4,
-  "listingUrl": "https://partitoliberaldemocratico.com/",
-  "durationSeconds": 3.75
+  "message": "Percorso escluso da robots.txt",
+  "httpStatus": null,
+  "failedUrl": "https://partitoliberaldemocratico.com/",
+  "durationSeconds": 0.09
 }
