@@ -4,7 +4,7 @@
   "sourceId": "wwf",
   "originUrl": "https://www.wwf.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-19T08:39:48.850118Z",
+  "collectedAt": "2026-12-19T15:38:44.562048Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -22,6 +22,34 @@
       "url": "https://www.wwf.it/pandanews/ambiente/no-al-condono-edilizio-e-al-meccanismo-del-silenzio-assenso/",
       "excerpt": "Insieme ad altre associazioni lanciamo un appello alla Presidente del Consiglio Giorgia Meloni, chiedendo di stralciare il condono edilizio",
       "publishedAt": "2026-12-18T10:05:18Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Lupi avvelenati in Abruzzo, WWF: passi importanti contro il bracconaggio",
+      "url": "https://www.wwf.it/pandanews/animali/lupi-avvelenati-in-abruzzo-wwf/",
+      "excerpt": "L’associazione si congratula con la Procura di Sulmona per gli sviluppi dell'indagine che ha portato al primo indagato",
+      "publishedAt": "2026-12-17T15:12:11Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Allarme WWF per l’elefante di foresta in Africa centrale",
+      "url": "https://www.wwf.it/pandanews/animali/allarme-wwf-per-lelefante-di-foresta-in-africa-centrale/",
+      "excerpt": "Il WWF rilancia l’impegno sul campo a fianco dei ranger e chiama i cittadini all’azione per salvare il “giardiniere delle foreste”",
+      "publishedAt": "2026-12-16T09:58:17Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Nuove banconote euro, la natura diventa simbolo dell’Europa",
+      "url": "https://www.wwf.it/pandanews/wwf-life/nuove-banconote-euro-la-natura-diventa-simbolo-delleuropa/",
+      "excerpt": "Tutte e sei le specie di uccelli raffigurate sulle future banconote sono presenti nelle Oasi del WWF Italia",
+      "publishedAt": "2026-12-15T14:42:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Il cenone del WWF per fare un regalo anche al Pianeta",
+      "url": "https://www.wwf.it/pandanews/ambiente/cenone-wwf-per-il-pianeta/",
+      "excerpt": "Sarà importante informarsi sulla provenienza del pescato, occhio alle taglie e non disdegniamo il granchio blu",
+      "publishedAt": "2026-12-14T13:49:36Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -44,43 +72,25 @@
     },
     {
       "url": "https://www.wwf.it/pandanews/animali/lupi-avvelenati-in-abruzzo-wwf/",
-      "status": 503
+      "status": 200
     },
     {
       "url": "https://www.wwf.it/pandanews/animali/allarme-wwf-per-lelefante-di-foresta-in-africa-centrale/",
-      "status": 503
+      "status": 200
     },
     {
       "url": "https://www.wwf.it/pandanews/wwf-life/nuove-banconote-euro-la-natura-diventa-simbolo-delleuropa/",
-      "status": 503
+      "status": 200
     },
     {
       "url": "https://www.wwf.it/pandanews/ambiente/cenone-wwf-per-il-pianeta/",
-      "status": 503
+      "status": 200
     }
   ],
-  "message": "2 notizie recenti con data verificata; copertura parziale.",
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
-  "datedCount": 2,
+  "datedCount": 6,
   "listingUrl": "https://www.wwf.it/",
-  "durationSeconds": 4.64,
-  "attemptErrors": [
-    {
-      "url": "https://www.wwf.it/pandanews/animali/lupi-avvelenati-in-abruzzo-wwf/",
-      "code": "http_error"
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/allarme-wwf-per-lelefante-di-foresta-in-africa-centrale/",
-      "code": "http_error"
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/wwf-life/nuove-banconote-euro-la-natura-diventa-simbolo-delleuropa/",
-      "code": "http_error"
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/ambiente/cenone-wwf-per-il-pianeta/",
-      "code": "http_error"
-    }
-  ]
+  "durationSeconds": 5.82
 }

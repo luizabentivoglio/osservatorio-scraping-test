@@ -4,12 +4,19 @@
   "sourceId": "libera",
   "originUrl": "https://www.libera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-19T08:39:20.205292Z",
+  "collectedAt": "2026-12-19T15:38:11.520421Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "html",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Naufragio a Lampedusa: \"La dignità umana non ha confini\".",
+      "url": "https://www.libera.it/it-schede-2886-naufragio_a_lampedusa_la_dignita_umana_non_ha_confini",
+      "excerpt": "Dopo il naufragio in cui hanno perso la vita almeno sette bambini, chiediamo verità, accoglienza e l’apertura di corridoi umanitari.",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "dateEvidence": "html:dated-news-card"
+    },
     {
       "title": "10 anni di diritto di sapere. Il FOIA alla prova dei fatti",
       "url": "https://www.libera.it/it-schede-2884-10_anni_di_diritto_di_sapere_il_foia_alla_prova_dei_fatti",
@@ -38,5 +45,5 @@
   "message": "Titoli, link e date di pubblicazione verificati nelle schede ufficiali delle notizie.",
   "datedCount": 4,
   "listingUrl": "https://www.libera.it/",
-  "durationSeconds": 2.54
+  "durationSeconds": 3.25
 }

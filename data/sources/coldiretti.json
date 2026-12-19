@@ -4,24 +4,24 @@
   "sourceId": "coldiretti",
   "originUrl": "https://www.coldiretti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-19T08:38:45.687740Z",
+  "collectedAt": "2026-12-19T15:37:36.681928Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Natale: olio pugliese nei mercati di Campagna Amica del Nord",
-      "url": "https://www.coldiretti.it/economia/natale-olio-pugliese-nei-mercati-di-campagna-amica-del-nord-per-sostenere-i-produttori-in-crisi",
-      "excerpt": "Coldiretti e Campagna Amica portano l'extravergine 100% pugliese da Torino a Milano, Treviso, Aosta e Udine per sostenere i produttori",
-      "publishedAt": "2026-12-18T09:11:28Z",
+      "title": "Femminicidio, Coldiretti in lutto per Floriana Gurrieri. Le chiavi risuonano in tutti i mercati di Campagna Amica",
+      "url": "https://www.coldiretti.it/economia/femminicidio-coldiretti-in-lutto-per-floriana-gurrieri-sabato-iniziativa-in-ricordo-in-tutti-i-mercati-di-campagna-amica",
+      "excerpt": "Iniziativa per custodire la memoria della giovane agricoltrice ragusana e rompere il silenzio sulla violenza contro le donne",
+      "publishedAt": "2026-12-19T11:03:34Z",
       "dateEvidence": "meta:article:published_time"
     },
     {
-      "title": "Olio extravergine, Coldiretti: stop Ue alle miscele di vergine",
-      "url": "https://www.coldiretti.it/economia/olio-extravergine-coldiretti-stop-ue-alle-miscele-di-vergine",
-      "excerpt": "Bruxelles vieta le miscele vendute come extravergine. Chiesti 150 milioni alla Regione Puglia per ritirare 35 milioni di litri",
-      "publishedAt": "2026-12-17T15:01:26Z",
+      "title": "Natale 2026: 14,5 milioni in viaggio, spesa 862 euro",
+      "url": "https://www.coldiretti.it/economia/natale-2026-145-milioni-in-viaggio-spesa-862-euro",
+      "excerpt": "Il 48% degli italiani resta nella propria regione, crescono le prenotazioni in agriturismo e il turismo del gusto",
+      "publishedAt": "2026-12-17T09:34:32Z",
       "dateEvidence": "meta:article:published_time"
     },
     {
@@ -79,11 +79,11 @@
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/natale-olio-pugliese-nei-mercati-di-campagna-amica-del-nord-per-sostenere-i-produttori-in-crisi",
+      "url": "https://www.coldiretti.it/economia/femminicidio-coldiretti-in-lutto-per-floriana-gurrieri-sabato-iniziativa-in-ricordo-in-tutti-i-mercati-di-campagna-amica",
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/olio-extravergine-coldiretti-stop-ue-alle-miscele-di-vergine",
+      "url": "https://www.coldiretti.it/economia/natale-2026-145-milioni-in-viaggio-spesa-862-euro",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.coldiretti.it/",
-  "durationSeconds": 8.39
+  "durationSeconds": 11.95
 }
