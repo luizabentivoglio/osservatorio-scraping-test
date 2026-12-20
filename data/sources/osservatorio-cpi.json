@@ -4,19 +4,12 @@
   "sourceId": "osservatorio-cpi",
   "originUrl": "https://osservatoriocpi.unicatt.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-20T08:47:03.630578Z",
+  "collectedAt": "2026-12-20T15:52:59.167439Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
-    {
-      "title": "Imposta di successione: come cambiarla?",
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/imposta-di-successione-come-cambiarla.html",
-      "excerpt": "In linea di principio, un aumento dell’imposta di successione può essere una buona misura per redistribuire la ricchezza, dato che in Italia l’imposta è caratterizzata da aliquote basse e franchigie elevate. Un dibattito sul suo potenziamento non può prescindere da una ridiscussione del sistema di esenzioni e del catas",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "dateEvidence": "html:article-header"
-    },
     {
       "title": "Raddoppia ancora la Tobin tax: chi la paga e con che effetti distorsivi?",
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/raddoppia-ancora-la-tobin-tax-chi-la-paga-e-con-che-effetti-distorsivi.html",
@@ -56,10 +49,6 @@
       "status": 200
     },
     {
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/imposta-di-successione-come-cambiarla.html",
-      "status": 200
-    },
-    {
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/raddoppia-ancora-la-tobin-tax-chi-la-paga-e-con-che-effetti-distorsivi.html",
       "status": 200
     },
@@ -80,10 +69,16 @@
       "status": 200
     }
   ],
-  "message": "5 notizie recenti con data verificata; copertura parziale.",
+  "message": "4 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
-  "datedCount": 6,
+  "datedCount": 5,
   "listingUrl": "https://osservatoriocpi.unicatt.it/pubblicazioni.html",
-  "durationSeconds": 4.99
+  "durationSeconds": 5.78,
+  "attemptErrors": [
+    {
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/imposta-di-successione-come-cambiarla.html",
+      "code": "connection_error"
+    }
+  ]
 }

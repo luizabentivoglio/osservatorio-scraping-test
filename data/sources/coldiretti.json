@@ -4,24 +4,24 @@
   "sourceId": "coldiretti",
   "originUrl": "https://www.coldiretti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-20T08:46:24.743967Z",
+  "collectedAt": "2026-12-20T15:52:21.978925Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Femminicidio, Coldiretti in lutto per Floriana Gurrieri. Le chiavi risuonano in tutti i mercati di Campagna Amica",
-      "url": "https://www.coldiretti.it/economia/femminicidio-coldiretti-in-lutto-per-floriana-gurrieri-sabato-iniziativa-in-ricordo-in-tutti-i-mercati-di-campagna-amica",
-      "excerpt": "Iniziativa per custodire la memoria della giovane agricoltrice ragusana e rompere il silenzio sulla violenza contro le donne",
-      "publishedAt": "2026-12-19T11:03:34Z",
+      "title": "DOP e IGP: Usa legalizzano i tarocchi Made in Italy",
+      "url": "https://www.coldiretti.it/economia/dop-e-igp-usa-legalizzano-i-tarocchi-made-in-italy",
+      "excerpt": "Coldiretti denuncia il Farm Bill Usa sulle denominazioni DOP e IGP: il falso Made in Italy vale 120 miliardi nel mondo, 40 negli Stati Uniti",
+      "publishedAt": "2026-12-20T11:20:15Z",
       "dateEvidence": "meta:article:published_time"
     },
     {
-      "title": "Natale 2026: 14,5 milioni in viaggio, spesa 862 euro",
-      "url": "https://www.coldiretti.it/economia/natale-2026-145-milioni-in-viaggio-spesa-862-euro",
-      "excerpt": "Il 48% degli italiani resta nella propria regione, crescono le prenotazioni in agriturismo e il turismo del gusto",
-      "publishedAt": "2026-12-17T09:34:32Z",
+      "title": "Natale 2026: regali da 7,8 miliardi, cibo prima scelta",
+      "url": "https://www.coldiretti.it/economia/natale-regali-da-78-miliardi-cibo-prima-scelta",
+      "excerpt": "Indagine Coldiretti/Ixè sui regali di Natale: budget medio 196 euro, in calo del 16%. Prodotti tipici e vino davanti ad abbigliamento e casa.",
+      "publishedAt": "2026-12-20T11:00:54Z",
       "dateEvidence": "meta:article:published_time"
     },
     {
@@ -79,11 +79,11 @@
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/femminicidio-coldiretti-in-lutto-per-floriana-gurrieri-sabato-iniziativa-in-ricordo-in-tutti-i-mercati-di-campagna-amica",
+      "url": "https://www.coldiretti.it/economia/dop-e-igp-usa-legalizzano-i-tarocchi-made-in-italy",
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/natale-2026-145-milioni-in-viaggio-spesa-862-euro",
+      "url": "https://www.coldiretti.it/economia/natale-regali-da-78-miliardi-cibo-prima-scelta",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.coldiretti.it/",
-  "durationSeconds": 8.86
+  "durationSeconds": 7.62
 }
