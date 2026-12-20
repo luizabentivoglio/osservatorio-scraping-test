@@ -4,118 +4,12 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-20T01:28:22.787166Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "rss",
-  "feedUrl": "https://www.ilnotiziario.net/feed/",
-  "items": [
-    {
-      "title": "Paderno, blackout per oltre 120 appartamenti in centro: probabile scoppio nella cabina elettrica",
-      "url": "https://www.ilnotiziario.net/paderno-blackout-per-oltre-120-appartamenti-in-centro-probabile-scoppio-nella-cabina-elettrica/",
-      "excerpt": "Ci sarebbero almeno 120 appartamenti al buio in centro a Paderno Dugnano dopo il guasto a una cabina elettrica di via Montessori....",
-      "publishedAt": "2026-12-19T20:32:48Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Cislago, una nuova materna statale: inaugurato il plesso “Rita Levi Montalcini”",
-      "url": "https://www.ilnotiziario.net/cislago-una-nuova-materna-statale-inaugurato-il-plesso-rita-levi-montalcini/",
-      "excerpt": "Cislago ha una nuova scuola materna statale. Oggi 19 dicembre è stata inaugurata la scuola dell’infanzia, ricavata negli...",
-      "publishedAt": "2026-12-19T15:22:47Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Vasto incendio a Milano: bruciano tetto e mansarda, 30 evacuati – VIDEO",
-      "url": "https://www.ilnotiziario.net/vasto-incendio-a-milano-bruciano-tetto-e-mansarda-30-evacuati/",
-      "excerpt": "Momenti di forte apprensione nella mattinata di oggi, sabato 19 dicembre, a Milano, dove intorno alle 11 è scoppiato un vasto...",
-      "publishedAt": "2026-12-19T12:39:55Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Paderno Dugnano, non solo il presepe danneggiato: rubata la statua della Madonna al santuario di Palazzolo",
-      "url": "https://www.ilnotiziario.net/paderno-dugnano-non-solo-il-presepe-danneggiato-rubata-la-statua-della-madonna-al-santuario-di-palazzolo/",
-      "excerpt": "Rubata la statua della Madonna dal presepe del santuario di Palazzolo a Paderno Dugnano. Non c’è pace per i presepi della...",
-      "publishedAt": "2026-12-19T11:40:55Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Baranzate, Babbo Natale entra perfino in carcere",
-      "url": "https://www.ilnotiziario.net/baranzate-babbo-natale-entra-perfino-in-carcere/",
-      "excerpt": "Baranzate, Babbo Natale entra perfino in carcere. Sabato si è svolta, presso il Carcere di Bollate, l’iniziativa “Natale...",
-      "publishedAt": "2026-12-19T10:54:20Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Novate Milanese, stretta sull’alcol per le feste: stop alla vendita serale nei piccoli negozi fino al 14 gennaio",
-      "url": "https://www.ilnotiziario.net/novate-milanese-stretta-sullalcol-per-le-feste-stop-alla-vendita-serale-nei-piccoli-negozi-fino-al-14-gennaio/",
-      "excerpt": "A Novate, regole e divieti sulla vendita di alcol nei piccoli negozi durante le feste, da oggi al 14 gennaio 2027 Una stretta...",
-      "publishedAt": "2026-12-19T10:08:48Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Paderno Dugnano, danneggiato il presepe sul sagrato a Palazzolo, l’amaro commento del parroco",
-      "url": "https://www.ilnotiziario.net/paderno-dugnano-danneggiato-il-presepe-sul-sagrato-a-palazzolo-lamaro-commento-del-parroco/",
-      "excerpt": "Amara sorpresa nella mattina di oggi sul sagrato della chiesa di San Martino, in via Mazzini, a Palazzolo Milanese. Ignoti hanno...",
-      "publishedAt": "2026-12-19T08:49:52Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Rho, una seconda caserma per trenta nuovi carabinieri",
-      "url": "https://www.ilnotiziario.net/rho-una-seconda-caserma-per-trenta-nuovi-carabinieri/",
-      "excerpt": "Rho, una seconda caserma per accogliere trenta nuovi carabinieri. La città sarà più sicura grazie all’arrivo di 30 nuovi...",
-      "publishedAt": "2026-12-19T07:54:10Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Arese, spray urticante in classe: emergenza al liceo Fontana",
-      "url": "https://www.ilnotiziario.net/arese-spray-urticante-in-classe-emergenza-al-liceo-fontana/",
-      "excerpt": "Arese, spray urticante in classe: emergenza al liceo Fontana. Momenti di paura giovedì mattina, all’interno del liceo artistico...",
-      "publishedAt": "2026-12-19T07:17:11Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Eventi week-end: Arriva il Natale tra concerti, bancarelle, presepi viventi e solidarietà",
-      "url": "https://www.ilnotiziario.net/eventi-week-end-arriva-il-natale-tra-concerti-bancarelle-presepi-viventi-e-solidarieta/",
-      "excerpt": "Per gli eventi del week-end arriva il Natale tra concerti, bancarelle, presepi viventi e tanta solidarietà. In una suggestiva...",
-      "publishedAt": "2026-12-18T15:35:03Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Limbiate, sbaglia strada e incastra l’autobus Atm 165 contro il panificio: centro paralizzato",
-      "url": "https://www.ilnotiziario.net/limbiate-sbaglia-strada-e-incastra-lautobus-atm-165-contro-il-panificio-centro-paralizzato/",
-      "excerpt": "A Limbiate, autobus Atm sbaglia strada e si incastra alla rotonda, centro paralizzato. Pomeriggio di caos e disagi pesanti nel...",
-      "publishedAt": "2026-12-18T15:21:56Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Tre brasiliani, un israeliano e 2 milioni di droga nelle valigie: arrestati a Malpensa",
-      "url": "https://www.ilnotiziario.net/brasiliani-israeliano-droga-valigie-malpensa/",
-      "excerpt": "Un nervosismo sospetto davanti ai varchi di controllo, poi la scoperta di doppi fondi e borsoni colmi di droga. È così che si è...",
-      "publishedAt": "2026-12-18T14:26:41Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Seveso, scappa dai carabinieri, inseguimento e arresto per un 19enne con droga e sfollagente.",
-      "url": "https://www.ilnotiziario.net/seveso-scappa-dai-carabinieri-inseguimento-e-arresto-per-un-19enne-con-droga-e-sfollagente/",
-      "excerpt": "Fuga tra le vie cittadine di Seveso, prova a scappare dai carabinieri ma finisce in arresto per droga. tentativo di dileguarsi a...",
-      "publishedAt": "2026-12-18T13:29:40Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Agenzia Digitale Metropolitana: al via la rete dell’innovazione per i Comuni del territorio",
-      "url": "https://www.ilnotiziario.net/agenzia-digitale-metropolitana-al-via-la-rete-dellinnovazione-per-i-comuni-del-territorio/",
-      "excerpt": "Firmato a Palazzo Isimbardi l’atto costitutivo: 52 Comuni soci fondatori insieme alla Città metropolitana di Milano. Servizi...",
-      "publishedAt": "2026-12-18T08:00:06Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Andrea, campione del mondo di calcio; tre incendi di case in pochi giorni – ANTEPRIMA",
-      "url": "https://www.ilnotiziario.net/andrea-campione-del-mondo-di-calcio-tre-incendi-di-case-in-pochi-giorni-anteprima/",
-      "excerpt": "IL NOTIZIARIO È IN EDICOLA E ONLINE! 📰 Torna in edicola e online il nuovo numero del nostro settimanale con fatti, notizie di...",
-      "publishedAt": "2026-12-18T06:28:14Z",
-      "dateEvidence": "feed:published"
-    }
-  ],
+  "collectedAt": "2026-12-20T08:46:52.480036Z",
+  "status": "blocked",
+  "diagnosticCode": "access_restricted",
+  "method": "html",
+  "feedUrl": null,
+  "items": [],
   "attempts": [
     {
       "url": "https://www.ilnotiziario.net/robots.txt",
@@ -123,9 +17,11 @@
     },
     {
       "url": "https://www.ilnotiziario.net/feed/",
-      "status": 200
+      "status": 403
     }
   ],
-  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.11
+  "message": "HTTP 403: accesso limitato dalla fonte",
+  "httpStatus": 403,
+  "failedUrl": "https://www.ilnotiziario.net/feed/",
+  "durationSeconds": 0.62
 }
