@@ -4,12 +4,55 @@
   "sourceId": "wwf",
   "originUrl": "https://www.wwf.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-19T21:44:18.402260Z",
-  "status": "no_feed",
-  "diagnosticCode": "parsing_error",
-  "method": "crawl4ai",
+  "collectedAt": "2026-12-20T01:28:51.536253Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "trafilatura",
   "feedUrl": null,
-  "items": [],
+  "items": [
+    {
+      "title": "Caccia, sulla tortora dal collare il TAR Toscana dà ragione alle associazioni",
+      "url": "https://www.wwf.it/pandanews/animali/caccia-toscana-tortora-dal-collare/",
+      "excerpt": "La tortora selvatica, specie migratrice in forte declino, è facilmente confondibile con quella dal collare",
+      "publishedAt": "2026-12-18T10:23:47Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "No al condono edilizio e al meccanismo del silenzio assenso",
+      "url": "https://www.wwf.it/pandanews/ambiente/no-al-condono-edilizio-e-al-meccanismo-del-silenzio-assenso/",
+      "excerpt": "Insieme ad altre associazioni lanciamo un appello alla Presidente del Consiglio Giorgia Meloni, chiedendo di stralciare il condono edilizio",
+      "publishedAt": "2026-12-18T10:05:18Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Lupi avvelenati in Abruzzo, WWF: passi importanti contro il bracconaggio",
+      "url": "https://www.wwf.it/pandanews/animali/lupi-avvelenati-in-abruzzo-wwf/",
+      "excerpt": "L’associazione si congratula con la Procura di Sulmona per gli sviluppi dell'indagine che ha portato al primo indagato",
+      "publishedAt": "2026-12-17T15:12:11Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Allarme WWF per l’elefante di foresta in Africa centrale",
+      "url": "https://www.wwf.it/pandanews/animali/allarme-wwf-per-lelefante-di-foresta-in-africa-centrale/",
+      "excerpt": "Il WWF rilancia l’impegno sul campo a fianco dei ranger e chiama i cittadini all’azione per salvare il “giardiniere delle foreste”",
+      "publishedAt": "2026-12-16T09:58:17Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Nuove banconote euro, la natura diventa simbolo dell’Europa",
+      "url": "https://www.wwf.it/pandanews/wwf-life/nuove-banconote-euro-la-natura-diventa-simbolo-delleuropa/",
+      "excerpt": "Tutte e sei le specie di uccelli raffigurate sulle future banconote sono presenti nelle Oasi del WWF Italia",
+      "publishedAt": "2026-12-15T14:42:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Il cenone del WWF per fare un regalo anche al Pianeta",
+      "url": "https://www.wwf.it/pandanews/ambiente/cenone-wwf-per-il-pianeta/",
+      "excerpt": "Sarà importante informarsi sulla provenienza del pescato, occhio alle taglie e non disdegniamo il granchio blu",
+      "publishedAt": "2026-12-14T13:49:36Z",
+      "dateEvidence": "jsonld:datePublished"
+    }
+  ],
   "attempts": [
     {
       "url": "https://www.wwf.it/robots.txt",
@@ -21,83 +64,33 @@
     },
     {
       "url": "https://www.wwf.it/pandanews/animali/caccia-toscana-tortora-dal-collare/",
-      "status": 503
+      "status": 200
     },
     {
       "url": "https://www.wwf.it/pandanews/ambiente/no-al-condono-edilizio-e-al-meccanismo-del-silenzio-assenso/",
-      "status": 503
+      "status": 200
     },
     {
       "url": "https://www.wwf.it/pandanews/animali/lupi-avvelenati-in-abruzzo-wwf/",
-      "status": 503
+      "status": 200
     },
     {
       "url": "https://www.wwf.it/pandanews/animali/allarme-wwf-per-lelefante-di-foresta-in-africa-centrale/",
-      "status": 503
+      "status": 200
     },
     {
       "url": "https://www.wwf.it/pandanews/wwf-life/nuove-banconote-euro-la-natura-diventa-simbolo-delleuropa/",
-      "status": 503
+      "status": 200
     },
     {
       "url": "https://www.wwf.it/pandanews/ambiente/cenone-wwf-per-il-pianeta/",
-      "status": 503
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/caccia-toscana-tortora-dal-collare/",
-      "status": 503
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/ambiente/no-al-condono-edilizio-e-al-meccanismo-del-silenzio-assenso/",
-      "status": 503
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/lupi-avvelenati-in-abruzzo-wwf/",
-      "status": 503
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/allarme-wwf-per-lelefante-di-foresta-in-africa-centrale/",
-      "status": 503
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/wwf-life/nuove-banconote-euro-la-natura-diventa-simbolo-delleuropa/",
-      "status": 503
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/ambiente/cenone-wwf-per-il-pianeta/",
-      "status": 503
+      "status": 200
     }
   ],
-  "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
-  "datedCount": 0,
+  "datedCount": 6,
   "listingUrl": "https://www.wwf.it/",
-  "durationSeconds": 5.15,
-  "attemptErrors": [
-    {
-      "url": "https://www.wwf.it/pandanews/animali/caccia-toscana-tortora-dal-collare/",
-      "code": "http_error"
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/ambiente/no-al-condono-edilizio-e-al-meccanismo-del-silenzio-assenso/",
-      "code": "http_error"
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/lupi-avvelenati-in-abruzzo-wwf/",
-      "code": "http_error"
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/allarme-wwf-per-lelefante-di-foresta-in-africa-centrale/",
-      "code": "http_error"
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/wwf-life/nuove-banconote-euro-la-natura-diventa-simbolo-delleuropa/",
-      "code": "http_error"
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/ambiente/cenone-wwf-per-il-pianeta/",
-      "code": "http_error"
-    }
-  ]
+  "durationSeconds": 7.9
 }
