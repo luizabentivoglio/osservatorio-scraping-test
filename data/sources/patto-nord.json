@@ -4,10 +4,10 @@
   "sourceId": "patto-nord",
   "originUrl": "https://www.pattoperilnord.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-20T15:53:08.029241Z",
-  "status": "no_feed",
-  "diagnosticCode": "parsing_error",
-  "method": "crawl4ai",
+  "collectedAt": "2026-12-20T21:58:17.144382Z",
+  "status": "error",
+  "diagnosticCode": "render_error",
+  "method": "html",
   "feedUrl": null,
   "items": [],
   "attempts": [
@@ -18,36 +18,12 @@
     {
       "url": "https://www.pattoperilnord.it/",
       "status": 200
-    },
-    {
-      "url": "https://www.pattoperilnord.it/LineeProgrammatiche",
-      "status": 200
-    },
-    {
-      "url": "https://www.pattoperilnord.it/elezioni-trasparenti",
-      "status": 200
-    },
-    {
-      "url": "https://www.pattoperilnord.it/organigramma",
-      "status": 200
-    },
-    {
-      "url": "https://www.pattoperilnord.it/consulte",
-      "status": 200
-    },
-    {
-      "url": "https://www.pattoperilnord.it/donne",
-      "status": 200
-    },
-    {
-      "url": "https://www.pattoperilnord.it/news",
-      "status": 200
     }
   ],
-  "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
+  "message": "Rendering della pagina non riuscito",
   "candidateSamples": [],
-  "candidateCount": 11,
+  "candidateCount": 0,
   "datedCount": 0,
   "listingUrl": "https://www.pattoperilnord.it/",
-  "durationSeconds": 0.82
+  "durationSeconds": 7.73
 }

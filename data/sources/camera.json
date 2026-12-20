@@ -4,7 +4,7 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-20T15:52:17.732498Z",
+  "collectedAt": "2026-12-20T21:57:23.662217Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -39,9 +39,9 @@
       "dateEvidence": "html:publication-label"
     },
     {
-      "title": "Decreti Anac e bollette - Legge di bilancio",
+      "title": "Legge di bilancio, il Governo pone la fiducia",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65096",
-      "excerpt": "In Aula, dalle 16, con votazioni non prima delle ore 19, l'esame del disegno di legge: Bilancio di p...",
+      "excerpt": "La Camera è convocata lunedì 21 dicembre alle ore 18.15 per le dichiarazioni di voto sulla fiducia...",
       "publishedAt": "2026-12-17T00:00:00Z",
       "dateEvidence": "html:publication-label"
     },
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
-  "durationSeconds": 4.24
+  "durationSeconds": 4.17
 }

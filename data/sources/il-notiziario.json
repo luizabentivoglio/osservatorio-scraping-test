@@ -4,118 +4,12 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-20T15:52:50.166833Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "rss",
-  "feedUrl": "https://www.ilnotiziario.net/feed/",
-  "items": [
-    {
-      "title": "Droga nascosta nell’auto e in casa, tre arresti a Milano",
-      "url": "https://www.ilnotiziario.net/droga-nascosta-nellauto-e-in-casa-tre-arresti-a-milano/",
-      "excerpt": "Droga nascosta nell’auto e in casa, tre arresti a Milano Tre arresti a Milano nell’ambito di due distinte operazioni...",
-      "publishedAt": "2026-12-20T13:00:14Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "22Simba a Saronno con Nicolò De Devitiis prima di Sanremo “Sogno un Festival in città”",
-      "url": "https://www.ilnotiziario.net/22simba-saronno-dedevitiis-sanremo-video/",
-      "excerpt": "22Simba, fresco di selezione per Sanremo 77, protagonista del nuovo video di Nicolò De De Vitiis con cui ha trascorso 48 ore tra...",
-      "publishedAt": "2026-12-20T11:02:39Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Anziani aggrediti per collane e orologio, fermato un giovane a Milano",
-      "url": "https://www.ilnotiziario.net/anziani-aggrediti-per-collane-e-orologio-fermato-un-giovane-a-milano/",
-      "excerpt": "Anziani aggrediti per collane e orologio, fermato un giovane a Milano Due aggressioni ai danni di persone anziane, entrambe nel...",
-      "publishedAt": "2026-12-20T11:00:29Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Presunto sistema illecito sul Decreto Flussi: cinque persone ai domiciliari a Milano",
-      "url": "https://www.ilnotiziario.net/presunto-sistema-illecito-sul-decreto-flussi-cinque-persone-ai-domiciliari-a-milano/",
-      "excerpt": "Presunto sistema illecito sul Decreto Flussi: cinque persone ai domiciliari a Milano Un presunto sistema illecito costruito...",
-      "publishedAt": "2026-12-20T09:59:19Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Carrefour-GS dietrofront dell’azienda: negozi aperti il 23 e 24 dicembre a Saronno, Limbiate e Paderno Dugnano, ma resta l’incognita sciopero",
-      "url": "https://www.ilnotiziario.net/carrefour-gs-dietrofront-dellazienda-negozi-aperti-il-23-e-24-dicembre-a-saronno-limbiate-e-paderno-dugnano-ma-resta-lincognita-sciopero/",
-      "excerpt": "Carrefour-Gs, dietrofront dell’azienda, a Saronno, Limbiate e Paderno Dugnano negozi aperti ma con lo sciopero confermato...",
-      "publishedAt": "2026-12-20T09:20:21Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Paderno, la Croce Rossa premia 114 volontari e inaugura tre nuovi mezzi",
-      "url": "https://www.ilnotiziario.net/paderno-la-croce-rossa-premia-114-volontari-e-inaugura-tre-nuovi-mezzi/",
-      "excerpt": "Paderno, a Palazzolo la Croce Rossa premia 114 volontari e inaugura tre nuovi mezzi. Sono stati 114 i volontari di Croce Rossa...",
-      "publishedAt": "2026-12-20T08:45:16Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Muore investito da un treno alla stazione di Pioltello",
-      "url": "https://www.ilnotiziario.net/muore-investito-da-un-treno-alla-stazione-di-pioltello/",
-      "excerpt": "I Vigili del fuoco di Gorgonzola stanno intervenendo oggi, domenica 20 dicembre alle 9.15, presso la stazione ferroviaria di...",
-      "publishedAt": "2026-12-20T08:36:30Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Musica ed emozioni con l’Istituto Tommaso Grossi",
-      "url": "https://www.ilnotiziario.net/musica-ed-emozioni-con-listituto-tommaso-grossi/",
-      "excerpt": "Una maratona di musica ed emozioni ha unito l’intera comunità scolastica dell’Istituto Comprensivo “Tommaso Grossi” di Rho ....",
-      "publishedAt": "2026-12-20T08:08:10Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Carabinieri, il Comandante della stazione di Rho Luigi Pino è Cavaliere della Repubblica",
-      "url": "https://www.ilnotiziario.net/carabinieri-il-comandante-della-stazione-di-rho-luigi-pino-e-cavaliere-della-repubblica/",
-      "excerpt": "Carabinieri, il Comandante della stazione di Rho Luigi Pino è Cavaliere della Repubblica. Responsabile della Stazione dei...",
-      "publishedAt": "2026-12-20T07:45:07Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Paderno, blackout per oltre 120 appartamenti in centro: probabile scoppio nella cabina elettrica",
-      "url": "https://www.ilnotiziario.net/paderno-blackout-per-oltre-120-appartamenti-in-centro-probabile-scoppio-nella-cabina-elettrica/",
-      "excerpt": "Ci sarebbero almeno 120 appartamenti al buio in centro a Paderno Dugnano dopo il guasto a una cabina elettrica di via Montessori....",
-      "publishedAt": "2026-12-19T20:32:48Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Cislago, una nuova materna statale: inaugurato il plesso “Rita Levi Montalcini”",
-      "url": "https://www.ilnotiziario.net/cislago-una-nuova-materna-statale-inaugurato-il-plesso-rita-levi-montalcini/",
-      "excerpt": "Cislago ha una nuova scuola materna statale. Oggi 19 dicembre è stata inaugurata la scuola dell’infanzia, ricavata negli...",
-      "publishedAt": "2026-12-19T15:22:47Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Vasto incendio a Milano: bruciano tetto e mansarda, 30 evacuati – VIDEO",
-      "url": "https://www.ilnotiziario.net/vasto-incendio-a-milano-bruciano-tetto-e-mansarda-30-evacuati/",
-      "excerpt": "Momenti di forte apprensione nella mattinata di oggi, sabato 19 dicembre, a Milano, dove intorno alle 11 è scoppiato un vasto...",
-      "publishedAt": "2026-12-19T12:39:55Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Paderno Dugnano, non solo il presepe danneggiato: rubata la statua della Madonna al santuario di Palazzolo",
-      "url": "https://www.ilnotiziario.net/paderno-dugnano-non-solo-il-presepe-danneggiato-rubata-la-statua-della-madonna-al-santuario-di-palazzolo/",
-      "excerpt": "Rubata la statua della Madonna dal presepe del santuario di Palazzolo a Paderno Dugnano. Non c’è pace per i presepi della...",
-      "publishedAt": "2026-12-19T11:40:55Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Baranzate, Babbo Natale entra perfino in carcere",
-      "url": "https://www.ilnotiziario.net/baranzate-babbo-natale-entra-perfino-in-carcere/",
-      "excerpt": "Baranzate, Babbo Natale entra perfino in carcere. Sabato si è svolta, presso il Carcere di Bollate, l’iniziativa “Natale...",
-      "publishedAt": "2026-12-19T10:54:20Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Novate Milanese, stretta sull’alcol per le feste: stop alla vendita serale nei piccoli negozi fino al 14 gennaio",
-      "url": "https://www.ilnotiziario.net/novate-milanese-stretta-sullalcol-per-le-feste-stop-alla-vendita-serale-nei-piccoli-negozi-fino-al-14-gennaio/",
-      "excerpt": "A Novate, regole e divieti sulla vendita di alcol nei piccoli negozi durante le feste, da oggi al 14 gennaio 2027 Una stretta...",
-      "publishedAt": "2026-12-19T10:08:48Z",
-      "dateEvidence": "feed:published"
-    }
-  ],
+  "collectedAt": "2026-12-20T21:57:58.041156Z",
+  "status": "blocked",
+  "diagnosticCode": "access_restricted",
+  "method": "html",
+  "feedUrl": null,
+  "items": [],
   "attempts": [
     {
       "url": "https://www.ilnotiziario.net/robots.txt",
@@ -123,9 +17,11 @@
     },
     {
       "url": "https://www.ilnotiziario.net/feed/",
-      "status": 200
+      "status": 403
     }
   ],
-  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.81
+  "message": "HTTP 403: accesso limitato dalla fonte",
+  "httpStatus": 403,
+  "failedUrl": "https://www.ilnotiziario.net/feed/",
+  "durationSeconds": 0.67
 }
