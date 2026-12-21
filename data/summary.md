@@ -33,7 +33,7 @@
 | hrw | blocked | html | 0 | access_restricted |
 | iai | ok | trafilatura | 3 | — |
 | il-fatto | blocked | html | 0 | robots_disallowed |
-| il-notiziario | blocked | html | 0 | access_restricted |
+| il-notiziario | ok | rss | 15 | — |
 | il-post | ok | trafilatura | 6 | — |
 | ingv | ok | rss | 2 | — |
 | ispi | ok | rss | 0 | — |
@@ -43,7 +43,7 @@
 | istituto-bruno-leoni | ok | trafilatura | 4 | — |
 | italia-domani-rizzo | ok | trafilatura | 3 | — |
 | italia-viva | blocked | html | 0 | access_restricted |
-| la-stampa | ok | rss | 40 | — |
+| la-stampa | ok | rss | 39 | — |
 | legambiente | ok | trafilatura | 0 | — |
 | libera | ok | html | 3 | — |
 | mef | ok | trafilatura | 1 | — |

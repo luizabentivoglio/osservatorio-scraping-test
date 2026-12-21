@@ -4,7 +4,7 @@
   "sourceId": "msf",
   "originUrl": "https://www.medicisenzafrontiere.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-21T01:35:21.773521Z",
+  "collectedAt": "2026-12-21T09:44:23.746360Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -15,6 +15,13 @@
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/news-e-storie-news-biscotti-senza-frontiere-come-e-andata/",
       "excerpt": "Oltre 200 piazze e circa 2.300 volontari e volontarie: grazie a chi ha sostenuto Biscotti Senza Frontiere 2026. Le biscottiere sono ancora online.",
       "publishedAt": "2026-12-18T15:40:15Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Haiti/Carrefour intrappolata dalle violenze: MSF costretta a sospendere le attività",
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/haiti-carrefour-msf-popolazione-intrappolata-da-violenze-costretti-sospendere-temporaneamente-attivita-evacuare-personale/",
+      "excerpt": "Ad Haiti, migliaia di persone sono intrappolate a Carrefour a causa dell’intensificarsi delle violenze e delle strade bloccate. Le persone fanno fatica ad accedere a cibo, acqua potabile e assistenza sanitaria, mentre malati e feriti non possono accedere alle cure. Attività sospese a Carrefour Siamo stati costretti a s",
+      "publishedAt": "2026-12-18T09:23:01Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
@@ -44,13 +51,6 @@
       "excerpt": "A seguito delle esplosioni che hanno interessato lo stabilimento Prva Iskra a Barič, in Serbia, Medici Senza Frontiere ha donato beni di prima necessità alle persone evacuate e ospitate nella vicina città di Obrenovac, tra cui coperte, sacchi a pelo, abiti e kit per l’igiene personale. Una donazione per le persone evac",
       "publishedAt": "2026-12-14T09:02:46Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Darfur/Sudan, MSF: “Si aggrava la malnutrizione a causa di siccità e tagli agli aiuti”",
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/darfur-sudan-msf-si-aggrava-malnutrizione-causa-siccita-tagli-aiuti/",
-      "excerpt": "In Darfur, siccità e tagli agli aiuti umanitari stanno mettendo a rischio la vita di migliaia di persone. I raccolti in Sudan sono già compromessi a causa della mancanza di piogge legata a El Niño, e le persone sono costrette a spostarsi all'interno del Darfur e verso il Ciad orientale. Ma chi fugge da fame e violenze ",
-      "publishedAt": "2026-12-11T13:47:27Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -64,6 +64,10 @@
     },
     {
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/news-e-storie-news-biscotti-senza-frontiere-come-e-andata/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/haiti-carrefour-msf-popolazione-intrappolata-da-violenze-costretti-sospendere-temporaneamente-attivita-evacuare-personale/",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/serbia-esplosioni-baric-msf-dona-beni-prima-necessita-famiglie-evacuate/",
       "status": 200
-    },
-    {
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/darfur-sudan-msf-si-aggrava-malnutrizione-causa-siccita-tagli-aiuti/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.medicisenzafrontiere.it/",
-  "durationSeconds": 3.59
+  "durationSeconds": 3.9
 }

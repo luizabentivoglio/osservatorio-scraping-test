@@ -4,7 +4,7 @@
   "sourceId": "commissione-europea",
   "originUrl": "https://commission.europa.eu/news-and-media_en",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-20T21:57:28.334783Z",
+  "collectedAt": "2026-12-21T09:43:50.577343Z",
   "status": "blocked",
   "diagnosticCode": "rate_limited",
   "method": "html",
@@ -17,11 +17,16 @@
     },
     {
       "url": "https://commission.europa.eu/news-and-media_en",
+      "status": 200
+    },
+    {
+      "url": "https://commission.europa.eu/news-and-media/highlighted-news_en",
       "status": 429
     }
   ],
-  "message": "HTTP 429: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
+  "message": "HTTP 429: accesso limitato dalla fonte",
+  "candidateSamples": [],
   "httpStatus": 429,
-  "failedUrl": "https://commission.europa.eu/news-and-media_en",
-  "durationSeconds": 0.67
+  "failedUrl": "https://commission.europa.eu/news-and-media/highlighted-news_en",
+  "durationSeconds": 1.48
 }

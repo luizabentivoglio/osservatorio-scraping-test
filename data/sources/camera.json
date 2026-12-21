@@ -4,12 +4,19 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-21T01:34:45.476478Z",
+  "collectedAt": "2026-12-21T09:43:46.332301Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Legge di Bilancio, oggi il voto di fiducia",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65152",
+      "excerpt": "In Aula alle ore 18.15 le dichiarazioni di voto sulla fiducia posta dal Governo sull’approvazione...",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
     {
       "title": "Moby Prince, audizione lunedì alle 11 - Diretta webtv",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65130",
@@ -41,14 +48,7 @@
     {
       "title": "Legge di bilancio, il Governo pone la fiducia",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65096",
-      "excerpt": "La Camera è convocata lunedì 21 dicembre alle ore 18.15 per le dichiarazioni di voto sulla fiducia...",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Camera: concerto di Natale per la ricerca con Cecille e i Neri per Caso. Saluto del Presidente Fontana",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65097",
-      "excerpt": "Musica e sostegno alla ricerca al centro del Concerto di Natale della Camera dei deputati, questo po...",
+      "excerpt": "Nella seduta di domenica 20 dicembre si sono svolte le seguenti discussioni generali: disegno di le...",
       "publishedAt": "2026-12-17T00:00:00Z",
       "dateEvidence": "html:publication-label"
     }
@@ -60,6 +60,10 @@
     },
     {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65152",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65096",
       "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65097",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
-  "durationSeconds": 4.29
+  "durationSeconds": 4.0
 }
