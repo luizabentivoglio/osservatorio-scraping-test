@@ -4,20 +4,26 @@
   "sourceId": "patt",
   "originUrl": "https://patt.tn.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-20T21:58:10.079705Z",
-  "status": "error",
-  "diagnosticCode": "http_error",
-  "method": "html",
-  "feedUrl": null,
+  "collectedAt": "2026-12-21T01:35:27.565403Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://patt.tn.it/feed/",
   "items": [],
   "attempts": [
     {
       "url": "https://patt.tn.it/robots.txt",
-      "status": 415
+      "status": 200
+    },
+    {
+      "url": "https://patt.tn.it/",
+      "status": 200
+    },
+    {
+      "url": "https://patt.tn.it/feed/",
+      "status": 200
     }
   ],
-  "message": "HTTP 415",
-  "httpStatus": 415,
-  "failedUrl": "https://patt.tn.it/robots.txt",
-  "durationSeconds": 0.85
+  "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
+  "durationSeconds": 1.92
 }

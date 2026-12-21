@@ -4,7 +4,7 @@
   "sourceId": "confindustria",
   "originUrl": "https://www.confindustria.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-20T21:57:33.407430Z",
+  "collectedAt": "2026-12-21T01:34:52.160744Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -29,13 +29,6 @@
       "url": "https://www.confindustria.it/comunicati-stampa/confindustria-e-ai4i-siglano-bridge-to-ai-un-piano-nazionale-per-portare-lintelligenza-artificiale-nelle-imprese",
       "excerpt": "Roma, 10 dicembre 2026 – Aiutare le imprese italiane, soprattutto le PMI, a capire dove l’intelligenza artificiale serve davvero e come adottarla: è questo l’obiettivo di BRIDGE TO AI, l’accordo operativo siglato da Emanuele Orsini, Presidente di Confindustria, e Fabio Pammolli, Presidente dell’Istituto Italiano di Int",
       "publishedAt": "2026-12-10T00:00:00Z",
-      "dateEvidence": "html:press-release-header"
-    },
-    {
-      "title": "ETS, BDI, CONFINDUSTRIA E MEDEF AI LEADER EUROPEI E NAZIONALI: RIVEDERE LA RIFORMA PER SOSTENERE LA COMPETITIVITÀ INDUSTRIALE",
-      "url": "https://www.confindustria.it/comunicati-stampa/ets-bdi-confindustria-e-medef-ai-leader-europei-e-nazionali-rivedere-la-riforma-per-sostenere-la-competitivita-industriale",
-      "excerpt": "Roma/Bruxelles, 7 dicembre 2026 – Servono ulteriori interventi affinché la riduzione delle emissioni avvenga “attraverso gli investimenti e la trasformazione industriale, anziché mediante la contrazione della produzione, la delocalizzazione delle attività produttive e l’aumento delle importazioni”. Così i Presidenti di",
-      "publishedAt": "2026-12-07T00:00:00Z",
       "dateEvidence": "html:press-release-header"
     }
   ],
@@ -73,10 +66,10 @@
       "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "message": "3 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.confindustria.it/comunicati-stampa",
-  "durationSeconds": 4.06
+  "durationSeconds": 3.83
 }

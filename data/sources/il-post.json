@@ -4,7 +4,7 @@
   "sourceId": "il-post",
   "originUrl": "https://www.ilpost.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-20T21:57:58.096109Z",
+  "collectedAt": "2026-12-21T01:35:14.894405Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -39,17 +39,17 @@
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "Il governo è ancora incartato sull’idroelettrico",
-      "url": "https://www.ilpost.it/2026/12/20/governo-incartato-idroelettrico/?homepagePosition=0",
-      "excerpt": "L'ultima versione della legge di bilancio scontenta la Lega e non ha convinto le regioni del Nord, che hanno annunciato un ricorso alla Corte Costituzionale",
-      "publishedAt": "2026-12-20T08:16:07Z",
+      "title": "La legge di bilancio toglie parecchi soldi alle regioni",
+      "url": "https://www.ilpost.it/2026/12/20/governo-legge-bilancio-meno-soldi-regioni/?homepagePosition=0",
+      "excerpt": "Protestano persino quelle governate dal centrodestra, che nel 2027 dovranno rinunciare a miliardi di euro: un po' di conti",
+      "publishedAt": "2026-12-20T06:13:58Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "La legge di bilancio toglie parecchi soldi alle regioni",
-      "url": "https://www.ilpost.it/2026/12/20/governo-legge-bilancio-meno-soldi-regioni/?homepagePosition=0.1&referrerPost=3761794",
-      "excerpt": "Protestano persino quelle governate dal centrodestra, che nel 2027 dovranno rinunciare a miliardi di euro: un po' di conti",
-      "publishedAt": "2026-12-20T06:13:58Z",
+      "title": "Anche quest’anno con la legge di bilancio ci si è ridotti all’ultimo",
+      "url": "https://www.ilpost.it/2026/12/19/ritardo-legge-bilancio-condono/?homepagePosition=0.1&referrerPost=3761160",
+      "excerpt": "Una lunga e travagliata discussione in commissione Bilancio alla Camera è durata quasi tutta la notte: va approvato tutto entro fine anno",
+      "publishedAt": "2026-12-19T07:06:27Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -63,11 +63,11 @@
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/20/governo-incartato-idroelettrico/?homepagePosition=0",
+      "url": "https://www.ilpost.it/2026/12/20/governo-legge-bilancio-meno-soldi-regioni/?homepagePosition=0",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/20/governo-legge-bilancio-meno-soldi-regioni/?homepagePosition=0.1&referrerPost=3761794",
+      "url": "https://www.ilpost.it/2026/12/19/ritardo-legge-bilancio-condono/?homepagePosition=0.1&referrerPost=3761160",
       "status": 200
     },
     {
