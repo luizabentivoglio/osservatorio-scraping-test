@@ -4,12 +4,19 @@
   "sourceId": "confcommercio",
   "originUrl": "https://www.confcommercio.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-21T09:43:52.174647Z",
+  "collectedAt": "2026-12-21T19:58:58.535912Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Federalberghi: 19 milioni di italiani in viaggio per le feste, giro d’affari da 16,2 miliardi",
+      "url": "https://www.confcommercio.it/notizie/fedrealberghi-tecne",
+      "excerpt": "Federalberghi-Tecnè: 19 milioni in viaggio per le feste 2026, 91% in Italia e 16,2 miliardi di giro d’affari. Pesa il carovita.",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Tredicesime, a Milano più di 5,4 miliardi di euro da spendere",
       "url": "https://www.confcommercio.it/notizie/tredicesime-milano",
@@ -39,6 +46,10 @@
       "status": 200
     },
     {
+      "url": "https://www.confcommercio.it/notizie/fedrealberghi-tecne",
+      "status": 200
+    },
+    {
       "url": "https://www.confcommercio.it/approfondimenti/contratto-nazionale-commercio-terziario",
       "status": 200
     },
@@ -51,15 +62,11 @@
       "status": 200
     },
     {
-      "url": "https://www.confcommercio.it/notizie/imposta-soggiorno",
-      "status": 200
-    },
-    {
-      "url": "https://www.confcommercio.it/notizie/intelligenza-artificiale-confcom-a-fianco-delle-pmi",
+      "url": "https://www.confcommercio.it/notizie/investo-nel-digitale",
       "status": 200
     }
   ],
-  "message": "2 notizie recenti con data verificata; copertura parziale.",
+  "message": "3 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.confcommercio.it/approfondimenti/contratto-nazionale-commercio-terziario",
@@ -95,5 +102,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.confcommercio.it/",
-  "durationSeconds": 6.82
+  "durationSeconds": 4.15
 }

@@ -4,12 +4,19 @@
   "sourceId": "pagella-politica",
   "originUrl": "https://pagellapolitica.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-21T09:44:28.553188Z",
+  "collectedAt": "2026-12-21T19:59:34.607712Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Le leggi di Bilancio nascono incendiarie e finiscono pompiere",
+      "url": "https://pagellapolitica.it/articoli/storia-leggi-bilancio-governi",
+      "excerpt": "Dal 2016 a oggi, governi di diverso orientamento politico hanno proposto misure ambiziose o controverse, salvo poi...",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
     {
       "title": "I molti modi in cui l’Italia sostiene l’Ucraina, con o senza armi",
       "url": "https://pagellapolitica.it/articoli/italia-sostegno-ucraina",
@@ -44,13 +51,6 @@
       "excerpt": "Il Parlamento europeo ha votato per ridurre gli obblighi sulle emissioni a carico delle case automobilistiche, ma...",
       "publishedAt": "2026-12-16T00:00:00Z",
       "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Come funziona il nuovo accordo tra i Popolari, Socialisti e Liberali",
-      "url": "https://pagellapolitica.it/articoli/nuovo-accordo-popolari-socialisti-liberali",
-      "excerpt": "L’intesa rafforza il coordinamento tra i tre gruppi in Unione europea, ma non esclude maggioranza alternative con...",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "dateEvidence": "html:post-date"
     }
   ],
   "attempts": [
@@ -60,6 +60,10 @@
     },
     {
       "url": "https://pagellapolitica.it/articoli",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/storia-leggi-bilancio-governi",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://pagellapolitica.it/articoli/auto-diesel-benzina-2035",
       "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/nuovo-accordo-popolari-socialisti-liberali",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 6,
   "datedCount": 6,
   "listingUrl": "https://pagellapolitica.it/articoli",
-  "durationSeconds": 6.64
+  "durationSeconds": 5.97
 }

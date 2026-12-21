@@ -4,97 +4,15 @@
   "sourceId": "svp",
   "originUrl": "https://www.svp.eu/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-21T09:44:44.806022Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "trafilatura",
+  "collectedAt": "2026-12-21T19:59:59.733539Z",
+  "status": "error",
+  "diagnosticCode": "timeout",
+  "method": "html",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "SVP-Ortsausschüsse als „Seismographen“ der...",
-      "url": "https://www.svp.eu/de/svp-ortsausschuesse-als-seismographen-der-suedtiroler-gesellschaft--1-5509.html",
-      "excerpt": "Mit einer Wahlbeteiligung von 63 Prozent haben die Mitglieder der Südtiroler Volkspartei ein starkes Zeichen gesetzt. Die Neuwahl der Ortsausschüsse unterstreicht, wie tief die Partei in der Bevölkerung verwurzelt ist und wie lebendig ihre Basis ist.",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "dateEvidence": "html:publication-time"
-    }
-  ],
-  "attempts": [
-    {
-      "url": "https://www.svp.eu/robots.txt",
-      "status": 200
-    },
-    {
-      "url": "https://www.svp.eu/",
-      "status": 301
-    },
-    {
-      "url": "https://www.svp.eu/de/wilkommen-bei-uns-1.html",
-      "status": 200
-    },
-    {
-      "url": "https://www.svp.eu/de/partei/organisation-943.html",
-      "status": 200
-    },
-    {
-      "url": "https://www.svp.eu/de/partei/wahlergebnisse-939.html",
-      "status": 200
-    },
-    {
-      "url": "https://www.svp.eu/de/mediathek/zis-949.html",
-      "status": 200
-    },
-    {
-      "url": "https://www.svp.eu/de/mitgliedschaft-901.html",
-      "status": 301
-    },
-    {
-      "url": "https://www.svp.eu/de/mitgliedschaft/schritt-eins-903.html",
-      "status": 200
-    },
-    {
-      "url": "https://www.svp.eu/de/kontakt/mitarbeiterinnen-953.html",
-      "status": 200
-    },
-    {
-      "url": "https://www.svp.eu/de/svp-ortsausschuesse-als-seismographen-der-suedtiroler-gesellschaft--1-5509.html",
-      "status": 200
-    }
-  ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [
-    {
-      "url": "https://www.svp.eu/de/partei/organisation-943.html",
-      "title": "Organisation",
-      "h1": "Organisation",
-      "dates": []
-    },
-    {
-      "url": "https://www.svp.eu/de/partei/wahlergebnisse-939.html",
-      "title": "Wahlergebnisse",
-      "h1": "Wahlergebnisse",
-      "dates": []
-    },
-    {
-      "url": "https://www.svp.eu/de/mediathek/zis-949.html",
-      "title": "Zukunft in Südtirol",
-      "h1": "Zukunft in Südtirol",
-      "dates": []
-    },
-    {
-      "url": "https://www.svp.eu/de/mitgliedschaft/schritt-eins-903.html",
-      "title": "Mitgliedschaft",
-      "h1": "Schritt 1",
-      "dates": []
-    },
-    {
-      "url": "https://www.svp.eu/de/kontakt/mitarbeiterinnen-953.html",
-      "title": "MitarbeiterInnen",
-      "h1": "MitarbeiterInnen",
-      "dates": []
-    }
-  ],
-  "candidateCount": 12,
-  "datedCount": 1,
-  "listingUrl": "https://www.svp.eu/de/wilkommen-bei-uns-1.html",
-  "durationSeconds": 4.81
+  "items": [],
+  "attempts": [],
+  "message": "Timeout della fonte",
+  "httpStatus": null,
+  "failedUrl": "https://www.svp.eu/robots.txt",
+  "durationSeconds": 6.31
 }

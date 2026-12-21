@@ -4,12 +4,19 @@
   "sourceId": "partito-liberaldemocratico",
   "originUrl": "https://partitoliberaldemocratico.com/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-21T09:44:30.274609Z",
+  "collectedAt": "2026-12-21T19:59:37.012226Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Diamo il benvenuto nel Partito Liberaldemocratico a Ugo Bruno Gambardella, ex se",
+      "url": "https://partitoliberaldemocratico.com/diamo-il-benvenuto-nel-partito-liberaldemocratico-a-ugo-bruno-gambardella-ex-se/",
+      "excerpt": "Diamo il benvenuto nel Partito Liberaldemocratico a Ugo Bruno Gambardella, ex se Partito Liberaldemocratico",
+      "publishedAt": "2026-12-21T08:41:44Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "La Commissione sulla transizione demografica ha fotografato bene il problema: 44",
       "url": "https://partitoliberaldemocratico.com/la-commissione-sulla-transizione-demografica-ha-fotografato-bene-il-problema-44/",
@@ -30,13 +37,6 @@
       "excerpt": "Abbiamo una cosa da dire agli amici di @azione.it Partito Liberaldemocratico",
       "publishedAt": "2026-12-16T19:59:07Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Hai una domanda di condono ferma da decenni? Non sei l’unico: ce ne sono 4,3 mil",
-      "url": "https://partitoliberaldemocratico.com/hai-una-domanda-di-condono-ferma-da-decenni-non-sei-lunico-ce-ne-sono-43-mil/",
-      "excerpt": "Hai una domanda di condono ferma da decenni? Non sei l’unico: ce ne sono 4,3 mil Partito Liberaldemocratico",
-      "publishedAt": "2026-12-16T15:32:41Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -49,6 +49,10 @@
       "status": 200
     },
     {
+      "url": "https://partitoliberaldemocratico.com/diamo-il-benvenuto-nel-partito-liberaldemocratico-a-ugo-bruno-gambardella-ex-se/",
+      "status": 200
+    },
+    {
       "url": "https://partitoliberaldemocratico.com/la-commissione-sulla-transizione-demografica-ha-fotografato-bene-il-problema-44/",
       "status": 200
     },
@@ -58,10 +62,6 @@
     },
     {
       "url": "https://partitoliberaldemocratico.com/abbiamo-una-cosa-da-dire-agli-amici-di-azione-it/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/hai-una-domanda-di-condono-ferma-da-decenni-non-sei-lunico-ce-ne-sono-43-mil/",
       "status": 200
     },
     {
@@ -91,5 +91,5 @@
   "candidateCount": 9,
   "datedCount": 4,
   "listingUrl": "https://partitoliberaldemocratico.com/",
-  "durationSeconds": 3.84
+  "durationSeconds": 3.79
 }

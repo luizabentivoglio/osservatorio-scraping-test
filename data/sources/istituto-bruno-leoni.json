@@ -4,12 +4,19 @@
   "sourceId": "istituto-bruno-leoni",
   "originUrl": "https://www.brunoleoni.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-21T09:44:18.436872Z",
+  "collectedAt": "2026-12-21T19:59:22.543830Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Le regioni si sono mosse male e tardi",
+      "url": "https://www.brunoleoni.it/le-regioni-si-sono-mosse-male-e-tardi/",
+      "excerpt": "Lo scontro è anzitutto istituzionale e riguarda la governance del settore",
+      "publishedAt": "2026-12-21T13:22:31Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "I ricchi finiti al rogo",
       "url": "https://www.brunoleoni.it/i-ricchi-finiti-al-rogo/",
@@ -22,13 +29,6 @@
       "url": "https://www.brunoleoni.it/lancien-regime-dei-privilegi-acquisiti/",
       "excerpt": "Davvero le disuguaglianze sono la cifra della nostra epoca?",
       "publishedAt": "2026-12-18T09:19:37Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Il governo Meloni annacqua la exit tax",
-      "url": "https://www.brunoleoni.it/il-governo-meloni-annacqua-la-exit-tax/",
-      "excerpt": "La tassa si applicherà solo a chi abbandona l'Italia per spostarsi nelle giurisdizioni elencate nella \"lista nera\" UE",
-      "publishedAt": "2026-12-18T09:19:17Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
@@ -61,15 +61,15 @@
       "status": 200
     },
     {
+      "url": "https://www.brunoleoni.it/le-regioni-si-sono-mosse-male-e-tardi/",
+      "status": 200
+    },
+    {
       "url": "https://www.brunoleoni.it/i-ricchi-finiti-al-rogo/",
       "status": 200
     },
     {
       "url": "https://www.brunoleoni.it/lancien-regime-dei-privilegi-acquisiti/",
-      "status": 200
-    },
-    {
-      "url": "https://www.brunoleoni.it/il-governo-meloni-annacqua-la-exit-tax/",
       "status": 200
     }
   ],
@@ -85,5 +85,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.brunoleoni.it/",
-  "durationSeconds": 5.31
+  "durationSeconds": 5.74
 }

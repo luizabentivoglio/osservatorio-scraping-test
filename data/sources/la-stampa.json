@@ -4,17 +4,178 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-21T09:44:19.823937Z",
+  "collectedAt": "2026-12-21T19:59:25.686944Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
     {
-      "title": "Boom di gift card tra i regali di Natale: dalle scadenze a chi le preferisce, cosa sapere",
-      "url": "https://www.lastampa.it/economia/2026/12/21/news/boom_di_gift_card_tra_i_regali_di_natale_scadenze_e_chi_le_preferisce_cosa_sapere-15833690/",
-      "excerpt": "Gli esperti: «Una risposta all’inflazione». I consumatori: «Comode ma vanno regolamentate o si rischia di non spenderle»",
-      "publishedAt": "2026-12-21T08:35:00Z",
+      "title": "Manovra, parere favorevole del governo all’ordine del giorno della Lega sul condono",
+      "url": "https://www.lastampa.it/politica/2026/12/21/news/manovra_parere_favorevole_del_governo_all_ordine_del_giorno_della_lega_sul_condono-15834171/",
+      "excerpt": "Firmato dai deputati Bicchielli e Zinzi vuole riaprire il condono del 2003 per la regione Campania",
+      "publishedAt": "2026-12-21T18:24:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Antonella Elia si fa rasare i capelli durante la chemioterapia: \"Un cambiamento inevitabile\"",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/21/video/antonella_elia_capelli_rasati_chemioterapia_tumore_parrucca-15834067/",
+      "excerpt": "«È iniziato un processo di trasformazione. Un cambiamento inevitabile, direi». Così inizia il video che Antonella Elia ha pubblicato sui suoi canali social, in cui si mostra mentre si fa rasare i capelli a zero. La conduttrice televisiva, che nei mesi scorsi aveva raccontato di essere stata operata per un tumore ovaric",
+      "publishedAt": "2026-12-21T17:17:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dalla scalata dell’esercito alla diplomazia, la carriera fulminante dell’erede di Haftar",
+      "url": "https://www.lastampa.it/esteri/2026/12/21/news/dalla_scalata_dell_esercito_alla_diplomazia_la_carriera_fulminante_dell_erede_di_haftar-15834054/",
+      "excerpt": "Nato a Bengasi nel 1991, l’ultimo dei sette figli dell’ex sodale di Gheddafi, esiliato negli Stati Uniti per un complotto contro il leader libico, porta il nome del raiss iracheno Saddam Hussein",
+      "publishedAt": "2026-12-21T17:08:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Grecia, sfrattata a 91 anni dalla casa in cui viveva dal 1978: è il nuovo volto delle proteste per la casa",
+      "url": "https://www.lastampa.it/esteri/2026/12/21/news/grecia_sfrattata_a_91_anni_dalla_casa_in_cui_viveva_dal_1978-15834029/",
+      "excerpt": "L’appartamento, un tempo di proprietà del Patriarcato ortodosso di Gerusalemme, era stato venduto per 38 mila euro a un investitore israeliano interessato a riconvertire gli immobili",
+      "publishedAt": "2026-12-21T16:51:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Niente brodo, burro e cipolla: la ricetta del \"risotto\" che ha ingannato lo chef Bruno Barbieri",
+      "url": "https://www.lastampa.it/cronaca/2026/12/21/video/risotto_senza_brodo_burro_13_minuti_bruno_barbieri_riso_acquerello-15834026/",
+      "excerpt": "Si può preparare un risotto senza brodo, burro e tostatura del riso? Secondo Maria Nava Rondolino, direttrice commerciale di Riso Acquerello, la risposta è «sì». Un metodo che, racconta l'imprenditrice, avrebbe sorpreso anche lo chef Bruno Barbieri durante una visita in azienda. GUARDA ANCHE Come nasce un riso d'eccell",
+      "publishedAt": "2026-12-21T16:47:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Mattarella: “La strage di Lampedusa interpelli le coscienze di tutti”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/21/news/mattarella_la_strage_di_lampedusa_interpelli_le_coscienze_di_tutti-15833958/",
+      "excerpt": "I punti chiave del discorso del Capo dello Stato in occasione dello scambio di auguri al Quirinale in presenza di tutte le alte cariche. «L’informazione sia sempre determinata da pluralismo e verità. Servono misure di adeguamento al Media Freedom Act»",
+      "publishedAt": "2026-12-21T15:32:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Sae cede il Tirreno al Gruppo Nesti: Paolo Borrometi nuovo direttore",
+      "url": "https://www.lastampa.it/economia/2026/12/21/news/sae_cede_il_tirreno_gruppo_nesti_paolo_borrometi_nuovo_direttore-15833960/",
+      "excerpt": "Il Gruppo Sae comunica di aver concluso \"con successo\" il closing dell'operazione di cessione della maggioranza di Sae Toscana, proprietaria del quotidiano Il Tirreno, ...",
+      "publishedAt": "2026-12-21T15:32:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il Parmigiano, le \"bombe atomiche\" e la richiesta degli Usa al G7: il retroscena di Lollobrigida",
+      "url": "https://www.lastampa.it/economia/speciali/coltivare-il-futuro/2026/12/21/video/parmigiano_reggiano_lollobrigida_g7_usa_massimo_bottura_retroscena-15833923/",
+      "excerpt": "«Dovete togliere l'indicazione del Parmigiano Reggiano». Francesco Lollobrigida racconta la richiesta che, durante un incontro del G7 Agricoltura, gli sarebbe stata rivolta da un rappresentante dell'amministrazione Biden. Il ministro dell'Agricoltura, intervistato da Giuseppe Bottero, vicedirettore de La Stampa, alle O",
+      "publishedAt": "2026-12-21T14:48:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Scossone al Mic, Giuli rimuove la capo di gabinetto Gemignani: scontro sull'utilizzo dell'auto blu",
+      "url": "https://www.lastampa.it/politica/2026/12/21/news/scossone_al_mic_giuli_rimuove_la_capo_di_gabinetto_gemignani_scontro_sull_utilizzo_dell_auto_blu-15833886/",
+      "excerpt": "Terzo momento di frizione dall'insediamento del ministro al posto di Gennaro Sangiuliano, avvenuto il 6 settembre 2024",
+      "publishedAt": "2026-12-21T14:08:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Papa Leone ha incontrato il campione Kimi Antonelli",
+      "url": "https://www.lastampa.it/cronaca/2026/12/21/news/papa_leone_ha_incontrato_kimi_antonelli-15833877/",
+      "excerpt": "L’atleta era accompagnato dai genitori e dalla sorella: ha portato in dono un casco integrale con la sua firma. Il giovane si è poi recato a Palazzo Chigi, dove è stato ricevuto da Giorgia Meloni",
+      "publishedAt": "2026-12-21T13:59:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Caso Elkann, perizia sui quadri sequestrati: nel mirino gli originali trasferiti in Svizzera",
+      "url": "https://www.lastampa.it/torino/2026/12/21/news/elkann_perizia_quadri_sequestrati_originali_trasferiti_in_svizzera-15833845/",
+      "excerpt": "Così gli inquirenti vogliono “datare\" l’eventuale copia dei tre capolavori oggetto dell'indagine",
+      "publishedAt": "2026-12-21T13:16:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Eisenkot alla prova di Trump: che cosa si giocano i due leader a Mar-a-Lago",
+      "url": "https://www.lastampa.it/esteri/2026/12/21/news/eisenkot_alla_prova_di_trump-15833825/",
+      "excerpt": "Il primo incontro tra il presidente americano e il nuovo premier israeliano. Dall’Iran a Gaza, le ambizioni, le divergenze e le insidie di una visita lampo in Florida",
+      "publishedAt": "2026-12-21T13:01:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Un regalo per ogni politico: l'esilarante letterina di Littizzetto a Babbo Natale",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/21/video/luciana_littizzetto_letterina_babbo_natale_meloni_salvini_che_tempo_che_fa-15833818/",
+      "excerpt": "Un ginocchio nuovo a Sinner, un trenino a Salvini, un libro di storia a Tajani e un'opposizione a Meloni. Nella puntata del 20 dicembre di Che tempo che fa, sul Nove, Luciana Littizzetto dedica la sua tradizionale letterina a Babbo Natale. «Caro gigante vermiglio, unico uomo che scende dal camino senza essere un tecnic",
+      "publishedAt": "2026-12-21T12:28:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il Melonellum davanti alla Consulta, un giudice di Torino accoglie il ricorso. Tra i firmatari Don Ciotti",
+      "url": "https://www.lastampa.it/torino/2026/12/21/news/legge_elettorale_esame_costituzionalita_torino-15833799/",
+      "excerpt": "L’ordinanza del Tribunale ha riconosciuto l’ammissibilità. I firmatari: «Diversi i motivi per cui è incostituzionale»",
+      "publishedAt": "2026-12-21T11:52:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il ponte di Crimea, simbolo di Putin, dopo i raid ucraini: ecco cosa svela il satellite",
+      "url": "https://www.lastampa.it/esteri/2026/12/21/video/il_ponte_di_crimea_simbolo_di_putin_dopo_i_raid_ucraini_ecco_cosa_svela_il_satellite-15833779/",
+      "excerpt": "Le immagini satellitari acquisite il 20 dicembre da Vantor mostrano le condizioni del ponte di Kerch, l'infrastruttura che collega la Russia alla Crimea, annessa illegalmente da Mosca nel 2014, dopo i nuovi attacchi ucraini. Il ponte, simbolo del controllo di Vladimir Putin sulla penisola e collegamento strategico per ",
+      "publishedAt": "2026-12-21T11:08:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "È morto Carlo Scognamiglio, ex presidente del Senato e ministro della Difesa: aveva 82 anni",
+      "url": "https://www.lastampa.it/politica/2026/12/21/news/morto_carlo_scognamiglio_d_alema-15833769/",
+      "excerpt": "Eletto a Palazzo Madama nel 1992, nel 1994 conquistò la presidenza del Senato per un solo voto, superando Giovanni Spadolini. Fu ministro della Difesa nel primo governo D’Alema",
+      "publishedAt": "2026-12-21T10:57:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dall’altare in fiamme a Medjugorje alle gambe spezzate al Crocifisso: tre chiese profanate al giorno/ Video",
+      "url": "https://www.lastampa.it/cronaca/2026/12/21/news/dall_altare_in_fiamme_a_medjugorje_alle_gambe_spezzate_al_crocifisso_tre_chiese_profanate_al_giorno-15833766/",
+      "excerpt": "Don Di Giacomo: «Molti parroci non denunciano perché i casi vengono derubricati a danni di live entità economica»",
+      "publishedAt": "2026-12-21T10:53:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Nuovo allarme nel Mediterraneo: “Sessanta migranti in difficoltà al largo della Libia”",
+      "url": "https://www.lastampa.it/esteri/2026/12/21/news/nuovo_allarme_nel_mediterraneo_sessanta_migranti_in_difficolta_al_largo_della_libia-15833751/",
+      "excerpt": "Alarm Phone: «Ci sono venti forti, hanno bisogno di soccorso». L’Ue: urgente intensificare gli accordi con paesi partner",
+      "publishedAt": "2026-12-21T09:59:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Anziano cade con la badante nel vano del montacarichi: lui muore, lei è grave al Cto",
+      "url": "https://www.lastampa.it/vercelli/2026/12/21/news/cto_badante_morto_anziano_pensionato_incidente_natale_ospedale-15833747/",
+      "excerpt": "La tragedia in una palazzina di corso Vercelli a Cigliano",
+      "publishedAt": "2026-12-21T09:50:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il caro energia schiaccia 2 imprese su 3. In Piemonte utili ai minimi dall’era Covid",
+      "url": "https://www.lastampa.it/nord-ovest/2026/12/21/news/caro_energia_utili_imprese_piemonte_allarme_confartigianato-15833745/",
+      "excerpt": "L’allarme nell’ultimo rapporto di Banca d’Italia sullo stato di salute dell’economia regionale: l’80% delle aziende ha costi più alti. Nel 2026 il 30% chiuderà in perdita: è il dato peggiore dal 2020. Confartigianato: gli aumenti bloccano investimenti e assunzioni",
+      "publishedAt": "2026-12-21T09:49:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Michelangelo usava il marmo, lui 457mila fiammiferi: nove anni per dare vita al David",
+      "url": "https://www.lastampa.it/esteri/2026/12/21/video/david_michelangelo_nuovo-15833742/",
+      "excerpt": "Nove anni di lavoro, circa 457mila fiammiferi e una scultura alta 5,6 metri. L'artista croato Tomislav Horvat ha reso omaggio a Michelangelo e al suo David con un'opera monumentale, esposta a ?akovec, in Croazia. L'idea è nata nel 2017 e la realizzazione è iniziata l'anno successivo. La scultura, del peso di circa 400 ",
+      "publishedAt": "2026-12-21T09:42:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "“Troppa violenza, droga e nudità”: l’Iran vieta la vendita di GTA 6",
+      "url": "https://www.lastampa.it/esteri/2026/12/21/news/troppa_violenza_droga_e_nudita_l_iran_vieta_la_vendita_di_gta_6-15833735/",
+      "excerpt": "Nel 2013 il quinto capitolo del videogioco era già stato proibito per motivazioni molto simili",
+      "publishedAt": "2026-12-21T09:24:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Jeremy Rifkin:“L’era del fossile sarà finita in tre anni. I colossi dell’Ai? Destinati a crollare”",
+      "url": "https://www.lastampa.it/energie/2026/12/21/news/jeremy_rifkinl_era_del_fossile_sara_finita_in_tre_anni_i_colossi_dell_ai_destinati_a_crollare-15833722/",
+      "excerpt": "Lo studioso: dobbiamo imparare ad adattarci alla natura anziché pretendere di adattarla a noi",
+      "publishedAt": "2026-12-21T09:15:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il nuovo farmaco contro il tumore al pancreas arriva in Piemonte: quali sono i 13 centri autorizzati",
+      "url": "https://www.lastampa.it/torino/2026/12/21/news/tumore_pancreas_sopravvivenza_nuovo_farmaco_piemonte-15833717/",
+      "excerpt": "Il Daraxonrasib apre nuove prospettive nel trattamento del tumore metastatico",
+      "publishedAt": "2026-12-21T09:09:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -25,17 +186,17 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "L’addio di Tevez al calcio: tanta Italia nella festa alla Bombonera",
+      "title": "Da Messi alla BBC, il mondo ai piedi di Tevez per l’addio: ecco perché all'Apache non si dice di no",
       "url": "https://www.lastampa.it/sport/calcio/2026/12/21/news/l_addio_di_tevez_al_calcio_tanta_italia_nella_festa_alla_bombonera-15833682/",
-      "excerpt": "Festa e partita tra amici a Buenos Aires: l’attaccante firma quattro gol. Tris di Messi, Buffon para tre rigori",
+      "excerpt": "Quattro anni dopo il saluto al calcio, Buenos Aires celebra Carlitos. Alla Bombonera finisce 7-5 in una notte magica tra le parate di Buffon, la tripletta della Puce. Simbolicamente c’è anche Maradona",
       "publishedAt": "2026-12-21T08:26:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Scia di sangue nel Nuorese, allevatore ucciso in un agguato a Orani: tre omicidi da febbraio",
-      "url": "https://www.lastampa.it/cronaca/2026/12/21/news/allevatore_ucciso_orani_nuoro-15833678/",
-      "excerpt": "Santino Lai è stato freddato a colpi da arma da fuoco mentre andava in campagna. Otto giorni fa il duplice omicidio di padre e figlio a Ilbono a pochi chilometri di distanza",
-      "publishedAt": "2026-12-21T08:08:00Z",
+      "title": "L’anno nero del lusso. Dazi e costi sempre più alti pesano sui big in Borsa",
+      "url": "https://www.lastampa.it/economia/2026/12/21/news/l_anno_nero_del_lusso_dazi_e_costi_sempre_piu_alti_pesano_in_borsa-15833683/",
+      "excerpt": "Gli esperti: «Prezzi eccessivi anche per chi può permetterseli»",
+      "publishedAt": "2026-12-21T08:26:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -55,7 +216,7 @@
     {
       "title": "Addio a Simona Tomatis, la cuneese che aspettava il Daraxonrasib per il tumore al pancreas",
       "url": "https://www.lastampa.it/cuneo/2026/12/21/news/daraxonrasib_il_farmaco_mai_arrivato_stanotte_simona_ha_lasciato_la_vita_terrena-15833647/",
-      "excerpt": "Educatrice dell'Asl Cn2, era malata dal 2024 di un tumore al pancreas con metastasi al fegato. In due mesi oltre duemila persone hanno donato quasi 100 mila euro",
+      "excerpt": "Educatrice dell’Asl Cn2, era malata dal 2024 di un tumore al pancreas con metastasi al fegato. In due mesi oltre duemila persone hanno donato quasi 100 mila euro",
       "publishedAt": "2026-12-21T07:34:00Z",
       "dateEvidence": "feed:published"
     },
@@ -67,17 +228,17 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "“Vorrei addormentarmi e svegliarmi il 7 gennaio”: il Natale di chi è solo",
-      "url": "https://www.lastampa.it/torino/2026/12/21/news/telefono_amico_natale_capodanno_aiuto_solitudine-15833634/",
-      "excerpt": "Telefono Amico: «Nei giorni in cui si festeggia paure e solitudini si fanno sentire di più»",
-      "publishedAt": "2026-12-21T07:19:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Neve sulle montagne torinesi, fino a 50 centimetri sulle piste per Natale Foto",
       "url": "https://www.lastampa.it/torino/2026/12/21/news/neve_montagne_torinesi_vacanze_natale-15833611/",
       "excerpt": "Dopo l’ottimo avvio di stagione all’Immacolata proseguono le nevicate",
       "publishedAt": "2026-12-21T06:36:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Quello che i giovani non sanno (e che a torto sperano) sulla fertilità",
+      "url": "https://www.lastampa.it/cronaca/2026/12/21/news/quello_che_i_giovani_non_sanno_e_che_a_torto_sperano_sulla_fertilita-15833592/",
+      "excerpt": "Gli stereotipi e le belle speranze dell’Italia che non fa figli raccolti nel Fertility Awareness Tour promosso da “The Why Wait Agenda” di Eleonora Voltolina",
+      "publishedAt": "2026-12-21T06:23:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -88,13 +249,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Frankie Valli, addio alla voce di “Can't Take My Eyes Off You”: il cantante aveva 92 anni",
-      "url": "https://www.lastampa.it/spettacoli/2026/12/21/news/frankie_valli_morto_cantante_four_seasons-15833556/",
-      "excerpt": "La voce inconfondibile del cantante italoamericano aveva reso immortali successi come “Sherry” e “Big Girls Don't Cry”. Protagonista di una carriera lunga decenni, aveva ispirato anche il musical di Broadway “Jersey Boys”",
-      "publishedAt": "2026-12-21T04:48:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Carolina Capria: “Amo lavorare con le amiche. Anche così il femminismo è pratica quotidiana”",
       "url": "https://www.lastampa.it/plus/rubriche/donne-che-vorrei-come-amiche/2026/12/21/news/carolina_capria_intervista_storia_libro_einaudi-15833406/",
       "excerpt": "A gennaio il nuovo saggio pubblicato con Einaudi sulla vittimizzazione secondaria e su You Tube le “chiacchiere pop” per ragazze con Mariella Martucci e Silvia Grasso",
@@ -102,16 +256,9 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Israele, monito a Netanyahu dopo le aggressioni agli arabi: “Non ci sarà la sua Intifada”",
-      "url": "https://www.lastampa.it/esteri/2026/12/21/news/israele-scontri-tel-aviv-golan-netanyahu-ultimatum-hamas-15833467/",
-      "excerpt": "Eisenkot all’ultradestra: “Non cederemo alla violenza”. Da Liberman ultimatum ad Hamas: “Tre mesi per disarmarvi o interveniamo”",
-      "publishedAt": "2026-12-21T03:06:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "“All’asilo solo se si è vaccinati”. La stretta della Valle d’Aosta scatena la protesta dei No Vax",
-      "url": "https://www.lastampa.it/aosta/2026/12/21/news/valle_d_aosta_vaccini_no_vax-15833303/",
-      "excerpt": "Petizione lanciata dagli ambienti No Vax con oltre 600 firme; per le famiglie la Regione deve ritirare la circolare discriminatoria",
+      "title": "La piazza di Bibi, l’offensiva di Gadi",
+      "url": "https://www.lastampa.it/esteri/2026/12/21/news/israele-netanyahu-eisenkot-proteste-destra-scontro-politica-15833487/",
+      "excerpt": "Sulla sfida di un Paese lacerato pesa l’ombra della violenza politica. L’ex premier vuol far cadere il governo prima che si rafforzi a Washington",
       "publishedAt": "2026-12-21T03:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -123,23 +270,9 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Dalla A di auto alla Z di Zes unica, passando per banche e targhe: ecco l’alfabeto della manovra",
-      "url": "https://www.lastampa.it/economia/2026/12/21/news/manovra_dalla_a_alla_z_alfabeto-15833435/",
-      "excerpt": "Compendio dei contenuti dell’ultima legge di Bilancio del governo Meloni",
-      "publishedAt": "2026-12-21T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Lampedusa, in 48 ore centinaia di arrivi. La rotta del gommone seguita da Frontex",
-      "url": "https://www.lastampa.it/cronaca/2026/12/21/news/migranti_lampedusa_48_ore_centinaia_di_arrivi-15833501/",
-      "excerpt": "La magistratura apre un’inchiesta per capire come mai nessuno si sia accorto dell’avvicinarsi della barca all’isola L’allarme di Sea Watch: «Non riusciamo a rintracciare un’imbarcazione con 35 persone che ha lanciato un Sos»",
-      "publishedAt": "2026-12-21T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Gli eterni veleni della Val Bormida. Dall’Acna all’inceneritore e ora l’incubo delle scorie nucleari",
-      "url": "https://www.lastampa.it/savona/2026/12/21/news/gli_eterni_veleni_della_val_bormida_dall_acna_all_inceneritore_e_ora_l_incubo_delle_scorie_nucleari-15833491/",
-      "excerpt": "A Cengio si ipotizza anche un deposito di rifiuti radioattivi",
+      "title": "Silvana Moscatelli, l’assessora non vedente che legge il bilancio a memoria: “Non mi arrendo mai”",
+      "url": "https://www.lastampa.it/novara/2026/12/20/news/novara_silvana_moscatelli_assessore_al_bilancio_cieca_giunta_canelli-15833388/",
+      "excerpt": "Dal 2010 è completamente cieca ma non ha mai smesso di lavorare per l’Amministrazione comunale e la città. Oggi presenta il suo 21° documento contabile",
       "publishedAt": "2026-12-21T03:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -151,136 +284,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "“Il mio Natale a Kiev sotto le bombe. È una festa di resistenza e memoria con la paura di perdere chi amiamo”",
-      "url": "https://www.lastampa.it/esteri/2026/12/21/news/il_mio_natale_a_kiev_sotto_le_bombe_e_una_festa_di_resistenza_e_memoria_con_la_paura_di_perdere_chi_amiamo-15833343/",
-      "excerpt": "La capitale si prepara alle feste tra turni di luce e acqua e gli alberi addobbati sulle tombe",
-      "publishedAt": "2026-12-21T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Delrio: “Cattolici sono per la legittima difesa di Kiev, Ppe sui migranti abbia spirito cristiano”",
-      "url": "https://www.lastampa.it/politica/2026/12/21/news/delrio_cattolici_legittima_difesa_kiev_ppe_migranti_spirito_cristiano-15833453/",
-      "excerpt": "Il senatore Pd dopo l’appello di monsignor Savino all’impegno politico: «La linea Conte sulle armi ci isolerebbe in Ue»",
-      "publishedAt": "2026-12-21T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "“L’Ai stravolgerà la matematica, ma un progetto europeo può salvarla”",
-      "url": "https://www.lastampa.it/cultura/2026/12/21/news/cedric_villani_l_ai_stravolgera_la_matematica_ma_un_progetto_europeo_puo_salvarla-15833403/",
-      "excerpt": "Il professore, ex deputato macroniano: «Regolamentare non basta, servono idee»",
-      "publishedAt": "2026-12-21T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La piazza di Bibi, l’offensiva di Gadi",
-      "url": "https://www.lastampa.it/esteri/2026/12/21/news/israele-netanyahu-eisenkot-proteste-destra-scontro-politica-15833487/",
-      "excerpt": "Sulla sfida di un Paese lacerato pesa l’ombra della violenza politica. L’ex premier vuol far cadere il governo prima che si rafforzi a Washington",
-      "publishedAt": "2026-12-21T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Bambini con la schiena piegata: la missione in Tanzania del chirurgo torinese Massimo Girardo",
       "url": "https://www.lastampa.it/torino/rubriche/un-mondo-di-salute/2026/12/21/news/missione_tanzania_chirurgo_torinese_massimo_girardo-15833043/",
       "excerpt": "La storia di uno dei medici che ha chiesto un permesso per poter lavorare dove serve il nostro aiuto",
       "publishedAt": "2026-12-21T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "A Natale siamo tutti più soli, viva gli analisti che non vanno in ferie",
-      "url": "https://www.lastampa.it/cultura/2026/12/21/news/a_natale_siamo_tutti_piu_soli_viva_gli_analisti_che_non_vanno_in_ferie-15833409/",
-      "excerpt": "Le storie e le ragioni delle nostre sofferenze sono incredibilmente simili",
-      "publishedAt": "2026-12-21T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il Natale a sedici anni con il regalo più bello di un tempo tutto nostro",
-      "url": "https://www.lastampa.it/speciale/cultura/fuoriclasse/2026/12/21/news/il_natale_a_sedici_anni_con_il_regalo_piu_bello_di_un_tempo_tutto_nostro-15833517/",
-      "excerpt": "Domani con La Stampa l’inserto «Fuoriclasse»",
-      "publishedAt": "2026-12-21T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Lo strazio di un padre del Darfur: “Il mare ha cancellato la mia famiglia”",
-      "url": "https://www.lastampa.it/cronaca/2026/12/21/news/lo_strazio_di_un_padre_del_darfur_il_mare_ha_cancellato_la_mia_famiglia-15833497/",
-      "excerpt": "Mohammed nel naufragio del gommone ha perso la moglie Sarah e i suoi quattro figli",
-      "publishedAt": "2026-12-20T23:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Ucraina, dopo il raid sul Ponte di Crimea Mosca colpisce un viadotto a Zaporizhzhia",
-      "url": "https://www.lastampa.it/esteri/2026/12/21/diretta/guerra_russia_ucraina_news_oggi-15833524/",
-      "excerpt": "Zakharova: «Mosca indignata dalle insinuazioni su ruolo russo dell’esplosione alla fabbrica di armi in Serbia»",
-      "publishedAt": "2026-12-20T22:03:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "De Laurentiis attacca i giocatori su X, show su Dazn con Leotta: “Allegri resta”, scontro con Ferrara",
-      "url": "https://www.lastampa.it/sport/2026/12/21/news/napoli_atalanta_allegri_de_laurentiis_dazn-15833519/",
-      "excerpt": "Dopo il 2-2 con l'Atalanta, il presidente del Napoli interviene in diretta dall'aereo: critica Lang e Marin, conferma l'allenatore e discute con l'ex azzurro",
-      "publishedAt": "2026-12-20T22:01:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Carignano, il sopravvissuto: “Non andavamo veloce. La rotonda era invisibile, tutta colpa di nebbia e buio”",
-      "url": "https://www.lastampa.it/torino/2026/12/20/news/carignano_il_sopravvissuto_non_andavamo_veloce_rotonda_invisibile_tutta_colpa_di_nebbia_e_buio-15833509/",
-      "excerpt": "Le prime parole dopo la tragedia di uno dei due giovani rimasti feriti: Andrei Radu Rares è fuori pericolo",
-      "publishedAt": "2026-12-20T21:16:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Mara Venier e il ricordo della madre malata di Alzheimer: \"Non è stato facile per me\"",
-      "url": "https://www.lastampa.it/spettacoli/2026/12/20/video/mara_venier_alzheimer_madre_ozpetek_intervista_film-15833234/",
-      "excerpt": "Adriana è un'attrice celebrata dal pubblico e circondata da un gruppo di amici affiatati. Mentre la sua carriera è all'apice, deve fare i conti con il progressivo declino della memoria, in un intreccio che spinge lei e chi le sta intorno a ripensare legami e verità. È il canovaccio su cui si sviluppa il nuovo film di F",
-      "publishedAt": "2026-12-20T15:44:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il parroco di Lampedusa: “Nessuno può bloccare un altro uomo, aprite i corridoi umanitari”",
-      "url": "https://www.lastampa.it/cronaca/2026/12/20/video/lampedusa_naufragio_vittime_commemorazione_parroco_appello_corridoi_umanitari-15833067/",
-      "excerpt": "Una comunità in lutto. Sabato sera a Lampedusa, parrocchia, associazioni e abitanti dell’isola si sono riuniti per ricordare le vittime del naufragio di Cala Maluk, costato la vita ad almeno 19 persone, tra cui nove minori. Durante la commemorazione, il parroco don Aldo Sciabbarrasi ha rivolto un appello alle istituzio",
-      "publishedAt": "2026-12-20T10:21:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Ventimiglia, la piena del Roja sorprende le persone sotto il ponte: il salvataggio con le corde",
-      "url": "https://www.lastampa.it/cronaca/2026/12/20/video/ventimiglia_piena_fiume_roja_migranti_salvataggio_vigili_del_fuoco_ponte_ferroviario-15833039/",
-      "excerpt": "Nel buio della notte, con corde e imbracature, i vigili del fuoco recuperano una alla volta le persone rimaste intrappolate sotto il ponte ferroviario di Ventimiglia, in provincia di Imperia. Il rapido innalzamento del fiume Roja, dopo le forti piogge, ha reso inaccessibili i ripari di fortuna. Alle operazioni di salva",
-      "publishedAt": "2026-12-20T09:56:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "\"Ma il mio idolo è Buffon\": la sorpresa di Dybala per il piccolo ricoverato al Bambino Gesù",
-      "url": "https://www.lastampa.it/roma/2026/12/20/video/dybala_ospedale_bambino_gesu_roma_natale_regali_bambini_videochiamata_buffon-15832934/",
-      "excerpt": "Una sorpresa sotto l’albero. Paulo Dybala ha fatto visita ai bambini ricoverati all’ospedale pediatrico Bambino Gesù di Roma, nella sede del Gianicolo. L’attaccante argentino ha distribuito maglie autografate e regali nel reparto di Broncopneumologia, intrattenendosi con le famiglie. Quando un bambino gli ha confessato",
-      "publishedAt": "2026-12-20T06:21:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Dedelate e il video della scalata proibita alla piramide di Giza: arrestato ed espulso dall'Egitto",
-      "url": "https://www.lastampa.it/esteri/2026/12/19/video/dedelate_scalata_piramide_giza_video_arresto_espulsione_egitto-15832668/",
-      "excerpt": "Dopo il Duomo di Milano, la cupola di San Gaudenzio a Novara e il teatro Ariston di Sanremo, Dedelate ha preso di mira le piramidi di Giza. Questa volta, però, la scalata ha avuto conseguenze per il climber lombardo di 20 anni. Secondo quanto annunciato dal ministro egiziano del Turismo e delle Antichità, Sherif Fathy,",
-      "publishedAt": "2026-12-19T17:01:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Neve nel Cuneese, oltre 30 centimetri prima di Natale: lo spettacolo delle piste imbiancate",
-      "url": "https://www.lastampa.it/cuneo/2026/12/19/video/neve_nel_cuneese_oltre_30_centimetri_prima_di_natale_lo_spettacolo_delle_piste_imbiancate-15832383/",
-      "excerpt": "La neve è tornata a imbiancare le montagne del Cuneese nella notte tra giovedì 17 e venerdì 18 dicembre. Le precipitazioni sono state particolarmente abbondanti nelle località sciistiche, con accumuli superiori ai 30 centimetri in alcune zone. Una buona notizia per i comprensori in vista delle festività natalizie. Nell",
-      "publishedAt": "2026-12-19T12:16:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Trump la definisce una \"grande ballerina\", la presidente del Messico lo gela con la sua risposta",
-      "url": "https://www.lastampa.it/esteri/2026/12/16/video/trump-sheinbaum-ballerina-risposta-dottorato-ingegneria-g20-15829390/",
-      "excerpt": "Una risposta garbata ma tagliente quella della presidente messicana Claudia Sheinbaum alla battuta di Donald Trump che, la sera precedente, l'aveva definita una \"grande ballerina\". Durante la sessione plenaria del G20 in Florida, Sheinbaum ha colto l'occasione per ricordare al presidente americano anche il suo curricul",
-      "publishedAt": "2026-12-16T11:16:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il saluto imbarazzato di Meloni a Trump: lei fa per andarsene, lui la trattiene",
-      "url": "https://www.lastampa.it/esteri/2026/12/16/video/g20_il_saluto_imbarazzato_di_meloni_a_trump_lei_fa_per_andarsene_lui_la_trattiene-15829137/",
-      "excerpt": "Le telecamere hanno ripreso Giorgia Meloni mentre si avvicina a Donald Trump per salutarlo. Questa volta non c’è alcun gesto di confidenza o di particolare intesa. Tutt’altro. Meloni sembra farlo per pura formalità e cortesia verso il padrone di casa. La premier raggiunge il presidente statunitense al suo posto, mentre",
-      "publishedAt": "2026-12-16T07:29:00Z",
       "dateEvidence": "feed:published"
     }
   ],
@@ -295,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.73
+  "durationSeconds": 0.68
 }

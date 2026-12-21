@@ -4,80 +4,80 @@
   "sourceId": "istat",
   "originUrl": "https://www.istat.it/",
   "configuredFeedUrl": "https://www.istat.it/feed/",
-  "collectedAt": "2026-12-21T09:44:16.575779Z",
+  "collectedAt": "2026-12-21T19:59:20.699695Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.istat.it/feed/",
   "items": [
     {
+      "title": "Concorso pubblico a 46 posti di tecnologo di III livello professionale a tempo indeterminato (cod",
+      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
+      "excerpt": "Pubblicata la delibera di nomina componenti aggiunti esperti in informatica e nella lingua inglese Commissione esaminatrice TEC - aree A-B",
+      "publishedAt": "2026-12-21T13:45:08Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Forze di Lavoro - dati longitudinali a 3 mesi",
+      "url": "https://www.istat.it/microdati/rilevazione-sulle-forze-di-lavoro-dati-longitudinali-a-3-mesi-di-distanza/",
+      "excerpt": "Disponibili i metadati relativi al periodo II trimestre 2026 - III trimestre 2026",
+      "publishedAt": "2026-12-21T12:07:03Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Licenze d’uso della piattaforma Deque Systems",
+      "url": "https://www.istat.it/bando-di-gara/licenze-duso-della-piattaforma-deque-systems/",
+      "excerpt": "Online la delibera di affidamento",
+      "publishedAt": "2026-12-21T11:38:01Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Indicatori territoriali per le politiche di sviluppo",
+      "url": "https://www.istat.it/sistema-informativo-6/banca-dati-territoriale-per-le-politiche-di-sviluppo/",
+      "excerpt": "Online l'aggiornamento del sistema informativo territoriale",
+      "publishedAt": "2026-12-21T11:14:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "#IstatNewsletter",
+      "url": "https://www.istat.it/newsletter/online-istatnewsletter-la-newsletter-dellistat/",
+      "excerpt": "Online il numero 47 del 2026. Lascia la tua email e riceverai ogni lunedì tutti gli aggiornamenti del sito Istat",
+      "publishedAt": "2026-12-21T11:06:36Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Bes dei territori edizione 2026",
+      "url": "https://www.istat.it/notizia/bes-dei-territori-edizione-2026/",
+      "excerpt": "Aggiornamento annuale degli indicatori Bes dei territori, riferiti alle 107 province e città metropolitane italiane, della banca dati IstatData e del sistema di grafici interattivi",
+      "publishedAt": "2026-12-21T11:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Nonni e nipoti in una società più longeva – Anno 2024",
+      "url": "https://www.istat.it/comunicato-stampa/nonni-e-nipoti-in-una-societa-piu-longeva/",
+      "excerpt": "Nel 2024, le persone di 35 anni e più che hanno almeno un nipote (figlio/a di figlio/a) sono quasi 11 milioni 600mila, nel 1998 erano circa 11 milioni",
+      "publishedAt": "2026-12-21T10:00:29Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rilevazione sulle forze di lavoro – dati trasversali trimestrali: file per la ricerca",
+      "url": "https://www.istat.it/microdati/rilevazione-sulle-forze-di-lavoro-dati-trasversali-trimestrali-file-per-la-ricerca/",
+      "excerpt": "Disponibili i metadati del terzo trimestre 2026 e i dati trasversali 'Moduli ad Hoc' anno 2024",
+      "publishedAt": "2026-12-21T09:25:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Forze di Lavoro - dati longitudinali a 12 mesi",
+      "url": "https://www.istat.it/microdati/rilevazione-continua-sulle-forze-di-lavoro-dati-longitudinali-a-12-mesi-di-distanza/",
+      "excerpt": "Online i metadati dal 2021 al 2026",
+      "publishedAt": "2026-12-21T09:02:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
       "title": "Temperatura e precipitazione dei comuni capoluogo di provincia – Anno 2024 e Serie storica 2006-2024",
       "url": "https://www.istat.it/tavole-di-dati/temperatura-e-precipitazione-dei-comuni-capoluogo-di-provincia-anno-2024-e-serie-storica-2006-2024/",
       "excerpt": "Il Clima nelle città Capoluogo di Provincia - Temperatura e precipitazione Anno 2024 e Serie Storica 2006-2024",
       "publishedAt": "2026-12-18T11:30:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Dati meteoclimatici nelle città – Anni 1971-2024",
-      "url": "https://www.istat.it/comunicato-stampa/dati-meteoclimatici-nelle-citta-anni-1971-2024/",
-      "excerpt": "Nel 2024, la temperatura media dei capoluoghi di regione segna un’anomalia di quasi +1,8°C rispetto ai valori del trentennio climatico di riferimento 1981-2010 (Normale Climatologica - CLINO)",
-      "publishedAt": "2026-12-18T11:02:25Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Estrazioni di risorse minerali non energetiche e acque minerali naturali",
-      "url": "https://www.istat.it/sistema-informativo-6/estrazioni-di-risorse-minerali-non-energetiche-e-acque-minerali-naturali/",
-      "excerpt": "Pubblicati su IstatData i dati relativi all'anno 2024",
-      "publishedAt": "2026-12-18T10:01:04Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Produzione nelle costruzioni – Ottobre 2026",
-      "url": "https://www.istat.it/comunicato-stampa/produzione-nelle-costruzioni-ottobre-2026/",
-      "excerpt": "Ad ottobre 2026 l’indice della produzione nelle costruzioni aumenta dello 0,6% su settembre e diminuisce dell'1,8% su base annua.",
-      "publishedAt": "2026-12-18T10:00:56Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Fatturato dell’industria e dei servizi – Ottobre 2026",
-      "url": "https://www.istat.it/comunicato-stampa/fatturato-dellindustria-e-dei-servizi-ottobre-2026/",
-      "excerpt": "A ottobre 2026, il fatturato dell’industria, corretto per gli effetti di calendario, registra un aumento in valore del 6,7% su ottobre 2025. Per il settore dei servizi si registra un incremento dell’1,4%",
-      "publishedAt": "2026-12-18T09:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Concorso pubblico a 46 posti di tecnologo di III livello professionale a tempo indeterminato (cod",
-      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
-      "excerpt": "Pubblicato sul Portale inPA l'esito delle prove orali del concorso pubblico per Tecnologo di III livello area G, sessione del 17 dicembre 2026",
-      "publishedAt": "2026-12-18T08:50:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Bilancio demografico mensile – settembre 2026",
-      "url": "https://www.istat.it/sistema-informativo-6/bilancio-demografico-mensile-settembre-2026/",
-      "excerpt": "Al 30 settembre 2026 la popolazione residente in Italia ammonta a 58.922.710 unità, in aumento di 15mila unità rispetto all’inizio dell’anno (+0,3 per mille abitanti)",
-      "publishedAt": "2026-12-17T13:54:03Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Matrimoni, unioni civili, separazioni e divorzi – Anno 2025",
-      "url": "https://www.istat.it/comunicato-stampa/matrimoni-unioni-civili-separazioni-e-divorzi-anno-2025/",
-      "excerpt": "Nel 2025 sono stati celebrati in Italia 165.542 matrimoni, il 4,5% in meno rispetto al 2024 e il 18,6% in meno rispetto al 2016",
-      "publishedAt": "2026-12-17T11:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Prezzi delle abitazioni (dati provvisori) – III trimestre 2026",
-      "url": "https://www.istat.it/comunicato-stampa/prezzi-delle-abitazioni-dati-provvisori-iii-trimestre-2026/",
-      "excerpt": "Nel III trimestre 2026 l'indice dei prezzi delle abitazioni (IPAB) aumenta dello 0,6% sul trimestre precedente e del 4,0% in un anno",
-      "publishedAt": "2026-12-17T10:00:14Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Popolazione residente e dinamica demografica – Anno 2025",
-      "url": "https://www.istat.it/comunicato-stampa/popolazione-residente-e-dinamica-demografica-anno-2025/",
-      "excerpt": "Al 31 dicembre 2025 la popolazione abitualmente dimorante in Italia conta 58.907.354 individui. Rispetto alla stessa data del 2024 si osserva un ulteriore lieve decremento di 36.110 unità, pari a -0,6 per mille",
-      "publishedAt": "2026-12-17T09:00:00Z",
       "dateEvidence": "feed:published"
     }
   ],
@@ -92,5 +92,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 2.36
+  "durationSeconds": 2.33
 }

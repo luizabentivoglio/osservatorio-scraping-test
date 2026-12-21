@@ -4,17 +4,17 @@
   "sourceId": "breaking-italy",
   "originUrl": "https://breakingitaly.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-21T09:43:46.328498Z",
+  "collectedAt": "2026-12-21T19:58:47.311983Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Il Congresso ha votato per scavalcare il veto imposto da Trump",
-      "url": "https://breakingitaly.it/newsletter/il-congresso-ha-votato-per-scavalcare-il-veto-imposto-da-trump",
-      "excerpt": "Il Congresso ha votato per scavalcare il veto imposto da Trump",
-      "publishedAt": "2026-12-18T00:00:00Z",
+      "title": "Sono morte diciannove persone in un naufragio a Lampedusa",
+      "url": "https://breakingitaly.it/newsletter/sono-morte-diciannove-persone-in-un-naufragio-a-lampedusa",
+      "excerpt": "Sono morte diciannove persone in un naufragio a Lampedusa",
+      "publishedAt": "2026-12-21T00:00:00Z",
       "dateEvidence": "html:newsletter-publication"
     }
   ],
@@ -32,7 +32,7 @@
       "status": 200
     },
     {
-      "url": "https://breakingitaly.it/newsletter/il-congresso-ha-votato-per-scavalcare-il-veto-imposto-da-trump",
+      "url": "https://breakingitaly.it/newsletter/sono-morte-diciannove-persone-in-un-naufragio-a-lampedusa",
       "status": 200
     },
     {
@@ -96,5 +96,5 @@
   "candidateCount": 12,
   "datedCount": 1,
   "listingUrl": "https://breakingitaly.it/",
-  "durationSeconds": 5.13
+  "durationSeconds": 4.75
 }

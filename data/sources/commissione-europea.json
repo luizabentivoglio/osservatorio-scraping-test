@@ -4,7 +4,7 @@
   "sourceId": "commissione-europea",
   "originUrl": "https://commission.europa.eu/news-and-media_en",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-21T09:43:50.577343Z",
+  "collectedAt": "2026-12-21T19:58:55.868466Z",
   "status": "blocked",
   "diagnosticCode": "rate_limited",
   "method": "html",
@@ -21,12 +21,131 @@
     },
     {
       "url": "https://commission.europa.eu/news-and-media/highlighted-news_en",
+      "status": 200
+    },
+    {
+      "url": "https://commission.europa.eu/news-and-media/news_en",
+      "status": 200
+    },
+    {
+      "url": "https://commission.europa.eu/news-and-media/visual-stories_en",
       "status": 429
     }
   ],
   "message": "HTTP 429: accesso limitato dalla fonte",
-  "candidateSamples": [],
+  "candidateSamples": [
+    {
+      "url": "https://commission.europa.eu/news-and-media/news_en",
+      "title": "News from Commission Departments",
+      "h1": "News",
+      "dates": [
+        {
+          "tag": "div",
+          "class": [
+            "js-form-item",
+            "form-item",
+            "js-form-type-select",
+            "form-item-oe-news-publication-date-op",
+            "js-form-item-oe-news-publication-date-op",
+            "ecl-form-group",
+            "ecl-form-group--select",
+            "ecl-u-mv-m"
+          ],
+          "text": "Publication date Select After Before In between Toggle dropdown",
+          "datetime": null
+        },
+        {
+          "tag": "div",
+          "class": [
+            "js-form-item",
+            "form-item",
+            "js-form-type-date",
+            "form-item-oe-news-publication-date-first-date-wrapper-oe-news-publication-date-first-date-date",
+            "js-form-item-oe-news-publication-date-first-date-wrapper-oe-news-publication-date-first-date-date",
+            "ecl-form-group",
+            "ecl-u-mv-m"
+          ],
+          "text": "Date",
+          "datetime": null
+        },
+        {
+          "tag": "div",
+          "class": [
+            "ecl-datepicker",
+            "ecl-datepicker--m"
+          ],
+          "text": "",
+          "datetime": null
+        },
+        {
+          "tag": "div",
+          "class": [
+            "js-form-item",
+            "form-item",
+            "js-form-type-date",
+            "form-item-oe-news-publication-date-second-date-wrapper-oe-news-publication-date-second-date-date",
+            "js-form-item-oe-news-publication-date-second-date-wrapper-oe-news-publication-date-second-date-date",
+            "ecl-form-group",
+            "ecl-u-mv-m"
+          ],
+          "text": "End Date",
+          "datetime": null
+        },
+        {
+          "tag": "div",
+          "class": [
+            "ecl-datepicker",
+            "ecl-datepicker--m"
+          ],
+          "text": "",
+          "datetime": null
+        },
+        {
+          "tag": "time",
+          "class": [],
+          "text": "21 December 2026",
+          "datetime": "2026-12-21T12:00:00Z"
+        },
+        {
+          "tag": "time",
+          "class": [],
+          "text": "21 December 2026",
+          "datetime": "2026-12-21T12:00:00Z"
+        },
+        {
+          "tag": "time",
+          "class": [],
+          "text": "21 December 2026",
+          "datetime": "2026-12-21T12:00:00Z"
+        },
+        {
+          "tag": "time",
+          "class": [],
+          "text": "21 December 2026",
+          "datetime": "2026-12-21T12:00:00Z"
+        },
+        {
+          "tag": "time",
+          "class": [],
+          "text": "21 December 2026",
+          "datetime": "2026-12-21T12:00:00Z"
+        },
+        {
+          "tag": "time",
+          "class": [],
+          "text": "20 December 2026",
+          "datetime": "2026-12-20T12:00:00Z"
+        },
+        {
+          "tag": "time",
+          "class": [],
+          "text": "18 December 2026",
+          "datetime": "2026-12-18T12:00:00Z"
+        }
+      ]
+    }
+  ],
   "httpStatus": 429,
-  "failedUrl": "https://commission.europa.eu/news-and-media/highlighted-news_en",
-  "durationSeconds": 1.48
+  "failedUrl": "https://commission.europa.eu/news-and-media/visual-stories_en",
+  "durationSeconds": 2.12
 }
