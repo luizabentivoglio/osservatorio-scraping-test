@@ -4,93 +4,20 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-22T03:32:29.356147Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "trafilatura",
+  "collectedAt": "2026-12-22T14:40:09.334572Z",
+  "status": "error",
+  "diagnosticCode": "http_error",
+  "method": "html",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "Insularità, audizione Agenas – Martedì alle 8.45 diretta webtv",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65159",
-      "excerpt": "Martedì 22 dicembre, alle ore 8.45, presso l’aula del III piano di Palazzo San Macuto, la Commiss...",
-      "publishedAt": "2026-12-21T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Audizione su cristiani oggetto di persecuzioni - Martedì alle 13.45 diretta webtv",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65158",
-      "excerpt": "Martedì 22 dicembre, la Commissione Esteri, nell’ambito dell’esame della Relazione sulle inizia...",
-      "publishedAt": "2026-12-21T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Nomina presidente Autorità portuale Sicilia orientale, audizione La Rocca - Martedì alle 13.45 diretta webtv",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65157",
-      "excerpt": "Martedì 22 dicembre, alle ore 13.45, la Commissione Trasporti svolge l'audizione dell'ingegnere Mar...",
-      "publishedAt": "2026-12-21T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Legge di bilancio, votata la fiducia",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65152",
-      "excerpt": "La Camera è convocata martedì 22 dicembre alle ore 9. Nella seduta di lunedì 21 dicembre la Ca...",
-      "publishedAt": "2026-12-21T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Audizioni su codice protezione civile - Martedì alle 9.15 diretta webtv",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65137",
-      "excerpt": "La Commissione Ambiente svolge le seguenti audizioni nell’ambito dell’esame dello schema di dec...",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Audizione inclusione persone sorde e su codice disabilità - Martedì diretta webtv",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65135",
-      "excerpt": "Lunedì 21 dicembre alle 16, la Commissione Affari sociali ha svolto l'audizione di rappresentanti...",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "dateEvidence": "html:publication-label"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://comunicazione.camera.it/robots.txt",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65159",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65158",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65157",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65152",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65137",
-      "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65135",
-      "status": 200
+      "status": 503
     }
   ],
-  "message": "6 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [],
-  "candidateCount": 12,
-  "datedCount": 6,
-  "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
-  "durationSeconds": 4.17
+  "message": "HTTP 503",
+  "httpStatus": 503,
+  "failedUrl": "https://comunicazione.camera.it/robots.txt",
+  "durationSeconds": 0.75
 }

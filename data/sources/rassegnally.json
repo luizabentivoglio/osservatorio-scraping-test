@@ -4,20 +4,100 @@
   "sourceId": "rassegnally",
   "originUrl": "https://rassegnally.substack.com/",
   "configuredFeedUrl": "https://rassegnally.substack.com/feed",
-  "collectedAt": "2026-12-22T03:33:31.223962Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
+  "collectedAt": "2026-12-22T14:41:06.812955Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://rassegnally.substack.com/feed",
+  "items": [
+    {
+      "title": "Comunque, la Camera vota la fiducia sulla legge di Bilancio",
+      "url": "https://rassegnally.substack.com/p/comunque-la-camera-vota-la-fiducia",
+      "excerpt": "È una delle 2 notizie di oggi",
+      "publishedAt": "2026-12-21T17:44:10Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Le armi all’Ucraina spiegate con i cuscini",
+      "url": "https://rassegnally.substack.com/p/le-armi-allucraina-spiegate-con-i",
+      "excerpt": "Il 31 dicembre scade l’autorizzazione a mandare armi a Kiev. Ma di cosa stanno discutendo esattamente Conte e Schlein da una parte e Meloni e Salvini dall’altra?",
+      "publishedAt": "2026-12-21T06:10:32Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Comunque, la nuova legge sugli Epstein file è entrata in vigore senza la firma di Trump",
+      "url": "https://rassegnally.substack.com/p/comunque-la-nuova-legge-sugli-epstein",
+      "excerpt": "È una delle 2 notizie di oggi",
+      "publishedAt": "2026-12-18T18:22:58Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Comunque, la Camera americana ha ribaltato il veto di Trump sui file di Epstein",
+      "url": "https://rassegnally.substack.com/p/comunque-la-camera-americana-ha-ribaltato",
+      "excerpt": "È una delle 2 notizie di oggi",
+      "publishedAt": "2026-12-17T18:18:11Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Comunque, il G20 si è chiuso senza mai nominare l'Ucraina",
+      "url": "https://rassegnally.substack.com/p/comunque-il-g20-si-e-chiuso-senza",
+      "excerpt": "È una delle 2 notizie di oggi",
+      "publishedAt": "2026-12-16T17:32:28Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Comunque, il Parlamento europeo ha votato per ammorbidire lo stop alle auto a benzina e diesel dal 2035",
+      "url": "https://rassegnally.substack.com/p/comunque-il-parlamento-europeo-ha",
+      "excerpt": "È una delle 2 notizie di oggi",
+      "publishedAt": "2026-12-15T17:56:34Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Comunque, al G20 Meloni ha risposto a Putin sull'Ucraina",
+      "url": "https://rassegnally.substack.com/p/comunque-al-g20-meloni-ha-risposto",
+      "excerpt": "È una delle 4 notizie di oggi",
+      "publishedAt": "2026-12-14T19:20:42Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "L’Euro digitale, spiegato dall’inizio",
+      "url": "https://rassegnally.substack.com/p/leuro-digitale-spiegato-dallinizio",
+      "excerpt": "Ma prima: di chi sono i soldi che abbiamo in banca? E cosa succede quando paghiamo un caffè con la carta?",
+      "publishedAt": "2026-12-14T06:10:30Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Comunque, Israele ha un governo senza Netanyahu",
+      "url": "https://rassegnally.substack.com/p/comunque-israele-ha-un-governo-senza",
+      "excerpt": "È una delle 2 notizie di oggi",
+      "publishedAt": "2026-12-11T18:00:41Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Comunque, Israele sta votando la fiducia al governo Eisenkot",
+      "url": "https://rassegnally.substack.com/p/comunque-israele-sta-votando-la-fiducia",
+      "excerpt": "È una delle 2 notizie di oggi",
+      "publishedAt": "2026-12-10T17:34:40Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Comunque, per la prima volta dal 1945 l’estrema destra guida un Land tedesco",
+      "url": "https://rassegnally.substack.com/p/comunque-per-la-prima-volta-dal-1945",
+      "excerpt": "È una delle 3 notizie di oggi",
+      "publishedAt": "2026-12-09T18:03:17Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
   "attempts": [
     {
       "url": "https://rassegnally.substack.com/robots.txt",
-      "status": 403
+      "status": 200
+    },
+    {
+      "url": "https://rassegnally.substack.com/feed",
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://rassegnally.substack.com/robots.txt",
-  "durationSeconds": 0.06
+  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+  "durationSeconds": 0.55
 }

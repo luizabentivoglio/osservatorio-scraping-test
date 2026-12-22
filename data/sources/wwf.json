@@ -4,12 +4,19 @@
   "sourceId": "wwf",
   "originUrl": "https://www.wwf.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-22T03:33:38.135759Z",
+  "collectedAt": "2026-12-22T14:41:13.741178Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Oasi WWF, il bilancio 2026 della lotta ai crimini di natura",
+      "url": "https://www.wwf.it/pandanews/animali/oasi-wwf-crimini-di-natura/",
+      "excerpt": "I CRAS rappresentano un presidio fondamentale per la tutela della biodiversità, offrendo cure e riabilitazione agli animali in difficoltà",
+      "publishedAt": "2026-12-22T10:25:18Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Caccia, sulla tortora dal collare il TAR Toscana dà ragione alle associazioni",
       "url": "https://www.wwf.it/pandanews/animali/caccia-toscana-tortora-dal-collare/",
@@ -44,13 +51,6 @@
       "excerpt": "Tutte e sei le specie di uccelli raffigurate sulle future banconote sono presenti nelle Oasi del WWF Italia",
       "publishedAt": "2026-12-15T14:42:00Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Il cenone del WWF per fare un regalo anche al Pianeta",
-      "url": "https://www.wwf.it/pandanews/ambiente/cenone-wwf-per-il-pianeta/",
-      "excerpt": "Sarà importante informarsi sulla provenienza del pescato, occhio alle taglie e non disdegniamo il granchio blu",
-      "publishedAt": "2026-12-14T13:49:36Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -60,6 +60,10 @@
     },
     {
       "url": "https://www.wwf.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/animali/oasi-wwf-crimini-di-natura/",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://www.wwf.it/pandanews/wwf-life/nuove-banconote-euro-la-natura-diventa-simbolo-delleuropa/",
       "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/ambiente/cenone-wwf-per-il-pianeta/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.wwf.it/",
-  "durationSeconds": 7.8
+  "durationSeconds": 9.35
 }

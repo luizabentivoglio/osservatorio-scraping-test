@@ -4,20 +4,37 @@
   "sourceId": "pillole-economia",
   "originUrl": "https://pilloledieconomia.substack.com/",
   "configuredFeedUrl": "https://pilloledieconomia.substack.com/feed",
-  "collectedAt": "2026-12-22T03:33:22.843885Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
+  "collectedAt": "2026-12-22T14:41:05.489996Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://pilloledieconomia.substack.com/feed",
+  "items": [
+    {
+      "title": "🧵 Armani cede il 15%. Ma a chi?",
+      "url": "https://pilloledieconomia.substack.com/p/armani-cede-il-15-ma-a-chi",
+      "excerpt": "Stellantis ai minimi in Borsa, la famiglia LEGO verso il controllo di Gardaland e le nuove banconote in euro.",
+      "publishedAt": "2026-12-20T07:01:58Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "🏭 Da Spotify a Volkswagen, cosa c’è dietro i tagli di personale",
+      "url": "https://pilloledieconomia.substack.com/p/da-spotify-a-volkswagen-cosa-ce-dietro",
+      "excerpt": "La fusione saltata tra Tesla e SpaceX, la mossa di Leonardo su Avio e l’ultimo rialzo della Fed.",
+      "publishedAt": "2026-12-13T07:00:58Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
   "attempts": [
     {
       "url": "https://pilloledieconomia.substack.com/robots.txt",
-      "status": 403
+      "status": 200
+    },
+    {
+      "url": "https://pilloledieconomia.substack.com/feed",
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://pilloledieconomia.substack.com/robots.txt",
-  "durationSeconds": 0.06
+  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+  "durationSeconds": 0.96
 }

@@ -4,7 +4,7 @@
   "sourceId": "partito-liberaldemocratico",
   "originUrl": "https://partitoliberaldemocratico.com/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-22T03:33:18.983193Z",
+  "collectedAt": "2026-12-22T14:40:55.790321Z",
   "status": "blocked",
   "diagnosticCode": "robots_disallowed",
   "method": "html",
@@ -19,5 +19,5 @@
   "message": "Percorso escluso da robots.txt",
   "httpStatus": null,
   "failedUrl": "https://partitoliberaldemocratico.com/",
-  "durationSeconds": 0.33
+  "durationSeconds": 0.1
 }

@@ -4,12 +4,19 @@
   "sourceId": "istituto-bruno-leoni",
   "originUrl": "https://www.brunoleoni.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-22T03:33:05.174446Z",
+  "collectedAt": "2026-12-22T14:40:41.757755Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Conti cointestati, il dietrofront",
+      "url": "https://www.brunoleoni.it/conti-cointestati-il-dietrofront/",
+      "excerpt": "La norma che libera le donne ma costa di più alle famiglie",
+      "publishedAt": "2026-12-22T09:27:07Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Idroelettrico: non è col controllo dei prezzi che si aggrediscono le rendite",
       "url": "https://www.brunoleoni.it/idroelettrico-non-e-col-controllo-dei-prezzi-che-si-aggrediscono-le-rendite/",
@@ -29,13 +36,6 @@
       "url": "https://www.brunoleoni.it/i-ricchi-finiti-al-rogo/",
       "excerpt": "Meritocrazia, diseguaglianza, invidia. Glossario dell'odio per i super ricchi",
       "publishedAt": "2026-12-18T09:22:27Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "L’ancien régime dei privilegi acquisiti",
-      "url": "https://www.brunoleoni.it/lancien-regime-dei-privilegi-acquisiti/",
-      "excerpt": "Davvero le disuguaglianze sono la cifra della nostra epoca?",
-      "publishedAt": "2026-12-18T09:19:37Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
@@ -60,11 +60,15 @@
       "status": 200
     },
     {
+      "url": "https://www.brunoleoni.it/idroelettrico-non-e-col-controllo-dei-prezzi-che-si-aggrediscono-le-rendite/",
+      "status": 200
+    },
+    {
       "url": "https://www.brunoleoni.it/la-gestione-pubblica-e-unautostrada-verso-linferno/",
       "status": 200
     },
     {
-      "url": "https://www.brunoleoni.it/idroelettrico-non-e-col-controllo-dei-prezzi-che-si-aggrediscono-le-rendite/",
+      "url": "https://www.brunoleoni.it/conti-cointestati-il-dietrofront/",
       "status": 200
     },
     {
@@ -73,10 +77,6 @@
     },
     {
       "url": "https://www.brunoleoni.it/i-ricchi-finiti-al-rogo/",
-      "status": 200
-    },
-    {
-      "url": "https://www.brunoleoni.it/lancien-regime-dei-privilegi-acquisiti/",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.brunoleoni.it/",
-  "durationSeconds": 6.53
+  "durationSeconds": 6.09
 }

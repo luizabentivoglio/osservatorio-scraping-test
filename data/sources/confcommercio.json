@@ -4,24 +4,24 @@
   "sourceId": "confcommercio",
   "originUrl": "https://www.confcommercio.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-22T03:32:36.716178Z",
+  "collectedAt": "2026-12-22T14:40:16.985359Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "Camera di Commercio del Molise, sei seggi per Confcommercio",
+      "url": "https://www.confcommercio.it/notizie/camera-commercio-molise",
+      "excerpt": "Seduta d’insediamento il 21 dicembre scorso a Campobasso. Angiolilli: “un risultato che certifica la credibilità del nostro sistema associativo, al…",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
       "title": "Federalberghi: 19 milioni di italiani in viaggio per le feste, giro d’affari da 16,2 miliardi",
       "url": "https://www.confcommercio.it/notizie/fedrealberghi-tecne",
       "excerpt": "Federalberghi-Tecnè: 19 milioni in viaggio per le feste 2026, 91% in Italia e 16,2 miliardi di giro d’affari. Pesa il carovita.",
       "publishedAt": "2026-12-18T00:00:00Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Tredicesime, a Milano più di 5,4 miliardi di euro da spendere",
-      "url": "https://www.confcommercio.it/notizie/tredicesime-milano",
-      "excerpt": "Stime del Centro Studi di Confcommercio Milano Lodi Monza Brianza: il canale preferito negli acquisti è l’online con il 34%, con i negozi di…",
-      "publishedAt": "2026-12-15T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
@@ -42,7 +42,7 @@
       "status": 200
     },
     {
-      "url": "https://www.confcommercio.it/notizie/tredicesime-milano",
+      "url": "https://www.confcommercio.it/notizie/camera-commercio-molise",
       "status": 200
     },
     {
@@ -102,5 +102,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.confcommercio.it/",
-  "durationSeconds": 4.78
+  "durationSeconds": 4.67
 }

@@ -4,7 +4,7 @@
   "sourceId": "quirinale",
   "originUrl": "https://www.quirinale.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-22T03:33:26.639710Z",
+  "collectedAt": "2026-12-22T14:41:06.447757Z",
   "status": "blocked",
   "diagnosticCode": "access_restricted",
   "method": "html",
@@ -13,136 +13,11 @@
   "attempts": [
     {
       "url": "https://www.quirinale.it/robots.txt",
-      "status": 404
-    },
-    {
-      "url": "https://www.quirinale.it/",
-      "status": 200
-    },
-    {
-      "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-cerimonia-per-scambio-auguri-fine-anno-rappresentanti-istituzioni-forze-politiche-societa-civile-2",
-      "status": 200
-    },
-    {
-      "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-concerto-natale-senato",
-      "status": 200
-    },
-    {
-      "url": "https://www.quirinale.it/it/notizie/doni-natale-presidente-mattarella-incontra-bambini-case-famiglia",
-      "status": 200
-    },
-    {
-      "url": "https://www.quirinale.it/it/notizie/mattarella-farnesina-per-xix-conferenza-ambasciatrici-ambasciatori-d-italia",
-      "status": 200
-    },
-    {
-      "url": "https://www.quirinale.it/it/notizie/mattarella-cerimonia-per-30-anni-morte-giuseppe-dossetti",
-      "status": 200
-    },
-    {
-      "url": "https://www.quirinale.it/it/notizie/nostra-repubblica-compie-ottant-anni-1",
-      "status": 200
-    },
-    {
-      "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-cerimonia-per-scambio-auguri-fine-anno-rappresentanti-istituzioni-forze-politiche-societa-civile-2",
-      "status": 200
+      "status": 403
     }
   ],
-  "message": "Browser HTTP 403",
-  "candidateSamples": [
-    {
-      "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-cerimonia-per-scambio-auguri-fine-anno-rappresentanti-istituzioni-forze-politiche-societa-civile-2",
-      "title": "Il Presidente Mattarella alla cerimonia per lo scambio di auguri di fine anno con i rappresentanti delle Istituzioni, delle forze politiche e della società civile Si è svolta al Palazzo del Quirinale la tradizionale cerimonia per lo scambio degli auguri di fine anno del Presidente della Repubblica, ",
-      "h1": "Il Presidente Mattarella alla cerimonia per lo scambio di auguri di fine anno con i rappresentanti delle Istituzioni, delle forze politiche e della so",
-      "dates": [
-        {
-          "tag": "p",
-          "class": [
-            "date-label"
-          ],
-          "text": "Palazzo del Quirinale, 21/12/2026 (II mandato)",
-          "datetime": null
-        }
-      ]
-    },
-    {
-      "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-concerto-natale-senato",
-      "title": "Roma - Il Presidente Sergio Mattarella in occasione del Concerto di Natale, eseguito dall’Orchestra “Luigi Cherubini”, dirige e racconta “Prova d’Orchestra” il M° Riccardo Muti, oggi 20 dicembre 2026.",
-      "h1": "Il Presidente Mattarella al Concerto di Natale al Senato",
-      "dates": [
-        {
-          "tag": "p",
-          "class": [
-            "date-label"
-          ],
-          "text": "Roma, 20/12/2026 (II mandato)",
-          "datetime": null
-        }
-      ]
-    },
-    {
-      "url": "https://www.quirinale.it/it/notizie/doni-natale-presidente-mattarella-incontra-bambini-case-famiglia",
-      "title": "Il Presidente Sergio Mattarella nel corso dell'incontro, in occasione delle festività natalizie, con i bambini delle Case Famiglia",
-      "h1": "\"Doni di Natale\", il Presidente Mattarella incontra i bambini delle case famiglia",
-      "dates": [
-        {
-          "tag": "p",
-          "class": [
-            "date-label"
-          ],
-          "text": "Palazzo del Quirinale, 16/12/2026 (II mandato)",
-          "datetime": null
-        }
-      ]
-    },
-    {
-      "url": "https://www.quirinale.it/it/notizie/mattarella-farnesina-per-xix-conferenza-ambasciatrici-ambasciatori-d-italia",
-      "title": "Il Presidente della Repubblica Sergio Mattarella alla XIX Conferenza delle Ambasciatrici e degli Ambasciatori d’Italia",
-      "h1": "Mattarella alla Farnesina per la XIX Conferenza delle Ambasciatrici e degli Ambasciatori d’Italia",
-      "dates": [
-        {
-          "tag": "p",
-          "class": [
-            "date-label"
-          ],
-          "text": "Roma, 15/12/2026 (II mandato)",
-          "datetime": null
-        }
-      ]
-    },
-    {
-      "url": "https://www.quirinale.it/it/notizie/mattarella-cerimonia-per-30-anni-morte-giuseppe-dossetti",
-      "title": "Il Presidente Sergio Mattarella in occasione dell'intervento alla cerimonia commemorativa nel 30° anniversario della morte di Giuseppe Dossetti",
-      "h1": "Mattarella alla cerimonia per i 30 anni dalla morte di Giuseppe Dossetti",
-      "dates": [
-        {
-          "tag": "p",
-          "class": [
-            "date-label"
-          ],
-          "text": "Roma, 15/12/2026 (II mandato)",
-          "datetime": null
-        }
-      ]
-    },
-    {
-      "url": "https://www.quirinale.it/it/notizie/nostra-repubblica-compie-ottant-anni-1",
-      "title": "I Volti della Repubblica",
-      "h1": "La nostra Repubblica compie Ottant’anni",
-      "dates": [
-        {
-          "tag": "p",
-          "class": [
-            "date-label"
-          ],
-          "text": "Roma, 24/05/2026 (II mandato)",
-          "datetime": null
-        }
-      ]
-    }
-  ],
-  "candidateCount": 11,
-  "datedCount": 0,
-  "listingUrl": "https://www.quirinale.it/",
-  "durationSeconds": 4.75
+  "message": "HTTP 403: accesso limitato dalla fonte",
+  "httpStatus": 403,
+  "failedUrl": "https://www.quirinale.it/robots.txt",
+  "durationSeconds": 0.36
 }

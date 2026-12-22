@@ -4,12 +4,26 @@
   "sourceId": "pagella-politica",
   "originUrl": "https://pagellapolitica.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-22T03:33:17.411577Z",
+  "collectedAt": "2026-12-22T14:40:53.347836Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Che fine ha fatto Elly Schlein?",
+      "url": "https://pagellapolitica.it/articoli/che-fine-ha-fatto-schlein",
+      "excerpt": "Da un mese e mezzo la segretaria del PD non fa interviste in tv, mentre tutti gli altri leader del campo largo...",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
+      "title": "Il governo Meloni ha esteso più di tutti i congedi parentali",
+      "url": "https://pagellapolitica.it/articoli/governo-meloni-congedo-parentale",
+      "excerpt": "La presidente del Consiglio ha vantato i risultati delle ultime leggi di Bilancio, anche se ancora non bastano a...",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
     {
       "title": "Le leggi di Bilancio nascono incendiarie e finiscono pompiere",
       "url": "https://pagellapolitica.it/articoli/storia-leggi-bilancio-governi",
@@ -37,20 +51,6 @@
       "excerpt": "Pur non presentando più il “maxiemendamento”, l’esecutivo ha avanzato decine di proposte di modifica della legge di...",
       "publishedAt": "2026-12-17T00:00:00Z",
       "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Sì, anche i partigiani hanno ricevuto armi dagli Alleati",
-      "url": "https://pagellapolitica.it/articoli/partigiani-armi-alleati",
-      "excerpt": "Il vicepresidente del Movimento 5 Stelle Stefano Patuanelli ha espresso dei dubbi al riguardo, ma le fonti storiche...",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Che cosa potrebbe cambiare per le auto a diesel e benzina dal 2035",
-      "url": "https://pagellapolitica.it/articoli/auto-diesel-benzina-2035",
-      "excerpt": "Il Parlamento europeo ha votato per ridurre gli obblighi sulle emissioni a carico delle case automobilistiche, ma...",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "dateEvidence": "html:post-date"
     }
   ],
   "attempts": [
@@ -60,6 +60,14 @@
     },
     {
       "url": "https://pagellapolitica.it/articoli",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/che-fine-ha-fatto-schlein",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/governo-meloni-congedo-parentale",
       "status": 200
     },
     {
@@ -77,14 +85,6 @@
     {
       "url": "https://pagellapolitica.it/articoli/emendamenti-governo-legge-di-bilancio-2027",
       "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/partigiani-armi-alleati",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/auto-diesel-benzina-2035",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 6,
   "datedCount": 6,
   "listingUrl": "https://pagellapolitica.it/articoli",
-  "durationSeconds": 5.43
+  "durationSeconds": 12.71
 }

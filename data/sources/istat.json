@@ -4,17 +4,38 @@
   "sourceId": "istat",
   "originUrl": "https://www.istat.it/",
   "configuredFeedUrl": "https://www.istat.it/feed/",
-  "collectedAt": "2026-12-22T03:33:02.470419Z",
+  "collectedAt": "2026-12-22T14:40:40.051629Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.istat.it/feed/",
   "items": [
     {
+      "title": "Prezzi alla produzione dell’industria e delle costruzioni – Novembre 2026",
+      "url": "https://www.istat.it/comunicato-stampa/prezzi-alla-produzione-dellindustria-e-delle-costruzioni-novembre-2026/",
+      "excerpt": "A novembre 2026 i prezzi alla produzione dell'industria crescono dello 0,3% su base mensile e del 15,2% in un anno. Prezzi alla produzione delle costruzioni per Edifici +0,1% su base mensile e +3,5% sull'anno",
+      "publishedAt": "2026-12-22T09:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Concorso pubblico a 54 posti di ricercatore di III livello professionale a tempo indeterminato (cod",
+      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-54-posti-di-ricercatore-di-iii-livello-professionale-a-tempo-indeterminato-cod-ric-iii-2025/",
+      "excerpt": "Online Avviso di pubblicazione esito delle prove orali su InPA – RIC-III-2025 – Area E – Aggiornamento del 21 dicembre 2026. E’ stato pubblicato sul Portale inPA l'esito delle prove orali del concorso pubblico per Ricercatore di III livello area E, sessione del 21 dicembre 2026",
+      "publishedAt": "2026-12-22T08:31:30Z",
+      "dateEvidence": "feed:published"
+    },
+    {
       "title": "Concorso pubblico a 46 posti di tecnologo di III livello professionale a tempo indeterminato (cod",
       "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
-      "excerpt": "Pubblicata la delibera di nomina componenti aggiunti esperti in informatica e nella lingua inglese Commissione esaminatrice TEC - aree A-B",
-      "publishedAt": "2026-12-21T13:45:08Z",
+      "excerpt": "Pubblicato sul Portale inPA l'esito delle prove orali del concorso pubblico per Tecnologo di III livello area G e area E, sessioni del 21 dicembre 2026",
+      "publishedAt": "2026-12-22T08:18:03Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "CIG BBB3DD1E38 – Servizio di vigilanza armata fissa sedi Istat di Roma",
+      "url": "https://www.istat.it/bando-di-gara/cig-bbb3dd1e38-avviso-di-indizione-gara-servizio-di-vigilanza-armata-fissa-da-remoto-delle-sedi-istat-situate-nel-territorio-di-roma/",
+      "excerpt": "Online la stipula del contratto",
+      "publishedAt": "2026-12-22T08:08:56Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -58,27 +79,6 @@
       "excerpt": "Nel 2024, le persone di 35 anni e più che hanno almeno un nipote (figlio/a di figlio/a) sono quasi 11 milioni 600mila, nel 1998 erano circa 11 milioni",
       "publishedAt": "2026-12-21T10:00:29Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Rilevazione sulle forze di lavoro – dati trasversali trimestrali: file per la ricerca",
-      "url": "https://www.istat.it/microdati/rilevazione-sulle-forze-di-lavoro-dati-trasversali-trimestrali-file-per-la-ricerca/",
-      "excerpt": "Disponibili i metadati del terzo trimestre 2026 e i dati trasversali 'Moduli ad Hoc' anno 2024",
-      "publishedAt": "2026-12-21T09:25:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Forze di Lavoro - dati longitudinali a 12 mesi",
-      "url": "https://www.istat.it/microdati/rilevazione-continua-sulle-forze-di-lavoro-dati-longitudinali-a-12-mesi-di-distanza/",
-      "excerpt": "Online i metadati dal 2021 al 2026",
-      "publishedAt": "2026-12-21T09:02:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Temperatura e precipitazione dei comuni capoluogo di provincia – Anno 2024 e Serie storica 2006-2024",
-      "url": "https://www.istat.it/tavole-di-dati/temperatura-e-precipitazione-dei-comuni-capoluogo-di-provincia-anno-2024-e-serie-storica-2006-2024/",
-      "excerpt": "Il Clima nelle città Capoluogo di Provincia - Temperatura e precipitazione Anno 2024 e Serie Storica 2006-2024",
-      "publishedAt": "2026-12-18T11:30:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -92,5 +92,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 3.42
+  "durationSeconds": 3.44
 }

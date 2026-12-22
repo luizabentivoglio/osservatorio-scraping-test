@@ -4,17 +4,17 @@
   "sourceId": "breaking-italy",
   "originUrl": "https://breakingitaly.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-22T03:32:28.223906Z",
+  "collectedAt": "2026-12-22T14:40:08.296902Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Sono morte diciannove persone in un naufragio a Lampedusa",
-      "url": "https://breakingitaly.it/newsletter/sono-morte-diciannove-persone-in-un-naufragio-a-lampedusa",
-      "excerpt": "Sono morte diciannove persone in un naufragio a Lampedusa",
-      "publishedAt": "2026-12-21T00:00:00Z",
+      "title": "Il campo largo ha trovato un accordo sul programma di coalizione",
+      "url": "https://breakingitaly.it/newsletter/il-campolargo-ha-trovato-un-accordo-sul-programma-di-coalizione",
+      "excerpt": "Il campo largo ha trovato un accordo sul programma di coalizione",
+      "publishedAt": "2026-12-22T00:00:00Z",
       "dateEvidence": "html:newsletter-publication"
     }
   ],
@@ -32,7 +32,7 @@
       "status": 200
     },
     {
-      "url": "https://breakingitaly.it/newsletter/sono-morte-diciannove-persone-in-un-naufragio-a-lampedusa",
+      "url": "https://breakingitaly.it/newsletter/il-campolargo-ha-trovato-un-accordo-sul-programma-di-coalizione",
       "status": 200
     },
     {
@@ -96,5 +96,5 @@
   "candidateCount": 12,
   "datedCount": 1,
   "listingUrl": "https://breakingitaly.it/",
-  "durationSeconds": 5.39
+  "durationSeconds": 5.13
 }

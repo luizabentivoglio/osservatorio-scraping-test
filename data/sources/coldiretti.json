@@ -4,24 +4,24 @@
   "sourceId": "coldiretti",
   "originUrl": "https://www.coldiretti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-22T03:32:33.532583Z",
+  "collectedAt": "2026-12-22T14:40:10.081067Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Natale: oltre 2,1 milioni di presenze in agriturismo",
-      "url": "https://www.coldiretti.it/economia/natale-oltre-21-milioni-di-presenze-in-agriturismo",
-      "excerpt": "Stima Coldiretti, Campagna Amica e Terranostra per le feste dal 24 dicembre al 6 gennaio: quasi 1 milione di pernottamenti",
-      "publishedAt": "2026-12-21T09:57:05Z",
+      "title": "Salute: Bari dice no agli ultraformulati nelle mense scolastiche",
+      "url": "https://www.coldiretti.it/economia/salute-bari-dice-no-agli-ultraformulati-nelle-mense-scolastiche",
+      "excerpt": "Dopo Roma, delibera unanime a Bari: prodotti freschi, stagionali e a km zero nelle mense di infanzia e primarie. Campagna Amica per la Salute",
+      "publishedAt": "2026-12-22T11:09:26Z",
       "dateEvidence": "meta:article:published_time"
     },
     {
-      "title": "DOP e IGP: Usa legalizzano i tarocchi Made in Italy",
-      "url": "https://www.coldiretti.it/economia/dop-e-igp-usa-legalizzano-i-tarocchi-made-in-italy",
-      "excerpt": "Coldiretti denuncia il Farm Bill Usa sulle denominazioni DOP e IGP: il falso Made in Italy vale 120 miliardi nel mondo, 40 negli Stati Uniti",
-      "publishedAt": "2026-12-20T11:20:15Z",
+      "title": "Natale: pranzo in casa per il 96%, spesa 109 euro",
+      "url": "https://www.coldiretti.it/economia/natale-pranzo-in-casa-per-il-96-spesa-109-euro",
+      "excerpt": "Indagine Coldiretti/Ixè: 7 persone in media a tavola, panettone batte pandoro e cresce la spesa nei mercati contadini",
+      "publishedAt": "2026-12-22T09:59:02Z",
       "dateEvidence": "meta:article:published_time"
     },
     {
@@ -79,11 +79,11 @@
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/natale-oltre-21-milioni-di-presenze-in-agriturismo",
+      "url": "https://www.coldiretti.it/economia/salute-bari-dice-no-agli-ultraformulati-nelle-mense-scolastiche",
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/dop-e-igp-usa-legalizzano-i-tarocchi-made-in-italy",
+      "url": "https://www.coldiretti.it/economia/natale-pranzo-in-casa-per-il-96-spesa-109-euro",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.coldiretti.it/",
-  "durationSeconds": 11.7
+  "durationSeconds": 9.57
 }

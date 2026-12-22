@@ -4,12 +4,26 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-22T03:33:17.584006Z",
+  "collectedAt": "2026-12-22T14:40:53.559437Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.governo.it/feed/rss",
   "items": [
+    {
+      "title": "Consiglio dei Ministri n. 203",
+      "url": "https://www.governo.it/it/articolo/consiglio-dei-ministri-n-203/33346",
+      "excerpt": "Il Consiglio dei Ministri è convocato oggi, alle ore 17.30, presso la Sala del Governo (Camera dei deputati) e dalle ore 18.00 a Palazzo Chigi.",
+      "publishedAt": "2026-12-22T12:24:43Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Convocazione del Consiglio dei Ministri n. 203",
+      "url": "https://www.governo.it/it/articolo/convocazione-del-consiglio-dei-ministri-n-203/33345",
+      "excerpt": "Il Consiglio dei ministri è convocato oggi, martedì 22 dicembre 2026. Ore 17:30 - Sala del Governo (Camera dei deputati): nota di variazioni al Bilancio di previsione dello Stato per l'anno finanziario 2027 e Bilancio pluriennale per il triennio 2027-2029 (Economia e finanze). Dalle ore 18:00 - Palazzo Chigi:",
+      "publishedAt": "2026-12-22T12:24:03Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Piano Mattei, a Palazzo Chigi la settima riunione della Cabina di regia",
       "url": "https://www.governo.it/it/articolo/piano-mattei-palazzo-chigi-la-settima-riunione-della-cabina-di-regia/33343",
@@ -60,24 +74,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Il messaggio di auguri per le festività del Sottosegretario Mantovano a DIS, AISE e AISI",
-      "url": "https://www.governo.it/it/articolo/il-messaggio-di-auguri-le-festivit-del-sottosegretario-alla-presidenza-alfredo-mantovano-al",
-      "excerpt": "Il messaggio di auguri per le festività del Sottosegretario alla Presidenza, Alfredo Mantovano, al Dipartimento delle informazioni per la sicurezza (DIS), all’Agenzia informazioni e sicurezza esterna (AISE) e all’Agenzia informazioni e sicurezza interna (AISI)",
-      "publishedAt": "2026-12-18T17:20:55Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Concorso pubblico per n. 130 unità di personale non dirigenziale, a tempo pieno e indeterminato, da inquadrare nei ruoli della PCM - Dipartimento per la trasformazione digitale, nella categoria A-F1 (Portale inPA il 12 giugno 2026)",
       "url": "https://www.governo.it/it/articolo/concorso-pubblico-n-130-unit-di-personale-non-dirigenziale-tempo-pieno-e-indeterminato-da",
       "excerpt": "Concorso pubblico, per titoli ed esami, per il reclutamento di un contingente complessivo di n. 130 unità di personale non dirigenziale, a tempo pieno e indeterminato, da inquadrare nei ruoli della Presidenza del Consiglio dei ministri - Dipartimento per la trasformazione digitale, nella categoria A, posizione economic",
       "publishedAt": "2026-12-18T17:16:31Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Naufragio a Lampedusa, il cordoglio del Presidente Meloni",
-      "url": "https://www.governo.it/it/articolo/naufragio-lampedusa-il-cordoglio-del-presidente-meloni/33326",
-      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, esprime il proprio profondo cordoglio, personale e a nome del Governo, per le vittime del tragico naufragio avvenuto sugli scogli di Lampedusa. Ringrazia tutti coloro che, nonostante le condizioni meteorologiche avverse, hanno immediatamente attivato le ricerche dei dispersi",
-      "publishedAt": "2026-12-18T13:35:28Z",
       "dateEvidence": "feed:published"
     }
   ],
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.18
+  "durationSeconds": 30.23
 }
