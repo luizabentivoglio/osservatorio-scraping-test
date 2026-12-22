@@ -4,37 +4,20 @@
   "sourceId": "good-morning-italia",
   "originUrl": "https://goodmorningitalia.substack.com/",
   "configuredFeedUrl": "https://goodmorningitalia.substack.com/feed",
-  "collectedAt": "2026-12-22T14:40:36.571684Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "rss",
-  "feedUrl": "https://goodmorningitalia.substack.com/feed",
-  "items": [
-    {
-      "title": "Che settimana! #51/26",
-      "url": "https://goodmorningitalia.substack.com/p/che-settimana-5126",
-      "excerpt": "G20: Kiev non c’è nelle dichiarazioni finali | Israele tra manifestazioni e inchieste | La Bce aumenta i tassi | Il Congresso ribalta il veto di Trump sugli Epstein files | Maxi multa Ue a TikTok",
-      "publishedAt": "2026-12-18T13:02:26Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Che settimana! #50/26",
-      "url": "https://goodmorningitalia.substack.com/p/che-settimana-5026",
-      "excerpt": "Eisenkot è il nuovo premier di Israele | All’estrema destra il governatore della Sassonia-Anhalt | La Fed alza i tassi, nonostante le pressioni di Trump | Dall’Ue uno scudo commerciale contro la Cina",
-      "publishedAt": "2026-12-11T13:06:04Z",
-      "dateEvidence": "feed:published"
-    }
-  ],
+  "collectedAt": "2026-12-22T20:35:25.076065Z",
+  "status": "blocked",
+  "diagnosticCode": "access_restricted",
+  "method": "html",
+  "feedUrl": null,
+  "items": [],
   "attempts": [
     {
       "url": "https://goodmorningitalia.substack.com/robots.txt",
-      "status": 200
-    },
-    {
-      "url": "https://goodmorningitalia.substack.com/feed",
-      "status": 200
+      "status": 403
     }
   ],
-  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.77
+  "message": "HTTP 403: accesso limitato dalla fonte",
+  "httpStatus": 403,
+  "failedUrl": "https://goodmorningitalia.substack.com/robots.txt",
+  "durationSeconds": 0.07
 }

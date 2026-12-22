@@ -4,16 +4,30 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-22T14:40:53.559437Z",
+  "collectedAt": "2026-12-22T20:35:41.159856Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.governo.it/feed/rss",
   "items": [
     {
+      "title": "Riunione del CIPESS del 22 dicembre 2026",
+      "url": "https://www.governo.it/it/articolo/riunione-del-cipess-del-22-dicembre-2026/33351",
+      "excerpt": "Nella seduta odierna, il Comitato interministeriale per la programmazione economica e lo sviluppo sostenibile (CIPESS), presieduto dal Ministro per gli affari europei, il PNRR e le politiche di coesione, Tommaso Foti e con la presenza del Segretario del CIPESS, Sottosegretario di Stato alla Presidenza del Consiglio dei",
+      "publishedAt": "2026-12-22T18:08:55Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Esplosione di via dei Gordiani a Roma, il Presidente Meloni consegna le onorificenze ai soccorritori",
+      "url": "https://www.governo.it/it/articolo/esplosione-di-dei-gordiani-roma-il-presidente-meloni-consegna-le-onorificenze-ai",
+      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, ha consegnato a Palazzo Chigi le onorificenze dell’Ordine al Merito della Repubblica Italiana agli uomini e alle donne delle Forze dell’Ordine, dei Vigili del Fuoco, della Polizia Locale e della Protezione Civile di Roma Capitale e agli operatori del Centro sportivo Villa De",
+      "publishedAt": "2026-12-22T16:38:40Z",
+      "dateEvidence": "feed:published"
+    },
+    {
       "title": "Consiglio dei Ministri n. 203",
       "url": "https://www.governo.it/it/articolo/consiglio-dei-ministri-n-203/33346",
-      "excerpt": "Il Consiglio dei Ministri è convocato oggi, alle ore 17.30, presso la Sala del Governo (Camera dei deputati) e dalle ore 18.00 a Palazzo Chigi.",
+      "excerpt": "Si è svolta, a Palazzo Chigi, la riunione del Consiglio dei Ministri, iniziata presso la Sala del Governo della Camera dei deputati.",
       "publishedAt": "2026-12-22T12:24:43Z",
       "dateEvidence": "feed:published"
     },
@@ -65,20 +79,6 @@
       "excerpt": "Si è svolta oggi a Palermo, nel quartiere Borgo Nuovo, la cerimonia di riapertura dell’aula liturgica della Chiesa di San Paolo Apostolo, chiusa al culto da circa 25 anni. Vi hanno preso parte il Sottosegretrario Mantovano, i Ministri Bernini e Abodi e il Commissario straordinario Ciciliano.",
       "publishedAt": "2026-12-19T09:23:42Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Concorso per 130 unità di personale non dirigenziale a tempo indeterminato nei ruoli del Dipartimento della Protezione civile della PCM, di cui 90 unità nell’Area dei funzionari e 40 nell’Area degli assistenti (Portale inPA 30 dicembre 2025)",
-      "url": "https://www.governo.it/it/articolo/concorso-130-unit-di-personale-non-dirigenziale-tempo-indeterminato-nei-ruoli-del",
-      "excerpt": "Concorso pubblico, per titoli ed esami, per il reclutamento di un contingente complessivo di n. 130 unità di personale non dirigenziale a tempo indeterminato da inquadrare nei ruoli del Dipartimento della Protezione civile della Presidenza del Consiglio dei ministri, di cui n. 90 unità nell’Area dei funzionari e n. 40 ",
-      "publishedAt": "2026-12-18T17:21:56Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Concorso pubblico per n. 130 unità di personale non dirigenziale, a tempo pieno e indeterminato, da inquadrare nei ruoli della PCM - Dipartimento per la trasformazione digitale, nella categoria A-F1 (Portale inPA il 12 giugno 2026)",
-      "url": "https://www.governo.it/it/articolo/concorso-pubblico-n-130-unit-di-personale-non-dirigenziale-tempo-pieno-e-indeterminato-da",
-      "excerpt": "Concorso pubblico, per titoli ed esami, per il reclutamento di un contingente complessivo di n. 130 unità di personale non dirigenziale, a tempo pieno e indeterminato, da inquadrare nei ruoli della Presidenza del Consiglio dei ministri - Dipartimento per la trasformazione digitale, nella categoria A, posizione economic",
-      "publishedAt": "2026-12-18T17:16:31Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.23
+  "durationSeconds": 30.13
 }

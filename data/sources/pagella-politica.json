@@ -4,12 +4,26 @@
   "sourceId": "pagella-politica",
   "originUrl": "https://pagellapolitica.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-22T14:40:53.347836Z",
+  "collectedAt": "2026-12-22T20:35:40.397723Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "No, la ricchezza in Italia non è concentrata come nella Francia dell’Ancien Régime",
+      "url": "https://pagellapolitica.it/articoli/ricchezza-italia-ancien-regime",
+      "excerpt": "Lo sostiene Sinistra Italiana, ma alla vigilia della Rivoluzione francese la quota di ricchezza in mano ai più...",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
+      "title": "Sulle armi all’Ucraina Conte è solo contro tutti",
+      "url": "https://pagellapolitica.it/articoli/armi-ucraina-conte-contro-tutti",
+      "excerpt": "Dopo l’apertura di Alleanza Verdi-Sinistra agli aiuti difensivi, il Movimento 5 Stelle è rimasto l’unico partito...",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
     {
       "title": "Che fine ha fatto Elly Schlein?",
       "url": "https://pagellapolitica.it/articoli/che-fine-ha-fatto-schlein",
@@ -37,20 +51,6 @@
       "excerpt": "Fermarne l’invio, come chiede Salvini, non significherebbe interrompere tutte le forme di sostegno italiano...",
       "publishedAt": "2026-12-17T00:00:00Z",
       "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Valditara festeggia lo stop dei tagli alla scuola che aveva deciso il suo stesso governo",
-      "url": "https://pagellapolitica.it/articoli/valditara-tagli-personale-scuola",
-      "excerpt": "Il ministro dell’Istruzione ha celebrato la cancellazione del taglio di quasi 7 mila posti del personale scolastico...",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Il governo continua a riscrivere la manovra come se niente fosse",
-      "url": "https://pagellapolitica.it/articoli/emendamenti-governo-legge-di-bilancio-2027",
-      "excerpt": "Pur non presentando più il “maxiemendamento”, l’esecutivo ha avanzato decine di proposte di modifica della legge di...",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "dateEvidence": "html:post-date"
     }
   ],
   "attempts": [
@@ -60,6 +60,14 @@
     },
     {
       "url": "https://pagellapolitica.it/articoli",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/ricchezza-italia-ancien-regime",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/armi-ucraina-conte-contro-tutti",
       "status": 200
     },
     {
@@ -77,14 +85,6 @@
     {
       "url": "https://pagellapolitica.it/articoli/italia-sostegno-ucraina",
       "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/valditara-tagli-personale-scuola",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/emendamenti-governo-legge-di-bilancio-2027",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 6,
   "datedCount": 6,
   "listingUrl": "https://pagellapolitica.it/articoli",
-  "durationSeconds": 12.71
+  "durationSeconds": 5.36
 }

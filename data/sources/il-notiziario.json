@@ -4,12 +4,118 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-22T14:40:41.085128Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
+  "collectedAt": "2026-12-22T20:35:29.206627Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://www.ilnotiziario.net/feed/",
+  "items": [
+    {
+      "title": "Milano, sequestrati droga e oltre 160mila euro: arrestato un 28enne",
+      "url": "https://www.ilnotiziario.net/milano-sequestrati-droga-e-oltre-160mila-euro-arrestato-un-28enne/",
+      "excerpt": "Milano, sequestrati droga e oltre 160mila euro: arrestato un 28enne Un ingente quantitativo di sostanze stupefacenti, oltre...",
+      "publishedAt": "2026-12-22T16:48:30Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Calcio, Andrea Donato da Cesate a campione del mondo",
+      "url": "https://www.ilnotiziario.net/calcio-andrea-donato-da-cesate-a-campione-del-mondo/",
+      "excerpt": "Calcio, Andrea Donato da Cesate a campione del mondo. “Papà, io un giorno giocherò là”. Aveva appena cinque o sei anni Andrea...",
+      "publishedAt": "2026-12-22T11:38:29Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Bovisio Masciago, fermato per controllo, aggredisce i carabinieri: addosso aveva 75 dosi di cocaina",
+      "url": "https://www.ilnotiziario.net/bovisio-masciago-fermato-per-controllo-aggredisce-i-carabinieri-addosso-aveva-75-dosi-di-cocaina/",
+      "excerpt": "A Bovisio, un controllo finisce con l’aggressione dei carabinieri e l’arresto dello spacciatore con la cocaina...",
+      "publishedAt": "2026-12-22T11:34:39Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Treni, nuova stretta sulla sicurezza in Lombardia, accordo da 21 milioni",
+      "url": "https://www.ilnotiziario.net/treni-nuova-stretta-sulla-sicurezza-in-lombardia-accordo-da-21-milioni/",
+      "excerpt": "Treni, nuova stretta sulla sicurezza in Lombardia, accordo da 21 milioni Regione Lombardia punta a rafforzare i controlli sui...",
+      "publishedAt": "2026-12-22T10:39:41Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Assalto all’alba al Postamat di San Pietro all’Olmo",
+      "url": "https://www.ilnotiziario.net/assalto-allalba-al-postamat-di-san-pietro-allolmo/",
+      "excerpt": "Assalto all’alba di oggi, martedì 22 dicembre, a San Pietro all’Olmo, frazione di Cornaredo in piazza Dubini, dove un Postamat di...",
+      "publishedAt": "2026-12-22T10:04:27Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Giocattoli e decorazioni fuori norma, a Monza sequestrati oltre 156mila articoli",
+      "url": "https://www.ilnotiziario.net/giocattoli-e-decorazioni-fuori-norma-a-monza-sequestrati-oltre-156mila-articoli/",
+      "excerpt": "Giocattoli e decorazioni fuori norma, a Monza sequestrati oltre 156mila articoli Oltre 156mila prodotti non conformi alle norme...",
+      "publishedAt": "2026-12-22T09:35:57Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Appello per il marinaio Piuri, tra i dispersi dello Smeraldo",
+      "url": "https://www.ilnotiziario.net/appello-per-il-marinaio-piuri-tra-i-dispersi-dello-smeraldo/",
+      "excerpt": "Un appello per la ricerca del marinaio Piuri, tra i dispersi del sommergibile Smeraldo. Un mistero in fondo al mare per 85 anni:...",
+      "publishedAt": "2026-12-22T08:47:01Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Arluno: si ribalta camion di polli, autostrada bloccata",
+      "url": "https://www.ilnotiziario.net/arluno-si-ribalta-camion-di-polli-autostrada-bloccata/",
+      "excerpt": "Disagi alla circolazione lungo l’autostrada A4, a seguito di un grave incidente avvenuto nel cuore della notte. Poco prima delle...",
+      "publishedAt": "2026-12-22T06:54:07Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rc Auto obbligatoria sempre: controlli incrociati per scoprire i veicoli senza, anche se fermi da anni",
+      "url": "https://www.ilnotiziario.net/rc-auto-obbligatoria-sempre-controlli-incrociati-per-scoprire-i-veicoli-senza-anche-se-fermi-da-anni/",
+      "excerpt": "Rc auto, saranno controlli incrociati trimestrali nelle banche dati a scoprire i veicoli senza e a far scattare le multe. Dal...",
+      "publishedAt": "2026-12-22T06:49:16Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Paderno Dugnano, nuove tariffe per la sosta in centro, pass giornaliero a 5 euro: i residenti pagheranno 10 euro a settimana",
+      "url": "https://www.ilnotiziario.net/paderno-dugnano-nuove-tariffe-per-la-sosta-in-centro-pass-giornaliero-a-5-euro-i-residenti-pagheranno-10-euro-a-settimana/",
+      "excerpt": "A Paderno Dugnano, novità in arrivo per la sosta in centro e per la mensa scolastica. A partire dal 1° gennaio 2027 entreranno...",
+      "publishedAt": "2026-12-21T17:06:28Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cologno Monzese, il trucco dell’arnese estensibile per svuotare la cassetta delle offerte in chiesa: arrestato",
+      "url": "https://www.ilnotiziario.net/cologno-monzese-il-trucco-dellarnese-estensibile-per-svuotare-la-cassetta-delle-offerte-in-chiesa-arrestato/",
+      "excerpt": "A Cologno Monzese, un uomo è entrato in chiesa e con il trucco dell’arnese estensibile si è messo a svuotare la cassetta...",
+      "publishedAt": "2026-12-21T16:50:11Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Garbagnate, Vigili del fuoco: 47.500€ dalla Regione",
+      "url": "https://www.ilnotiziario.net/garbagnate-vigili-del-fuoco-47-500e-dalla-regione/",
+      "excerpt": "Garbagnate, Vigili del fuoco: 47.500€ dalla Regione per il distaccamento di via Venezia. Un contributo regionale di 47.500 euro...",
+      "publishedAt": "2026-12-21T15:35:57Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Natale all’insegna del divertimento: LOG Lot Of Games Rescaldina aperto anche durante le festività",
+      "url": "https://www.ilnotiziario.net/natale-allinsegna-del-divertimento-log-lot-of-games-rescaldina-aperto-anche-durante-le-festivita/",
+      "excerpt": "Il nuovo centro divertimenti si prepara ad accogliere famiglie e gruppi di amici anche durante le vacanze natalizie. Tra le...",
+      "publishedAt": "2026-12-21T14:13:25Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Ucraina, una guerra senza uscita – Intervista allo scrittore e analista geopolitico Yari Lepre Marrani",
+      "url": "https://www.ilnotiziario.net/ucraina-guerra-intervista-yari-lepre-marrani/",
+      "excerpt": "Ucraina, guerra senza uscita, l’analisi di Lepre Marrani. Yari Lepre Marrani è uno scrittore e collaboratore di diverse...",
+      "publishedAt": "2026-12-21T09:34:41Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rescaldina, arriva la banca dati col Dna dei cani contro le deiezioni abbandonate",
+      "url": "https://www.ilnotiziario.net/rescaldina-arriva-la-banca-dati-col-dna-dei-cani-contro-le-deiezioni-abbandonate/",
+      "excerpt": "Il Dna dei cani diventa uno strumento per individuare chi lascia le deiezioni nelle aree pubbliche. Il Consiglio comunaledi...",
+      "publishedAt": "2026-12-21T08:40:10Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
   "attempts": [
     {
       "url": "https://www.ilnotiziario.net/robots.txt",
@@ -17,11 +123,9 @@
     },
     {
       "url": "https://www.ilnotiziario.net/feed/",
-      "status": 403
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://www.ilnotiziario.net/feed/",
-  "durationSeconds": 0.67
+  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+  "durationSeconds": 1.08
 }

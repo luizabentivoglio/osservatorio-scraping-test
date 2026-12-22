@@ -4,12 +4,19 @@
   "sourceId": "mef",
   "originUrl": "https://www.mef.gov.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-22T14:40:48.404520Z",
+  "collectedAt": "2026-12-22T20:35:35.652509Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Principali misure della manovra 2027",
+      "url": "https://www.mef.gov.it/focus/Principali-misure-della-manovra-2027/",
+      "excerpt": "Dal taglio delle tasse per i redditi fino a 55.000 euro al Fondo Valore nuovi nati; dalle misure per giovani e famiglie alle nuove risorse per la sanità, fino agli interventi per la casa e al sostegno a imprese e investimenti.Dal taglio delle tasse per i redditi fino a 55.000 euro al Fondo Valore nuovi nati; dalle misu",
+      "publishedAt": "2026-12-22T19:53:02Z",
+      "dateEvidence": "meta:datepublished"
+    },
     {
       "title": "Euro digitale: Giorgetti, bene intesa, passata nostra linea su zero commissioni fino a 10 euro",
       "url": "https://www.mef.gov.it/inevidenza/Euro-digitale-Giorgetti-bene-intesa-passata-nostra-linea-su-zero-commissioni-fino-a-10-euro/",
@@ -44,7 +51,7 @@
       "status": 200
     },
     {
-      "url": "https://www.mef.gov.it/focus/BTP-Valore-doppio-dal-19-al-23-ottobre/",
+      "url": "https://www.mef.gov.it/focus/Principali-misure-della-manovra-2027/",
       "status": 200
     },
     {
@@ -56,10 +63,10 @@
       "status": 200
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "2 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 11,
   "datedCount": 6,
   "listingUrl": "https://www.mef.gov.it/",
-  "durationSeconds": 4.94
+  "durationSeconds": 4.74
 }

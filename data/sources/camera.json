@@ -4,20 +4,93 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-22T14:40:09.334572Z",
-  "status": "error",
-  "diagnosticCode": "http_error",
-  "method": "html",
+  "collectedAt": "2026-12-22T20:35:00.365085Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "trafilatura",
   "feedUrl": null,
-  "items": [],
+  "items": [
+    {
+      "title": "Approvata Legge di bilancio",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65177",
+      "excerpt": "La Camera ha approvato il disegno di legge: Bilancio di previsione dello Stato per l'anno finanziari...",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "L'Europa a Montecitorio. Calendario dal 21 al 27 dicembre",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65191",
+      "excerpt": "notizia pubblicata il 22 Dicembre 2026 Le attività della Camera dei deputati in materia di Unione Europea",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Copasir, martedì alle 13.30 audizione Valensise",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65189",
+      "excerpt": "Alle 13.30, presso l'Aula del VI piano di Palazzo San Macuto, il Copasir ha svolto l'audizione, ai s...",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Insularità, audizione Agenas",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65159",
+      "excerpt": "Martedì 22 dicembre, alle ore 13, presso l’aula del III piano di Palazzo San Macuto, la Commissio...",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Audizione su cristiani oggetto di persecuzioni",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65158",
+      "excerpt": "Martedì 22 dicembre, la Commissione Esteri, nell’ambito dell’esame della Relazione sulle inizia...",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Nomina presidente Autorità portuale Sicilia orientale, audizione La Rocca",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65157",
+      "excerpt": "Martedì 22 dicembre, alle ore 13.45, la Commissione Trasporti ha svolto l'audizione dell'ingegnere...",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    }
+  ],
   "attempts": [
     {
       "url": "https://comunicazione.camera.it/robots.txt",
-      "status": 503
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65177",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65191",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65189",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65159",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65158",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65157",
+      "status": 200
     }
   ],
-  "message": "HTTP 503",
-  "httpStatus": 503,
-  "failedUrl": "https://comunicazione.camera.it/robots.txt",
-  "durationSeconds": 0.75
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
+  "candidateSamples": [],
+  "candidateCount": 12,
+  "datedCount": 6,
+  "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
+  "durationSeconds": 3.92
 }
