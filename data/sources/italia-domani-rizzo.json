@@ -4,7 +4,7 @@
   "sourceId": "italia-domani-rizzo",
   "originUrl": "https://www.italiadomanirizzo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-21T19:59:23.035510Z",
+  "collectedAt": "2026-12-22T03:33:06.092905Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -25,9 +25,9 @@
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "Campania, Italia Domani con Marco Rizzo: «Il pareggio di bilancio non basta» - Italia Domani",
-      "url": "https://www.italiadomanirizzo.it/criscuolo-italia-domani-in-campania-il-pareggio-di-bilancio/",
-      "excerpt": "Per Italia Domani di Marco Rizzo i conti in ordine della Giunta Fico non risolvono l'emergenza sanità in Campania: il coordinatore Criscuolo denuncia liste d'attesa e cure negate.",
+      "title": "Marco Rizzo contro il PD: dai cancelli della Fiat ai carri del Pride - Italia Domani",
+      "url": "https://www.italiadomanirizzo.it/marco-rizzo-contro-il-pd-dai-cancelli-della-fiat-ai-carri-de/",
+      "excerpt": "La critica di Marco Rizzo evidenzia la mutazione del Partito Democratico, sempre più lontano dalle battaglie a difesa dei lavoratori e della produzione nazionale.",
       "publishedAt": "2026-12-12T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     }
@@ -50,7 +50,7 @@
       "status": 200
     },
     {
-      "url": "https://www.italiadomanirizzo.it/criscuolo-italia-domani-in-campania-il-pareggio-di-bilancio/",
+      "url": "https://www.italiadomanirizzo.it/marco-rizzo-contro-il-pd-dai-cancelli-della-fiat-ai-carri-de/",
       "status": 200
     },
     {
@@ -195,5 +195,5 @@
   "candidateCount": 7,
   "datedCount": 3,
   "listingUrl": "https://www.italiadomanirizzo.it/",
-  "durationSeconds": 4.73
+  "durationSeconds": 8.43
 }

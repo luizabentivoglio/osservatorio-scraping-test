@@ -4,7 +4,7 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-21T19:58:52.066306Z",
+  "collectedAt": "2026-12-22T03:32:29.356147Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -32,9 +32,9 @@
       "dateEvidence": "html:publication-label"
     },
     {
-      "title": "Legge di bilancio, oggi il voto di fiducia",
+      "title": "Legge di bilancio, votata la fiducia",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65152",
-      "excerpt": "In Aula la chiama per appello nominale sulla fiducia posta dal Governo sull’approvazione, senza e...",
+      "excerpt": "La Camera è convocata martedì 22 dicembre alle ore 9. Nella seduta di lunedì 21 dicembre la Ca...",
       "publishedAt": "2026-12-21T00:00:00Z",
       "dateEvidence": "html:publication-label"
     },
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
-  "durationSeconds": 3.8
+  "durationSeconds": 4.17
 }

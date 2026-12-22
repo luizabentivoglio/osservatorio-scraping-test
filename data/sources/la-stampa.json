@@ -4,16 +4,30 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-21T19:59:25.686944Z",
+  "collectedAt": "2026-12-22T03:33:07.515220Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
     {
-      "title": "Manovra, parere favorevole del governo all’ordine del giorno della Lega sul condono",
+      "title": "Lingotti, jet e miliardi online, così l’oligarca Abramovich aiuta Putin ad aggirare le sanzioni",
+      "url": "https://www.lastampa.it/esteri/2026/12/22/news/lingotti_jet_e_miliardi_online_cosi_l_oligarca_abramovich_aiuta_putin_ad_aggirare_le_sanzioni-15834179/",
+      "excerpt": "Viaggio dentro “ A7”, la rete finanziaria ombra del miliardario. Roman nega",
+      "publishedAt": "2026-12-21T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Sulle armi a Kiev Schlein cede a Conte. L’Ucraina si deciderà alle primarie",
+      "url": "https://www.lastampa.it/politica/2026/12/21/news/sulle_armi_a_kiev_schlein_cede_a_conte_l_ucraina_si_decidera_alle_primarie-15834273/",
+      "excerpt": "Verso l’accordo finale sul programma di governo, c’è anche la “tassa per gli ultra ricchi”",
+      "publishedAt": "2026-12-21T20:57:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Manovra, il governo incassa la fiducia alla Camera con 216 sì. Domani sera il voto finale",
       "url": "https://www.lastampa.it/politica/2026/12/21/news/manovra_parere_favorevole_del_governo_all_ordine_del_giorno_della_lega_sul_condono-15834171/",
-      "excerpt": "Firmato dai deputati Bicchielli e Zinzi vuole riaprire il condono del 2003 per la regione Campania",
+      "excerpt": "Giorgetti: «Finanziarie oggi come l'arte contemporanea». Polemica sul conto per le donne",
       "publishedAt": "2026-12-21T18:24:00Z",
       "dateEvidence": "feed:published"
     },
@@ -46,9 +60,9 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Mattarella: “La strage di Lampedusa interpelli le coscienze di tutti”",
+      "title": "Mattarella: “Lampedusa interpella tutti. Si limiti il linguaggio dell’odio”",
       "url": "https://www.lastampa.it/cronaca/2026/12/21/news/mattarella_la_strage_di_lampedusa_interpelli_le_coscienze_di_tutti-15833958/",
-      "excerpt": "I punti chiave del discorso del Capo dello Stato in occasione dello scambio di auguri al Quirinale in presenza di tutte le alte cariche. «L’informazione sia sempre determinata da pluralismo e verità. Servono misure di adeguamento al Media Freedom Act»",
+      "excerpt": "Il discorso del presidente per lo scambio di auguri con le alte cariche al Quirinale: «Non si archivi la strage di migranti con noncuranza, umanità limite invalicabile»",
       "publishedAt": "2026-12-21T15:32:00Z",
       "dateEvidence": "feed:published"
     },
@@ -67,24 +81,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Scossone al Mic, Giuli rimuove la capo di gabinetto Gemignani: scontro sull'utilizzo dell'auto blu",
-      "url": "https://www.lastampa.it/politica/2026/12/21/news/scossone_al_mic_giuli_rimuove_la_capo_di_gabinetto_gemignani_scontro_sull_utilizzo_dell_auto_blu-15833886/",
-      "excerpt": "Terzo momento di frizione dall'insediamento del ministro al posto di Gennaro Sangiuliano, avvenuto il 6 settembre 2024",
-      "publishedAt": "2026-12-21T14:08:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Papa Leone ha incontrato il campione Kimi Antonelli",
       "url": "https://www.lastampa.it/cronaca/2026/12/21/news/papa_leone_ha_incontrato_kimi_antonelli-15833877/",
       "excerpt": "L’atleta era accompagnato dai genitori e dalla sorella: ha portato in dono un casco integrale con la sua firma. Il giovane si è poi recato a Palazzo Chigi, dove è stato ricevuto da Giorgia Meloni",
       "publishedAt": "2026-12-21T13:59:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Caso Elkann, perizia sui quadri sequestrati: nel mirino gli originali trasferiti in Svizzera",
-      "url": "https://www.lastampa.it/torino/2026/12/21/news/elkann_perizia_quadri_sequestrati_originali_trasferiti_in_svizzera-15833845/",
-      "excerpt": "Così gli inquirenti vogliono “datare\" l’eventuale copia dei tre capolavori oggetto dell'indagine",
-      "publishedAt": "2026-12-21T13:16:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -116,13 +116,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "È morto Carlo Scognamiglio, ex presidente del Senato e ministro della Difesa: aveva 82 anni",
-      "url": "https://www.lastampa.it/politica/2026/12/21/news/morto_carlo_scognamiglio_d_alema-15833769/",
-      "excerpt": "Eletto a Palazzo Madama nel 1992, nel 1994 conquistò la presidenza del Senato per un solo voto, superando Giovanni Spadolini. Fu ministro della Difesa nel primo governo D’Alema",
-      "publishedAt": "2026-12-21T10:57:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Dall’altare in fiamme a Medjugorje alle gambe spezzate al Crocifisso: tre chiese profanate al giorno/ Video",
       "url": "https://www.lastampa.it/cronaca/2026/12/21/news/dall_altare_in_fiamme_a_medjugorje_alle_gambe_spezzate_al_crocifisso_tre_chiese_profanate_al_giorno-15833766/",
       "excerpt": "Don Di Giacomo: «Molti parroci non denunciano perché i casi vengono derubricati a danni di live entità economica»",
@@ -134,13 +127,6 @@
       "url": "https://www.lastampa.it/esteri/2026/12/21/news/nuovo_allarme_nel_mediterraneo_sessanta_migranti_in_difficolta_al_largo_della_libia-15833751/",
       "excerpt": "Alarm Phone: «Ci sono venti forti, hanno bisogno di soccorso». L’Ue: urgente intensificare gli accordi con paesi partner",
       "publishedAt": "2026-12-21T09:59:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Anziano cade con la badante nel vano del montacarichi: lui muore, lei è grave al Cto",
-      "url": "https://www.lastampa.it/vercelli/2026/12/21/news/cto_badante_morto_anziano_pensionato_incidente_natale_ospedale-15833747/",
-      "excerpt": "La tragedia in una palazzina di corso Vercelli a Cigliano",
-      "publishedAt": "2026-12-21T09:50:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -169,20 +155,6 @@
       "url": "https://www.lastampa.it/energie/2026/12/21/news/jeremy_rifkinl_era_del_fossile_sara_finita_in_tre_anni_i_colossi_dell_ai_destinati_a_crollare-15833722/",
       "excerpt": "Lo studioso: dobbiamo imparare ad adattarci alla natura anziché pretendere di adattarla a noi",
       "publishedAt": "2026-12-21T09:15:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il nuovo farmaco contro il tumore al pancreas arriva in Piemonte: quali sono i 13 centri autorizzati",
-      "url": "https://www.lastampa.it/torino/2026/12/21/news/tumore_pancreas_sopravvivenza_nuovo_farmaco_piemonte-15833717/",
-      "excerpt": "Il Daraxonrasib apre nuove prospettive nel trattamento del tumore metastatico",
-      "publishedAt": "2026-12-21T09:09:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Stipendi, da luglio stop ai conti cointestati: arriva la stretta contro la violenza economica",
-      "url": "https://www.lastampa.it/economia/2026/12/21/news/stipendi_da_luglio_stop_ai_conti_cointestati_arriva_la_stretta_contro_la_violenza_economica-15833686/",
-      "excerpt": "Il via è previsto tra pochi mesi: a luglio 2027 e per chi non si adegua ci saranno sanzioni",
-      "publishedAt": "2026-12-21T08:28:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -221,13 +193,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Perché il Giappone riconverte la sua industria civile in bellica",
-      "url": "https://www.lastampa.it/esteri/2026/12/21/news/giappone_armi_usa_guerra_pace_auto-15833645/",
-      "excerpt": "L’ultimo tassello della strategia è la filiera per la produzione di massa di droni che sta nascendo nella prefettura di Aichi, cuore dell’automotive nipponico",
-      "publishedAt": "2026-12-21T07:31:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Neve sulle montagne torinesi, fino a 50 centimetri sulle piste per Natale Foto",
       "url": "https://www.lastampa.it/torino/2026/12/21/news/neve_montagne_torinesi_vacanze_natale-15833611/",
       "excerpt": "Dopo l’ottimo avvio di stagione all’Immacolata proseguono le nevicate",
@@ -242,13 +207,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Open Ai ritira un modello sperimentale: “Gli agenti pensavano a sposarsi tra loro”",
-      "url": "https://www.lastampa.it/esteri/2026/12/21/news/open_ai_intelligenza_artificiale_sam_altman-15833576/",
-      "excerpt": "Fermato un prototipo sperimentale che componeva canzoni, scriveva poesie e addestrava un nuovo piccolo modello definendolo come la propria figlia",
-      "publishedAt": "2026-12-21T06:07:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Carolina Capria: “Amo lavorare con le amiche. Anche così il femminismo è pratica quotidiana”",
       "url": "https://www.lastampa.it/plus/rubriche/donne-che-vorrei-come-amiche/2026/12/21/news/carolina_capria_intervista_storia_libro_einaudi-15833406/",
       "excerpt": "A gennaio il nuovo saggio pubblicato con Einaudi sulla vittimizzazione secondaria e su You Tube le “chiacchiere pop” per ragazze con Mariella Martucci e Silvia Grasso",
@@ -256,38 +214,80 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "La piazza di Bibi, l’offensiva di Gadi",
-      "url": "https://www.lastampa.it/esteri/2026/12/21/news/israele-netanyahu-eisenkot-proteste-destra-scontro-politica-15833487/",
-      "excerpt": "Sulla sfida di un Paese lacerato pesa l’ombra della violenza politica. L’ex premier vuol far cadere il governo prima che si rafforzi a Washington",
-      "publishedAt": "2026-12-21T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Multe all’estero, ecco le nuove sanzioni nel mirino: cosa si rischia",
-      "url": "https://www.lastampa.it/tuttosoldi/2026/12/21/news/multe_estero_nuove_sanzioni_mirino_rischi-15833456/",
-      "excerpt": "Stretta sulle infrazioni oltre i confini nazionali: passano da 8 a 18 quelle perseguibili tra i Paesi dell’Ue e ignorarle costerà caro. Nuovo stop agli aumenti sulle sanzioni stradali in Italia: non saranno adeguati all’inflazione fino al 31 dicembre 2027",
-      "publishedAt": "2026-12-21T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Silvana Moscatelli, l’assessora non vedente che legge il bilancio a memoria: “Non mi arrendo mai”",
-      "url": "https://www.lastampa.it/novara/2026/12/20/news/novara_silvana_moscatelli_assessore_al_bilancio_cieca_giunta_canelli-15833388/",
-      "excerpt": "Dal 2010 è completamente cieca ma non ha mai smesso di lavorare per l’Amministrazione comunale e la città. Oggi presenta il suo 21° documento contabile",
-      "publishedAt": "2026-12-21T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Valentina, una vita in biblioteca: “A 17 anni ho letto quattromila libri, fa crescere come persona”",
-      "url": "https://www.lastampa.it/cronaca/2026/12/21/news/valentina_vita_biblioteca_a_17_anni_ho_letto_quattromila_libri-15833512/",
-      "excerpt": "Rovigo, da piccola si è appassionata a «Il maestro e Margherita»",
-      "publishedAt": "2026-12-21T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Bambini con la schiena piegata: la missione in Tanzania del chirurgo torinese Massimo Girardo",
       "url": "https://www.lastampa.it/torino/rubriche/un-mondo-di-salute/2026/12/21/news/missione_tanzania_chirurgo_torinese_massimo_girardo-15833043/",
       "excerpt": "La storia di uno dei medici che ha chiesto un permesso per poter lavorare dove serve il nostro aiuto",
       "publishedAt": "2026-12-21T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "A Natale siamo tutti più soli, viva gli analisti che non vanno in ferie",
+      "url": "https://www.lastampa.it/cultura/2026/12/21/news/a_natale_siamo_tutti_piu_soli_viva_gli_analisti_che_non_vanno_in_ferie-15833409/",
+      "excerpt": "Le storie e le ragioni delle nostre sofferenze sono incredibilmente simili",
+      "publishedAt": "2026-12-21T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dal supplì di Ozpetek alla fettina panata di Albanese: il cibo nei nuovi film da vedere a Natale",
+      "url": "https://www.lastampa.it/sapore/2026/12/21/news/cinema_cibo_nuovi_film_natale_ozpetek_albanese-15829827/",
+      "excerpt": "I piatti raccontano i personaggi, creano legami, accorciano le distanze e diventano protagonisti di scene memorabili. Un viaggio tra grande schermo e gastronomia",
+      "publishedAt": "2026-12-21T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il Natale a sedici anni con il regalo più bello di un tempo tutto nostro",
+      "url": "https://www.lastampa.it/speciale/cultura/fuoriclasse/2026/12/21/news/il_natale_a_sedici_anni_con_il_regalo_piu_bello_di_un_tempo_tutto_nostro-15833517/",
+      "excerpt": "Domani con La Stampa l’inserto «Fuoriclasse»",
+      "publishedAt": "2026-12-21T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Delrio: “Cattolici sono per la legittima difesa di Kiev, Ppe sui migranti abbia spirito cristiano”",
+      "url": "https://www.lastampa.it/politica/2026/12/21/news/delrio_cattolici_legittima_difesa_kiev_ppe_migranti_spirito_cristiano-15833453/",
+      "excerpt": "Il senatore Pd dopo l’appello di monsignor Savino all’impegno politico: «La linea Conte sulle armi ci isolerebbe in Ue»",
+      "publishedAt": "2026-12-21T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Gli eterni veleni della Val Bormida. Dall’Acna all’inceneritore e ora l’incubo delle scorie nucleari",
+      "url": "https://www.lastampa.it/savona/2026/12/21/news/gli_eterni_veleni_della_val_bormida_dall_acna_all_inceneritore_e_ora_l_incubo_delle_scorie_nucleari-15833491/",
+      "excerpt": "A Cengio si ipotizza anche un deposito di rifiuti radioattivi",
+      "publishedAt": "2026-12-21T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Maestre d’asilo arrestate, il procuratore: “Non tollereremo mai violenze contro gli indifesi”",
+      "url": "https://www.lastampa.it/cuneo/2026/12/21/news/maestre_d_asilo_arrestate_a_fossano-15833476/",
+      "excerpt": "La Procura di Cuneo ha deciso si fermare quanto stava accadendo nel micronido «Biribimbi» di Fossano visionando le immagini delle telecamere nascoste che, da settimane, tenevano d’occhio il comportamento delle operatrici: “Non belle immagini da vedere. Se siamo intervenuti è per la necessità di proteggere i bambini”",
+      "publishedAt": "2026-12-20T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "De Laurentiis attacca i giocatori su X, show su Dazn con Leotta: “Allegri resta”, scontro con Ferrara",
+      "url": "https://www.lastampa.it/sport/2026/12/21/news/napoli_atalanta_allegri_de_laurentiis_dazn-15833519/",
+      "excerpt": "Dopo il 2-2 con l'Atalanta, il presidente del Napoli interviene in diretta dall'aereo: critica Lang e Marin, conferma l'allenatore e discute con l'ex azzurro",
+      "publishedAt": "2026-12-20T22:01:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Carignano, il sopravvissuto: non andavamo veloce, colpa di nebbia e buio. Rotonda invisibile",
+      "url": "https://www.lastampa.it/torino/2026/12/20/news/carignano_il_sopravvissuto_non_andavamo_veloce_rotonda_invisibile_tutta_colpa_di_nebbia_e_buio-15833509/",
+      "excerpt": "Le prime parole dopo la tragedia di uno dei due giovani rimasti feriti: Andrei Radu Rares è fuori pericolo",
+      "publishedAt": "2026-12-20T21:16:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Mara Venier e il ricordo della madre malata di Alzheimer: \"Non è stato facile per me\"",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/20/video/mara_venier_alzheimer_madre_ozpetek_intervista_film-15833234/",
+      "excerpt": "Adriana è un'attrice celebrata dal pubblico e circondata da un gruppo di amici affiatati. Mentre la sua carriera è all'apice, deve fare i conti con il progressivo declino della memoria, in un intreccio che spinge lei e chi le sta intorno a ripensare legami e verità. È il canovaccio su cui si sviluppa il nuovo film di F",
+      "publishedAt": "2026-12-20T15:44:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "\"Da te non voglio niente\": la discriminazione al bancone e le reazioni dei clienti",
+      "url": "https://www.lastampa.it/cronaca/2026/12/20/video/esperimento_sociale_milano_discriminazioni_razzismo_sessismo_omofobia_grassofobia-15833131/",
+      "excerpt": "Se la discriminazione colpisce un’altra persona, quanto ci riguarda? Al Nespresso Flagship Store & Bar di piazza Cordusio, a Milano, quattro interpreti mettono in scena episodi di razzismo, sessismo, omofobia e grassofobia davanti a clienti ignari della finzione. Le loro reazioni spontanee sono al centro di Fuori Luogo",
+      "publishedAt": "2026-12-20T12:24:00Z",
       "dateEvidence": "feed:published"
     }
   ],
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.68
+  "durationSeconds": 0.94
 }

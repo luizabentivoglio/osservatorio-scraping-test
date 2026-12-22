@@ -4,19 +4,12 @@
   "sourceId": "comune-bollate",
   "originUrl": "https://comune.bollate.mi.it/it/news",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-21T19:58:57.987489Z",
+  "collectedAt": "2026-12-22T03:32:34.770722Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
-    {
-      "title": "Convocazione Consiglio comunale",
-      "url": "https://comune.bollate.mi.it/it/news/convocazione-consiglio-comunale-2090449-2097809",
-      "excerpt": "Sito ufficiale Comune di Bollate",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "dateEvidence": "html:news-date-label"
-    },
     {
       "title": "Le luci raccontano: il Natale diventa una fiaba da scoprire in città",
       "url": "https://comune.bollate.mi.it/it/news/le-luci-raccontano-il-natale-diventa-una-fiaba-da-scoprire-in-citta",
@@ -56,10 +49,6 @@
       "status": 200
     },
     {
-      "url": "https://comune.bollate.mi.it/it/news/convocazione-consiglio-comunale-2090449-2097809",
-      "status": 200
-    },
-    {
       "url": "https://comune.bollate.mi.it/it/news/le-luci-raccontano-il-natale-diventa-una-fiaba-da-scoprire-in-citta",
       "status": 200
     },
@@ -78,12 +67,16 @@
     {
       "url": "https://comune.bollate.mi.it/it/news/polizia-locale-2094902",
       "status": 200
+    },
+    {
+      "url": "https://comune.bollate.mi.it/it/news/ricerca-personale",
+      "status": 200
     }
   ],
-  "message": "5 notizie recenti con data verificata; copertura parziale.",
+  "message": "4 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comune.bollate.mi.it/it/news",
-  "durationSeconds": 3.96
+  "durationSeconds": 4.94
 }

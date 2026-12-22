@@ -4,38 +4,52 @@
   "sourceId": "il-post",
   "originUrl": "https://www.ilpost.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-21T19:59:22.154628Z",
+  "collectedAt": "2026-12-22T03:33:03.953782Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "L’Italia continua a tenersi buone entrambe le Libie",
-      "url": "https://www.ilpost.it/2026/12/21/diplomazia-italia-libia-sbarchi/?homepagePosition=0",
-      "excerpt": "In nemmeno un mese il governo italiano ha ricevuto i rappresentanti delle due fazioni, che sanno come ricordargli perché sono utili",
-      "publishedAt": "2026-12-21T16:43:51Z",
+      "title": "Il campo largo ha infine trovato un accordo sul programma",
+      "url": "https://www.ilpost.it/2026/12/22/campo-largo-accordo-programma-elezioni-politiche-2027/?homepagePosition=0",
+      "excerpt": "Dopo settimane di confronti e tensioni, il centrosinistra ha concordato una formula vaga sul sostegno all'Ucraina",
+      "publishedAt": "2026-12-21T22:42:06Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Il Congresso statunitense ha approvato una legge per aumentare i controlli sulle esportazioni dei microchip, dopo il caso di Nvidia",
+      "url": "https://www.ilpost.it/2026/12/21/congresso-stati-uniti-legge-restrizioni-esportazioni-microchip-nvidia/?bitPosition=1",
+      "excerpt": "Il Congresso statunitense ha approvato una legge per aumentare i controlli sulle esportazioni dei microchip, dopo il caso di Nvidia La Camera statunitense ha approvato all’unanimità una legge che aumenta i controlli sulle esportazioni dei microchip prodotti negli Stati Uniti. Il provvedimento è già stato approvato anch",
+      "publishedAt": "2026-12-21T21:55:17Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "La Camera ha approvato la fiducia sulla legge di bilancio",
+      "url": "https://www.ilpost.it/2026/12/21/camera-approva-questione-fiducia-legge-bilancio/?bitPosition=2",
+      "excerpt": "La Camera ha approvato la fiducia sulla legge di bilancio La Camera ha approvato la questione di fiducia posta dal governo sulla legge di bilancio con 216 voti a favore, 134 voti contrari e quattro astenuti. La questione di fiducia serve in questi casi ad accelerare l’approvazione della legge, dato che impedisce di far",
+      "publishedAt": "2026-12-21T19:00:41Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "Israele ha nominato per la prima volta un ambasciatore in Marocco",
-      "url": "https://www.ilpost.it/2026/12/21/israele-ambasciatore-marocco-prima-volta/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/21/israele-ambasciatore-marocco-prima-volta/?bitPosition=3",
       "excerpt": "Israele ha nominato per la prima volta un ambasciatore in Marocco Per la prima volta dalla sua fondazione nel 1948, Israele ha nominato un ambasciatore in Marocco. La decisione arriva una settimana dopo che il Marocco aveva a sua volta nominato un ambasciatore in Israele. È una delle prime scelte di politica estera da ",
       "publishedAt": "2026-12-21T15:06:47Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "È morto a 86 anni l’attore statunitense Lance Henriksen, che recitò in “Terminator” e “Aliens”",
-      "url": "https://www.ilpost.it/2026/12/21/morto-lance-henriksen/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/21/morto-lance-henriksen/?bitPosition=4",
       "excerpt": "È morto a 86 anni l’attore statunitense Lance Henriksen, che recitò in “Terminator” e “Aliens” È morto a 86 anni Lance Henriksen, attore statunitense ricordato soprattutto per aver interpretato il detective Hal Vukovich in Terminator e l’androide Bishop in Aliens, entrambi diretti da James Cameron. Lo ha fatto sapere l",
       "publishedAt": "2026-12-21T15:00:38Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "Frontex ha detto che nei giorni del grave naufragio a Lampedusa aveva avvistato 348 migranti in mare",
-      "url": "https://www.ilpost.it/2026/12/21/frontex-ha-detto-che-nei-giorni-del-grave-naufragio-a-lampedusa-aveva-avvistato-348-migranti-in-mare/?bitPosition=3",
-      "excerpt": "Frontex ha detto che nei giorni del grave naufragio a Lampedusa aveva avvistato 348 migranti in mare Frontex, l’agenzia europea della guardia di frontiera e costiera, ha detto che tra giovedì 17 e venerdì 18 dicembre i suoi aerei avevano avvistato 348 migranti in nove diverse occasioni, intorno a Lampedusa e nel resto ",
-      "publishedAt": "2026-12-21T13:44:43Z",
+      "title": "Giuseppe Conte è esattamente dove voleva essere",
+      "url": "https://www.ilpost.it/2026/12/15/conte-schlein-primarie-armi-ucraina-campo-largo/?homepagePosition=0.1&referrerPost=3763013",
+      "excerpt": "Il racconto di nove mesi di dibattiti inconcludenti nel centrosinistra e di tutto quello che è successo dietro le dichiarazioni di facciata",
+      "publishedAt": "2026-12-15T17:19:36Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -49,34 +63,34 @@
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/21/diplomazia-italia-libia-sbarchi/?homepagePosition=0",
+      "url": "https://www.ilpost.it/2026/12/22/campo-largo-accordo-programma-elezioni-politiche-2027/?homepagePosition=0",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/10/16/ascesa-saddam-haftar-libia/?homepagePosition=0.1&referrerPost=3762751",
+      "url": "https://www.ilpost.it/2026/12/15/conte-schlein-primarie-armi-ucraina-campo-largo/?homepagePosition=0.1&referrerPost=3763013",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/11/09/ambasciata-egitto-tripoli/?homepagePosition=0.2&referrerPost=3762751",
+      "url": "https://www.ilpost.it/2026/12/21/congresso-stati-uniti-legge-restrizioni-esportazioni-microchip-nvidia/?bitPosition=1",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/21/israele-ambasciatore-marocco-prima-volta/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/21/camera-approva-questione-fiducia-legge-bilancio/?bitPosition=2",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/21/morto-lance-henriksen/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/21/israele-ambasciatore-marocco-prima-volta/?bitPosition=3",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/21/frontex-ha-detto-che-nei-giorni-del-grave-naufragio-a-lampedusa-aveva-avvistato-348-migranti-in-mare/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/21/morto-lance-henriksen/?bitPosition=4",
       "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.ilpost.it/",
-  "durationSeconds": 3.53
+  "durationSeconds": 3.57
 }

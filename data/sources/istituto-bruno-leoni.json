@@ -4,12 +4,19 @@
   "sourceId": "istituto-bruno-leoni",
   "originUrl": "https://www.brunoleoni.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-21T19:59:22.543830Z",
+  "collectedAt": "2026-12-22T03:33:05.174446Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Idroelettrico: non è col controllo dei prezzi che si aggrediscono le rendite",
+      "url": "https://www.brunoleoni.it/idroelettrico-non-e-col-controllo-dei-prezzi-che-si-aggrediscono-le-rendite/",
+      "excerpt": "Non capire come funziona un mercato aggiungerà problemi a un mercato che ne ha già molti",
+      "publishedAt": "2026-12-21T21:15:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Le regioni si sono mosse male e tardi",
       "url": "https://www.brunoleoni.it/le-regioni-si-sono-mosse-male-e-tardi/",
@@ -57,7 +64,7 @@
       "status": 200
     },
     {
-      "url": "https://www.brunoleoni.it/ai-milionari-che-vogliono-essere-patriottici-non-serve-una-tassa/",
+      "url": "https://www.brunoleoni.it/idroelettrico-non-e-col-controllo-dei-prezzi-che-si-aggrediscono-le-rendite/",
       "status": 200
     },
     {
@@ -73,7 +80,7 @@
       "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "message": "5 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.brunoleoni.it/articoli/",
@@ -85,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.brunoleoni.it/",
-  "durationSeconds": 5.74
+  "durationSeconds": 6.53
 }

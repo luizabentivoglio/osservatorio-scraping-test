@@ -4,12 +4,118 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-21T19:59:21.405003Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
+  "collectedAt": "2026-12-22T03:33:03.696276Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://www.ilnotiziario.net/feed/",
+  "items": [
+    {
+      "title": "Paderno Dugnano, nuove tariffe per la sosta in centro, pass giornaliero a 5 euro: i residenti pagheranno 10 euro a settimana",
+      "url": "https://www.ilnotiziario.net/paderno-dugnano-nuove-tariffe-per-la-sosta-in-centro-pass-giornaliero-a-5-euro-i-residenti-pagheranno-10-euro-a-settimana/",
+      "excerpt": "A Paderno Dugnano, novità in arrivo per la sosta in centro e per la mensa scolastica. A partire dal 1° gennaio 2027 entreranno...",
+      "publishedAt": "2026-12-21T17:06:28Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cologno Monzese, il trucco dell’arnese estensibile per svuotare la cassetta delle offerte in chiesa: arrestato",
+      "url": "https://www.ilnotiziario.net/cologno-monzese-il-trucco-dellarnese-estensibile-per-svuotare-la-cassetta-delle-offerte-in-chiesa-arrestato/",
+      "excerpt": "A Cologno Monzese, un uomo è entrato in chiesa e con il trucco dell’arnese estensibile si è messo a svuotare la cassetta...",
+      "publishedAt": "2026-12-21T16:50:11Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Garbagnate, Vigili del fuoco: 47.500€ dalla Regione",
+      "url": "https://www.ilnotiziario.net/garbagnate-vigili-del-fuoco-47-500e-dalla-regione/",
+      "excerpt": "Garbagnate, Vigili del fuoco: 47.500€ dalla Regione per il distaccamento di via Venezia. Un contributo regionale di 47.500 euro...",
+      "publishedAt": "2026-12-21T15:35:57Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Natale all’insegna del divertimento: LOG Lot Of Games Rescaldina aperto anche durante le festività",
+      "url": "https://www.ilnotiziario.net/natale-allinsegna-del-divertimento-log-lot-of-games-rescaldina-aperto-anche-durante-le-festivita/",
+      "excerpt": "Il nuovo centro divertimenti si prepara ad accogliere famiglie e gruppi di amici anche durante le vacanze natalizie. Tra le...",
+      "publishedAt": "2026-12-21T14:13:25Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Ucraina, una guerra senza uscita – Intervista allo scrittore e analista geopolitico Yari Lepre Marrani",
+      "url": "https://www.ilnotiziario.net/ucraina-guerra-intervista-yari-lepre-marrani/",
+      "excerpt": "Ucraina, guerra senza uscita, l’analisi di Lepre Marrani. Yari Lepre Marrani è uno scrittore e collaboratore di diverse...",
+      "publishedAt": "2026-12-21T09:34:41Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rescaldina, arriva la banca dati col Dna dei cani contro le deiezioni abbandonate",
+      "url": "https://www.ilnotiziario.net/rescaldina-arriva-la-banca-dati-col-dna-dei-cani-contro-le-deiezioni-abbandonate/",
+      "excerpt": "Il Dna dei cani diventa uno strumento per individuare chi lascia le deiezioni nelle aree pubbliche. Il Consiglio comunaledi...",
+      "publishedAt": "2026-12-21T08:40:10Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Da Novate agli Emmy, il cinema di Lorena Luciano conquista il mondo",
+      "url": "https://www.ilnotiziario.net/da-novate-agli-emmy-il-cinema-di-lorena-luciano-conquista-il-mondo/",
+      "excerpt": "Da Novate agli Emmy, il cinema di Lorena Luciano conquista il mondo. Forse non tutti sanno che una delle documentariste italiane...",
+      "publishedAt": "2026-12-21T06:55:50Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Stop allo stipendio sul conto cointestato, quando e come mettersi in regola",
+      "url": "https://www.ilnotiziario.net/stop-allo-stipendio-sul-conto-cointestato-quando-e-come-mettersi-in-regola/",
+      "excerpt": "Stipendio su conto cointestato: non sarà più possibile, ecco quando e come mettersi in regola Arriva la stretta sulle buste paga:...",
+      "publishedAt": "2026-12-21T06:52:16Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Effetto “Avengers: Doomsday” a Cerro Maggiore: code infinite al The Space e traffico in tilt nel weekend prenatalizio",
+      "url": "https://www.ilnotiziario.net/effetto-avengers-doomsday-a-cerro-maggiore-code-infinite-al-the-space-e-traffico-in-tilt-nel-weekend-prenatalizio/",
+      "excerpt": "Avengers: Doomsday, code infine a Cerro Maggiore per il cinema. È stato un vero e proprio assalto quello registrato oggi,...",
+      "publishedAt": "2026-12-20T20:17:57Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il Friuli si ritrova nel Duomo di Milano: Messa speciale a 50 anni dal terremoto e per gli 80 anni del Fogolâr",
+      "url": "https://www.ilnotiziario.net/il-friuli-si-ritrova-nel-duomo-di-milano-messa-speciale-a-50-anni-dal-terremoto-e-per-gli-80-anni-del-fogolar/",
+      "excerpt": "Il Friuli in Duomo a Milano per celebrare gli 80 anni del Fogolar. Grande partecipazione domenica 20 dicembre nel Duomo di Milano...",
+      "publishedAt": "2026-12-20T18:20:15Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Droga nascosta nell’auto e in casa, tre arresti a Milano",
+      "url": "https://www.ilnotiziario.net/droga-nascosta-nellauto-e-in-casa-tre-arresti-a-milano/",
+      "excerpt": "Droga nascosta nell’auto e in casa, tre arresti a Milano Tre arresti a Milano nell’ambito di due distinte operazioni...",
+      "publishedAt": "2026-12-20T13:00:14Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "22Simba a Saronno con Nicolò De Devitiis prima di Sanremo “Sogno un Festival in città”",
+      "url": "https://www.ilnotiziario.net/22simba-saronno-dedevitiis-sanremo-video/",
+      "excerpt": "22Simba, fresco di selezione per Sanremo 77, protagonista del nuovo video di Nicolò De De Vitiis con cui ha trascorso 48 ore tra...",
+      "publishedAt": "2026-12-20T11:02:39Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Anziani aggrediti per collane e orologio, fermato un giovane a Milano",
+      "url": "https://www.ilnotiziario.net/anziani-aggrediti-per-collane-e-orologio-fermato-un-giovane-a-milano/",
+      "excerpt": "Anziani aggrediti per collane e orologio, fermato un giovane a Milano Due aggressioni ai danni di persone anziane, entrambe nel...",
+      "publishedAt": "2026-12-20T11:00:29Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Presunto sistema illecito sul Decreto Flussi: cinque persone ai domiciliari a Milano",
+      "url": "https://www.ilnotiziario.net/presunto-sistema-illecito-sul-decreto-flussi-cinque-persone-ai-domiciliari-a-milano/",
+      "excerpt": "Presunto sistema illecito sul Decreto Flussi: cinque persone ai domiciliari a Milano Un presunto sistema illecito costruito...",
+      "publishedAt": "2026-12-20T09:59:19Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Carrefour-GS dietrofront dell’azienda: negozi aperti il 23 e 24 dicembre a Saronno, Limbiate e Paderno Dugnano, ma resta l’incognita sciopero",
+      "url": "https://www.ilnotiziario.net/carrefour-gs-dietrofront-dellazienda-negozi-aperti-il-23-e-24-dicembre-a-saronno-limbiate-e-paderno-dugnano-ma-resta-lincognita-sciopero/",
+      "excerpt": "Carrefour-Gs, dietrofront dell’azienda, a Saronno, Limbiate e Paderno Dugnano negozi aperti ma con lo sciopero confermato...",
+      "publishedAt": "2026-12-20T09:20:21Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
   "attempts": [
     {
       "url": "https://www.ilnotiziario.net/robots.txt",
@@ -17,11 +123,9 @@
     },
     {
       "url": "https://www.ilnotiziario.net/feed/",
-      "status": 403
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://www.ilnotiziario.net/feed/",
-  "durationSeconds": 1.14
+  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+  "durationSeconds": 1.48
 }
