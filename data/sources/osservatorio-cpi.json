@@ -4,7 +4,7 @@
   "sourceId": "osservatorio-cpi",
   "originUrl": "https://osservatoriocpi.unicatt.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-23T14:25:06.559870Z",
+  "collectedAt": "2026-12-23T20:14:48.994903Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -14,6 +14,20 @@
       "title": "L’Argentina di Milei: conti risanati, ma crescita ferma e riserve scarse",
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/l-argentina-di-milei-conti-risanati-ma-crescita-ferma-e-riserve-scarse.html",
       "excerpt": "A meno di un anno dalle elezioni presidenziali del 2027, i risultati della presidenza Milei sono contrastanti: al risanamento dei conti pubblici e al calo dell’inflazione si contrappongono la recessione economica, le pressioni sul cambio e la persistente scarsità di dollari.",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "dateEvidence": "html:article-header"
+    },
+    {
+      "title": "I congedi parentali in Italia e in Europa: durata, indennità e partecipazione dei padri",
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-congedi-parentali-in-italia-e-in-europa-durata-indennita-e-partecipazione-dei-padri.html",
+      "excerpt": "Il disegno di legge di bilancio per il 2027 aumenta i mesi di congedo parentale indennizzati all’80% della retribuzione, prevedendo una quota maggiore per ciascun figlio. La riforma punta a incentivare il coinvolgimento dei padri, ma restano incertezze sugli effetti sul benessere dei figli, sui divari di genere nel mer",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "dateEvidence": "html:article-header"
+    },
+    {
+      "title": "Quanto è facile evitare una patrimoniale? Cosa dice l’evidenza empirica",
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/quanto-e-facile-evitare-una-patrimoniale-cosa-dice-l-evidenza-empirica.html",
+      "excerpt": "Quanto del gettito atteso dall’introduzione di un’imposta patrimoniale rischia di essere perso per effetto delle reazioni dei contribuenti? Il trasferimento della residenza fiscale, pur più frequente tra i contribuenti più ricchi, è relativamente contenuto. Più rilevante è la riduzione della base imponibile attraverso ",
       "publishedAt": "2026-12-23T00:00:00Z",
       "dateEvidence": "html:article-header"
     },
@@ -37,20 +51,6 @@
       "excerpt": "La legge di bilancio per il 2027 destina 5,4 miliardi alle ferrovie, quasi la metà per completare grandi opere già avviate. Nonostante gli investimenti ferroviari abbiano raggiunto i livelli più alti degli ultimi anni, le opere procedono molto più lentamente del previsto: per i sette grandi progetti esaminati il ritard",
       "publishedAt": "2026-12-11T00:00:00Z",
       "dateEvidence": "html:article-header"
-    },
-    {
-      "title": "Quanto varrebbe la mia pensione se non ci fossero stati i tagli all’indicizzazione negli ultimi anni?",
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/quanto-varrebbe-la-mia-pensione-se-non-ci-fossero-stati-i-tagli-all-indicizzazione-negli-ultimi-anni.html",
-      "excerpt": "Dalla Riforma Fornero al disegno di Legge di Bilancio 2027, il meccanismo di adeguamento delle pensioni all’inflazione è stato modificato ripetutamente. Nel 2027, la perdita rispetto alla piena indicizzazione varia dal 4,5% al 18,3%. Circa tre quarti dell’erosione sono riconducibili ai tagli introdotti dal 2012 in poi.",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "dateEvidence": "html:article-header"
-    },
-    {
-      "title": "L’Ufficio Parlamentare di Bilancio e le altre istituzioni fiscali indipendenti",
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/l-ufficio-parlamentare-di-bilancio-e-le-altre-istituzioni-fiscali-indipendenti.html",
-      "excerpt": "L’Ufficio Parlamentare di Bilancio presenta aspetti molto positivi nel confronto con le altre istituzioni fiscali indipendenti dei Paesi avanzati, ma, secondo una recente valutazione dell’OCSE, ci sono ampi margini di miglioramento in termini di impatto comunicativo e di rilevanza nel dibattito pubblico.",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "dateEvidence": "html:article-header"
     }
   ],
   "attempts": [
@@ -67,6 +67,14 @@
       "status": 200
     },
     {
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-congedi-parentali-in-italia-e-in-europa-durata-indennita-e-partecipazione-dei-padri.html",
+      "status": 200
+    },
+    {
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/quanto-e-facile-evitare-una-patrimoniale-cosa-dice-l-evidenza-empirica.html",
+      "status": 200
+    },
+    {
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/imposta-di-successione-come-cambiarla.html",
       "status": 200
     },
@@ -77,14 +85,6 @@
     {
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-tempi-biblici-degli-investimenti-ferroviari.html",
       "status": 200
-    },
-    {
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/quanto-varrebbe-la-mia-pensione-se-non-ci-fossero-stati-i-tagli-all-indicizzazione-negli-ultimi-anni.html",
-      "status": 200
-    },
-    {
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/l-ufficio-parlamentare-di-bilancio-e-le-altre-istituzioni-fiscali-indipendenti.html",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://osservatoriocpi.unicatt.it/pubblicazioni.html",
-  "durationSeconds": 6.97
+  "durationSeconds": 5.85
 }

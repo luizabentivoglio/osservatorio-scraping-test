@@ -9,11 +9,11 @@
 | breaking-italy | ok | trafilatura | 1 | — |
 | camera | ok | trafilatura | 6 | — |
 | cisl | blocked | html | 0 | robots_disallowed |
-| cnr | ok | rss | 19 | — |
+| cnr | error | html | 0 | connection_error |
 | coldiretti | ok | trafilatura | 6 | — |
 | commissione-europea | blocked | html | 0 | rate_limited |
 | comune-bollate | ok | trafilatura | 4 | — |
-| confcommercio | ok | trafilatura | 3 | — |
+| confcommercio | ok | trafilatura | 2 | — |
 | confindustria | ok | trafilatura | 3 | — |
 | consiglio-ue | blocked | html | 0 | access_restricted |
 | copernicus | error | html | 0 | invalid_url |

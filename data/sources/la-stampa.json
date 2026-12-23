@@ -4,12 +4,89 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-23T14:24:58.917400Z",
+  "collectedAt": "2026-12-23T20:14:41.502586Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
+    {
+      "title": "L’ultimo TgLa7 di Mentana: “Grazie per la libertà che mi è stata garantita in questi 16 anni”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/23/news/mentana_ultimo_tg_la_7_saluto-15835886/",
+      "excerpt": "Il direttore si è congedato dai telespettatori della tv di Cairo, nel suo futuro c’è il telegiornale di Tv8",
+      "publishedAt": "2026-12-23T18:56:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Famiglia nel bosco, i bambini resteranno a casa con i genitori per 6 giorni durante le feste",
+      "url": "https://www.lastampa.it/cronaca/2026/12/23/news/famiglia_nel_bosco_i_bambini_resteranno_a_casa_con_i_genitori_per_6_giorni_durante_le_feste-15835683/",
+      "excerpt": "L’avvocato Pillon: «Più che un percorso graduale di rientro sembra un percorso di allontanamento »",
+      "publishedAt": "2026-12-23T16:13:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Jake Paul provoca Doumbé durante il faccia a faccia e scoppia la rissa sul palco",
+      "url": "https://www.lastampa.it/esteri/2026/12/23/video/jake_paul_cedric_doumbe_rissa_cerimonia_peso_dubai-15835647/",
+      "excerpt": "Non sono ancora saliti sul ring, ma il confronto è già degenerato. Jake Paul e Cédric Doumbé, ex campione mondiale di kickboxing, sono venuti a contatto durante la cerimonia del peso al Covebeach di Dubai, alla vigilia del loro incontro di pugilato. Durante il tradizionale faccia a faccia, Paul ha spintonato l'avversar",
+      "publishedAt": "2026-12-23T15:42:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La Stampa SAE acquisisce da Manzoni il ramo d’azienda per la raccolta pubblicitaria in Piemonte",
+      "url": "https://www.lastampa.it/economia/2026/12/23/news/la_stampa_sae_manzoni_raccolta_pubblicitaria_piemonte-15835637/",
+      "excerpt": "Entrano a far parte de La Stampa SAE 21 agenti commerciali. Un ulteriore passo nel percorso di sviluppo industriale della storica testata torinese e di rafforzamento del legame con il territorio",
+      "publishedAt": "2026-12-23T15:40:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "\"Una lama che ti trapassa il cuore\": Giovanni Allevi dirige per la prima volta la sua nuova sinfonia",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/23/video/giovanni_allevi_lost_time_symphony_sinfonia_tempo_perduto-15835618/",
+      "excerpt": "«La Sinfonia del tempo perduto inizia con una lama che ti trapassa il cuore». Così Giovanni Allevi racconta la sua opera più recente, Lost Time Symphony, che dirigerà personalmente per la prima volta in pubblico il 26 dicembre, nella Sala Santa Cecilia dell'Auditorium Parco della Musica di Roma, alla guida dell'Orchest",
+      "publishedAt": "2026-12-23T15:22:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Clint Eastwood, 12 film che hanno fatto la storia del cinema: quale scegli?",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/23/news/clint_eastwood_film_piu_belli_sondaggio_vota_preferito-15835598/",
+      "excerpt": "Pistolero senza nome, poliziotto dai metodi spicci, eroe solitario, uomo alle prese con i propri fantasmi. Clint Eastwood ha attraversato oltre mezzo secolo di cinema, reinventandosi senza mai ...",
+      "publishedAt": "2026-12-23T15:01:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Basket, Amedeo Della Valle: “Ho avuto problemi psichiatrici, i medici mi hanno salvato la vita”",
+      "url": "https://www.lastampa.it/sport/2026/12/23/news/amedeo_della_valle_sindrome_depersonalizzazione_basket-15835572/",
+      "excerpt": "La sua battaglia contro la malattia mentale: «Ho la sindrome di depersonalizzazione, ho pensato al ritiro»",
+      "publishedAt": "2026-12-23T14:28:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "“Prendete casa a Oncino, qui non c’è niente”. Il sindaco: “Stupidaggini, forse lo denuncio”",
+      "url": "https://www.lastampa.it/cuneo/2026/12/23/news/oncino_niente_zanias_fantone_case-15835533/",
+      "excerpt": "Il giovane agente immobiliare Niccolò Zias posta sui social una descrizione del paese in alta Valle Po che non piace al primo cittadino",
+      "publishedAt": "2026-12-23T14:08:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Mattarella chiama Bebe Vio dopo la laurea honoris causa bocciata: “Visiterò la tua Academy”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/23/news/mattarella_chiama_bebe_vio_laurea_honoris_causa_bocciata-15835518/",
+      "excerpt": "E l’Università di Pisa conferisce alla campionessa paralimpica la laurea magistrale honoris causa in scienze e tecniche delle attività motorie preventive e adattate",
+      "publishedAt": "2026-12-23T13:47:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Le liti e le violenze in casa, l’udienza già fissata e il viaggio per andare a uccidere la figlia",
+      "url": "https://www.lastampa.it/cronaca/2026/12/23/news/omicidio_moglie_figlia_la_spezia_pescarese_liti_violenze_viaggio-15835515/",
+      "excerpt": "L’uomo prima ha ucciso la moglie vicino a Spezia, poi si è spostato nel Pescarese per colpire la giovane. Era già indagato per maltrattamenti",
+      "publishedAt": "2026-12-23T13:46:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Torino, l'ultimo menu di Scabin: lo chef dice addio al Carignano",
+      "url": "https://www.lastampa.it/sapore/2026/12/23/news/l_ultimo_menu_di_scabin_lo_chef_dice_addio_al_carignano-15835512/",
+      "excerpt": "Per lui c’è ruolo da manager nel gruppo Seat. In cucina Francesco Polimeni, il ristorante riapre in primavera dopo i lavori",
+      "publishedAt": "2026-12-23T13:36:00Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Flessioni a torso nudo e neve strofinata sulla pelle: l'addestramento estremo dei marine cinesi",
       "url": "https://www.lastampa.it/esteri/2026/12/23/video/addestramento_estremo_marine_cinesi_neve_torso_nudo-15835507/",
@@ -25,9 +102,9 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Aosta, presunta truffa sulla Naspi al patronato Uil: 25 indagati tra dipendenti e disoccupati",
+      "title": "Disoccupati assunti e subito licenziati, la truffa della Naspi ad Aosta: 25 indagati",
       "url": "https://www.lastampa.it/aosta/2026/12/23/news/aosta_presunta_truffa_sulla_naspi_al_patronato_uil_25_indagati_tra_dipendenti_e_disoccupati-15835479/",
-      "excerpt": "Secondo l'accusa, disoccupati assunti per finta e poi licenziati per ottenere l'indennità. Danno stimato: circa 120 mila euro",
+      "excerpt": "Nella bufera il patronato Uil. Danno stimato: circa 120 mila euro",
       "publishedAt": "2026-12-23T12:10:00Z",
       "dateEvidence": "feed:published"
     },
@@ -60,23 +137,9 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Ferrero, cresce il fatturato in Italia: 1,93 miliardi di euro e utile stabile a 51,5 milioni",
-      "url": "https://www.lastampa.it/cuneo/2026/12/23/news/ferrero_bilancio_italia_2026_fatturato_utile-15835413/",
-      "excerpt": "I dati dei bilanci al 31 agosto 2026: 125 milioni di investimenti in beni materiali",
-      "publishedAt": "2026-12-23T09:53:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Tangente da 30mila euro al ristorante di Gallarate, video incastra due militari della Finanza",
-      "url": "https://www.lastampa.it/cronaca/2026/12/23/news/tangente_30mila_euro_gallarate_video_incastra_militari_gdf-15835400/",
-      "excerpt": "In cambio avrebbero prospettato a un imprenditore la possibilità di evitare i controlli",
-      "publishedAt": "2026-12-23T09:14:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Uccide la moglie a La Spezia, poi va a Città Sant’Angelo e accoltella a morte la figlia",
+      "title": "Uccide la moglie a La Spezia poi va a Città Sant'Angelo e ammazza la figlia: lo avevano denunciato per maltrattamenti",
       "url": "https://www.lastampa.it/cronaca/2026/12/23/news/femminicidio_nel_pescarese_ragazza_muore_accoltellata_in_strada-15835376/",
-      "excerpt": "L’omicida si è consegnato ai carabinieri e al momento è in stato di fermo. Era già indagato per maltrattamenti",
+      "excerpt": "Le vittime avevano 22 e 40 anni. Il 49enne era già stato rinviato a giudizio per maltrattamenti in famiglia. Si indaga sul movente: non confermata l’ipotesi di un matrimonio combinato per la giovane",
       "publishedAt": "2026-12-23T07:58:00Z",
       "dateEvidence": "feed:published"
     },
@@ -102,24 +165,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Ex Carrefour, oggi lo sciopero nazionale: quali sono i motivi della protesta",
-      "url": "https://www.lastampa.it/cronaca/2026/12/23/news/ex_carrefour_gs_sciopero_23_dicembre_negozi_aperti-15835335/",
-      "excerpt": "Coinvolte anche Sardegna e Lombardia. A Torino organizzato un presidio a Nichelino a partire dalle 9.30. Confermata la regolare attività dei punti vendita",
-      "publishedAt": "2026-12-23T07:07:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Perché in Italia gli omicidi in 20 anni si sono dimezzati ma il senso di insicurezza aumenta",
       "url": "https://www.lastampa.it/cronaca/2026/12/23/news/omicidi_italia_dimezzati_20_anni_dati_paura-15835314/",
       "excerpt": "Nel 2025 le morti violente sono scese a 295, il 10% in meno rispetto all’anno precedente e in calo verticale sui dati del 2006 e, soprattutto, degli anni 90. Di contro, aumenta la paura. La criminologa: “Perché le persone sono più fragili”",
       "publishedAt": "2026-12-23T06:21:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Incendio in una casa di riposo nel Comasco: due morti e due feriti",
-      "url": "https://www.lastampa.it/cronaca/2026/12/23/news/incendio_in_una_casa_nel_comasco_morte_due_donne_di_80_anni_e_tre_feriti-15835297/",
-      "excerpt": "La tragedia a Cabiate. Ancora ignote le cause del rogo: tra le ipotesi, una coperta termica malfunzionante o un guasto elettrico",
-      "publishedAt": "2026-12-23T06:10:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -141,13 +190,6 @@
       "url": "https://www.lastampa.it/spettacoli/2026/12/23/news/morto_clint_eastwood_chi_era_film-15835255/",
       "excerpt": "Attore, regista e produttore, vincitore di cinque premi Oscar, si è spento a 96 anni a Carmel, la cittadina californiana di cui era stato sindaco",
       "publishedAt": "2026-12-23T04:49:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La mappa delle fabbriche in crisi del settore auto: da Marelli a Primotecs, paura per 15 mila operai",
-      "url": "https://www.lastampa.it/torino/2026/12/23/news/la_mappa_delle_fabbriche_in_crisi_del_settore_auto_da_marelli_a_primotecs_paura_per_15_mila_operai-15835249/",
-      "excerpt": "Tra chiusure di stabilimenti e annunci di licenziamenti, l’indotto è sempre più in sofferenza. Cirio incontra il ministro Urso sulla situazione Stellantis. Alle 18 fiaccolata dei sindacati per Mirafiori",
-      "publishedAt": "2026-12-23T04:22:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -200,13 +242,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Natale a casa di Gennaro Esposito: “La tradizione va rispettata, ma a tavola serve leggerezza”",
-      "url": "https://www.lastampa.it/sapore/2026/12/23/news/natale_gennaro_esposito_menu_tradizione_leggerezza-15829359/",
-      "excerpt": "Lo chef della Torre del Saracino racconta il suo modo di vivere le feste, tra piatti della memoria e una cucina più attenta e consapevole. Quest’anno, per la prima volta, il ristorante di Vico Equense sarà aperto anche la sera della vigilia: «Porteremo in tavola quello che mangeremmo a casa nostra».",
-      "publishedAt": "2026-12-23T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Sulle piste come in auto, le 14 regole della montagna per sciare in sicurezza",
       "url": "https://www.lastampa.it/cronaca/2026/12/23/news/sulle_piste_come_in_auto_le_14_regole_della_montagna_per_sciare_in_sicurezza-15835144/",
       "excerpt": "Casco, sorpassi e velocità: ecco il codice di condotta sulla neve. Sanzioni fino a mille euro per chi trasgredisce",
@@ -235,17 +270,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Strage a Kiev prima della tregua di Natale: 10 morti. Finlandia, abbattuto un drone sospetto",
+      "title": "Strage a Kiev prima della tregua di Natale: 16 morti. Colpita anche la Croce Rossa",
       "url": "https://www.lastampa.it/esteri/2026/12/23/diretta/guerra_russia_ucraina_news_oggi-15835225/",
-      "excerpt": "Zelensky: «Mosca dimostra malvagità». L’attacco ha provocato potenti esplosioni in città e ha colpito anche il Ponte Nord",
+      "excerpt": "Zelensky: «Mosca mostra tutta la sua malvagità». E parla al telefono col Papa. L’attacco russo ha provocato esplosioni in città e ha centrato il Ponte Nord. La Finlandia abbatte un drone",
       "publishedAt": "2026-12-22T22:01:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Farm Bill, Frescobaldi: “Nessuno porterà via il Barbera d’Asti. Molti vini già prodotti negli Usa”",
-      "url": "https://www.lastampa.it/economia/2026/12/23/news/farm_bill_frescobaldi_nessuno_portera_via_il_barbera_d_asti_molti_vini_gia_prodotti_negli_usa-15835194/",
-      "excerpt": "Il presidente dell’Unione italiana vini Frescobaldi: «Il nostro settore è meno esposto di altri, su di noi pesano i dazi»",
-      "publishedAt": "2026-12-22T22:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -261,34 +289,6 @@
       "excerpt": "Per i biancocelesti doppietta di Isaksen. Ai nerazzurri non basta una magia di Spence. Finisce 1-2",
       "publishedAt": "2026-12-22T20:59:00Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La Finanziaria e i tagli ai progetti di accoglienza ed inclusione",
-      "url": "https://www.lastampa.it/politica/2026/12/22/news/la_finanziaria_e_i_tagli_ai_progetti_di_accoglienza_ed_inclusione-15835063/",
-      "excerpt": "In allarme enti del terzo settore e amministratori locali. Secondo i calcoli a saltare potrebbe essere il 40% dei programmi. Aperto intanto un nuovo bando per 3200 posti in più, finanziati da fondi europei, ma solo per 2 anni",
-      "publishedAt": "2026-12-22T18:23:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Trump abbraccia Eisenkot e accusa Netanyahu: “Vuole sabotare il summit e il governo”",
-      "url": "https://www.lastampa.it/esteri/2026/12/22/news/trump_accoglie_eisenkot_netanyahu_sta_cercando_di_sabotare_il_nuovo_governo_di_israele-15835059/",
-      "excerpt": "L’incontro a Mar-a-Lago inaugura il nuovo corso: «Lavoriamo con il leader eletto, non con il suo rivale». Sul tavolo Iran, Gaza e Arabia Saudita e aiuti militari. Il presidente Usa: «Nessun piano immediato di attacco a Teheran»",
-      "publishedAt": "2026-12-22T18:21:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Due milioni ad Arona, 300 mila euro a Valdengo, così i sindaci-parlamentari premiano le loro città",
-      "url": "https://www.lastampa.it/biella/2026/12/22/news/arona_valdengo_gusmeroli_pella_finanziaria-15834981/",
-      "excerpt": "Da una parte Pella di Forza Italia, dall’altra Gusmeroli della Lega. E scoppia la polemica",
-      "publishedAt": "2026-12-22T17:13:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La scuola di Alessandro Magno custodiva un mosaico di 150 metri quadrati: la scoperta in Grecia",
-      "url": "https://www.lastampa.it/esteri/2026/12/22/video/grecia_mosaico_aristotele_alessandro_magno_mieza-15834889/",
-      "excerpt": "Gli archeologi hanno riportato alla luce un mosaico di circa 150 metri quadrati nell'antico ginnasio reale di Mieza, nella Grecia settentrionale, dove si ritiene che Aristotele abbia istruito Alessandro Magno e altri giovani nobili macedoni. Il mosaico e il complesso risalgono alla metà del IV secolo a.C. Secondo la mi",
-      "publishedAt": "2026-12-22T16:12:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.77
+  "durationSeconds": 0.71
 }

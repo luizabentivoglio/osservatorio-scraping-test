@@ -4,23 +4,30 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-23T14:24:20.944012Z",
+  "collectedAt": "2026-12-23T20:14:05.149813Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "Discussione generale su ratifica Italia - Svizzera",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65219",
+      "excerpt": "La Camera è convocata lunedì 11 gennaio alle ore 14 per la discussione generale sul disegno di leg...",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
       "title": "Approvato decreto Bollette",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65212",
-      "excerpt": "Nella seduta odierna la Camera ha approvato in via definitiva del disegno di legge, già approvato d...",
+      "excerpt": "Nella seduta del 23 dicembre la Camera ha approvato in via definitiva il disegno di legge di convers...",
       "publishedAt": "2026-12-23T00:00:00Z",
       "dateEvidence": "html:publication-label"
     },
     {
       "title": "Question time con i ministri Tajani, Abodi e Roccella",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65214",
-      "excerpt": "Si svolge oggi, mercoledì 23 dicembre, alle 15, il question time trasmesso dalla Rai in diretta tel...",
+      "excerpt": "Alle ore 15 ha avuto luogo lo svolgimento di interrogazioni a risposta immediata, trasmesse in diret...",
       "publishedAt": "2026-12-23T00:00:00Z",
       "dateEvidence": "html:publication-label"
     },
@@ -44,13 +51,6 @@
       "excerpt": "Alle 13.30, presso l'Aula del VI piano di Palazzo San Macuto, il Copasir ha svolto l'audizione, ai s...",
       "publishedAt": "2026-12-22T00:00:00Z",
       "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Insularità, audizione Agenas",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65159",
-      "excerpt": "Martedì 22 dicembre, alle ore 13, presso l’aula del III piano di Palazzo San Macuto, la Commissio...",
-      "publishedAt": "2026-12-21T00:00:00Z",
-      "dateEvidence": "html:publication-label"
     }
   ],
   "attempts": [
@@ -60,6 +60,10 @@
     },
     {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65219",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65189",
       "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65159",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
-  "durationSeconds": 5.23
+  "durationSeconds": 4.12
 }

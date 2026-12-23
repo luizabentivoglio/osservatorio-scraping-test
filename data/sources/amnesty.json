@@ -4,12 +4,19 @@
   "sourceId": "amnesty",
   "originUrl": "https://www.amnesty.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-23T14:24:19.667936Z",
+  "collectedAt": "2026-12-23T20:14:03.666100Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Una birraia contro l’occupazione a Taybeh",
+      "url": "https://www.amnesty.it/una-birraia-contro-loccupazione-a-taybeh/",
+      "excerpt": "La testimonianza di Madees Khoury, birraia palestinese che deve fare ogni giorni i conti con l'occupazione israeliana.",
+      "publishedAt": "2026-12-23T15:47:31Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Moratoria sulla pena di morte: aumentano i sì all’Onu",
       "url": "https://www.amnesty.it/moratoria-sulla-pena-di-morte-aumentano-i-si-allonu/",
@@ -22,13 +29,6 @@
       "url": "https://www.amnesty.it/cina-i-crimini-contro-lumanita-nello-xinjiang-continuano/",
       "excerpt": "Uiguri, kazaki e altri gruppi etnici a maggioranza musulmana continuano a subire violazioni dei diritti umani massicce e sistematiche.",
       "publishedAt": "2026-12-15T13:46:14Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Nasce il Comitato nazionale “Sacco e Vanzetti – Memoria Viva 1927/2027”",
-      "url": "https://www.amnesty.it/nasce-il-comitato-nazionale-sacco-e-vanzetti-memoria-viva-1927-2027/",
-      "excerpt": "Il Comitato nasce per ricordare il centesimo anniversario dell'esecuzione di Nicola Sacco e Bartolomeo Vanzetti.",
-      "publishedAt": "2026-12-10T14:40:25Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -58,11 +58,11 @@
       "status": 200
     },
     {
-      "url": "https://www.amnesty.it/moratoria-sulla-pena-di-morte-aumentano-i-si-allonu/",
+      "url": "https://www.amnesty.it/una-birraia-contro-loccupazione-a-taybeh/",
       "status": 200
     },
     {
-      "url": "https://www.amnesty.it/nasce-il-comitato-nazionale-sacco-e-vanzetti-memoria-viva-1927-2027/",
+      "url": "https://www.amnesty.it/moratoria-sulla-pena-di-morte-aumentano-i-si-allonu/",
       "status": 200
     }
   ],
@@ -90,5 +90,5 @@
   "candidateCount": 12,
   "datedCount": 3,
   "listingUrl": "https://www.amnesty.it/",
-  "durationSeconds": 6.12
+  "durationSeconds": 6.53
 }
