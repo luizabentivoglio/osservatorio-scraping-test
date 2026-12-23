@@ -9,9 +9,9 @@
 | breaking-italy | ok | trafilatura | 1 | — |
 | camera | ok | trafilatura | 6 | — |
 | cisl | blocked | html | 0 | robots_disallowed |
-| cnr | error | html | 0 | connection_error |
+| cnr | ok | rss | 20 | — |
 | coldiretti | ok | trafilatura | 6 | — |
-| commissione-europea | blocked | html | 0 | rate_limited |
+| commissione-europea | ok | trafilatura | 1 | — |
 | comune-bollate | ok | trafilatura | 4 | — |
 | confcommercio | ok | trafilatura | 3 | — |
 | confindustria | ok | trafilatura | 3 | — |
@@ -53,7 +53,7 @@
 | pagella-politica | ok | trafilatura | 6 | — |
 | palazzo-chigi | ok | rss | 10 | — |
 | parlamento-europeo | blocked | html | 0 | access_restricted |
-| partito-liberaldemocratico | ok | trafilatura | 4 | — |
+| partito-liberaldemocratico | blocked | html | 0 | robots_disallowed |
 | patt | ok | rss | 0 | — |
 | patto-nord | no_feed | crawl4ai | 0 | parsing_error |
 | pillole-economia | blocked | html | 0 | access_restricted |
@@ -66,7 +66,7 @@
 | reuters | blocked | html | 0 | robots_disallowed |
 | senato | no_feed | crawl4ai | 0 | parsing_error |
 | sud-chiama-nord | blocked | html | 0 | access_restricted |
-| svp | ok | trafilatura | 1 | — |
+| svp | ok | trafilatura | 0 | — |
 | tgr-lombardia | no_feed | crawl4ai | 0 | parsing_error |
 | wwf | ok | trafilatura | 6 | — |
 

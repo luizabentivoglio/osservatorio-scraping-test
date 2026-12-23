@@ -4,12 +4,19 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-22T20:35:41.159856Z",
+  "collectedAt": "2026-12-23T02:58:13.259550Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.governo.it/feed/rss",
   "items": [
+    {
+      "title": "Comunicato stampa del Consiglio dei Ministri n. 203",
+      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-203/33353",
+      "excerpt": "Il Consiglio dei ministri si è riunito martedì 22 dicembre 2026, alle ore 17.37 a Palazzo Chigi, sotto la presidenza del Presidente Giorgia Meloni. Segretario, il Sottosegretario alla Presidenza Alfredo Mantovano. ٠٠٠٠٠",
+      "publishedAt": "2026-12-22T21:53:27Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Riunione del CIPESS del 22 dicembre 2026",
       "url": "https://www.governo.it/it/articolo/riunione-del-cipess-del-22-dicembre-2026/33351",
@@ -27,7 +34,7 @@
     {
       "title": "Consiglio dei Ministri n. 203",
       "url": "https://www.governo.it/it/articolo/consiglio-dei-ministri-n-203/33346",
-      "excerpt": "Si è svolta, a Palazzo Chigi, la riunione del Consiglio dei Ministri, iniziata presso la Sala del Governo della Camera dei deputati.",
+      "excerpt": "Si è svolta, a Palazzo Chigi, la riunione del Consiglio dei Ministri, iniziata presso la Sala del Governo della Camera dei deputati. All'interno del comunicato stampa i provvedimenti approvati.",
       "publishedAt": "2026-12-22T12:24:43Z",
       "dateEvidence": "feed:published"
     },
@@ -71,13 +78,6 @@
       "url": "https://www.governo.it/it/articolo/rinnovato-il-comitato-nazionale-la-bioetica/33335",
       "excerpt": "Con Decreto del Presidente del Consiglio dei Ministri, è stato rinnovato il Comitato Nazionale per la Bioetica (CNB). Per la prima volta, il rinnovo viene effettuato sulla base di una norma di legge, contenuta nella Legge di Bilancio 2026. La sua composizione garantisce la parità di genere, il pluralismo ideale e l'art",
       "publishedAt": "2026-12-19T14:47:48Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il Sottosegretario Mantovano a Palermo per la riapertura dell'Aula liturgica della Chiesa San Paolo Apostolo",
-      "url": "https://www.governo.it/it/articolo/il-sottosegretario-mantovano-palermo-la-riapertura-dellaula-liturgica-della-chiesa-san",
-      "excerpt": "Si è svolta oggi a Palermo, nel quartiere Borgo Nuovo, la cerimonia di riapertura dell’aula liturgica della Chiesa di San Paolo Apostolo, chiusa al culto da circa 25 anni. Vi hanno preso parte il Sottosegretrario Mantovano, i Ministri Bernini e Abodi e il Commissario straordinario Ciciliano.",
-      "publishedAt": "2026-12-19T09:23:42Z",
       "dateEvidence": "feed:published"
     }
   ],

@@ -4,31 +4,31 @@
   "sourceId": "il-post",
   "originUrl": "https://www.ilpost.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-22T20:35:29.700598Z",
+  "collectedAt": "2026-12-23T02:57:59.802000Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "La Corte Suprema spagnola ha confermato la condanna di Luis Rubiales per il bacio non consensuale alla calciatrice Jennifer Hermoso",
-      "url": "https://www.ilpost.it/2026/12/22/condanna-luis-rubiales-corte-suprema-spagnola/?bitPosition=1",
-      "excerpt": "La Corte Suprema spagnola ha confermato la condanna di Luis Rubiales per il bacio non consensuale alla calciatrice Jennifer Hermoso La Corte Suprema spagnola ha confermato la condanna nei confronti dell’ex presidente della Federcalcio spagnola Luis Rubiales per il bacio non consensuale dato il 20 agosto del 2023 alla c",
-      "publishedAt": "2026-12-22T19:20:44Z",
+      "title": "Il governo impugnerà anche la legge sul suicidio assistito dell’Umbria",
+      "url": "https://www.ilpost.it/2026/12/22/governo-impugna-legge-suicidio-assistito-umbria/?bitPosition=1",
+      "excerpt": "Il governo impugnerà anche la legge sul suicidio assistito dell’Umbria Martedì il Consiglio dei ministri ha deciso di impugnare di fronte alla Corte costituzionale anche la legge regionale dell’Umbria che regolamenta il suicidio assistito, la pratica con cui a certe condizioni ci si autosomministra un farmaco per morir",
+      "publishedAt": "2026-12-22T21:44:05Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "La Camera ha approvato la legge di bilancio",
-      "url": "https://www.ilpost.it/2026/12/22/approvazione-camera-legge-di-bilancio-2027/?bitPosition=2",
-      "excerpt": "La Camera ha approvato la legge di bilancio La Camera ha approvato la legge di bilancio con 210 voti a favore e 139 voti contrari, dopo che lunedì aveva approvato la fiducia messa dal governo sul testo, che aveva impedito ulteriori modifiche. Ora la legge passerà al Senato, che dovrà discuterla e approvarla entro il 31",
-      "publishedAt": "2026-12-22T19:11:59Z",
+      "title": "Quattro donne sono state condannate in appello per violenze sessuali su minori all’interno di una setta attiva nella provincia di Novara",
+      "url": "https://www.ilpost.it/2026/12/22/setta-bestioline-novara-condanna-appello/?bitPosition=2",
+      "excerpt": "Quattro donne sono state condannate in appello per violenze sessuali su minori all’interno di una setta attiva nella provincia di Novara Martedì la Corte d’appello di Torino ha condannato quattro donne per associazione a delinquere finalizzata alla commissione di violenze sessuali su minori. Secondo il tribunale le don",
+      "publishedAt": "2026-12-22T21:09:25Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "Nel sud-est del Perù almeno 23 persone sono morte a causa di una frana",
-      "url": "https://www.ilpost.it/2026/12/22/peru-frana-morti/?bitPosition=3",
-      "excerpt": "Nel sud-est del Perù almeno 23 persone sono morte a causa di una frana In Perù almeno 23 persone sono morte a causa di una frana che ha travolto diversi veicoli su una strada statale, vicino al centro abitato di Chacaneque nel sud-est del paese. Ci sono anche alcuni feriti, che sono stati ricoverati. L’incidente è avve",
-      "publishedAt": "2026-12-22T17:24:02Z",
+      "title": "La Lazio ha vinto la Supercoppa italiana battendo l’Inter",
+      "url": "https://www.ilpost.it/2026/12/22/calcio-inter-lazio-supercoppa-italiana-2026/?bitPosition=3",
+      "excerpt": "La Lazio ha vinto la Supercoppa italiana battendo l’Inter Martedì sera a Milano la Lazio ha battuto l’Inter per 2-1 e ha vinto la Supercoppa italiana, un trofeo che viene assegnato in una sola partita giocata tra la vincente della Serie A e quella della Coppa Italia. L’anno scorso l’Inter le aveva vinte entrambe, e si ",
+      "publishedAt": "2026-12-22T21:05:49Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
@@ -75,15 +75,15 @@
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/22/condanna-luis-rubiales-corte-suprema-spagnola/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/22/governo-impugna-legge-suicidio-assistito-umbria/?bitPosition=1",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/22/approvazione-camera-legge-di-bilancio-2027/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/22/setta-bestioline-novara-condanna-appello/?bitPosition=2",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/22/peru-frana-morti/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/22/calcio-inter-lazio-supercoppa-italiana-2026/?bitPosition=3",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.ilpost.it/",
-  "durationSeconds": 3.53
+  "durationSeconds": 3.68
 }

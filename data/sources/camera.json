@@ -4,14 +4,14 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-22T20:35:00.365085Z",
+  "collectedAt": "2026-12-23T02:57:26.891927Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Approvata Legge di bilancio",
+      "title": "Approvata Legge di bilancio e decreto Anac",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65177",
       "excerpt": "La Camera ha approvato il disegno di legge: Bilancio di previsione dello Stato per l'anno finanziari...",
       "publishedAt": "2026-12-22T00:00:00Z",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
-  "durationSeconds": 3.92
+  "durationSeconds": 4.12
 }
