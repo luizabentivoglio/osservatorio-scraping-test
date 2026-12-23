@@ -4,12 +4,89 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-23T02:57:59.799790Z",
+  "collectedAt": "2026-12-23T14:24:54.632286Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "Milano, notte di rapine e violenze, due arresti e quattro fermi",
+      "url": "https://www.ilnotiziario.net/milano-notte-di-rapine-e-violenze-due-arresti-e-quattro-fermi/",
+      "excerpt": "Milano, notte di rapine e violenze, due arresti e quattro fermi Una notte segnata da due rapine e da una presunta ritorsione tra...",
+      "publishedAt": "2026-12-23T13:47:28Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Monza, arrestato a Malpensa dopo anni di latitanza: era ricercato per un tentato omicidio",
+      "url": "https://www.ilnotiziario.net/monza-arrestato-a-malpensa-dopo-anni-di-latitanza-era-ricercato-per-un-tentato-omicidio/",
+      "excerpt": "Monza, arrestato a Malpensa dopo anni di latitanza: era ricercato per un tentato omicidio Un ritorno in Italia terminato con...",
+      "publishedAt": "2026-12-23T13:39:22Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Paura sulla Comasina tra Paderno e Senago: 74enne trovato a terra al centro di una rotatoria",
+      "url": "https://www.ilnotiziario.net/paura-sulla-comasina-tra-paderno-e-senago-74enne-trovato-a-terra-al-centro-di-una-rotatoria/",
+      "excerpt": "Momenti di apprensione nel primo pomeriggio di oggi, mercoledì 23 dicembre, lungo la ex Statale dei Giovi (Comasina), al confine...",
+      "publishedAt": "2026-12-23T13:29:03Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Sanità Lombardia, nomine di fine anno: cambi in Brianza, Monza e Nord Milano",
+      "url": "https://www.ilnotiziario.net/sanita-lombardia-nomine-di-fine-anno-cambi-in-brianza-monza-e-nord-milano/",
+      "excerpt": "Rivoluzione ai vertici della sanità lombarda. Nel corso della seduta di oggi, mercoledì 23 dicembre, il presidente di Regione...",
+      "publishedAt": "2026-12-23T13:12:30Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Minacce e aggressioni all’ex moglie: 47enne finisce in carcere a Monza",
+      "url": "https://www.ilnotiziario.net/minacce-e-aggressioni-allex-moglie-47enne-finisce-in-carcere-a-monza/",
+      "excerpt": "Minacce e aggressioni all’ex moglie: 47enne finisce in carcere a Monza Un rapporto finito da tempo, ma che sarebbe stato seguito...",
+      "publishedAt": "2026-12-23T11:33:37Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cabiate, sale a tre il bilancio delle vittime dell’incendio",
+      "url": "https://www.ilnotiziario.net/cabiate-sale-a-tre-il-bilancio-delle-vittime-dellincendio/",
+      "excerpt": "Cabiate, sale a tre il bilancio delle vittime dell’incendio Si aggrava il bilancio dell’incendio divampato nella...",
+      "publishedAt": "2026-12-23T10:19:10Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Incidente sulla Valassina, morto motociclista 24enne di Monza",
+      "url": "https://www.ilnotiziario.net/incidente-sulla-valassina-morto-motociclista-24enne-di-monza/",
+      "excerpt": "Incidente sulla Valassina, 24enne morto tra Desio e Lissone. Tragico incidente stradale nella serata di ieri, martedì 22...",
+      "publishedAt": "2026-12-23T10:03:32Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dalla Brianza alla Germania, consegnato un 36enne destinatario di un mandato di arresto europeo",
+      "url": "https://www.ilnotiziario.net/dalla-brianza-alla-germania-consegnato-un-36enne-destinatario-di-un-mandato-di-arresto-europeo/",
+      "excerpt": "Dalla Brianza alla Germania, consegnato un 36enne destinatario di un mandato di arresto europeo Un uomo di 36 anni, residente a...",
+      "publishedAt": "2026-12-23T09:32:02Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Palpeggiava donne sui mezzi pubblici, arrestato 57enne: tra le vittime anche due minorenni",
+      "url": "https://www.ilnotiziario.net/palpeggiava-donne-sui-mezzi-pubblici-arrestato-57enne-tra-le-vittime-anche-due-minorenn/",
+      "excerpt": "Palpeggiava giovani donne sui mezzi pubblici, nascondendo i suoi gesti dietro uno zaino. Un cittadino filippino di 57 anni è...",
+      "publishedAt": "2026-12-23T07:48:15Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Incidente a Bollate, scontro tra moto e furgone, morto un ragazzo di 21 anni",
+      "url": "https://www.ilnotiziario.net/incidente-a-bollate-scontro-tra-moto-e-furgone-morto-un-ragazzo-di-21-anni/",
+      "excerpt": "Drammatico incidente a Bollate ieri sera: in uno scontro tra moto e furgone è morto un ragazzo di 21 anni. Un gravissimo...",
+      "publishedAt": "2026-12-23T07:22:33Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Incendio in casa all’alba, due morti e tre feriti a Cabiate",
+      "url": "https://www.ilnotiziario.net/incendio-in-casa-allalba-due-morti-e-tre-feriti-a-cabiate/",
+      "excerpt": "Incendio in casa all’alba di oggi, 23 dicembre: 2 morti e 3 feriti in una abitazione di Cabiate (Co). Risveglio drammatico...",
+      "publishedAt": "2026-12-23T06:44:13Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Milano, sequestrati droga e oltre 160mila euro: arrestato un 28enne",
       "url": "https://www.ilnotiziario.net/milano-sequestrati-droga-e-oltre-160mila-euro-arrestato-un-28enne/",
@@ -37,83 +114,6 @@
       "excerpt": "Treni, nuova stretta sulla sicurezza in Lombardia, accordo da 21 milioni Regione Lombardia punta a rafforzare i controlli sui...",
       "publishedAt": "2026-12-22T10:39:41Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Assalto all’alba al Postamat di San Pietro all’Olmo",
-      "url": "https://www.ilnotiziario.net/assalto-allalba-al-postamat-di-san-pietro-allolmo/",
-      "excerpt": "Assalto all’alba di oggi, martedì 22 dicembre, a San Pietro all’Olmo, frazione di Cornaredo in piazza Dubini, dove un Postamat di...",
-      "publishedAt": "2026-12-22T10:04:27Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Giocattoli e decorazioni fuori norma, a Monza sequestrati oltre 156mila articoli",
-      "url": "https://www.ilnotiziario.net/giocattoli-e-decorazioni-fuori-norma-a-monza-sequestrati-oltre-156mila-articoli/",
-      "excerpt": "Giocattoli e decorazioni fuori norma, a Monza sequestrati oltre 156mila articoli Oltre 156mila prodotti non conformi alle norme...",
-      "publishedAt": "2026-12-22T09:35:57Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Appello per il marinaio Piuri, tra i dispersi dello Smeraldo",
-      "url": "https://www.ilnotiziario.net/appello-per-il-marinaio-piuri-tra-i-dispersi-dello-smeraldo/",
-      "excerpt": "Un appello per la ricerca del marinaio Piuri, tra i dispersi del sommergibile Smeraldo. Un mistero in fondo al mare per 85 anni:...",
-      "publishedAt": "2026-12-22T08:47:01Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Arluno: si ribalta camion di polli, autostrada bloccata",
-      "url": "https://www.ilnotiziario.net/arluno-si-ribalta-camion-di-polli-autostrada-bloccata/",
-      "excerpt": "Disagi alla circolazione lungo l’autostrada A4, a seguito di un grave incidente avvenuto nel cuore della notte. Poco prima delle...",
-      "publishedAt": "2026-12-22T06:54:07Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Rc Auto obbligatoria sempre: controlli incrociati per scoprire i veicoli senza, anche se fermi da anni",
-      "url": "https://www.ilnotiziario.net/rc-auto-obbligatoria-sempre-controlli-incrociati-per-scoprire-i-veicoli-senza-anche-se-fermi-da-anni/",
-      "excerpt": "Rc auto, saranno controlli incrociati trimestrali nelle banche dati a scoprire i veicoli senza e a far scattare le multe. Dal...",
-      "publishedAt": "2026-12-22T06:49:16Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Paderno Dugnano, nuove tariffe per la sosta in centro, pass giornaliero a 5 euro: i residenti pagheranno 10 euro a settimana",
-      "url": "https://www.ilnotiziario.net/paderno-dugnano-nuove-tariffe-per-la-sosta-in-centro-pass-giornaliero-a-5-euro-i-residenti-pagheranno-10-euro-a-settimana/",
-      "excerpt": "A Paderno Dugnano, novità in arrivo per la sosta in centro e per la mensa scolastica. A partire dal 1° gennaio 2027 entreranno...",
-      "publishedAt": "2026-12-21T17:06:28Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Cologno Monzese, il trucco dell’arnese estensibile per svuotare la cassetta delle offerte in chiesa: arrestato",
-      "url": "https://www.ilnotiziario.net/cologno-monzese-il-trucco-dellarnese-estensibile-per-svuotare-la-cassetta-delle-offerte-in-chiesa-arrestato/",
-      "excerpt": "A Cologno Monzese, un uomo è entrato in chiesa e con il trucco dell’arnese estensibile si è messo a svuotare la cassetta...",
-      "publishedAt": "2026-12-21T16:50:11Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Garbagnate, Vigili del fuoco: 47.500€ dalla Regione",
-      "url": "https://www.ilnotiziario.net/garbagnate-vigili-del-fuoco-47-500e-dalla-regione/",
-      "excerpt": "Garbagnate, Vigili del fuoco: 47.500€ dalla Regione per il distaccamento di via Venezia. Un contributo regionale di 47.500 euro...",
-      "publishedAt": "2026-12-21T15:35:57Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Natale all’insegna del divertimento: LOG Lot Of Games Rescaldina aperto anche durante le festività",
-      "url": "https://www.ilnotiziario.net/natale-allinsegna-del-divertimento-log-lot-of-games-rescaldina-aperto-anche-durante-le-festivita/",
-      "excerpt": "Il nuovo centro divertimenti si prepara ad accogliere famiglie e gruppi di amici anche durante le vacanze natalizie. Tra le...",
-      "publishedAt": "2026-12-21T14:13:25Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Ucraina, una guerra senza uscita – Intervista allo scrittore e analista geopolitico Yari Lepre Marrani",
-      "url": "https://www.ilnotiziario.net/ucraina-guerra-intervista-yari-lepre-marrani/",
-      "excerpt": "Ucraina, guerra senza uscita, l’analisi di Lepre Marrani. Yari Lepre Marrani è uno scrittore e collaboratore di diverse...",
-      "publishedAt": "2026-12-21T09:34:41Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Rescaldina, arriva la banca dati col Dna dei cani contro le deiezioni abbandonate",
-      "url": "https://www.ilnotiziario.net/rescaldina-arriva-la-banca-dati-col-dna-dei-cani-contro-le-deiezioni-abbandonate/",
-      "excerpt": "Il Dna dei cani diventa uno strumento per individuare chi lascia le deiezioni nelle aree pubbliche. Il Consiglio comunaledi...",
-      "publishedAt": "2026-12-21T08:40:10Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.95
+  "durationSeconds": 1.35
 }

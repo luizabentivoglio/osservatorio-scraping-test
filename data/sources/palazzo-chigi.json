@@ -4,12 +4,19 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-23T02:58:13.259550Z",
+  "collectedAt": "2026-12-23T14:25:11.718120Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.governo.it/feed/rss",
   "items": [
+    {
+      "title": "Caivano, il Sottosegretario Mantovano a Parco Verde per l'avvio dei lavori di riqualificazione",
+      "url": "https://www.governo.it/it/articolo/caivano-il-sottosegretario-mantovano-parco-verde-lavvio-dei-lavori-di-riqualificazione",
+      "excerpt": "Il Sottosegretario alla Presidenza del Consiglio, Alfredo Mantovano, è stato questa mattina in visita al quartiere Parco Verde di Caivano, in occasione dell'avvio dei lavori di riqualificazione degli edifici residenziali di proprietà del Comune. Lo hanno accompagnato il Commissario straordinario per gli interventi infr",
+      "publishedAt": "2026-12-23T12:02:26Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Comunicato stampa del Consiglio dei Ministri n. 203",
       "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-203/33353",
@@ -72,13 +79,6 @@
       "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, ha ricevuto a Palazzo Chigi il campione del mondo di Formula 1 Kimi Antonelli, accompagnato da Toto Wolff, Team Principal e CEO del Mercedes-AMG PETRONAS Formula One Team, e da Stefano Domenicali, Presidente e CEO del Formula One Group, per un incontro dedicato a celebrare i",
       "publishedAt": "2026-12-21T13:03:17Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Rinnovato il Comitato nazionale per la bioetica",
-      "url": "https://www.governo.it/it/articolo/rinnovato-il-comitato-nazionale-la-bioetica/33335",
-      "excerpt": "Con Decreto del Presidente del Consiglio dei Ministri, è stato rinnovato il Comitato Nazionale per la Bioetica (CNB). Per la prima volta, il rinnovo viene effettuato sulla base di una norma di legge, contenuta nella Legge di Bilancio 2026. La sua composizione garantisce la parità di genere, il pluralismo ideale e l'art",
-      "publishedAt": "2026-12-19T14:47:48Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.13
+  "durationSeconds": 30.11
 }

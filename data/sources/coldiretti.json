@@ -4,24 +4,24 @@
   "sourceId": "coldiretti",
   "originUrl": "https://www.coldiretti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-23T02:57:31.009108Z",
+  "collectedAt": "2026-12-23T14:24:25.757501Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "Natale: pesce in 7 tavole su 10 per la Vigilia",
+      "url": "https://www.coldiretti.it/economia/natale-pesce-in-7-tavole-su-10-per-la-vigilia",
+      "excerpt": "Coldiretti/Ixè sul cenone del 24 dicembre: 1 italiano su 3 solo pesce. I consigli di Coldiretti Pesca per sceglierlo fresco e made in Italy",
+      "publishedAt": "2026-12-23T08:34:59Z",
+      "dateEvidence": "meta:article:published_time"
+    },
+    {
       "title": "Salute: Bari dice no agli ultraformulati nelle mense scolastiche",
       "url": "https://www.coldiretti.it/economia/salute-bari-dice-no-agli-ultraformulati-nelle-mense-scolastiche",
       "excerpt": "Dopo Roma, delibera unanime a Bari: prodotti freschi, stagionali e a km zero nelle mense di infanzia e primarie. Campagna Amica per la Salute",
       "publishedAt": "2026-12-22T11:09:26Z",
-      "dateEvidence": "meta:article:published_time"
-    },
-    {
-      "title": "Natale: pranzo in casa per il 96%, spesa 109 euro",
-      "url": "https://www.coldiretti.it/economia/natale-pranzo-in-casa-per-il-96-spesa-109-euro",
-      "excerpt": "Indagine Coldiretti/Ixè: 7 persone in media a tavola, panettone batte pandoro e cresce la spesa nei mercati contadini",
-      "publishedAt": "2026-12-22T09:59:02Z",
       "dateEvidence": "meta:article:published_time"
     },
     {
@@ -79,11 +79,11 @@
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/salute-bari-dice-no-agli-ultraformulati-nelle-mense-scolastiche",
+      "url": "https://www.coldiretti.it/economia/natale-pesce-in-7-tavole-su-10-per-la-vigilia",
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/natale-pranzo-in-casa-per-il-96-spesa-109-euro",
+      "url": "https://www.coldiretti.it/economia/salute-bari-dice-no-agli-ultraformulati-nelle-mense-scolastiche",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.coldiretti.it/",
-  "durationSeconds": 9.23
+  "durationSeconds": 9.01
 }

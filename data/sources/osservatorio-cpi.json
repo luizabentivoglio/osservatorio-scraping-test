@@ -4,12 +4,19 @@
   "sourceId": "osservatorio-cpi",
   "originUrl": "https://osservatoriocpi.unicatt.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-23T02:58:07.969806Z",
+  "collectedAt": "2026-12-23T14:25:06.559870Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "L’Argentina di Milei: conti risanati, ma crescita ferma e riserve scarse",
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/l-argentina-di-milei-conti-risanati-ma-crescita-ferma-e-riserve-scarse.html",
+      "excerpt": "A meno di un anno dalle elezioni presidenziali del 2027, i risultati della presidenza Milei sono contrastanti: al risanamento dei conti pubblici e al calo dell’inflazione si contrappongono la recessione economica, le pressioni sul cambio e la persistente scarsità di dollari.",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "dateEvidence": "html:article-header"
+    },
     {
       "title": "Imposta di successione: come cambiarla?",
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/imposta-di-successione-come-cambiarla.html",
@@ -56,6 +63,10 @@
       "status": 200
     },
     {
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/l-argentina-di-milei-conti-risanati-ma-crescita-ferma-e-riserve-scarse.html",
+      "status": 200
+    },
+    {
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/imposta-di-successione-come-cambiarla.html",
       "status": 200
     },
@@ -74,16 +85,12 @@
     {
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/l-ufficio-parlamentare-di-bilancio-e-le-altre-istituzioni-fiscali-indipendenti.html",
       "status": 200
-    },
-    {
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/spesa-sanitaria-finanziamento-del-ssn-e-disavanzi-regionali.html",
-      "status": 200
     }
   ],
-  "message": "5 notizie recenti con data verificata; copertura parziale.",
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://osservatoriocpi.unicatt.it/pubblicazioni.html",
-  "durationSeconds": 6.45
+  "durationSeconds": 6.97
 }

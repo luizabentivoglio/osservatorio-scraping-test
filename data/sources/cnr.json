@@ -4,7 +4,7 @@
   "sourceId": "cnr",
   "originUrl": "https://www.cnr.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-23T02:57:37.439277Z",
+  "collectedAt": "2026-12-23T14:24:31.734805Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
@@ -142,13 +142,6 @@
       "excerpt": "15/12/2026 . Il 9 dicembre 2026 si è svolto nella splendida cornice di Palazzo Wedekind a Roma l’evento organizzato da Fondazione Symbola, Fassa Bortolo col patrocinio Commissario Straordinario Ricostruzione Sisma 2016 per raccontare cento eccellenze italiane che, attraverso ricerca, competenze, tecnologie e innovazion",
       "publishedAt": "2026-12-15T09:02:27Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Christmas Lecture CNR-IRSA 2026: a 50 anni dalla Legge Merli, cosa è cambiato e cosa resta attuale",
-      "url": "https://www.cnr.it/it/news/14887/christmas-lecture-cnr-irsa-2026-a-50-anni-dalla-legge-merli-cosa-e-cambiato-e-cosa-resta-attuale",
-      "excerpt": "18/12/2026 . Anche nel 2026 il CNR-IRSA rinnova l’appuntamento con la Christmas Lecture, l’iniziativa annuale dedicata all’approfondimento e al confronto su temi di interesse scientifico e ambientale. L’incontro si terrà venerdì 18 dicembre alle ore 11:00, presso la sede del CNR-IRSA di Brugherio (MB), e sarà accessibi",
-      "publishedAt": "2026-12-09T14:11:32Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -162,5 +155,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 10.22
+  "durationSeconds": 10.17
 }

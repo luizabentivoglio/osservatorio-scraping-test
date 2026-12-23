@@ -4,7 +4,7 @@
   "sourceId": "corte-conti",
   "originUrl": "https://www.corteconti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-23T02:57:40.262820Z",
+  "collectedAt": "2026-12-23T14:24:34.474550Z",
   "status": "no_feed",
   "diagnosticCode": "parsing_error",
   "method": "crawl4ai",
@@ -36,11 +36,11 @@
       "status": 200
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=164d88ff-5cca-43ed-aa01-84a9bad93aba",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=e2c9837a-d3a0-4f72-a0ac-b501d603f0e2",
       "status": 200
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=57e9361c-07ae-4f99-bc62-ecc12041eb58",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=b9e0eefa-253a-4a08-941b-9c6a065ea039",
       "status": 200
     },
     {
@@ -60,11 +60,11 @@
       "status": 200
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=164d88ff-5cca-43ed-aa01-84a9bad93aba",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=e2c9837a-d3a0-4f72-a0ac-b501d603f0e2",
       "status": 200
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=57e9361c-07ae-4f99-bc62-ecc12041eb58",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=b9e0eefa-253a-4a08-941b-9c6a065ea039",
       "status": 200
     }
   ],
@@ -95,14 +95,14 @@
       "dates": []
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=164d88ff-5cca-43ed-aa01-84a9bad93aba",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=e2c9837a-d3a0-4f72-a0ac-b501d603f0e2",
       "title": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, A N. 32 UNITÀ DI PERSONALE NON DIRIGENZIALE DA INQUADRARE NELL’AREA DELLE ELEVATE PROFESSIONALITÀ DELLA CORTE DEI CONTI E DELL’AVVOCATURA DELLO STATO Leggi di più",
       "h1": "Corte dei conti",
       "dates": []
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=57e9361c-07ae-4f99-bc62-ecc12041eb58",
-      "title": "CORTE DEI CONTI: CONSOB, GESTIONE IN EQUILIBRIO. ATTENZIONE A MONITORAGGIO SPESA Leggi di più",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=b9e0eefa-253a-4a08-941b-9c6a065ea039",
+      "title": "CORTE CONTI: L’ATTIVITA’ DI SPENDING REVIEW ANALIZZATA DALLE SEZIONI RIUNITE IN SEDE DI CONTROLLO Leggi di più",
       "h1": "Corte dei conti",
       "dates": []
     }
@@ -110,5 +110,5 @@
   "candidateCount": 12,
   "datedCount": 0,
   "listingUrl": "https://www.corteconti.it/",
-  "durationSeconds": 3.92
+  "durationSeconds": 4.25
 }

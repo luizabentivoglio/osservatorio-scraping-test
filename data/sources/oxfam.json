@@ -4,7 +4,7 @@
   "sourceId": "oxfam",
   "originUrl": "https://www.oxfamitalia.org/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-23T02:58:09.296422Z",
+  "collectedAt": "2026-12-23T14:25:07.380415Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -29,20 +29,6 @@
       "url": "https://www.oxfamitalia.org/gaza-oltre-un-milione-di-persone-a-rischio-per-le-alluvioni/",
       "excerpt": "Le forti piogge allagano i campi per sfollati a Gaza. Acqua contaminata, infrastrutture distrutte e oltre un milione di persone esposte al rischio di alluvioni.",
       "publishedAt": "2026-12-10T16:11:09Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "QUANDO DIFENDERE I DIRITTI DIVENTA UN RISCHIO",
-      "url": "https://www.oxfamitalia.org/quando-difendere-i-diritti-diventa-un-rischio/",
-      "excerpt": "Con il progetto WING raccontiamo le storie di chi è stato criminalizzato per aver soccorso le persone. Scopri di più",
-      "publishedAt": "2026-12-09T11:00:09Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Le conseguenze del cambiamento climatico e chi le paga",
-      "url": "https://www.oxfamitalia.org/conseguenze-cambiamento-climatico/",
-      "excerpt": "Fame, caldo, scuole interrotte: le conseguenze del cambiamento climatico colpiscono chi inquina meno. I dati Oxfam e cosa chiediamo.",
-      "publishedAt": "2026-12-09T07:00:39Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -80,10 +66,10 @@
       "status": 200
     }
   ],
-  "message": "5 notizie recenti con data verificata; copertura parziale.",
+  "message": "3 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 8,
   "datedCount": 6,
   "listingUrl": "https://www.oxfamitalia.org/news/",
-  "durationSeconds": 3.96
+  "durationSeconds": 4.43
 }

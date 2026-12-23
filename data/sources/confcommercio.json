@@ -4,7 +4,7 @@
   "sourceId": "confcommercio",
   "originUrl": "https://www.confcommercio.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-23T02:57:34.279445Z",
+  "collectedAt": "2026-12-23T14:24:27.902173Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -54,15 +54,15 @@
       "status": 200
     },
     {
+      "url": "https://www.confcommercio.it/notizie/investo-nel-digitale",
+      "status": 200
+    },
+    {
       "url": "https://www.confcommercio.it/notizie/intesa-rappresentanza-contrattazione-collettiva",
       "status": 200
     },
     {
       "url": "https://www.confcommercio.it/notizie/lusetti-accordo-san-martino",
-      "status": 200
-    },
-    {
-      "url": "https://www.confcommercio.it/notizie/investo-nel-digitale",
       "status": 200
     }
   ],
@@ -102,5 +102,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.confcommercio.it/",
-  "durationSeconds": 5.05
+  "durationSeconds": 4.3
 }

@@ -4,24 +4,24 @@
   "sourceId": "amnesty",
   "originUrl": "https://www.amnesty.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-23T02:57:25.396439Z",
+  "collectedAt": "2026-12-23T14:24:19.667936Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "Moratoria sulla pena di morte: aumentano i sì all’Onu",
+      "url": "https://www.amnesty.it/moratoria-sulla-pena-di-morte-aumentano-i-si-allonu/",
+      "excerpt": "L’Assemblea generale dell'Onu in sessione plenaria ha approvato con 131 voti a favore la risoluzione sulla moratoria delle esecuzioni.",
+      "publishedAt": "2026-12-17T08:15:06Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
       "title": "Cina: i crimini contro l’umanità nello Xinjiang continuano",
       "url": "https://www.amnesty.it/cina-i-crimini-contro-lumanita-nello-xinjiang-continuano/",
       "excerpt": "Uiguri, kazaki e altri gruppi etnici a maggioranza musulmana continuano a subire violazioni dei diritti umani massicce e sistematiche.",
       "publishedAt": "2026-12-15T13:46:14Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Israele: il nuovo governo ponga fine alla violenza dei coloni",
-      "url": "https://www.amnesty.it/israele-il-nuovo-governo-ponga-fine-alla-violenza-dei-coloni/",
-      "excerpt": "La comunità internazionale deve fare pressione sul governo israeliano affinché interrompa ogni sostegno che alimenta la violenza dei coloni.",
-      "publishedAt": "2026-12-11T10:17:55Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
@@ -46,7 +46,7 @@
       "status": 200
     },
     {
-      "url": "https://www.amnesty.it/appelli/arabia-saudita-yusuf-al-manasif-rischia-lesecuzione/",
+      "url": "https://www.amnesty.it/appelli/gaza-proteggere-i-diritti-delle-donne-palestinesi/",
       "status": 200
     },
     {
@@ -54,11 +54,11 @@
       "status": 200
     },
     {
-      "url": "https://www.amnesty.it/appelli/chiediamo-i-codici-identificativi-per-le-forze-di-polizia/",
+      "url": "https://www.amnesty.it/appelli/usa-stop-alla-violenza-dellice/",
       "status": 200
     },
     {
-      "url": "https://www.amnesty.it/israele-il-nuovo-governo-ponga-fine-alla-violenza-dei-coloni/",
+      "url": "https://www.amnesty.it/moratoria-sulla-pena-di-morte-aumentano-i-si-allonu/",
       "status": 200
     },
     {
@@ -69,9 +69,9 @@
   "message": "3 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
-      "url": "https://www.amnesty.it/appelli/arabia-saudita-yusuf-al-manasif-rischia-lesecuzione/",
-      "title": "ARABIA SAUDITA: YUSUF AL-MANASIF RISCHIA L’ESECUZIONE Firma ora",
-      "h1": "ARABIA SAUDITA: YUSUF AL-MANASIF RISCHIA L’ESECUZIONE",
+      "url": "https://www.amnesty.it/appelli/gaza-proteggere-i-diritti-delle-donne-palestinesi/",
+      "title": "Gaza: proteggere i diritti delle donne palestinesi Firma ora",
+      "h1": "Gaza: proteggere i diritti delle donne palestinesi",
       "dates": []
     },
     {
@@ -81,14 +81,14 @@
       "dates": []
     },
     {
-      "url": "https://www.amnesty.it/appelli/chiediamo-i-codici-identificativi-per-le-forze-di-polizia/",
-      "title": "Chiediamo i codici identificativi per le forze di polizia Firma ora",
-      "h1": "Chiediamo i codici identificativi per le forze di polizia",
+      "url": "https://www.amnesty.it/appelli/usa-stop-alla-violenza-dellice/",
+      "title": "Usa: stop alla violenza dell’ICE Firma ora",
+      "h1": "Usa: stop alla violenza dell’ICE",
       "dates": []
     }
   ],
   "candidateCount": 12,
   "datedCount": 3,
   "listingUrl": "https://www.amnesty.it/",
-  "durationSeconds": 6.86
+  "durationSeconds": 6.12
 }
