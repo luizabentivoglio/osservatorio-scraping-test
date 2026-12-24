@@ -4,7 +4,7 @@
   "sourceId": "oxfam",
   "originUrl": "https://www.oxfamitalia.org/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-24T14:26:24.741505Z",
+  "collectedAt": "2026-12-24T20:18:30.167364Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -29,13 +29,6 @@
       "url": "https://www.oxfamitalia.org/tra-le-maglie-dellaccoglienza/",
       "excerpt": "Raccontiamo le difficoltà che incontrano le persone migranti che si trovano in condizione di vulnerabilità nel sistema di accoglienza italiano.",
       "publishedAt": "2026-12-11T06:30:32Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Gaza: oltre un milione di persone a rischio per le alluvioni",
-      "url": "https://www.oxfamitalia.org/gaza-oltre-un-milione-di-persone-a-rischio-per-le-alluvioni/",
-      "excerpt": "Le forti piogge allagano i campi per sfollati a Gaza. Acqua contaminata, infrastrutture distrutte e oltre un milione di persone esposte al rischio di alluvioni.",
-      "publishedAt": "2026-12-10T16:11:09Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -73,10 +66,10 @@
       "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "message": "3 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 8,
   "datedCount": 6,
   "listingUrl": "https://www.oxfamitalia.org/news/",
-  "durationSeconds": 4.05
+  "durationSeconds": 4.04
 }

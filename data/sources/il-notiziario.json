@@ -4,12 +4,19 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-24T14:26:10.601802Z",
+  "collectedAt": "2026-12-24T20:18:17.182269Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "Garbagnate, incendio sul tetto di una villetta: vigili del fuoco al lavoro",
+      "url": "https://www.ilnotiziario.net/garbagnate-incendio-sul-tetto-di-una-villetta-vigili-del-fuoco-al-lavoro/",
+      "excerpt": "A Garbagnate un incendio sul tetto di una villetta ha creato apprensione nel pomeriggio con i vigili del fuoco subito...",
+      "publishedAt": "2026-12-24T17:16:16Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Milano, paura per un incendio in un palazzo, evacuati i residenti",
       "url": "https://www.ilnotiziario.net/milano-paura-per-un-incendio-in-un-palazzo-evacuati-i-residenti/",
@@ -107,13 +114,6 @@
       "excerpt": "Milano, sequestrati droga e oltre 160mila euro: arrestato un 28enne Un ingente quantitativo di sostanze stupefacenti, oltre...",
       "publishedAt": "2026-12-22T16:48:30Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Calcio, Andrea Donato da Cesate a campione del mondo",
-      "url": "https://www.ilnotiziario.net/calcio-andrea-donato-da-cesate-a-campione-del-mondo/",
-      "excerpt": "Calcio, Andrea Donato da Cesate a campione del mondo. “Papà, io un giorno giocherò là”. Aveva appena cinque o sei anni Andrea...",
-      "publishedAt": "2026-12-22T11:38:29Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.97
+  "durationSeconds": 1.94
 }

@@ -4,12 +4,26 @@
   "sourceId": "istituto-bruno-leoni",
   "originUrl": "https://www.brunoleoni.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-24T14:26:12.409957Z",
+  "collectedAt": "2026-12-24T20:18:17.747128Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "La prosperità incompresa",
+      "url": "https://www.brunoleoni.it/la-prosperita-incompresa/",
+      "excerpt": "Peter Foster indaga le radici psicologiche dell'ostilità al mercato",
+      "publishedAt": "2026-12-24T17:32:16Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Risparmi incerti per le imprese. Gare svuotate di valore economico",
+      "url": "https://www.brunoleoni.it/risparmi-incerti-per-le-imprese-gare-svuotate-di-valore-economico/",
+      "excerpt": "Intervista a Carlo Stagnaro: «L'eventuale risparmio potrebbe essere sui 6-7 euro/MWh, ma dipende dai prezzi»",
+      "publishedAt": "2026-12-24T17:26:30Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Exit tax: abolire tutto, abolire subito",
       "url": "https://www.brunoleoni.it/exit-tax-abolire-tutto-abolire-subito/",
@@ -25,24 +39,10 @@
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "Conti cointestati, il dietrofront",
-      "url": "https://www.brunoleoni.it/conti-cointestati-il-dietrofront/",
-      "excerpt": "La norma che libera le donne ma costa di più alle famiglie",
-      "publishedAt": "2026-12-22T09:27:07Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
       "title": "Idroelettrico: non è col controllo dei prezzi che si aggrediscono le rendite",
       "url": "https://www.brunoleoni.it/idroelettrico-non-e-col-controllo-dei-prezzi-che-si-aggrediscono-le-rendite/",
       "excerpt": "Non capire come funziona un mercato aggiungerà problemi a un mercato che ne ha già molti",
       "publishedAt": "2026-12-21T21:15:00Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Le regioni si sono mosse male e tardi",
-      "url": "https://www.brunoleoni.it/le-regioni-si-sono-mosse-male-e-tardi/",
-      "excerpt": "Lo scontro è anzitutto istituzionale e riguarda la governance del settore",
-      "publishedAt": "2026-12-21T13:22:31Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -68,15 +68,15 @@
       "status": 200
     },
     {
+      "url": "https://www.brunoleoni.it/la-prosperita-incompresa/",
+      "status": 200
+    },
+    {
+      "url": "https://www.brunoleoni.it/risparmi-incerti-per-le-imprese-gare-svuotate-di-valore-economico/",
+      "status": 200
+    },
+    {
       "url": "https://www.brunoleoni.it/una-misura-bandiera-ma-le-donne-si-aiutano-con-i-posti-di-lavoro/",
-      "status": 200
-    },
-    {
-      "url": "https://www.brunoleoni.it/conti-cointestati-il-dietrofront/",
-      "status": 200
-    },
-    {
-      "url": "https://www.brunoleoni.it/le-regioni-si-sono-mosse-male-e-tardi/",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.brunoleoni.it/",
-  "durationSeconds": 6.18
+  "durationSeconds": 6.06
 }

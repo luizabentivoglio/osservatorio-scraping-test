@@ -10,7 +10,7 @@
 | camera | ok | trafilatura | 6 | — |
 | cisl | blocked | html | 0 | robots_disallowed |
 | cnr | error | html | 0 | connection_error |
-| coldiretti | error | html | 0 | connection_error |
+| coldiretti | ok | trafilatura | 3 | — |
 | commissione-europea | blocked | html | 0 | rate_limited |
 | comune-bollate | ok | trafilatura | 5 | — |
 | confcommercio | ok | trafilatura | 2 | — |
@@ -49,7 +49,7 @@
 | mef | ok | trafilatura | 1 | — |
 | msf | ok | trafilatura | 6 | — |
 | osservatorio-cpi | ok | trafilatura | 6 | — |
-| oxfam | ok | trafilatura | 4 | — |
+| oxfam | ok | trafilatura | 3 | — |
 | pagella-politica | ok | trafilatura | 6 | — |
 | palazzo-chigi | ok | rss | 10 | — |
 | parlamento-europeo | blocked | html | 0 | access_restricted |

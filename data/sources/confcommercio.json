@@ -4,24 +4,24 @@
   "sourceId": "confcommercio",
   "originUrl": "https://www.confcommercio.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-24T14:25:41.825448Z",
+  "collectedAt": "2026-12-24T20:17:49.808409Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Tredicesime, a Milano più di 5,4 miliardi di euro da spendere",
-      "url": "https://www.confcommercio.it/notizie/tredicesime-milano",
-      "excerpt": "Stime del Centro Studi di Confcommercio Milano Lodi Monza Brianza: il canale preferito negli acquisti è l’online con il 34%, con i negozi di…",
-      "publishedAt": "2026-12-15T00:00:00Z",
+      "title": "Camera di Commercio del Molise, sei seggi per Confcommercio",
+      "url": "https://www.confcommercio.it/notizie/camera-commercio-molise",
+      "excerpt": "Seduta d’insediamento il 21 dicembre scorso a Campobasso. Angiolilli: “un risultato che certifica la credibilità del nostro sistema associativo, al…",
+      "publishedAt": "2026-12-22T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "Lusetti: \"importantissimo l'accordo di San Martino con i sindacati, ora ragionare con il governo\"",
-      "url": "https://www.confcommercio.it/notizie/lusetti-accordo-san-martino",
-      "excerpt": "Il vicepresidente di Confcommercio Mauro Lusetti interviene ad Atreju 2026 sull'Accordo di San Martino:",
-      "publishedAt": "2026-12-11T00:00:00Z",
+      "title": "Federalberghi: 19 milioni di italiani in viaggio per le feste, giro d’affari da 16,2 miliardi",
+      "url": "https://www.confcommercio.it/notizie/fedrealberghi-tecne",
+      "excerpt": "Federalberghi-Tecnè: 19 milioni in viaggio per le feste 2026, 91% in Italia e 16,2 miliardi di giro d’affari. Pesa il carovita.",
+      "publishedAt": "2026-12-18T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -35,7 +35,11 @@
       "status": 200
     },
     {
-      "url": "https://www.confcommercio.it/notizie/tredicesime-milano",
+      "url": "https://www.confcommercio.it/notizie/camera-commercio-molise",
+      "status": 200
+    },
+    {
+      "url": "https://www.confcommercio.it/notizie/fedrealberghi-tecne",
       "status": 200
     },
     {
@@ -43,19 +47,15 @@
       "status": 200
     },
     {
-      "url": "https://www.confcommercio.it/notizie/intesa-rappresentanza-contrattazione-collettiva",
+      "url": "https://www.confcommercio.it/eventi/quinta-giornata-della-comunicazione",
       "status": 200
     },
     {
-      "url": "https://www.confcommercio.it/notizie/lusetti-accordo-san-martino",
+      "url": "https://www.confcommercio.it/eventi/meeting-confsalute",
       "status": 200
     },
     {
-      "url": "https://www.confcommercio.it/notizie/imposta-soggiorno",
-      "status": 200
-    },
-    {
-      "url": "https://www.confcommercio.it/notizie/intelligenza-artificiale-confcom-a-fianco-delle-pmi",
+      "url": "https://www.confcommercio.it/eventi/expo-delle-competenze-2026",
       "status": 200
     }
   ],
@@ -90,10 +90,100 @@
           "datetime": null
         }
       ]
+    },
+    {
+      "url": "https://www.confcommercio.it/eventi/quinta-giornata-della-comunicazione",
+      "title": "EVENTO Verità, fiducia e regole nell’era dell’AI Nella quinta Giornata della Comunicazione di Confcom tutta la filiera si è confrontata sul futuro dei media e sulla difesa dei fatti verificati. Sangalli: \"Verità e fiducia indispensabili per economia e democrazia\". Barachini: \"Web tax per rilanciare ",
+      "h1": "Verità, fiducia e regole nell’era dell’AI",
+      "dates": [
+        {
+          "tag": "a",
+          "class": [
+            "button",
+            "button--sm",
+            "button--primary",
+            "has-[[data-pending]]:pointer-events-none",
+            "shrink-0"
+          ],
+          "text": "Area riservata",
+          "datetime": null
+        },
+        {
+          "tag": "a",
+          "class": [
+            "button",
+            "button--sm",
+            "button--primary",
+            "has-[[data-pending]]:pointer-events-none"
+          ],
+          "text": "Area riservata",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.confcommercio.it/eventi/meeting-confsalute",
+      "title": "EVENTO Confsalute: annual meeting Primo meeting annuale di Confsalute-Confcom a Roma. Indagine Piepoli, il 59% degli italiani ricorre al privato e il 34% rinuncia o rinvia le cure. Il ministro Schillaci: “Il privato convenzionato è sinergico al pubblico”. Il presidente Vietti: “Superare il payback s",
+      "h1": "Confsalute: annual meeting",
+      "dates": [
+        {
+          "tag": "a",
+          "class": [
+            "button",
+            "button--sm",
+            "button--primary",
+            "has-[[data-pending]]:pointer-events-none",
+            "shrink-0"
+          ],
+          "text": "Area riservata",
+          "datetime": null
+        },
+        {
+          "tag": "a",
+          "class": [
+            "button",
+            "button--sm",
+            "button--primary",
+            "has-[[data-pending]]:pointer-events-none"
+          ],
+          "text": "Area riservata",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.confcommercio.it/eventi/expo-delle-competenze-2026",
+      "title": "EVENTO Expo delle competenze: le professioni che fanno crescere le imprese Una giornata di confronto tra istituzioni, professionisti, imprese ed esperti sulle competenze strategiche per affrontare le trasformazioni del mercato del lavoro 4 novembre 2026 dalle 11:00 EVENTO Expo delle competenze: le p",
+      "h1": "Expo delle competenze: le professioni che fanno crescere le imprese",
+      "dates": [
+        {
+          "tag": "a",
+          "class": [
+            "button",
+            "button--sm",
+            "button--primary",
+            "has-[[data-pending]]:pointer-events-none",
+            "shrink-0"
+          ],
+          "text": "Area riservata",
+          "datetime": null
+        },
+        {
+          "tag": "a",
+          "class": [
+            "button",
+            "button--sm",
+            "button--primary",
+            "has-[[data-pending]]:pointer-events-none"
+          ],
+          "text": "Area riservata",
+          "datetime": null
+        }
+      ]
     }
   ],
   "candidateCount": 12,
-  "datedCount": 5,
+  "datedCount": 2,
   "listingUrl": "https://www.confcommercio.it/",
-  "durationSeconds": 9.99
+  "durationSeconds": 5.84
 }

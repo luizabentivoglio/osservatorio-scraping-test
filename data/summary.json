@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T14:26:59.075899+00:00",
+  "generatedAt": "2026-12-24T20:19:03.092399+00:00",
   "sourceCount": 67,
-  "ok": 35,
-  "items": 145,
+  "ok": 36,
+  "items": 147,
   "results": [
     {
       "sourceId": "amnesty",
@@ -87,13 +87,13 @@
     },
     {
       "sourceId": "coldiretti",
-      "status": "error",
-      "method": "html",
-      "diagnosticCode": "connection_error",
-      "message": "ConnectionError",
-      "candidateCount": null,
-      "datedCount": null,
-      "itemCount": 0
+      "status": "ok",
+      "method": "trafilatura",
+      "diagnosticCode": null,
+      "message": "3 notizie recenti con data verificata; copertura parziale.",
+      "candidateCount": 12,
+      "datedCount": 6,
+      "itemCount": 3
     },
     {
       "sourceId": "commissione-europea",
@@ -122,7 +122,7 @@
       "diagnosticCode": null,
       "message": "2 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
-      "datedCount": 5,
+      "datedCount": 2,
       "itemCount": 2
     },
     {
@@ -480,10 +480,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "4 notizie recenti con data verificata; copertura parziale.",
+      "message": "3 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 8,
       "datedCount": 6,
-      "itemCount": 4
+      "itemCount": 3
     },
     {
       "sourceId": "pagella-politica",

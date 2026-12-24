@@ -4,15 +4,72 @@
   "sourceId": "coldiretti",
   "originUrl": "https://www.coldiretti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-24T14:25:40.299677Z",
-  "status": "error",
-  "diagnosticCode": "connection_error",
-  "method": "html",
+  "collectedAt": "2026-12-24T20:17:46.555922Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "trafilatura",
   "feedUrl": null,
-  "items": [],
-  "attempts": [],
-  "message": "ConnectionError",
-  "httpStatus": null,
-  "failedUrl": "https://www.coldiretti.it/robots.txt",
-  "durationSeconds": 11.11
+  "items": [
+    {
+      "title": "Natale solidale: 1 italiano su 5 dona cibo",
+      "url": "https://www.coldiretti.it/economia/natale-solidale-1-italiano-su-5-dona-cibo",
+      "excerpt": "Indagine Coldiretti/Ixè: il 24% per Natale donerà a un'associazione, torna la Spesa sospesa nei mercati contadini di Campagna Amica",
+      "publishedAt": "2026-12-24T08:44:24Z",
+      "dateEvidence": "meta:article:published_time"
+    },
+    {
+      "title": "Natale: pesce in 7 tavole su 10 per la Vigilia",
+      "url": "https://www.coldiretti.it/economia/natale-pesce-in-7-tavole-su-10-per-la-vigilia",
+      "excerpt": "Coldiretti/Ixè sul cenone del 24 dicembre: 1 italiano su 3 solo pesce. I consigli di Coldiretti Pesca per sceglierlo fresco e made in Italy",
+      "publishedAt": "2026-12-23T08:34:59Z",
+      "dateEvidence": "meta:article:published_time"
+    },
+    {
+      "title": "PACE = PANE, 15mila agricoltori Coldiretti a San Pietro",
+      "url": "https://www.coldiretti.it/economia/pace-pane-15mila-agricoltori-coldiretti-a-san-pietro",
+      "excerpt": "L'appello degli agricoltori a Papa Leone XIV: i soldi del riarmo alla ricerca agricola, per il diritto al cibo e la salute dei cittadini",
+      "publishedAt": "2026-12-13T08:39:33Z",
+      "dateEvidence": "meta:article:published_time"
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://www.coldiretti.it/robots.txt",
+      "status": 404
+    },
+    {
+      "url": "https://www.coldiretti.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/pace-pane-15mila-agricoltori-coldiretti-a-san-pietro",
+      "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/proteine-artificiali-da-fitto-e-varhelyi-impegno-a-tenere-alta-lattenzione",
+      "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/cibo-artificiale-gesmundo-no-al-disegno-orwelliano-che-vuole-cancellare-lagricoltura",
+      "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/coldiretti-in-2mila-in-piazza-a-bruxelles-per-fermare-la-proteina-artificiale-che-vuole-uccidere-lagricoltura",
+      "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/natale-solidale-1-italiano-su-5-dona-cibo",
+      "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/natale-pesce-in-7-tavole-su-10-per-la-vigilia",
+      "status": 200
+    }
+  ],
+  "message": "3 notizie recenti con data verificata; copertura parziale.",
+  "candidateSamples": [],
+  "candidateCount": 12,
+  "datedCount": 6,
+  "listingUrl": "https://www.coldiretti.it/",
+  "durationSeconds": 10.29
 }

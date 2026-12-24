@@ -4,12 +4,26 @@
   "sourceId": "partito-liberaldemocratico",
   "originUrl": "https://partitoliberaldemocratico.com/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-24T14:26:30.415505Z",
+  "collectedAt": "2026-12-24T20:18:34.720802Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Sull’ servono le gare, non prezzi decisi dalla burocrazia. Nell’intervista a La",
+      "url": "https://partitoliberaldemocratico.com/sull-servono-le-gare-non-prezzi-decisi-dalla-burocrazia-nellintervista-a-la/",
+      "excerpt": "Sull’ servono le gare, non prezzi decisi dalla burocrazia. Nell’intervista a La Partito Liberaldemocratico",
+      "publishedAt": "2026-12-24T17:28:47Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "🎅🏻 Caro Babbo Natale, quest’anno abbiamo una lista dei desideri un po’ partico",
+      "url": "https://partitoliberaldemocratico.com/%f0%9f%8e%85%f0%9f%8f%bb-caro-babbo-natale-questanno-abbiamo-una-lista-dei-desideri-un-po-partico/",
+      "excerpt": "🎅🏻 Caro Babbo Natale, quest’anno abbiamo una lista dei desideri un po’ partico Partito Liberaldemocratico",
+      "publishedAt": "2026-12-24T13:11:22Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Diamo il benvenuto nel Partito Liberaldemocratico a Ugo Bruno Gambardella, ex se",
       "url": "https://partitoliberaldemocratico.com/diamo-il-benvenuto-nel-partito-liberaldemocratico-a-ugo-bruno-gambardella-ex-se/",
@@ -23,20 +37,6 @@
       "excerpt": "La Commissione sulla transizione demografica ha fotografato bene il problema: 44 Partito Liberaldemocratico",
       "publishedAt": "2026-12-18T10:12:23Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Alcuni nostri giovani ci spiegano cosa significa per loro “Sterzata Liberale”. S",
-      "url": "https://partitoliberaldemocratico.com/alcuni-nostri-giovani-ci-spiegano-cosa-significa-per-loro-sterzata-liberale-s/",
-      "excerpt": "Alcuni nostri giovani ci spiegano cosa significa per loro “Sterzata Liberale”. S Partito Liberaldemocratico",
-      "publishedAt": "2026-12-17T11:09:30Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Abbiamo una cosa da dire agli amici di @azione.it",
-      "url": "https://partitoliberaldemocratico.com/abbiamo-una-cosa-da-dire-agli-amici-di-azione-it/",
-      "excerpt": "Abbiamo una cosa da dire agli amici di @azione.it Partito Liberaldemocratico",
-      "publishedAt": "2026-12-16T19:59:07Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -49,19 +49,19 @@
       "status": 200
     },
     {
+      "url": "https://partitoliberaldemocratico.com/sull-servono-le-gare-non-prezzi-decisi-dalla-burocrazia-nellintervista-a-la/",
+      "status": 200
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/%f0%9f%8e%85%f0%9f%8f%bb-caro-babbo-natale-questanno-abbiamo-una-lista-dei-desideri-un-po-partico/",
+      "status": 200
+    },
+    {
       "url": "https://partitoliberaldemocratico.com/diamo-il-benvenuto-nel-partito-liberaldemocratico-a-ugo-bruno-gambardella-ex-se/",
       "status": 200
     },
     {
       "url": "https://partitoliberaldemocratico.com/la-commissione-sulla-transizione-demografica-ha-fotografato-bene-il-problema-44/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/alcuni-nostri-giovani-ci-spiegano-cosa-significa-per-loro-sterzata-liberale-s/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/abbiamo-una-cosa-da-dire-agli-amici-di-azione-it/",
       "status": 200
     },
     {
@@ -91,5 +91,5 @@
   "candidateCount": 9,
   "datedCount": 4,
   "listingUrl": "https://partitoliberaldemocratico.com/",
-  "durationSeconds": 3.98
+  "durationSeconds": 8.35
 }
