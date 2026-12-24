@@ -4,12 +4,26 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-24T02:57:27.274008Z",
+  "collectedAt": "2026-12-24T14:26:28.915230Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.governo.it/feed/rss",
   "items": [
+    {
+      "title": "Visita del Presidente Meloni in Bosnia ed Erzegovina",
+      "url": "https://www.governo.it/it/articolo/visita-del-presidente-meloni-bosnia-ed-erzegovina/33365",
+      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, in visita in Bosnia ed Erzegovina, ha inviato un messaggio di auguri per le festività al Contingente italiano impegnato sul territorio e a tutti i Contingenti italiani presenti nei teatri operativi del mondo collegati in videoconferenza.",
+      "publishedAt": "2026-12-24T13:01:32Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Statement by the Leaders of the E5 and the EU",
+      "url": "https://www.governo.it/it/articolo/statement-president-french-republic-federal-chancellor-germany-president-council-ministers",
+      "excerpt": "Statement by the President of the French Republic, the Federal Chancellor of Germany, the President of the Council of Ministers of the Italian Republic, the Prime Minister of Poland, the Prime Minister of the United Kingdom, the President of the European Council and the President of the European Commission.",
+      "publishedAt": "2026-12-24T08:00:30Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Caivano, il Sottosegretario Mantovano a Parco Verde per l'avvio dei lavori di riqualificazione",
       "url": "https://www.governo.it/it/articolo/caivano-il-sottosegretario-mantovano-parco-verde-lavvio-dei-lavori-di-riqualificazione",
@@ -65,20 +79,6 @@
       "excerpt": "Procedura di selezione per il passaggio dalla Categoria “B” al parametro retributivo inziale della Categoria “A” per 27 unità riservata al personale appartenente al ruolo non dirigenziale della Presidenza del Consiglio dei ministri, ai sensi dell’articolo 52, comma 1-bis, del decreto legislativo 30 marzo 2001, n. 165. ",
       "publishedAt": "2026-12-21T15:47:11Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Avviso di mobilità per la copertura di 16 posti di Categoria “A” da destinare al Dipartimento Casa Italia della PCM",
-      "url": "https://www.governo.it/it/articolo/avviso-di-mobilit-la-copertura-di-16-posti-di-categoria-da-destinare-al-dipartimento-casa",
-      "excerpt": "Avviso di mobilità ai sensi dell’articolo 30 del decreto legislativo 30 marzo 2001, n. 165, per la copertura di 16 posti di Categoria “A”, nell’ambito del contingente di cui all’articolo 7, comma 4, della legge 18 marzo 2025, n. 40, da destinare al Dipartimento Casa Italia della Presidenza del Consiglio dei Ministri.",
-      "publishedAt": "2026-12-21T15:35:19Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il Presidente Meloni riceve a Palazzo Chigi Kimi Antonelli",
-      "url": "https://www.governo.it/it/articolo/il-presidente-meloni-riceve-palazzo-chigi-kimi-antonelli/33337",
-      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, ha ricevuto a Palazzo Chigi il campione del mondo di Formula 1 Kimi Antonelli, accompagnato da Toto Wolff, Team Principal e CEO del Mercedes-AMG PETRONAS Formula One Team, e da Stefano Domenicali, Presidente e CEO del Formula One Group, per un incontro dedicato a celebrare i",
-      "publishedAt": "2026-12-21T13:03:17Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.12
+  "durationSeconds": 30.16
 }

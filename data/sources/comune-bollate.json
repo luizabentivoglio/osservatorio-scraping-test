@@ -4,12 +4,19 @@
   "sourceId": "comune-bollate",
   "originUrl": "https://comune.bollate.mi.it/it/news",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-24T02:56:41.536378Z",
+  "collectedAt": "2026-12-24T14:25:41.195458Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Avviso pubblico Chiosco Parco Martin Luther King",
+      "url": "https://comune.bollate.mi.it/it/news/avviso-pubblico-2056751-2075513-2101350",
+      "excerpt": "Sito ufficiale Comune di Bollate",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "dateEvidence": "html:news-date-label"
+    },
     {
       "title": "Le luci raccontano: il Natale diventa una fiaba da scoprire in città",
       "url": "https://comune.bollate.mi.it/it/news/le-luci-raccontano-il-natale-diventa-una-fiaba-da-scoprire-in-citta",
@@ -49,6 +56,10 @@
       "status": 200
     },
     {
+      "url": "https://comune.bollate.mi.it/it/news/avviso-pubblico-2056751-2075513-2101350",
+      "status": 200
+    },
+    {
       "url": "https://comune.bollate.mi.it/it/news/le-luci-raccontano-il-natale-diventa-una-fiaba-da-scoprire-in-citta",
       "status": 200
     },
@@ -67,16 +78,12 @@
     {
       "url": "https://comune.bollate.mi.it/it/news/polizia-locale-2094902",
       "status": 200
-    },
-    {
-      "url": "https://comune.bollate.mi.it/it/news/ricerca-personale",
-      "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "message": "5 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comune.bollate.mi.it/it/news",
-  "durationSeconds": 4.44
+  "durationSeconds": 4.67
 }

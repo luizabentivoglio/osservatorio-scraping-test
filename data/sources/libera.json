@@ -4,12 +4,19 @@
   "sourceId": "libera",
   "originUrl": "https://www.libera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-24T02:57:19.148572Z",
+  "collectedAt": "2026-12-24T14:26:18.586937Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "html",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Legge di Bilancio, salta la tutela previdenziale per i testimoni di giustizia",
+      "url": "https://www.libera.it/it-schede-2887-legge_di_bilancio_salta_la_tutela_previdenziale_per_i_testimoni_di_giustizia",
+      "excerpt": "\"Fatto grave, lo Stato mantenga gli impegni\"",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "dateEvidence": "html:dated-news-card"
+    },
     {
       "title": "Naufragio a Lampedusa: \"La dignità umana non ha confini\".",
       "url": "https://www.libera.it/it-schede-2886-naufragio_a_lampedusa_la_dignita_umana_non_ha_confini",
@@ -38,5 +45,5 @@
   "message": "Titoli, link e date di pubblicazione verificati nelle schede ufficiali delle notizie.",
   "datedCount": 4,
   "listingUrl": "https://www.libera.it/",
-  "durationSeconds": 2.65
+  "durationSeconds": 3.14
 }

@@ -4,12 +4,26 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-24T02:57:11.490414Z",
+  "collectedAt": "2026-12-24T14:26:10.601802Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "Milano, paura per un incendio in un palazzo, evacuati i residenti",
+      "url": "https://www.ilnotiziario.net/milano-paura-per-un-incendio-in-un-palazzo-evacuati-i-residenti/",
+      "excerpt": "Milano, paura per un incendio in un palazzo, evacuati i residenti Un incendio è divampato nella mattinata di oggi, intorno alle...",
+      "publishedAt": "2026-12-24T07:24:58Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Regalo di Natale: ecco i nuovi T-Red; Rho, furti e vandalismi nei negozi in centro – ANTEPRIMA",
+      "url": "https://www.ilnotiziario.net/regalo-di-natale-ecco-i-nuovi-t-red-rho-furti-e-vandalismi-nei-negozi-in-centro-anteprima/",
+      "excerpt": "IL NOTIZIARIO È IN EDICOLA E ONLINE! Torna in edicola e online il nuovo numero del nostro settimanale con fatti, notizie di...",
+      "publishedAt": "2026-12-24T06:37:03Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Milano, notte di rapine e violenze, due arresti e quattro fermi",
       "url": "https://www.ilnotiziario.net/milano-notte-di-rapine-e-violenze-due-arresti-e-quattro-fermi/",
@@ -100,20 +114,6 @@
       "excerpt": "Calcio, Andrea Donato da Cesate a campione del mondo. “Papà, io un giorno giocherò là”. Aveva appena cinque o sei anni Andrea...",
       "publishedAt": "2026-12-22T11:38:29Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Bovisio Masciago, fermato per controllo, aggredisce i carabinieri: addosso aveva 75 dosi di cocaina",
-      "url": "https://www.ilnotiziario.net/bovisio-masciago-fermato-per-controllo-aggredisce-i-carabinieri-addosso-aveva-75-dosi-di-cocaina/",
-      "excerpt": "A Bovisio, un controllo finisce con l’aggressione dei carabinieri e l’arresto dello spacciatore con la cocaina...",
-      "publishedAt": "2026-12-22T11:34:39Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Treni, nuova stretta sulla sicurezza in Lombardia, accordo da 21 milioni",
-      "url": "https://www.ilnotiziario.net/treni-nuova-stretta-sulla-sicurezza-in-lombardia-accordo-da-21-milioni/",
-      "excerpt": "Treni, nuova stretta sulla sicurezza in Lombardia, accordo da 21 milioni Regione Lombardia punta a rafforzare i controlli sui...",
-      "publishedAt": "2026-12-22T10:39:41Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.26
+  "durationSeconds": 1.97
 }

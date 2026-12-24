@@ -4,12 +4,19 @@
   "sourceId": "wwf",
   "originUrl": "https://www.wwf.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-24T02:57:41.114950Z",
+  "collectedAt": "2026-12-24T14:26:44.697917Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Strage di animali selvatici alle porte di Milano",
+      "url": "https://www.wwf.it/pandanews/animali/strage-animali-selvatici-lombardia/",
+      "excerpt": "A fare la scoperta sono state le Guardie del WWF Lombardia, intervenute il 23 dicembre dopo segnalazione",
+      "publishedAt": "2026-12-24T11:43:16Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Passi avanti per il Parco Nazionale della Costa dei Trabocchi e Teatina",
       "url": "https://www.wwf.it/pandanews/ambiente/avanti-parco-nazionale-costa-teatina/",
@@ -44,13 +51,6 @@
       "excerpt": "L’associazione si congratula con la Procura di Sulmona per gli sviluppi dell'indagine che ha portato al primo indagato",
       "publishedAt": "2026-12-17T15:12:11Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Allarme WWF per l’elefante di foresta in Africa centrale",
-      "url": "https://www.wwf.it/pandanews/animali/allarme-wwf-per-lelefante-di-foresta-in-africa-centrale/",
-      "excerpt": "Il WWF rilancia l’impegno sul campo a fianco dei ranger e chiama i cittadini all’azione per salvare il “giardiniere delle foreste”",
-      "publishedAt": "2026-12-16T09:58:17Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -60,6 +60,10 @@
     },
     {
       "url": "https://www.wwf.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/animali/strage-animali-selvatici-lombardia/",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://www.wwf.it/pandanews/animali/lupi-avvelenati-in-abruzzo-wwf/",
       "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/allarme-wwf-per-lelefante-di-foresta-in-africa-centrale/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.wwf.it/",
-  "durationSeconds": 5.51
+  "durationSeconds": 5.04
 }

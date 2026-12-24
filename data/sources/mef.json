@@ -4,7 +4,7 @@
   "sourceId": "mef",
   "originUrl": "https://www.mef.gov.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-24T02:57:21.798883Z",
+  "collectedAt": "2026-12-24T14:26:21.727874Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -15,13 +15,6 @@
       "url": "https://www.mef.gov.it/focus/Principali-misure-della-manovra-2027/",
       "excerpt": "Dal taglio delle tasse per i redditi fino a 55.000 euro al Fondo Valore nuovi nati; dalle misure per giovani e famiglie alle nuove risorse per la sanità, fino agli interventi per la casa e al sostegno a imprese e investimenti.Dal taglio delle tasse per i redditi fino a 55.000 euro al Fondo Valore nuovi nati; dalle misu",
       "publishedAt": "2026-12-22T19:53:02Z",
-      "dateEvidence": "meta:datepublished"
-    },
-    {
-      "title": "Euro digitale: Giorgetti, bene intesa, passata nostra linea su zero commissioni fino a 10 euro",
-      "url": "https://www.mef.gov.it/inevidenza/Euro-digitale-Giorgetti-bene-intesa-passata-nostra-linea-su-zero-commissioni-fino-a-10-euro/",
-      "excerpt": "Consiglio e Parlamento europeo trovano accordo sul quadro giuridico del nuovo sistema di pagamento",
-      "publishedAt": "2026-12-10T12:37:00Z",
       "dateEvidence": "meta:datepublished"
     }
   ],
@@ -63,10 +56,10 @@
       "status": 200
     }
   ],
-  "message": "2 notizie recenti con data verificata; copertura parziale.",
+  "message": "1 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 11,
   "datedCount": 6,
   "listingUrl": "https://www.mef.gov.it/",
-  "durationSeconds": 4.96
+  "durationSeconds": 5.39
 }
