@@ -4,16 +4,37 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-23T20:14:41.502586Z",
+  "collectedAt": "2026-12-24T02:57:16.182572Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
     {
+      "title": "Fatiha e la fuga per essere libera. “Era piena di vita e ambizioni”. Diceva: “Devo pensare a me”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/24/news/fatiha_uccisa_dal_padre_chi_era-15836029/",
+      "excerpt": "Il datore di lavoro le trovò una casa. Lo choc nel paese dello Spezzino",
+      "publishedAt": "2026-12-23T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Prima la strage di Kiev e poi la tregua di Natale, in Ucraina scorre ancora il sangue",
+      "url": "https://www.lastampa.it/esteri/2026/12/24/diretta/guerra_russia_ucraina_news_oggi-15836019/",
+      "excerpt": "La Russia ha colpito duramente prima del provvisorio cessate il fuoco",
+      "publishedAt": "2026-12-23T22:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Telefonata Leone-Zelensky: “La tregua di Natale sia l’inizio della pace”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/23/news/telefonata_leone-zelensky_la_tregua_di_natale_sia_l_inizio_della_pace-15835938/",
+      "excerpt": "Colloquio tra il Papa e il presidente ucraino mentre la diplomazia pontificia è all’opera su entrambi i fronti per far dialogare Mosca e Kiev",
+      "publishedAt": "2026-12-23T19:43:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
       "title": "L’ultimo TgLa7 di Mentana: “Grazie per la libertà che mi è stata garantita in questi 16 anni”",
       "url": "https://www.lastampa.it/cronaca/2026/12/23/news/mentana_ultimo_tg_la_7_saluto-15835886/",
-      "excerpt": "Il direttore si è congedato dai telespettatori della tv di Cairo, nel suo futuro c’è il telegiornale di Tv8",
+      "excerpt": "Il direttore si è congedato dai telespettatori della tv di Cairo, nel suo futuro c’è il telegiornale di Tv8: “Il partito più pericoloso è il partito preso”",
       "publishedAt": "2026-12-23T18:56:00Z",
       "dateEvidence": "feed:published"
     },
@@ -102,13 +123,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Disoccupati assunti e subito licenziati, la truffa della Naspi ad Aosta: 25 indagati",
-      "url": "https://www.lastampa.it/aosta/2026/12/23/news/aosta_presunta_truffa_sulla_naspi_al_patronato_uil_25_indagati_tra_dipendenti_e_disoccupati-15835479/",
-      "excerpt": "Nella bufera il patronato Uil. Danno stimato: circa 120 mila euro",
-      "publishedAt": "2026-12-23T12:10:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "iPhone comprato con soldi pubblici e 53 milioni alle parrocchie: la rabbia della deputata siciliana",
       "url": "https://www.lastampa.it/politica/2026/12/23/video/valentina_chinnici_rabbia_iphone_parrocchie_manovra_sicilia-15835472/",
       "excerpt": "Il caso dell'iPhone acquistato con fondi pubblici e i milioni destinati alle parrocchie. Fa discutere l'intervento di Valentina Chinnici, deputata regionale del Pd, durante l'esame della legge di stabilità 2027-2029 dell'Assemblea regionale siciliana, approvata domenica 20 dicembre con 34 voti favorevoli e tre astensio",
@@ -151,20 +165,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Macron in mimetica, Barrot che mostra le suole: le gaffe dei francesi irritano il Libano",
-      "url": "https://www.lastampa.it/esteri/2026/12/23/news/macron_libano_unifil_mimetica_hezbollah_israele-15835368/",
-      "excerpt": "Dall’accoglienza trionfale nel 2020 alle diffidenze di oggi, il presidente cerca di mantenere l’influenza di Parigi nel Paese dei Cedri e chiede il ritiro di Israele",
-      "publishedAt": "2026-12-23T07:41:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il coming out in tv e le polemiche social su Michelle Hunziker",
-      "url": "https://www.lastampa.it/spettacoli/2026/12/23/news/coming_out_tv_concorrente_reazione_michelle_hunziker_social-15835349/",
-      "excerpt": "La conduttrice dice al concorrente di salutare la fidanzata, ma lui risponde: «Salutiamolo»",
-      "publishedAt": "2026-12-23T07:29:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Perché in Italia gli omicidi in 20 anni si sono dimezzati ma il senso di insicurezza aumenta",
       "url": "https://www.lastampa.it/cronaca/2026/12/23/news/omicidi_italia_dimezzati_20_anni_dati_paura-15835314/",
       "excerpt": "Nel 2025 le morti violente sono scese a 295, il 10% in meno rispetto all’anno precedente e in calo verticale sui dati del 2006 e, soprattutto, degli anni 90. Di contro, aumenta la paura. La criminologa: “Perché le persone sono più fragili”",
@@ -200,30 +200,9 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Negare la tragedia di Gaza non ci aiuta",
-      "url": "https://www.lastampa.it/esteri/2026/12/23/news/israele_italia_diplomazia_libano_pace_ambasciatore-15835156/",
-      "excerpt": "Il nuovo ambasciatore israeliano a Roma: «I leader di Hamas responsabili della morte dei bambini palestinesi»",
-      "publishedAt": "2026-12-23T03:09:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Legge 104, la riforma entra in vigore: cosa cambia dal 1° gennaio",
       "url": "https://www.lastampa.it/tuttosoldi/2026/12/23/news/legge_104_riforma_assistenza_disabili-15834883/",
       "excerpt": "Terminata la fase di sperimentazione diventa operativa in tutta Italia la riforma della disabilità. Cambiano la valutazione di base e le modalità operative",
-      "publishedAt": "2026-12-23T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "L’ira funesta di Giuli, l’eretico nel ministero “maledetto” tra liti e dimissioni di massa",
-      "url": "https://www.lastampa.it/politica/2026/12/23/news/l_ira_funesta_di_giuli_l_eretico_nel_ministero_maledetto_tra_liti_e_dimissioni_di_massa-15835206/",
-      "excerpt": "Dopo la capa di gabinetto via altri 8. «Prima viene l’istituzione, poi FdI»",
-      "publishedAt": "2026-12-23T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Gori: “Su Kiev si è concesso troppo ma ci batteremo per i nostri valori. Ora Elly deve vincere”",
-      "url": "https://www.lastampa.it/politica/2026/12/23/news/campo_largo_gori_kiev_schlein-15835167/",
-      "excerpt": "L’eurodeputato dem: «Non mi stupirei se Conte cambiasse idea»",
       "publishedAt": "2026-12-23T03:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -270,13 +249,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Strage a Kiev prima della tregua di Natale: 16 morti. Colpita anche la Croce Rossa",
-      "url": "https://www.lastampa.it/esteri/2026/12/23/diretta/guerra_russia_ucraina_news_oggi-15835225/",
-      "excerpt": "Zelensky: «Mosca mostra tutta la sua malvagità». E parla al telefono col Papa. L’attacco russo ha provocato esplosioni in città e ha centrato il Ponte Nord. La Finlandia abbatte un drone",
-      "publishedAt": "2026-12-22T22:01:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Helen Mirren: “La mia Patricia Highsmith e il fascino malvagio di Ripley”",
       "url": "https://www.lastampa.it/spettacoli/2026/12/23/news/helen_mirren_la_mia_patricia_highsmith_e_il_fascino_malvagio_di_ripley-15835102/",
       "excerpt": "L’attrice racconta il lavoro per il suo ultimo film, “Un talento per il crimine”",
@@ -288,6 +260,34 @@
       "url": "https://www.lastampa.it/sport/calcio/2026/12/22/news/la_lazio_non_si_ferma_e_conquista_la_supercoppa_italiana_inter_battuta_a_san_siro-15835171/",
       "excerpt": "Per i biancocelesti doppietta di Isaksen. Ai nerazzurri non basta una magia di Spence. Finisce 1-2",
       "publishedAt": "2026-12-22T20:59:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La Finanziaria e i tagli ai progetti di accoglienza ed inclusione",
+      "url": "https://www.lastampa.it/politica/2026/12/22/news/la_finanziaria_e_i_tagli_ai_progetti_di_accoglienza_ed_inclusione-15835063/",
+      "excerpt": "In allarme enti del terzo settore e amministratori locali. Secondo i calcoli a saltare potrebbe essere il 40% dei programmi. Aperto intanto un nuovo bando per 3200 posti in più, finanziati da fondi europei, ma solo per 2 anni",
+      "publishedAt": "2026-12-22T18:23:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Due milioni ad Arona, 300 mila euro a Valdengo, così i sindaci-parlamentari premiano le loro città",
+      "url": "https://www.lastampa.it/biella/2026/12/22/news/arona_valdengo_gusmeroli_pella_finanziaria-15834981/",
+      "excerpt": "Da una parte Pella di Forza Italia, dall’altra Gusmeroli della Lega. E scoppia la polemica",
+      "publishedAt": "2026-12-22T17:13:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La scuola di Alessandro Magno custodiva un mosaico di 150 metri quadrati: la scoperta in Grecia",
+      "url": "https://www.lastampa.it/esteri/2026/12/22/video/grecia_mosaico_aristotele_alessandro_magno_mieza-15834889/",
+      "excerpt": "Gli archeologi hanno riportato alla luce un mosaico di circa 150 metri quadrati nell'antico ginnasio reale di Mieza, nella Grecia settentrionale, dove si ritiene che Aristotele abbia istruito Alessandro Magno e altri giovani nobili macedoni. Il mosaico e il complesso risalgono alla metà del IV secolo a.C. Secondo la mi",
+      "publishedAt": "2026-12-22T16:12:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il dopo Guterres all'Onu è un rebus, il portavoce: \"Ho perso molti soldi scommettendo\"",
+      "url": "https://www.lastampa.it/esteri/2026/12/22/video/onu_guterres_nuovo_presidente-15834790/",
+      "excerpt": "L'incertezza sulla successione di António Guterres alla guida delle Nazioni Unite diventa lo spunto per una battuta di Stéphane Dujarric, portavoce dell'Onu. «In questi ultimi tre mesi ho perso un sacco di soldi scommettendo su cosa avrebbe fatto il Consiglio di sicurezza», ha ironizzato durante il briefing del 21 dice",
+      "publishedAt": "2026-12-22T14:53:00Z",
       "dateEvidence": "feed:published"
     }
   ],
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.71
+  "durationSeconds": 1.11
 }

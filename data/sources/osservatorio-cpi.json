@@ -4,7 +4,7 @@
   "sourceId": "osservatorio-cpi",
   "originUrl": "https://osservatoriocpi.unicatt.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-23T20:14:48.994903Z",
+  "collectedAt": "2026-12-24T02:57:23.210627Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -32,6 +32,13 @@
       "dateEvidence": "html:article-header"
     },
     {
+      "title": "Quanto ha speso l’Italia per aiuti militari all’Ucraina?",
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/quanto-ha-speso-l-italia-per-aiuti-militari-all-ucraina.html",
+      "excerpt": "Il decreto-legge che autorizza la cessione di materiale militare all’Ucraina è in scadenza, in un clima di divisione tra le forze politiche. Il sostegno militare italiano, tra aiuti diretti e quota degli aiuti forniti attraverso l’Unione Europea, ammonta in media a 3,4 miliardi l’anno nel periodo 2022-26, pari allo 0,1",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "dateEvidence": "html:article-header"
+    },
+    {
       "title": "Imposta di successione: come cambiarla?",
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/imposta-di-successione-come-cambiarla.html",
       "excerpt": "In linea di principio, un aumento dell’imposta di successione può essere una buona misura per redistribuire la ricchezza, dato che in Italia l’imposta è caratterizzata da aliquote basse e franchigie elevate. Un dibattito sul suo potenziamento non può prescindere da una ridiscussione del sistema di esenzioni e del catas",
@@ -43,13 +50,6 @@
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/raddoppia-ancora-la-tobin-tax-chi-la-paga-e-con-che-effetti-distorsivi.html",
       "excerpt": "Il disegno di legge di bilancio per il 2027 prevede, per il secondo anno consecutivo, il raddoppio delle aliquote dell’imposta sulle transazioni finanziarie (ITF). L’aumento grava sui risparmiatori e sulle imprese emittenti, per le quali diventa più costoso finanziarsi tramite capitale di rischio. La tassa penalizza in",
       "publishedAt": "2026-12-18T00:00:00Z",
-      "dateEvidence": "html:article-header"
-    },
-    {
-      "title": "I tempi biblici degli investimenti ferroviari",
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-tempi-biblici-degli-investimenti-ferroviari.html",
-      "excerpt": "La legge di bilancio per il 2027 destina 5,4 miliardi alle ferrovie, quasi la metà per completare grandi opere già avviate. Nonostante gli investimenti ferroviari abbiano raggiunto i livelli più alti degli ultimi anni, le opere procedono molto più lentamente del previsto: per i sette grandi progetti esaminati il ritard",
-      "publishedAt": "2026-12-11T00:00:00Z",
       "dateEvidence": "html:article-header"
     }
   ],
@@ -75,15 +75,15 @@
       "status": 200
     },
     {
+      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/quanto-ha-speso-l-italia-per-aiuti-militari-all-ucraina.html",
+      "status": 200
+    },
+    {
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/imposta-di-successione-come-cambiarla.html",
       "status": 200
     },
     {
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/raddoppia-ancora-la-tobin-tax-chi-la-paga-e-con-che-effetti-distorsivi.html",
-      "status": 200
-    },
-    {
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/i-tempi-biblici-degli-investimenti-ferroviari.html",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://osservatoriocpi.unicatt.it/pubblicazioni.html",
-  "durationSeconds": 5.85
+  "durationSeconds": 7.12
 }

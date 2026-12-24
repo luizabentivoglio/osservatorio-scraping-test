@@ -4,7 +4,7 @@
   "sourceId": "ingv",
   "originUrl": "https://www.ingv.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-23T20:14:33.541880Z",
+  "collectedAt": "2026-12-24T02:57:08.723984Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
@@ -40,5 +40,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 1.28
+  "durationSeconds": 1.22
 }

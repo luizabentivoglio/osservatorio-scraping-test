@@ -4,7 +4,7 @@
   "sourceId": "confindustria",
   "originUrl": "https://www.confindustria.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-23T20:14:14.877617Z",
+  "collectedAt": "2026-12-24T02:56:45.981099Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -22,13 +22,6 @@
       "url": "https://www.confindustria.it/comunicati-stampa/ets-orsini-bene-litalia-a-bruxelles-ora-una-riforma-a-tutela-dellindustria",
       "excerpt": "Roma, 12 dicembre 2026 – “Sulla revisione del mercato europeo del carbonio (ETS), ieri a Bruxelles l’Italia ha fatto bene a guidare e mantenere compatta la minoranza di blocco, non lasciando passare un compromesso al ribasso che non avrebbe affatto tutelato la nostra industria”, così in una nota il presidente di Confin",
       "publishedAt": "2026-12-14T00:00:00Z",
-      "dateEvidence": "html:press-release-header"
-    },
-    {
-      "title": "Confindustria e AI4I siglano BRIDGE TO AI: un piano nazionale per portare l’intelligenza artificiale nelle imprese",
-      "url": "https://www.confindustria.it/comunicati-stampa/confindustria-e-ai4i-siglano-bridge-to-ai-un-piano-nazionale-per-portare-lintelligenza-artificiale-nelle-imprese",
-      "excerpt": "Roma, 10 dicembre 2026 – Aiutare le imprese italiane, soprattutto le PMI, a capire dove l’intelligenza artificiale serve davvero e come adottarla: è questo l’obiettivo di BRIDGE TO AI, l’accordo operativo siglato da Emanuele Orsini, Presidente di Confindustria, e Fabio Pammolli, Presidente dell’Istituto Italiano di Int",
-      "publishedAt": "2026-12-10T00:00:00Z",
       "dateEvidence": "html:press-release-header"
     }
   ],
@@ -66,10 +59,10 @@
       "status": 200
     }
   ],
-  "message": "3 notizie recenti con data verificata; copertura parziale.",
+  "message": "2 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.confindustria.it/comunicati-stampa",
-  "durationSeconds": 4.17
+  "durationSeconds": 4.1
 }
