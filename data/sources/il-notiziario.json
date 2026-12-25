@@ -4,12 +4,26 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-25T02:47:51.806281Z",
+  "collectedAt": "2026-12-25T14:20:48.244308Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "Arese, truffe con telefonate da finti carabinieri e impiegati comunali",
+      "url": "https://www.ilnotiziario.net/arese-truffe-con-telefonate-da-finti-carabinieri-e-impiegati-comunali/",
+      "excerpt": "Arese, truffe con telefonate da finti carabinieri e impiegati comunali. SMS a rischio truffa. Sì, in questi giorni telefonate con...",
+      "publishedAt": "2026-12-25T11:58:03Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rho, ancora vandalismi in centro: incendiati diversi cassonetti",
+      "url": "https://www.ilnotiziario.net/rho-ancora-vandalismi-in-centro-incendiati-diversi-cassonetti/",
+      "excerpt": "Rho, ancora vandalismi in centro: incendiati diversi cassonetti. Dopo i danneggiamenti del fine settimana ai danni di ristoranti...",
+      "publishedAt": "2026-12-25T09:57:35Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Dramma la notte di Natale a Paderno: giovane muore sotto al treno a Palazzolo",
       "url": "https://www.ilnotiziario.net/dramma-notte-natale-paderno-muore-treno-palazzolo/",
@@ -100,20 +114,6 @@
       "excerpt": "Palpeggiava giovani donne sui mezzi pubblici, nascondendo i suoi gesti dietro uno zaino. Un cittadino filippino di 57 anni è...",
       "publishedAt": "2026-12-23T07:48:15Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Incidente a Bollate, scontro tra moto e furgone, morto un ragazzo di 21 anni",
-      "url": "https://www.ilnotiziario.net/incidente-a-bollate-scontro-tra-moto-e-furgone-morto-un-ragazzo-di-21-anni/",
-      "excerpt": "Drammatico incidente a Bollate ieri sera: in uno scontro tra moto e furgone è morto un ragazzo di 21 anni. Un gravissimo...",
-      "publishedAt": "2026-12-23T07:22:33Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Incendio in casa all’alba, due morti e tre feriti a Cabiate",
-      "url": "https://www.ilnotiziario.net/incendio-in-casa-allalba-due-morti-e-tre-feriti-a-cabiate/",
-      "excerpt": "Incendio in casa all’alba di oggi, 23 dicembre: 2 morti e 3 feriti in una abitazione di Cabiate (Co). Risveglio drammatico...",
-      "publishedAt": "2026-12-23T06:44:13Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.68
+  "durationSeconds": 0.94
 }

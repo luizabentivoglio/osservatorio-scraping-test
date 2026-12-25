@@ -9,7 +9,7 @@
 | breaking-italy | ok | trafilatura | 1 | — |
 | camera | ok | trafilatura | 6 | — |
 | cisl | blocked | html | 0 | robots_disallowed |
-| cnr | error | html | 0 | connection_error |
+| cnr | ok | rss | 19 | — |
 | coldiretti | ok | trafilatura | 3 | — |
 | commissione-europea | blocked | html | 0 | rate_limited |
 | comune-bollate | ok | trafilatura | 2 | — |
@@ -19,7 +19,7 @@
 | copernicus | error | html | 0 | invalid_url |
 | coraggio-italia | no_feed | crawl4ai | 0 | parsing_error |
 | corte-conti | no_feed | crawl4ai | 0 | parsing_error |
-| dc-rotondi | ok | rss | 2 | — |
+| dc-rotondi | error | html | 0 | timeout |
 | demos-media | ok | trafilatura | 0 | — |
 | demos-partito | ok | rss | 0 | — |
 | emergency | ok | trafilatura | 1 | — |
@@ -39,21 +39,21 @@
 | ispi | ok | rss | 0 | — |
 | ispra | ok | rss | 0 | — |
 | iss | error | html | 0 | connection_error |
-| istat | error | html | 0 | timeout |
+| istat | ok | rss | 10 | — |
 | istituto-bruno-leoni | ok | trafilatura | 5 | — |
 | italia-domani-rizzo | ok | trafilatura | 3 | — |
 | italia-viva | blocked | html | 0 | access_restricted |
-| la-stampa | blocked | html | 0 | access_restricted |
+| la-stampa | ok | rss | 40 | — |
 | legambiente | ok | trafilatura | 0 | — |
 | libera | ok | html | 2 | — |
 | mef | ok | trafilatura | 1 | — |
 | msf | ok | trafilatura | 6 | — |
-| osservatorio-cpi | ok | trafilatura | 5 | — |
-| oxfam | ok | trafilatura | 3 | — |
+| osservatorio-cpi | ok | trafilatura | 6 | — |
+| oxfam | ok | trafilatura | 2 | — |
 | pagella-politica | ok | trafilatura | 6 | — |
 | palazzo-chigi | ok | rss | 10 | — |
 | parlamento-europeo | blocked | html | 0 | access_restricted |
-| partito-liberaldemocratico | blocked | html | 0 | robots_disallowed |
+| partito-liberaldemocratico | ok | trafilatura | 4 | — |
 | patt | ok | rss | 0 | — |
 | patto-nord | error | html | 0 | http_error |
 | pillole-economia | blocked | html | 0 | access_restricted |
@@ -67,7 +67,7 @@
 | senato | no_feed | crawl4ai | 0 | parsing_error |
 | sud-chiama-nord | blocked | html | 0 | access_restricted |
 | svp | ok | trafilatura | 0 | — |
-| tgr-lombardia | ok | crawl4ai | 0 | — |
-| wwf | ok | trafilatura | 1 | — |
+| tgr-lombardia | no_feed | crawl4ai | 0 | parsing_error |
+| wwf | ok | trafilatura | 6 | — |
 
 Le date sono verificate nei feed o nei metadati di pubblicazione dei singoli articoli. Nessun dato personale dell’archivio è letto o pubblicato.

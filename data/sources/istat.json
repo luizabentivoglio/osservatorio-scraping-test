@@ -4,21 +4,93 @@
   "sourceId": "istat",
   "originUrl": "https://www.istat.it/",
   "configuredFeedUrl": "https://www.istat.it/feed/",
-  "collectedAt": "2026-12-25T02:47:50.476585Z",
-  "status": "error",
-  "diagnosticCode": "timeout",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
-  "attempts": [],
-  "message": "Timeout della fonte",
-  "httpStatus": null,
-  "failedUrl": "https://www.istat.it/robots.txt",
-  "durationSeconds": 13.11,
-  "attemptErrors": [
+  "collectedAt": "2026-12-25T14:20:47.769373Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://www.istat.it/feed/",
+  "items": [
+    {
+      "title": "Concorso internazionale ISLP per poster statistici – 2026-2027",
+      "url": "https://www.istat.it/notizia/concorso-internazionale-islp-per-poster-statistici-2026-2027/",
+      "excerpt": "Le iscrizioni si sono aperte il 6 ottobre 2026 e si sono chiuse il 18 dicembre 2026, mentre il termine per l’invio dei poster è il 22 gennaio 2027",
+      "publishedAt": "2026-12-23T10:39:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Commercio estero extra UE – Novembre 2026",
+      "url": "https://www.istat.it/comunicato-stampa/commercio-estero-extra-ue-novembre-2026/",
+      "excerpt": "A novembre 2026 si stima un aumento congiunturale per le esportazioni (+6,3%) e una diminuzione per le importazioni (-1,3%). Il saldo commerciale con i paesi extra Ue27 è pari a +4.407 milioni di euro",
+      "publishedAt": "2026-12-23T09:01:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Prezzi alla produzione dell’industria e delle costruzioni – Novembre 2026",
+      "url": "https://www.istat.it/comunicato-stampa/prezzi-alla-produzione-dellindustria-e-delle-costruzioni-novembre-2026/",
+      "excerpt": "A novembre 2026 i prezzi alla produzione dell'industria crescono dello 0,3% su base mensile e del 15,2% in un anno. Prezzi alla produzione delle costruzioni per Edifici +0,1% su base mensile e +3,5% sull'anno",
+      "publishedAt": "2026-12-22T09:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Concorso pubblico a 54 posti di ricercatore di III livello professionale a tempo indeterminato (cod",
+      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-54-posti-di-ricercatore-di-iii-livello-professionale-a-tempo-indeterminato-cod-ric-iii-2025/",
+      "excerpt": "Online Avviso di pubblicazione esito delle prove orali su InPA – RIC-III-2025 – Area E – Aggiornamento del 21 dicembre 2026. E’ stato pubblicato sul Portale inPA l'esito delle prove orali del concorso pubblico per Ricercatore di III livello area E, sessione del 21 dicembre 2026",
+      "publishedAt": "2026-12-22T08:31:30Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Concorso pubblico a 46 posti di tecnologo di III livello professionale a tempo indeterminato (cod",
+      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
+      "excerpt": "Pubblicato sul Portale inPA l'esito delle prove orali del concorso pubblico per Tecnologo di III livello area G e area E, sessioni del 21 dicembre 2026",
+      "publishedAt": "2026-12-22T08:18:03Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "CIG BBB3DD1E38 – Servizio di vigilanza armata fissa sedi Istat di Roma",
+      "url": "https://www.istat.it/bando-di-gara/cig-bbb3dd1e38-avviso-di-indizione-gara-servizio-di-vigilanza-armata-fissa-da-remoto-delle-sedi-istat-situate-nel-territorio-di-roma/",
+      "excerpt": "Online la stipula del contratto",
+      "publishedAt": "2026-12-22T08:08:56Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Forze di Lavoro - dati longitudinali a 3 mesi",
+      "url": "https://www.istat.it/microdati/rilevazione-sulle-forze-di-lavoro-dati-longitudinali-a-3-mesi-di-distanza/",
+      "excerpt": "Disponibili i metadati relativi al periodo II trimestre 2026 - III trimestre 2026",
+      "publishedAt": "2026-12-21T12:07:03Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Licenze d’uso della piattaforma Deque Systems",
+      "url": "https://www.istat.it/bando-di-gara/licenze-duso-della-piattaforma-deque-systems/",
+      "excerpt": "Online la delibera di affidamento",
+      "publishedAt": "2026-12-21T11:38:01Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Indicatori territoriali per le politiche di sviluppo",
+      "url": "https://www.istat.it/sistema-informativo-6/banca-dati-territoriale-per-le-politiche-di-sviluppo/",
+      "excerpt": "Online l'aggiornamento del sistema informativo territoriale",
+      "publishedAt": "2026-12-21T11:14:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "#IstatNewsletter",
+      "url": "https://www.istat.it/newsletter/online-istatnewsletter-la-newsletter-dellistat/",
+      "excerpt": "Online il numero 47 del 2026. Lascia la tua email e riceverai ogni lunedì tutti gli aggiornamenti del sito Istat",
+      "publishedAt": "2026-12-21T11:06:36Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://www.istat.it/robots.txt",
+      "status": 200
+    },
     {
       "url": "https://www.istat.it/feed/",
-      "code": "timeout"
+      "status": 200
     }
-  ]
+  ],
+  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+  "durationSeconds": 3.08
 }

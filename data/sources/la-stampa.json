@@ -4,20 +4,303 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-25T02:47:56.092844Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
+  "collectedAt": "2026-12-25T14:20:51.420423Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
+  "items": [
+    {
+      "title": "Cuba, perché Trump ha messo l’isola nel mirino e quali interessi spingono la Cina a difenderla",
+      "url": "https://www.lastampa.it/esteri/2026/12/25/news/cuba-trump-perche-usa-cina-interessi-strategici-15836525/",
+      "excerpt": "Dalla nuova dottrina Monroe alle presunte basi di intelligence cinesi, passando per gli interessi economici e il contenzioso sulle proprietà confiscate: le ragioni strategiche e politiche dello scontro e il valore simbolico della caduta del regime castrista per il presidente americano",
+      "publishedAt": "2026-12-25T13:05:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Fatima Lmouden tornò dal marito dopo le denunce, gli avrebbe rivelato dove viveva la figlia: uccise entrambe",
+      "url": "https://www.lastampa.it/cronaca/2026/12/25/news/duplice-femminicidio-fatima-fatiha-madre-figlia-denunce-marito-15836497/",
+      "excerpt": "Il duplice femminicidio di Fatima Lmouden e Fatiha tra Liguria e Abruzzo. Madre e figlia erano state accolte in una struttura protetta. Il 19 dicembre all’uomo era stata notificata la richiesta di rinvio a giudizio per maltrattamenti",
+      "publishedAt": "2026-12-25T12:19:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Roma, salta il concerto del coro russo Sretensky a Sant’Ignazio di Loyola. Zakharova: “Atto ostile”",
+      "url": "https://www.lastampa.it/esteri/2026/12/25/news/zakharova_lo_stop_al_coro_russo_a_roma_e_un_atto_ostile-15836484/",
+      "excerpt": "La portavoce del ministero degli Esteri: «La sola prospettiva di ascoltare musica sacra russa ha suscitato in alcuni un'inquietudine tale da costringere gli organizzatori a cancellare l'evento»",
+      "publishedAt": "2026-12-25T11:41:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Bloccato a 3700 metri sul Cervino chiede aiuto la notte di Natale: forte vento, difficili soccorsi",
+      "url": "https://www.lastampa.it/aosta/2026/12/25/news/bloccato_a_3700_metri_sul_cervino_chiede_aiuto_la_notte_di_natale_forte_vento_difficili_soccorsi-15836482/",
+      "excerpt": "Alpinista polacco impegnato sulla Cresta del Leone. Due tentativi di recupero non riusciti per le raffiche a 160 km/h",
+      "publishedAt": "2026-12-25T11:26:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "\"Hai mai sentito parlare di Melania?\". La risposta del bambino spiazza Trump",
+      "url": "https://www.lastampa.it/esteri/2026/12/25/video/trump_melania_bambino_telefonata_babbo_natale-15836476/",
+      "excerpt": "«Hai mai sentito parlare di Melania, la first lady?». La risposta del bambino di otto anni spiazza Donald Trump: «No». «Oh no, è terribile», replica il presidente americano, prima di passare la parola alla moglie, che augura buon Natale alla famiglia. Il siparietto è avvenuto durante le tradizionali telefonate della vi",
+      "publishedAt": "2026-12-25T11:23:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La Superluna di Natale si posa sulla punta della Mole: la magia catturata da Valerio Minato",
+      "url": "https://www.lastampa.it/torino/2026/12/25/video/la_superluna_di_natale_si_posa_sulla_punta_della_mole_la_magia_catturata_da_valerio_minato-15836457/",
+      "excerpt": "La Superluna di Natale sembra posarsi sulla punta della Mole Antonelliana. A immortalare il suggestivo allineamento è stato il fotografo Valerio Minato il 24 dicembre. Le immagini sono state realizzate dal nono piano di un edificio in corso Re Umberto, a Torino, dopo una serie di calcoli per individuare il punto di rip",
+      "publishedAt": "2026-12-25T10:33:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Sospesi nel vuoto, gli astronauti tentano di riparare la Iss: poi l'imprevisto",
+      "url": "https://www.lastampa.it/esteri/2026/12/25/video/nasa_astronauti_imprevisto_passeggiata_spaziale_iss_guasto_raffreddamento-15836452/",
+      "excerpt": "Non una vigilia di Natale da ricordare per gli astronauti Anil Menon e Joshua Kutryk che non sono riusciti a riparare uno dei due circuiti di raffreddamento della Stazione spaziale internazionale (Iss), fuori uso dal 21 dicembre, durante la passeggiata spaziale del 24 dicembre. Nonostante i ripetuti tentativi, i due as",
+      "publishedAt": "2026-12-25T10:25:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Santi Francesi, il loro Sanremo \"centrifuga\" e la previsione sul 2027: \"Ecco chi vincerà\"",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/25/video/santi_francesi_sanremo_pronostico_podio_futura-15836449/",
+      "excerpt": "Ospiti della terza puntata di Futura, il format de La Stampa dedicato alla ricerca dei nuovi talenti musicali, i Santi Francesi ricordano la loro esperienza al Festival di Sanremo del 2024, dove hanno partecipato con il brano L'amore in bocca. Una «centrifuga», raccontano, faticosa dal punto di vista fisico e mentale, ",
+      "publishedAt": "2026-12-25T10:18:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Neve record a Natale in Alto Adige, ma in Piemonte e Valle d’Aosta è estate: oltre 20 gradi",
+      "url": "https://www.lastampa.it/plus/rubriche/questione-di-tempo/2026/12/25/news/neve_record_a_natale_in_alto_adige_fino_a_137_centimetri_in_valle_aurina_italia_divisa_in_due-15836441/",
+      "excerpt": "Mai un manto nevoso così abbondante dal 1981 nel giorno di Natale. Altre precipitazioni attese nelle prossime ore, mentre il Nord-Ovest fa i conti con temperature miti per effetto del Foehn",
+      "publishedAt": "2026-12-25T10:06:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il Papa scuote il mondo a Natale: “Il buio dei bambini tra guerre, fame e violenze”",
+      "url": "https://www.lastampa.it/esteri/2026/12/25/news/leone_in_ucraina_gaza_e_sudan_i_bambini_soffrono_per_guerre_interminabili_e_crisi_umanitarie-15836437/",
+      "excerpt": "Leone denuncia «l’oscurità dei numerosi conflitti che si stanno combattendo in questo momento, nei quali si compiono anche gravi violazioni del diritto umanitario»",
+      "publishedAt": "2026-12-25T09:58:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Crescere significa anche imparare a dire addio: la lezione di Luna, la piccola panda che commuove",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/25/news/luna-cosi-diventerai-grande-film-panda-bambini-imparare-dire-addio-15836431/",
+      "excerpt": "Il 2 gennaio su Rai Yoyo e RaiPlay il film d’animazione tratto dal libro dello psicologo Luca Mazzucchelli: un viaggio tra le emozioni dell’infanzia, la paura dei distacchi e il coraggio di affrontare i cambiamenti. Una storia per bambini che parla anche al cuore degli adulti",
+      "publishedAt": "2026-12-25T09:28:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La slitta di Babbo Natale sui radar militari: tutto è nato da una telefonata al numero sbagliato",
+      "url": "https://www.lastampa.it/esteri/2026/12/25/video/babbo_natale_norad_radar_militari_slitta_telefonata-15836428/",
+      "excerpt": "Anche quest'anno Babbo Natale è finito sui radar della difesa aerospaziale nordamericana. Come da tradizione, il Norad, il comando congiunto di Stati Uniti e Canada, ha permesso a milioni di bambini di seguire virtualmente il viaggio della slitta nella notte della vigilia. Nel racconto natalizio del comando militare, a",
+      "publishedAt": "2026-12-25T09:09:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dieci anni senza George Michael e il Natale non smette di suonare “Last Christmas”",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/25/news/dieci_anni_senza_george_michael_e_il_natale_non_smette_di_suonare_last_christmas-15836421/",
+      "excerpt": "L’artista che ha scritto e regalato al mondo la colonna sonora malinconica delle feste natalizie, è morto proprio la mattina di Natale, a soli 53 anni, nella sua casa nell’Oxfordshire",
+      "publishedAt": "2026-12-25T08:30:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Alta tensione su Cuba, la Cina avvisa gli Usa: stop alle minacce di ricorrere alla forza",
+      "url": "https://www.lastampa.it/esteri/2026/12/25/news/alta_tensione_su_cuba_la_cina_avvisa_gli_usa_stop_alle_minacce_di_ricorrere_alla_forza-15836410/",
+      "excerpt": "Trump: “Valuteremo se agire, non vogliamo che abbiano armi”",
+      "publishedAt": "2026-12-25T08:25:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Trump firmerà la stretta sui chip. La Cina prepara le ritorsioni",
+      "url": "https://www.lastampa.it/esteri/2026/12/25/news/trump_firmera_la_stretta_sui_chip_la_cina_prepara_le_ritorsioni-15836398/",
+      "excerpt": "Rischio escalation. Per Pechino è un tradimento dell'intesa di Busan e Miami. A rischio le forniture di terre rare e macchinari agli Usa. Xi teme che la Casa Bianca ceda al Congresso anche sulle armi a Taiwan",
+      "publishedAt": "2026-12-25T07:21:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cuba, senza più turisti: arrivi giù del 67%, è il peggior anno dal 1993. Sette catene alberghiere hanno lasciato l’isola",
+      "url": "https://www.lastampa.it/viaggi/mondo/2026/12/25/news/cuba_senza_turisti-15836396/",
+      "excerpt": "Per decenni è stata una delle mete più desiderate dei Caraibi, con le spiagge bianche di Varadero, le strade colorate dell'Avana e il fascino senza tempo delle sue città coloniali.Oggi, ...",
+      "publishedAt": "2026-12-25T07:03:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Alle Maldive stretta anti-Natale nei resort. Il governo: “Contrari ai valori islamici”",
+      "url": "https://www.lastampa.it/esteri/2026/12/25/news/alle_maldive_stretta_anti-natale_nei_resort_il_governo_contrari_ai_valori_islamici-15836389/",
+      "excerpt": "Niente alberi con le palline, persone vestite da babbo natale o semplici cappellini perché ritenuti incompatibili con i precetti islamici",
+      "publishedAt": "2026-12-25T06:04:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Sogni, desideri e amori: le lettere dei torinesi a Babbo Natale sull’Abete di Porta Nuova | IL VIDEO",
+      "url": "https://www.lastampa.it/torino/2026/12/25/news/sogni_desideri_amori_lettere_torinesi_babbo_natale_porta_nuova-15836386/",
+      "excerpt": "Tanti pensieri sono intimi, firmati da ragazzi e rivolti ai propri famigliari. Sono scritti anche su fazzoletti, scontrini o biglietti del bus. Un bimbo lo dedica “alla stazione dei treni”",
+      "publishedAt": "2026-12-25T05:53:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Natale da collezione: la febbre delle figurine sportive conquista gli adulti e vale una fortuna",
+      "url": "https://www.lastampa.it/sport/2026/12/25/news/natale_da_collezione_la_febbre_delle_figurine_sportive_conquista_gli_adulti_e_vale_una_fortuna-15836373/",
+      "excerpt": "«Durante l’anno riceviamo solitamente ordini da 50 euro, ma per le feste la cifra arriva anche a 200», raccontano Alessandro Provera e Riccardo Ardizzone, titolari dell'azienda vercellese del settore Warcard",
+      "publishedAt": "2026-12-25T05:38:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Uccise con la ricina a Natale, un anno dopo il giallo è ancora senza soluzione: cosa sappiamo",
+      "url": "https://www.lastampa.it/cronaca/2026/12/25/news/ricina_giallo_un_anno_di_misteri_indagini-15836367/",
+      "excerpt": "Centinaia di interrogatori, piste familiari e ricerche sul dark web: ma non si conoscono né l'autore del delitto né il modo in cui la sostanza è arrivata in casa",
+      "publishedAt": "2026-12-25T05:31:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Casa 2027: ecco i bonus edilizi che restano. La cedolare secca si allarga",
+      "url": "https://www.lastampa.it/tuttosoldi/2026/12/25/news/casa_2027_bonus_edilizi-15836284/",
+      "excerpt": "Il 2027 sarà un anno di conferme e di novità per chi possiede una casa, sia sul fronte dei lavori sia su quello degli affitti. Lo dice la legge di Bilancio (da approvare entro il 31)",
+      "publishedAt": "2026-12-25T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Lo strano dono di un antico Babbo Natale",
+      "url": "https://www.lastampa.it/cultura/2026/12/25/news/lo_strano_dono_di_un_antico_babbo_natale-15836306/",
+      "excerpt": "Nel celebre fantasy di C.S. Lewis (Le cronache di Narnia) si trattava di armi per difendersi dalla strega cattiva. Un caso unico nella ricca tradizione di storie natalizie, e che improvvisamente torna d’attualità. Da leggere nel Campo largo?",
+      "publishedAt": "2026-12-25T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Finlandia: “Abbattuto nei nostri cieli un missile russo”. Helsinki convoca l'ambasciatore. Nato e Ue contro Putin: “Irresponsabile”",
+      "url": "https://www.lastampa.it/esteri/2026/12/25/diretta/guerra_russia_ucraina_news_oggi-15836350/",
+      "excerpt": "Accuse reciproche di violazioni della tregua fra Kiev e Mosca. Trump: «L’Ucraina riceverà missili Patriot». Putin firma un decreto sulla coscrizione militare nel 2027, riguarderà 286.000 russi tra i 18 e i 30 anni",
+      "publishedAt": "2026-12-24T23:01:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Biella, incidente sulla superstrada all’uscita di Valdengo, grave una bimba di 10 anni",
+      "url": "https://www.lastampa.it/biella/2026/12/24/news/incidente_superstrada_valdengo_bambina_ferita-15836297/",
+      "excerpt": "La piccola è stata trasportata in ospedale in codice rosso",
+      "publishedAt": "2026-12-24T15:17:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Fatiha, il telefono controllato, le minacce e la fuga: cosa emerge dagli atti dell’inchiesta",
+      "url": "https://www.lastampa.it/cronaca/2026/12/24/news/omicidio_citta_sant_angelo-15836295/",
+      "excerpt": "L’udienza preliminare era fissata per il 26 gennaio. Secondo gli inquirenti, la convocazione avrebbe fatto scattare la violenza; due giorni dopo l’uomo avrebbe raggiunto la figlia in Abruzzo. Gli investigatori cercano di capire come l’abbia trovata",
+      "publishedAt": "2026-12-24T15:16:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "“Arriva la droga”: il mistero dei fuochi d’artificio di notte tra feste e leggende metropolitane",
+      "url": "https://www.lastampa.it/torino/2026/12/24/news/fuochi_artificiali_arrivo_droga_leggende_metropolitane-15836090/",
+      "excerpt": "Da Borgo Vittoria a Barriera di Milano, esplosioni a orari fissi e residenti esasperati. Ma l’arrivo della droga non c’entra nulla",
+      "publishedAt": "2026-12-24T05:22:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Via i fondi per l’integrazione dei migranti. Comuni in rivolta: “Finiranno per strada”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/24/news/via_i_fondi_per_l_integrazione_dei_migranti_comuni_in_rivolta_finiranno_per_strada-15835927/",
+      "excerpt": "Tagli del 27 per cento ai finanziamenti per i progetti nel 2027. Migliaia di centri di accoglienza rischiano di chiudere",
+      "publishedAt": "2026-12-24T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Gianluca Pessotto: “Corigliano, Rigo, Del Fabro e gli altri. Così nasce la Juve del futuro”",
+      "url": "https://www.lastampa.it/sport/2026/12/24/news/gianluca_pessotto_corigliano_rigo_del_fabro_e_gli_altri_cosi_nasce_la_juve_del_futuro-15835973/",
+      "excerpt": "Il dirigente e i campioni del mondo: “Per capire il club possono vedere la sfida del ’96 con il Real”",
+      "publishedAt": "2026-12-24T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rottamazione di multe, Imu, Tari e bollo auto: nuova chance nel 2027, chi può aderire e quanto si paga",
+      "url": "https://www.lastampa.it/economia/2026/12/24/news/rottamazione-multe-imu-tari-bollo-auto-2027-come-funziona-15835699/",
+      "excerpt": "Un emendamento alla legge di Bilancio riapre la sanatoria per Comuni e Regioni rimasti fuori dalla prima finestra. Delibere entro il 31 marzo, domande a luglio e pagamenti fino a 54 rate bimestrali. Ecco quali debiti si possono sanare e quali sconti sono previsti",
+      "publishedAt": "2026-12-24T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Con le Feste torna l’esodo, la Riviera presa d’assalto dai turisti",
+      "url": "https://www.lastampa.it/savona/2026/12/24/news/con_le_feste_torna_l_esodo_riviera_all_assalto_dei_turisti-15835680/",
+      "excerpt": "Sulla A6 rimosso lo scambio di carreggiata tra Altare e la connessione con la A10. Tra Ceva e Millesimo persiste il restringimento. Niente cantieri da Savona a Ponente",
+      "publishedAt": "2026-12-24T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Flessioni a torso nudo e neve strofinata sulla pelle: l'addestramento estremo dei marine cinesi",
+      "url": "https://www.lastampa.it/esteri/2026/12/23/video/addestramento_estremo_marine_cinesi_neve_torso_nudo-15835507/",
+      "excerpt": "Corrono e strisciano sulla neve a torso nudo, fanno flessioni e addominali e si strofinano la neve direttamente sulla pelle. Le immagini, diffuse dall'agenzia China News Service, mostrano l'addestramento dei fanti di marina cinesi a temperature sotto zero. I militari scandiscono il ritmo degli esercizi contando ad alta",
+      "publishedAt": "2026-12-23T13:12:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dentro la limousine scelta da Putin: il premier armeno non resiste alla tentazione di filmare",
+      "url": "https://www.lastampa.it/esteri/2026/12/23/video/limousine_putin_premier_armeno-15835487/",
+      "excerpt": "Smartphone alla mano, il primo ministro armeno Nikol Pashinyan si improvvisa blogger e mostra gli interni di una Aurus Senat, la limousine di rappresentanza russa utilizzata anche da Vladimir Putin. Nel video, girato il 22 dicembre a San Pietroburgo in occasione del vertice del Consiglio economico supremo eurasiatico, ",
+      "publishedAt": "2026-12-23T12:30:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "iPhone comprato con soldi pubblici e 53 milioni alle parrocchie: la rabbia della deputata siciliana",
+      "url": "https://www.lastampa.it/politica/2026/12/23/video/valentina_chinnici_rabbia_iphone_parrocchie_manovra_sicilia-15835472/",
+      "excerpt": "Il caso dell'iPhone acquistato con fondi pubblici e i milioni destinati alle parrocchie. Fa discutere l'intervento di Valentina Chinnici, deputata regionale del Pd, durante l'esame della legge di stabilità 2027-2029 dell'Assemblea regionale siciliana, approvata domenica 20 dicembre con 34 voti favorevoli e tre astensio",
+      "publishedAt": "2026-12-23T12:03:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Caregiver, via libera alla legge: fino a 400 euro al mese per chi assiste un familiare. A chi spettano?",
+      "url": "https://www.lastampa.it/politica/2026/12/23/news/legge_caregiver_contributi_requisiti_isee_beneficiari-15835462/",
+      "excerpt": "Le misure partiranno da gennaio 2027 tramite la piattaforma Inps. Previste anche nuove tutele sul lavoro. Ma attenti ai requisiti, non tutti hanno diritto al contributo",
+      "publishedAt": "2026-12-23T11:29:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Morgan Freeman su Clint Eastwood: \"Non lo sopporto\". Ma i motivi sono tutti da ridere",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/23/video/morgan_freeman_clint_eastwood-15835423/",
+      "excerpt": "«Probabilmente ho lavorato con lui per l'ultima volta nella mia vita, perché non lo sopporto». Con queste parole Morgan Freeman descriveva, fingendo insofferenza, la sua esperienza sul set con Clint Eastwood. Durante la conferenza stampa di presentazione di Invictus a Madrid, nel gennaio 2010, l'attore che interpretava",
+      "publishedAt": "2026-12-23T10:18:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Legge 104, la riforma entra in vigore: cosa cambia dal 1° gennaio",
+      "url": "https://www.lastampa.it/tuttosoldi/2026/12/23/news/legge_104_riforma_assistenza_disabili-15834883/",
+      "excerpt": "Terminata la fase di sperimentazione diventa operativa in tutta Italia la riforma della disabilità. Cambiano la valutazione di base e le modalità operative",
+      "publishedAt": "2026-12-23T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Sulle piste come in auto, le 14 regole della montagna per sciare in sicurezza",
+      "url": "https://www.lastampa.it/cronaca/2026/12/23/news/sulle_piste_come_in_auto_le_14_regole_della_montagna_per_sciare_in_sicurezza-15835144/",
+      "excerpt": "Casco, sorpassi e velocità: ecco il codice di condotta sulla neve. Sanzioni fino a mille euro per chi trasgredisce",
+      "publishedAt": "2026-12-23T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Lanciano un frigorifero dal balcone e si schianta in strada, la denuncia sui social",
+      "url": "https://www.lastampa.it/cronaca/2026/12/22/video/peschici_frigorifero_video-15834768/",
+      "excerpt": "Un frigorifero scaraventato dal balcone di un'abitazione finisce in strada. È accaduto a Peschici, sul Gargano, in provincia di Foggia. Nelle immagini si vedono alcune persone spingere l'elettrodomestico oltre la ringhiera del balcone, fino a farlo precipitare al suolo. Il video è diventato virale, suscitando numerose ",
+      "publishedAt": "2026-12-22T14:49:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Antonella Elia si fa rasare i capelli durante la chemioterapia: \"Un cambiamento inevitabile\"",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/21/video/antonella_elia_capelli_rasati_chemioterapia_tumore_parrucca-15834067/",
+      "excerpt": "«È iniziato un processo di trasformazione. Un cambiamento inevitabile, direi». Così inizia il video che Antonella Elia ha pubblicato sui suoi canali social, in cui si mostra mentre si fa rasare i capelli a zero. La conduttrice televisiva, che nei mesi scorsi aveva raccontato di essere stata operata per un tumore ovaric",
+      "publishedAt": "2026-12-21T17:17:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "\"Da te non voglio niente\": la discriminazione al bancone e le reazioni dei clienti",
+      "url": "https://www.lastampa.it/cronaca/2026/12/20/video/esperimento_sociale_milano_discriminazioni_razzismo_sessismo_omofobia_grassofobia-15833131/",
+      "excerpt": "Se la discriminazione colpisce un’altra persona, quanto ci riguarda? Al Nespresso Flagship Store & Bar di piazza Cordusio, a Milano, quattro interpreti mettono in scena episodi di razzismo, sessismo, omofobia e grassofobia davanti a clienti ignari della finzione. Le loro reazioni spontanee sono al centro di Fuori Luogo",
+      "publishedAt": "2026-12-20T12:24:00Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
   "attempts": [
     {
       "url": "https://www.lastampa.it/robots.txt",
-      "status": 403
+      "status": 200
+    },
+    {
+      "url": "https://www.lastampa.it/rss/copertina.xml",
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://www.lastampa.it/robots.txt",
-  "durationSeconds": 0.28
+  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+  "durationSeconds": 0.79
 }

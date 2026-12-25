@@ -4,7 +4,7 @@
   "sourceId": "wwf",
   "originUrl": "https://www.wwf.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-25T02:48:23.820797Z",
+  "collectedAt": "2026-12-25T14:21:11.311279Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -15,6 +15,41 @@
       "url": "https://www.wwf.it/pandanews/animali/strage-animali-selvatici-lombardia/",
       "excerpt": "A fare la scoperta sono state le Guardie del WWF Lombardia, intervenute il 23 dicembre dopo segnalazione",
       "publishedAt": "2026-12-24T11:43:16Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Passi avanti per il Parco Nazionale della Costa dei Trabocchi e Teatina",
+      "url": "https://www.wwf.it/pandanews/ambiente/avanti-parco-nazionale-costa-teatina/",
+      "excerpt": "Questa mattina il Ministero dell’Ambiente e della Sicurezza Energetica ha notificato al WWF Italia il decreto firmato dal Ministro Pichetto Fratin",
+      "publishedAt": "2026-12-23T16:47:32Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Oasi WWF, il bilancio 2026 della lotta ai crimini di natura",
+      "url": "https://www.wwf.it/pandanews/animali/oasi-wwf-crimini-di-natura/",
+      "excerpt": "I CRAS rappresentano un presidio fondamentale per la tutela della biodiversità, offrendo cure e riabilitazione agli animali in difficoltà",
+      "publishedAt": "2026-12-22T10:25:18Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Caccia, sulla tortora dal collare il TAR Toscana dà ragione alle associazioni",
+      "url": "https://www.wwf.it/pandanews/animali/caccia-toscana-tortora-dal-collare/",
+      "excerpt": "La tortora selvatica, specie migratrice in forte declino, è facilmente confondibile con quella dal collare",
+      "publishedAt": "2026-12-18T10:23:47Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "No al condono edilizio e al meccanismo del silenzio assenso",
+      "url": "https://www.wwf.it/pandanews/ambiente/no-al-condono-edilizio-e-al-meccanismo-del-silenzio-assenso/",
+      "excerpt": "Insieme ad altre associazioni lanciamo un appello alla Presidente del Consiglio Giorgia Meloni, chiedendo di stralciare il condono edilizio",
+      "publishedAt": "2026-12-18T10:05:18Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Lupi avvelenati in Abruzzo, WWF: passi importanti contro il bracconaggio",
+      "url": "https://www.wwf.it/pandanews/animali/lupi-avvelenati-in-abruzzo-wwf/",
+      "excerpt": "L’associazione si congratula con la Procura di Sulmona per gli sviluppi dell'indagine che ha portato al primo indagato",
+      "publishedAt": "2026-12-17T15:12:11Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -33,51 +68,29 @@
     },
     {
       "url": "https://www.wwf.it/pandanews/ambiente/avanti-parco-nazionale-costa-teatina/",
-      "status": 503
+      "status": 200
     },
     {
       "url": "https://www.wwf.it/pandanews/animali/oasi-wwf-crimini-di-natura/",
-      "status": 503
+      "status": 200
     },
     {
       "url": "https://www.wwf.it/pandanews/animali/caccia-toscana-tortora-dal-collare/",
-      "status": 503
+      "status": 200
     },
     {
       "url": "https://www.wwf.it/pandanews/ambiente/no-al-condono-edilizio-e-al-meccanismo-del-silenzio-assenso/",
-      "status": 503
+      "status": 200
     },
     {
       "url": "https://www.wwf.it/pandanews/animali/lupi-avvelenati-in-abruzzo-wwf/",
-      "status": 503
+      "status": 200
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
-  "datedCount": 1,
+  "datedCount": 6,
   "listingUrl": "https://www.wwf.it/",
-  "durationSeconds": 7.44,
-  "attemptErrors": [
-    {
-      "url": "https://www.wwf.it/pandanews/ambiente/avanti-parco-nazionale-costa-teatina/",
-      "code": "http_error"
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/oasi-wwf-crimini-di-natura/",
-      "code": "http_error"
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/caccia-toscana-tortora-dal-collare/",
-      "code": "http_error"
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/ambiente/no-al-condono-edilizio-e-al-meccanismo-del-silenzio-assenso/",
-      "code": "http_error"
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/lupi-avvelenati-in-abruzzo-wwf/",
-      "code": "http_error"
-    }
-  ]
+  "durationSeconds": 5.29
 }

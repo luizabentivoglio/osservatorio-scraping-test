@@ -4,7 +4,7 @@
   "sourceId": "quirinale",
   "originUrl": "https://www.quirinale.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-25T02:48:13.827416Z",
+  "collectedAt": "2026-12-25T14:21:05.368181Z",
   "status": "blocked",
   "diagnosticCode": "access_restricted",
   "method": "html",
@@ -42,17 +42,9 @@
     {
       "url": "https://www.quirinale.it/it/notizie/nostra-repubblica-compie-ottant-anni-1",
       "status": 200
-    },
-    {
-      "url": "https://www.quirinale.it/it/notizie/auguri-mattarella-militari-italiani-impegnati-missioni-operazioni-italia-estero-2",
-      "status": 200
-    },
-    {
-      "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-cerimonia-per-scambio-auguri-fine-anno-rappresentanti-istituzioni-forze-politiche-societa-civile-2",
-      "status": 200
     }
   ],
-  "message": "Browser HTTP 403",
+  "message": "Verifica interattiva richiesta",
   "candidateSamples": [
     {
       "url": "https://www.quirinale.it/it/notizie/auguri-mattarella-militari-italiani-impegnati-missioni-operazioni-italia-estero-2",
@@ -148,5 +140,5 @@
   "candidateCount": 11,
   "datedCount": 0,
   "listingUrl": "https://www.quirinale.it/",
-  "durationSeconds": 4.57
+  "durationSeconds": 3.98
 }

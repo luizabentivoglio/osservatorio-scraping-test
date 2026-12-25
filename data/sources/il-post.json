@@ -4,52 +4,52 @@
   "sourceId": "il-post",
   "originUrl": "https://www.ilpost.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-25T02:47:51.891904Z",
+  "collectedAt": "2026-12-25T14:20:48.258423Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "L’oggetto abbattuto in Finlandia era probabilmente un missile da crociera russo",
+      "url": "https://www.ilpost.it/2026/12/25/finlandia-oggetto-abbattuto-missile-crociera-russo/?homepagePosition=0",
+      "excerpt": "Lo ha detto il presidente Alexander Stubb, specificando che non la ritiene una minaccia diretta",
+      "publishedAt": "2026-12-25T11:08:03Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "L’aeroporto internazionale di Tripoli ha riaperto dopo 12 anni",
+      "url": "https://www.ilpost.it/2026/12/25/aeroporto-tripoli-riapre-12-anni-dopo/?bitPosition=1",
+      "excerpt": "L’aeroporto internazionale di Tripoli ha riaperto dopo 12 anni Giovedì l’aeroporto internazionale della capitale libica Tripoli ha riaperto dopo 12 anni. Si trova circa 25 chilometri a sud della città e nel 2014 fu gravemente danneggiato nei combattimenti tra milizie rivali, nei primi mesi della guerra civile che ha di",
+      "publishedAt": "2026-12-25T07:32:55Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "La riparazione del sistema di raffreddamento della Stazione Spaziale Internazionale non è andata come previsto",
+      "url": "https://www.ilpost.it/2026/12/25/riparazione-iss-passeggiata-spaziale-vigilia-di-natale/?bitPosition=2",
+      "excerpt": "La riparazione del sistema di raffreddamento della Stazione Spaziale Internazionale non è andata come previsto Giovedì l’intervento urgente per riparare uno dei due circuiti di raffreddamento della Stazione Spaziale Internazionale (ISS), fuori uso da lunedì, non è andato bene. Il guasto riguarda una pompa che si trova ",
+      "publishedAt": "2026-12-25T05:52:29Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
       "title": "Questa settimana le alluvioni nella capitale della Repubblica Democratica del Congo hanno causato almeno 115 morti",
-      "url": "https://www.ilpost.it/2026/12/24/alluvioni-congo-kinshasa/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/24/alluvioni-congo-kinshasa/?bitPosition=3",
       "excerpt": "Questa settimana le alluvioni nella capitale della Repubblica Democratica del Congo hanno causato almeno 115 morti Le alluvioni dovute alle forti piogge di questa settimana a Kinshasa, l’enorme capitale della Repubblica Democratica del Congo, hanno causato almeno 115 morti, secondo un resoconto del ministero della Salu",
       "publishedAt": "2026-12-24T21:26:20Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "Negli Stati Uniti ci sono migliaia di voli in ritardo o cancellati a causa del maltempo",
-      "url": "https://www.ilpost.it/2026/12/24/stati-uniti-voli-cancellati-maltempo-natale/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/24/stati-uniti-voli-cancellati-maltempo-natale/?bitPosition=4",
       "excerpt": "Negli Stati Uniti ci sono migliaia di voli in ritardo o cancellati a causa del maltempo Negli Stati Uniti alla vigilia di Natale, un giorno con molti spostamenti, oltre 5.700 voli sono in ritardo e più di 600 sono stati cancellati a causa del maltempo. Entrambe le coste sono state interessate da tempeste e forti nevica",
       "publishedAt": "2026-12-24T21:08:56Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "Khalifa Haftar ha annunciato il passaggio della carica di capo dell’esercito della Libia orientale al figlio Saddam",
-      "url": "https://www.ilpost.it/2026/12/24/khalifa-haftar-passaggio-capo-esercito-libia-saddam/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/24/khalifa-haftar-passaggio-capo-esercito-libia-saddam/?bitPosition=5",
       "excerpt": "Khalifa Haftar ha annunciato il passaggio della carica di capo dell’esercito della Libia orientale al figlio Saddam Il generale Khalifa Haftar, che controlla la parte orientale della Libia, ha annunciato il passaggio della carica di capo dell’esercito a suo figlio Saddam Haftar, trasferendogli quindi il potere nel terr",
       "publishedAt": "2026-12-24T19:43:20Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "I 26 minatori bloccati da un’alluvione in una miniera in Bolivia sono stati soccorsi",
-      "url": "https://www.ilpost.it/2026/12/24/salvataggio-minatori-alluvione-bolivia/?bitPosition=4",
-      "excerpt": "I 26 minatori bloccati da un’alluvione in una miniera in Bolivia sono stati soccorsi In Bolivia sono stati soccorsi i 26 minatori rimasti bloccati per due giorni in una miniera d’oro. Un altro minatore che si trovava con loro è morto. Le forti piogge in corso nel paese negli ultimi giorni avevano causato un’inondazione",
-      "publishedAt": "2026-12-24T17:00:31Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "In Sudafrica un fulmine ha ucciso 6 persone e ne ha ferite almeno 11 durante un torneo di calcio",
-      "url": "https://www.ilpost.it/2026/12/24/sudafrica-fulmine-uccide-sei-persone-11-feriti/?bitPosition=5",
-      "excerpt": "In Sudafrica un fulmine ha ucciso 6 persone e ne ha ferite almeno 11 durante un torneo di calcio Mercoledì a Raphahlelo, un villaggio rurale nella provincia sudafricana del Limpopo, un fulmine ha ucciso sei persone e ne ha ferite almeno 11 durante un torneo di calcio dilettantistico. Alcune persone sono ancora ricovera",
-      "publishedAt": "2026-12-24T16:36:37Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Sta arrivando",
-      "url": "https://www.ilpost.it/2026/12/24/sta-arrivando-3/?homepagePosition=0",
-      "excerpt": "Fotografie di addobbi e preparativi natalizi in giro per il mondo, per entrare nell'atmosfera",
-      "publishedAt": "2026-12-24T15:53:01Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -63,27 +63,27 @@
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/24/sta-arrivando-3/?homepagePosition=0",
+      "url": "https://www.ilpost.it/2026/12/25/finlandia-oggetto-abbattuto-missile-crociera-russo/?homepagePosition=0",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/24/alluvioni-congo-kinshasa/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/25/aeroporto-tripoli-riapre-12-anni-dopo/?bitPosition=1",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/24/stati-uniti-voli-cancellati-maltempo-natale/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/25/riparazione-iss-passeggiata-spaziale-vigilia-di-natale/?bitPosition=2",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/24/khalifa-haftar-passaggio-capo-esercito-libia-saddam/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/24/alluvioni-congo-kinshasa/?bitPosition=3",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/24/salvataggio-minatori-alluvione-bolivia/?bitPosition=4",
+      "url": "https://www.ilpost.it/2026/12/24/stati-uniti-voli-cancellati-maltempo-natale/?bitPosition=4",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/24/sudafrica-fulmine-uccide-sei-persone-11-feriti/?bitPosition=5",
+      "url": "https://www.ilpost.it/2026/12/24/khalifa-haftar-passaggio-capo-esercito-libia-saddam/?bitPosition=5",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.ilpost.it/",
-  "durationSeconds": 3.53
+  "durationSeconds": 3.52
 }

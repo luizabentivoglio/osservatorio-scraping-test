@@ -4,21 +4,156 @@
   "sourceId": "cnr",
   "originUrl": "https://www.cnr.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-25T02:47:29.148181Z",
-  "status": "error",
-  "diagnosticCode": "connection_error",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
-  "attempts": [],
-  "message": "SSLError",
-  "httpStatus": null,
-  "failedUrl": "https://www.cnr.it/robots.txt",
-  "durationSeconds": 1.02,
-  "attemptErrors": [
+  "collectedAt": "2026-12-25T14:20:26.138918Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://www.cnr.it/it/news/rss",
+  "items": [
+    {
+      "title": "Il CNR-ITC protagonista dell'evento su \"Risanamento, rigenerazione e sicurezza territoriale\" ospitato alla Presidenza del Consiglio dei Ministri",
+      "url": "https://www.cnr.it/it/news/14933/il-cnr-itc-protagonista-dell-evento-su-risanamento-rigenerazione-e-sicurezza-territoriale-ospitato-alla-presidenza-del-consiglio-dei-ministri",
+      "excerpt": "16/12/2026 . La condivisione della conoscenza scientifica come motore strategico per la riconversione e la sicurezza del Paese è stata al centro dell’incontro \"Risanamento, rigenerazione e sicurezza territoriale e infrastrutturale\", promosso dall'Istituto per le Tecnologie della Costruzione del Consiglio Nazionale dell",
+      "publishedAt": "2026-12-22T14:44:26Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Scomparsa di Luigi Donato: il ricordo della direttrice di CNR-IN Michela Fagiolini",
+      "url": "https://www.cnr.it/it/news/14935/scomparsa-di-luigi-donato-il-ricordo-della-direttrice-di-cnr-in-michela-fagiolini",
+      "excerpt": "22/12/2026 . Di seguito il messaggio di cordoglio di Michela Fagiolini, direttrice dell'Istituto di neuroscience del Cnr, per la scomparsa di Luigi Donato",
+      "publishedAt": "2026-12-22T14:38:51Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Primi abitanti della Sicilia, UniPa guida il progetto PRIN 2026 FIRST-SICILY",
+      "url": "https://www.cnr.it/it/news/14932/primi-abitanti-della-sicilia-unipa-guida-il-progetto-prin-2026-first-sicily",
+      "excerpt": "21/12/2026 . Oltre 1,3 milioni di euro per studiare l’arrivo di Homo sapiens nell’isola. Il progetto riunisce cinque unità di ricerca coordinate da ricercatrici e ricercatori under 40",
+      "publishedAt": "2026-12-22T10:58:10Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "CNR - ISMAR sviluppa e testa nuovi metodi per la mappatura e la raccolta dei rifiuti marini dai fondali",
+      "url": "https://www.cnr.it/it/news/14934/cnr-ismar-sviluppa-e-testa-nuovi-metodi-per-la-mappatura-e-la-raccolta-dei-rifiuti-marini-dai-fondali",
+      "excerpt": "21/12/2026 . In un nuovo articolo pubblicato su Journal of Hazardous Materials Advances (https://doi.org/10.1016/j.hazadv.2026.101858) da un gruppo di ricercatori dell'Istituto di Scienze Marine del Consiglio Nazionale delle Ricerche (CNR-ISMAR) in collaborazione con l’Università di Napoli Federico II, TECNALIA, LIRMM ",
+      "publishedAt": "2026-12-22T10:46:38Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Batterie agli ioni di litio, il machine learning aiuta a capire il degrado degli anodi al silicio",
+      "url": "https://www.cnr.it/it/news/14929/batterie-agli-ioni-di-litio-il-machine-learning-aiuta-a-capire-il-degrado-degli-anodi-al-silicio",
+      "excerpt": "21/12/2026 . Un nuovo metodo computazionale sviluppato da Cnr Nano, Università di Modena e Reggio Emilia ed EPFL combina fisica quantistica e intelligenza artificiale per comprendere le trasformazioni degli anodi al silicio durante il funzionamento delle batterie. Lo studio è stato pubblicato sulla rivista npj Computat",
+      "publishedAt": "2026-12-21T15:30:01Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Scuola e Ricerca: il public engagement per la cultura scientifica del futuro. Al via la seconda edizione",
+      "url": "https://www.cnr.it/it/news/14928/scuola-e-ricerca-il-public-engagement-per-la-cultura-scientifica-del-futuro-al-via-la-seconda-edizione",
+      "excerpt": "21/12/2026 . Dal 2 al 5 maggio 2027, a San Vincenzo (Livorno), si svolgerà la seconda conferenza nazionale promossa da CNR, INFN, INAF e INGV per rafforzare il dialogo e la collaborazione tra il mondo della scuola e quello della ricerca. È aperta la call for abstract.",
+      "publishedAt": "2026-12-21T11:19:45Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Endometriosi: dal sangue mestruale una nuova prospettiva per la diagnosi precoce",
+      "url": "https://www.cnr.it/it/news/14925/endometriosi-dal-sangue-mestruale-una-nuova-prospettiva-per-la-diagnosi-precoce",
+      "excerpt": "18/12/2026 . Il progetto SELENE (Screening Evidence-based su Lab-on-chip per l’Esame Noninvasivo dell’Endometriosi) nasce con l’obiettivo di sviluppare una strategia innovativa per la diagnosi precoce dell’endometriosi, patologia cronica che colpisce circa 190 milioni di donne nel mondo. Il progetto, della durata di 36",
+      "publishedAt": "2026-12-18T15:52:02Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "L'aliante sottomarino \"Teresa\" del CNR-ISMAR completa una nuova missione nel Mediterraneo occidentale",
+      "url": "https://www.cnr.it/it/news/14922/l-aliante-sottomarino-teresa-del-cnr-ismar-completa-una-nuova-missione-nel-mediterraneo-occidentale",
+      "excerpt": "18/12/2026 . Si è conclusa con successo una nuova missione del glider Teresa, il veicolo autonomo subacqueo del CNR-ISMAR impegnato nel programma di monitoraggio oceanografico SMART (Sardinia-Mallorca Repeated Transect), una delle più importanti e longeve serie osservative del Mar Mediterraneo occidentale. Il glider, l",
+      "publishedAt": "2026-12-18T12:01:21Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Pianificazione urbana e prospettive di genere: il contributo del Cnr-Iridis all'alta formazione per città e territori inclusivi",
+      "url": "https://www.cnr.it/it/news/14923/pianificazione-urbana-e-prospettive-di-genere-il-contributo-del-cnr-iridis-all-alta-formazione-per-citta-e-territori-inclusivi",
+      "excerpt": "18/12/2026 . Sono aperte le candidature alla quinta edizione del Master universitario di II livello \"Città di genere. Metodi e tecniche di pianificazione e progettazione urbana e territoriale\", per l’anno accademico 2026/2027, promosso dal Dipartimento di Architettura (DIDA) dell’Università degli Studi di Firenze, in c",
+      "publishedAt": "2026-12-18T11:36:57Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "In ricordo di Luigi Donato, fondatore del CNR-IFC",
+      "url": "https://www.cnr.it/it/news/14921/in-ricordo-di-luigi-donato-fondatore-del-cnr-ifc",
+      "excerpt": "17/12/2026 . Un ricordo del prof. Luigi Donato, fondatore dell’Istituto di Fisiologia Clinica del CNR di Pisa, e figura unica nel panorama della medicina italiana",
+      "publishedAt": "2026-12-17T21:35:07Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "COST Action: CA25170 - SUSTAiROGELs",
+      "url": "https://www.cnr.it/it/news/14906/cost-action-ca25170-sustairogels",
+      "excerpt": "15/12/2026 . CNR-SCITEC joins the new COST Action CA25170: SUSTAiROGELs was officially launched in November 2026, marking the beginning of a new European collaborative network dedicated to advancing research and cooperation in the field of sustainable aerogels. The Institute of Chemical Sciences and Technologies “Giuli",
+      "publishedAt": "2026-12-17T15:16:54Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "COST Action: CA25170 - SUSTAiROGELs",
+      "url": "https://www.cnr.it/it/news/14911/cost-action-ca25170-sustairogels",
+      "excerpt": "17/12/2026 . SUSTAiROGELs – European Network for Sustainable Aerogels in Advanced Circular and AI-Enabled Applications è una rete europea dedicata alla promozione di aerogel sostenibili, circolari e supportati dall’intelligenza artificiale (IA). Gli aerogel sono materiali nanoporosi ultraleggeri, caratterizzati da elev",
+      "publishedAt": "2026-12-17T15:14:31Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Bruno Venditto, ricercatore dell'ISMed-CNR, eletto Vicepresidente del COMITES di Pretoria",
+      "url": "https://www.cnr.it/it/news/14917/bruno-venditto-ricercatore-dell-ismed-cnr-eletto-vicepresidente-del-comites-di-pretoria",
+      "excerpt": "17/12/2026 . Un'opportunità per rafforzare le relazioni scientifiche e istituzionali tra l'Italia e l'Africa australe, 17 dicembre 2026",
+      "publishedAt": "2026-12-17T15:07:22Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il CNR al G7 Ambiente di Parigi: Urban Intelligence e Gemelli Digitali per la resilienza climatica delle cittÃ",
+      "url": "https://www.cnr.it/it/news/14918/il-cnr-al-g7-ambiente-di-parigi-urban-intelligence-e-gemelli-digitali-per-la-resilienza-climatica-delle-citta",
+      "excerpt": "17/12/2026 . Il Centro Interdipartimentale per la Scienza delle Città - CISC del Consiglio Nazionale delle Ricerche presenta a Parigi l’esperienza dell’Urban Intelligence Science Hub (UISH), come contributo scientifico alla definizione di metodologie condivise per l’adattamento climatico del patrimonio costruito",
+      "publishedAt": "2026-12-17T15:02:08Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cordoglio del CNR per la scomparsa di Sesto Viticoli",
+      "url": "https://www.cnr.it/it/news/14916/cordoglio-del-cnr-per-la-scomparsa-di-sesto-viticoli",
+      "excerpt": "17/12/2026 . Ricercatore e dirigente del CNR, con una lunga e significativa esperienza professionale, ha ricoperto un ruolo di primo piano in importanti fasi della storia dell'Ente, contribuendo allo sviluppo della ricerca nelle scienze chimiche e nella scienza dei materiali. È stato Direttore dell'Istituto per lo stud",
+      "publishedAt": "2026-12-17T12:28:29Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "\"Bloccati\" in un gas di atomi pesanti ultrafreddi",
+      "url": "https://www.cnr.it/it/news/14914/bloccati-in-un-gas-di-atomi-pesanti-ultrafreddi",
+      "excerpt": "17/12/2026 . Su Nature Physics uno studio condotto presso il LENS di Firenze da un team congiunto di ricercatori CNR-INO e INRiM osserva, in una miscela di atomi di litio e cromo, una dinamica che si discosta dal moto browniano: gli atomi leggeri rallentano e in parte si bloccano, senza alcun disordine imposto dall'est",
+      "publishedAt": "2026-12-17T10:39:21Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Aperta la Call for proposal per il Festival della Scienza 2027",
+      "url": "https://www.cnr.it/it/news/14912/aperta-la-call-for-proposal-per-il-festival-della-scienza-2027",
+      "excerpt": "17/12/2026 . Al via la raccolta di proposte di mostre, laboratori, spettacoli, conferenze ed eventi speciali candidati a comporre il programma della venticinquesima edizione, in programma a Genova da giovedì 28 ottobre a domenica 7 novembre 2027 con la parola chiave Scintilla Tra le novità di quest’anno una selezione s",
+      "publishedAt": "2026-12-17T09:40:56Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Ricerca scientifica sul caporalato: Giovanni Ferrarese del Cnr-Ismed nominato consulente della Commissione parlamentare di inchiesta sulle condizioni di lavoro in Italia",
+      "url": "https://www.cnr.it/it/news/14862/ricerca-scientifica-sul-caporalato-giovanni-ferrarese-del-cnr-ismed-nominato-consulente-della-commissione-parlamentare-di-inchiesta-sulle-condizioni-di-lavoro-in-italia",
+      "excerpt": "16/12/2026 . Giovanni Ferrarese, ricercatore dell’Istituto di studi sul mediterraneo del Consiglio Nazionale delle Ricerch (CNR-ISMED), è stato nominato presso il Senato della Repubblica consulente della Commissione parlamentare di inchiesta sulle condizioni di lavoro in Italia, sullo sfruttamento e sulla sicurezza nei",
+      "publishedAt": "2026-12-16T16:20:47Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "L'Istituto per le Tecnologie della Costruzione tra le 100 Italian Stories - Seismic Safety: l'Italia che innova per la sicurezza sismica",
+      "url": "https://www.cnr.it/it/news/14902/l-istituto-per-le-tecnologie-della-costruzione-tra-le-100-italian-stories-seismic-safety-l-italia-che-innova-per-la-sicurezza-sismica",
+      "excerpt": "15/12/2026 . Il 9 dicembre 2026 si è svolto nella splendida cornice di Palazzo Wedekind a Roma l’evento organizzato da Fondazione Symbola, Fassa Bortolo col patrocinio Commissario Straordinario Ricostruzione Sisma 2016 per raccontare cento eccellenze italiane che, attraverso ricerca, competenze, tecnologie e innovazion",
+      "publishedAt": "2026-12-15T09:02:27Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://www.cnr.it/robots.txt",
+      "status": 200
+    },
     {
       "url": "https://www.cnr.it/it/news/rss",
-      "code": "connection_error"
+      "status": 200
     }
-  ]
+  ],
+  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+  "durationSeconds": 10.18
 }
