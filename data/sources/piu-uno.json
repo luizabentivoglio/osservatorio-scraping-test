@@ -4,20 +4,12 @@
   "sourceId": "piu-uno",
   "originUrl": "https://piu.uno/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-25T14:21:04.950618Z",
+  "collectedAt": "2026-12-25T20:13:43.477677Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "Ernesto Maria Ruffini e Matteo Lepore, dialogo sull’Italia dell’uguaglianza · Eventi · Più Uno",
-      "url": "https://piu.uno/partecipa/eventi/11-dicembre-ernesto-maria-ruffini-e-matteo-lepore-dialogo-sullitalia-delluguaglianza",
-      "excerpt": "Venerdì 11 dicembre, Ernesto Maria Ruffini, fondatore di Più Uno, e Matteo Lepore, Sindaco di Bologna, si incontrano per un dialogo sul futuro della politica e sulle sfide per un’Italia più giusta e inclusiva. L’incontro sarà introdotto da Francesco Ferroni, segretario regionale di Più Uno Emilia-Romagna, e moderato da",
-      "publishedAt": "2026-12-11T18:00:00Z",
-      "dateEvidence": "html:publication-time"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://piu.uno/robots.txt",
@@ -52,10 +44,10 @@
       "status": 200
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "0 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://piu.uno/",
-  "durationSeconds": 3.55
+  "durationSeconds": 3.64
 }

@@ -4,7 +4,7 @@
   "sourceId": "patto-nord",
   "originUrl": "https://www.pattoperilnord.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-25T14:21:04.701465Z",
+  "collectedAt": "2026-12-25T20:13:42.476795Z",
   "status": "error",
   "diagnosticCode": "http_error",
   "method": "html",
@@ -19,5 +19,5 @@
   "message": "HTTP 503",
   "httpStatus": 503,
   "failedUrl": "https://www.pattoperilnord.it/robots.txt",
-  "durationSeconds": 0.67
+  "durationSeconds": 0.84
 }

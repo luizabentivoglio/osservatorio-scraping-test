@@ -4,12 +4,40 @@
   "sourceId": "il-post",
   "originUrl": "https://www.ilpost.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-25T14:20:48.258423Z",
+  "collectedAt": "2026-12-25T20:13:25.302530Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "L’esercito del Sudan dice di aver respinto un’offensiva del gruppo paramilitare delle RSF proveniente dall’Etiopia",
+      "url": "https://www.ilpost.it/2026/12/25/sudan-offensiva-rsf-etiopia/?bitPosition=1",
+      "excerpt": "L’esercito del Sudan dice di aver respinto un’offensiva del gruppo paramilitare delle RSF proveniente dall’Etiopia L’esercito del Sudan ha detto di aver respinto un’offensiva del gruppo paramilitare delle Forze di supporto rapido (in inglese Rapid Support Forces, o RSF) nello stato di Gadaref, nel sudest del paese, al ",
+      "publishedAt": "2026-12-25T18:28:39Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Nel sud della Nigeria almeno 19 persone sono morte nella calca mentre aspettavano di ricevere pacchi di aiuti alimentari",
+      "url": "https://www.ilpost.it/2026/12/25/nigeria-calabar-calca-morti/?bitPosition=2",
+      "excerpt": "Nel sud della Nigeria almeno 19 persone sono morte nella calca mentre aspettavano di ricevere pacchi di aiuti alimentari A Calabar, una città con centinaia di migliaia di abitanti nel sud della Nigeria, almeno 19 persone sono morte nella calca mentre aspettavano di ricevere pacchi di aiuti alimentari. Al momento non è ",
+      "publishedAt": "2026-12-25T16:37:47Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "La società di pagamenti digitali Nexi ha detto di aver subìto un attacco informatico",
+      "url": "https://www.ilpost.it/2026/12/25/nexi-attacco-informatico/?bitPosition=3",
+      "excerpt": "La società di pagamenti digitali Nexi ha detto di aver subìto un attacco informatico Nexi, una delle principali società che si occupano di pagamenti digitali in Europa, ha detto di aver subìto un attacco informatico il 10 dicembre. Secondo la società, sono stati rubati dati di carte di credito e in alcuni casi anche i ",
+      "publishedAt": "2026-12-25T15:01:59Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "A Pizzo Calabro potrebbe essere stato pescato un pesce mai visto prima nel Mediterraneo",
+      "url": "https://www.ilpost.it/2026/12/25/pizzo-calabro-pesce-balestra-maculato-mediterraneo/?bitPosition=4",
+      "excerpt": "A Pizzo Calabro potrebbe essere stato pescato un pesce mai visto prima nel Mediterraneo L’Istituto superiore per la protezione e la ricerca ambientale (ISPRA) ha fatto sapere che in Calabria potrebbe essere stato pescato un individuo di pesce di una specie che non era mai stata segnalata prima nel Mediterraneo. Martedì",
+      "publishedAt": "2026-12-25T14:10:52Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "L’oggetto abbattuto in Finlandia era probabilmente un missile da crociera russo",
       "url": "https://www.ilpost.it/2026/12/25/finlandia-oggetto-abbattuto-missile-crociera-russo/?homepagePosition=0",
@@ -19,37 +47,9 @@
     },
     {
       "title": "L’aeroporto internazionale di Tripoli ha riaperto dopo 12 anni",
-      "url": "https://www.ilpost.it/2026/12/25/aeroporto-tripoli-riapre-12-anni-dopo/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/25/aeroporto-tripoli-riapre-12-anni-dopo/?bitPosition=5",
       "excerpt": "L’aeroporto internazionale di Tripoli ha riaperto dopo 12 anni Giovedì l’aeroporto internazionale della capitale libica Tripoli ha riaperto dopo 12 anni. Si trova circa 25 chilometri a sud della città e nel 2014 fu gravemente danneggiato nei combattimenti tra milizie rivali, nei primi mesi della guerra civile che ha di",
       "publishedAt": "2026-12-25T07:32:55Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "La riparazione del sistema di raffreddamento della Stazione Spaziale Internazionale non è andata come previsto",
-      "url": "https://www.ilpost.it/2026/12/25/riparazione-iss-passeggiata-spaziale-vigilia-di-natale/?bitPosition=2",
-      "excerpt": "La riparazione del sistema di raffreddamento della Stazione Spaziale Internazionale non è andata come previsto Giovedì l’intervento urgente per riparare uno dei due circuiti di raffreddamento della Stazione Spaziale Internazionale (ISS), fuori uso da lunedì, non è andato bene. Il guasto riguarda una pompa che si trova ",
-      "publishedAt": "2026-12-25T05:52:29Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Questa settimana le alluvioni nella capitale della Repubblica Democratica del Congo hanno causato almeno 115 morti",
-      "url": "https://www.ilpost.it/2026/12/24/alluvioni-congo-kinshasa/?bitPosition=3",
-      "excerpt": "Questa settimana le alluvioni nella capitale della Repubblica Democratica del Congo hanno causato almeno 115 morti Le alluvioni dovute alle forti piogge di questa settimana a Kinshasa, l’enorme capitale della Repubblica Democratica del Congo, hanno causato almeno 115 morti, secondo un resoconto del ministero della Salu",
-      "publishedAt": "2026-12-24T21:26:20Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Negli Stati Uniti ci sono migliaia di voli in ritardo o cancellati a causa del maltempo",
-      "url": "https://www.ilpost.it/2026/12/24/stati-uniti-voli-cancellati-maltempo-natale/?bitPosition=4",
-      "excerpt": "Negli Stati Uniti ci sono migliaia di voli in ritardo o cancellati a causa del maltempo Negli Stati Uniti alla vigilia di Natale, un giorno con molti spostamenti, oltre 5.700 voli sono in ritardo e più di 600 sono stati cancellati a causa del maltempo. Entrambe le coste sono state interessate da tempeste e forti nevica",
-      "publishedAt": "2026-12-24T21:08:56Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Khalifa Haftar ha annunciato il passaggio della carica di capo dell’esercito della Libia orientale al figlio Saddam",
-      "url": "https://www.ilpost.it/2026/12/24/khalifa-haftar-passaggio-capo-esercito-libia-saddam/?bitPosition=5",
-      "excerpt": "Khalifa Haftar ha annunciato il passaggio della carica di capo dell’esercito della Libia orientale al figlio Saddam Il generale Khalifa Haftar, che controlla la parte orientale della Libia, ha annunciato il passaggio della carica di capo dell’esercito a suo figlio Saddam Haftar, trasferendogli quindi il potere nel terr",
-      "publishedAt": "2026-12-24T19:43:20Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -67,23 +67,23 @@
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/25/aeroporto-tripoli-riapre-12-anni-dopo/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/25/sudan-offensiva-rsf-etiopia/?bitPosition=1",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/25/riparazione-iss-passeggiata-spaziale-vigilia-di-natale/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/25/nigeria-calabar-calca-morti/?bitPosition=2",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/24/alluvioni-congo-kinshasa/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/25/nexi-attacco-informatico/?bitPosition=3",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/24/stati-uniti-voli-cancellati-maltempo-natale/?bitPosition=4",
+      "url": "https://www.ilpost.it/2026/12/25/pizzo-calabro-pesce-balestra-maculato-mediterraneo/?bitPosition=4",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/24/khalifa-haftar-passaggio-capo-esercito-libia-saddam/?bitPosition=5",
+      "url": "https://www.ilpost.it/2026/12/25/aeroporto-tripoli-riapre-12-anni-dopo/?bitPosition=5",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.ilpost.it/",
-  "durationSeconds": 3.52
+  "durationSeconds": 3.53
 }

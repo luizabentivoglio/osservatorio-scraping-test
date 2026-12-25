@@ -4,14 +4,126 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-25T14:20:51.420423Z",
+  "collectedAt": "2026-12-25T20:13:28.826481Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
     {
-      "title": "Cuba, perché Trump ha messo l’isola nel mirino e quali interessi spingono la Cina a difenderla",
+      "title": "Investito da un'auto nel Torinese, muore a 73 anni",
+      "url": "https://www.lastampa.it/torino/2026/12/25/news/torino_pancalieri_provinciale_incidente_mortale-15836603/",
+      "excerpt": "Inutili i soccorsi: era stato inviato l’elicottero",
+      "publishedAt": "2026-12-25T18:12:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Atletica, morto a 28 anni il velocista sudafricano Clarence Munyai",
+      "url": "https://www.lastampa.it/sport/2026/12/25/news/clarence_munyai_velocista_sudafricano_morto-15836601/",
+      "excerpt": "A maggio ha partecipato a una manifestazione senza divieto di sostanze dopanti. Prese parte anche ai Giochi olimpici del 2016 e del 2021",
+      "publishedAt": "2026-12-25T18:08:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il messaggio di Re Carlo per Natale: “L’intelligenza artificiale non eclissi l’umanità”",
+      "url": "https://www.lastampa.it/esteri/2026/12/25/news/il_messaggio_di_re_carlo_per_natale_l_intelligenza_artificiale_non_eclissi_l_umanita-15836583/",
+      "excerpt": "«Le nuove tecnologie si sviluppano a un ritmo sempre più serrato con il potere di rivoluzionare il mondo, apportare un bene immenso, ma anche di causare grandi danni»",
+      "publishedAt": "2026-12-25T16:52:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Trump: “Buon Natale a tutti tranne ai ladri e agli assassini”. E rivendica “prosperità ai massimi”",
+      "url": "https://www.lastampa.it/esteri/2026/12/25/news/trump_buon_natale_a_tutti_tranne_ai_ladri_e_agli_assassini_e_rivendica_prosperita_ai_massimi-15836581/",
+      "excerpt": "In un messaggio sui social: «Onorato di essere il vostro Presidente in questo momento senza precedenti nella storia»",
+      "publishedAt": "2026-12-25T16:38:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Piogge, nevicate e burrasche: il maltempo stravolge il Natale statunitense",
+      "url": "https://www.lastampa.it/esteri/2026/12/25/news/piogge_nevicate_e_burrasche_il_maltempo_stravolge_il_natale_statunitense-15836575/",
+      "excerpt": "Traffico aereo in tilt in molti Stati: 8 mila ritardi e 788 cancellazioni",
+      "publishedAt": "2026-12-25T16:08:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Incidente a Montegrosso d’Asti nel giorno di Natale, grave un bimbo di 4 anni",
+      "url": "https://www.lastampa.it/asti/2026/12/25/news/incidente_a_montechiaro_d_asti_grave_un_bimbo_di_4_anni-15836573/",
+      "excerpt": "Il piccolo viaggiava insieme al padre che ha riportato lievi ferite. Il bambino è stato trasferito al Regina Margherita di Torino",
+      "publishedAt": "2026-12-25T15:42:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Fabregas, Gattuso, Ramos e Allegri: i top e i flop della serie A del 2026",
+      "url": "https://www.lastampa.it/sport/2026/12/25/news/fabregas_gattuso_ramos_e_allegri_i_top_e_i_flop_della_serie_a_del_2026-15836569/",
+      "excerpt": "Senza lo spagnolo la favola del Como non sarebbe mai esistita, mentre per l’allenatore del Napoli è stato un anno complicato",
+      "publishedAt": "2026-12-25T15:35:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Ciro Grillo: “Sono di destra e vorrei fare politica, contro di me una dichiarazione di guerra”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/25/news/ciro_grillo_sono_di_destra_e_vorrei_fare_politica_contro_di_me_una_dichiarazione_di_guerra-15836566/",
+      "excerpt": "Il figlio del fondatore del M5S, condannato a 8 anni in primo grado per stupro di gruppo: «La sinistra? Si sta dimostrando per quello che è, il niente»",
+      "publishedAt": "2026-12-25T15:25:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il caldo fuori stagione di Natale: più di 20°C nel Torinese, il record a Domodossola",
+      "url": "https://www.lastampa.it/verbano-cusio-ossola/2026/12/25/news/il_caldo_fuori_stagione_di_natale_regala_il_record_di_25_gradi_a_domodossola-15836548/",
+      "excerpt": "Un fenomeno determinato dall’Anticiclone più vento di foehn. Alte temperature anche in valle di Susa, a Torino e in molti centri del Piemonte",
+      "publishedAt": "2026-12-25T14:51:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Nexi: “Abbiamo subito un attacco informatico: rubati dati delle carte e codici di sicurezza”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/25/news/nexi_attacco_informatico_carte_di_credito_codici-15836546/",
+      "excerpt": "L’«accesso non autorizzato» registrato lo scorso 10 dicembre. I consigli: non aprire link sospetti, non fornire informazioni personali",
+      "publishedAt": "2026-12-25T14:47:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Babbo Natale in manette: avrebbe causato un incidente da ubriaco. Il surreale dialogo con gli agenti",
+      "url": "https://www.lastampa.it/esteri/2026/12/25/video/babbo_natale_arrestato_seattle_polizia_incidente-15836543/",
+      "excerpt": "Un uomo vestito da Babbo Natale è stato arrestato per sospetta guida in stato di ebbrezza dopo un incidente su una strada innevata a North Bend, nei pressi di Seattle, nello Stato di Washington. Le immagini riprese dalla bodycam di un agente dell'ufficio dello sceriffo della contea di King mostrano l'uomo in costume ro",
+      "publishedAt": "2026-12-25T14:14:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Perché i miliardari della Silicon Valley si preparano all’apocalisse",
+      "url": "https://www.lastampa.it/esteri/2026/12/25/news/bunker-miliardari-silicon-valley-apocalisse-altman-zuckerberg-15836540/",
+      "excerpt": "Da Altman a Zuckerberg, passando per Thiel: residenze blindate, rifugi sotterranei e riserve alimentari. Le paure dei super ricchi tra guerre nucleari, rivolte sociali e tecnologie fuori controllo",
+      "publishedAt": "2026-12-25T14:10:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Una foresta condivisa e quell’idea di adottare un albero a Trino, Tricerro e Crescentino",
+      "url": "https://www.lastampa.it/vercelli/2026/12/25/news/una_foresta_condivisa_e_quell_idea_di_adottare_un_albero_a_trino_tricerro_e_crescentino-15836537/",
+      "excerpt": "Il progetto delle Aree protette del Po piemontese: un percorso verde di 200 km con l’obiettivo di arrivare a 1,5 milioni di piante",
+      "publishedAt": "2026-12-25T14:03:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Putin chiama alle armi 286 mila russi: come sta preparando il suo esercito per il 2027 e perché",
+      "url": "https://www.lastampa.it/esteri/2026/12/25/news/putin_chiama_alle_armi_286_mila_russi_come_sta_preparando_il_suo_esercito_per_il_2027_e_perche-15836535/",
+      "excerpt": "Il Parlamento ha stanziato circa 17,15 trilioni di rubli (208,9 miliardi di dollari) per la difesa nazionale nel nuovo anno",
+      "publishedAt": "2026-12-25T14:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Santi Francesi, la scelta di cambiare: \"Non vogliamo i soldi\". Ecco perché",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/25/video/santi_francesi_futura_soldi_musica_cambio_etichetta-15836533/",
+      "excerpt": "Ospiti della terza puntata di Futura, il format de La Stampa dedicato alla scoperta dei nuovi talenti musicali, i Santi Francesi tornano dopo un periodo di silenzio e riflessione con il nuovo album I nostri muri le montagne, pubblicato il 4 dicembre. Alessandro De Santis e Mario Francese raccontano le difficoltà di tro",
+      "publishedAt": "2026-12-25T13:56:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La perquisizione in giardino e l'inaspettata scoperta nel barbecue: le immagini del sequestro",
+      "url": "https://www.lastampa.it/cronaca/2026/12/25/video/siderno_armi_nascoste_barbecue_carabinieri_arresto-15836529/",
+      "excerpt": "Una pistola nascosta nel barbecue e un fucile artigianale in un vecchio tubo dell'acqua. È quanto scoperto dai carabinieri di Siderno, nel Reggino, durante una perquisizione domiciliare condotta con il supporto dello Squadrone eliportato Cacciatori «Calabria». Nel giardino dell'abitazione i militari hanno rinvenuto una",
+      "publishedAt": "2026-12-25T13:22:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Come mai Trump ha messo Cuba nel mirino e quali interessi spingono la Cina a difenderla",
       "url": "https://www.lastampa.it/esteri/2026/12/25/news/cuba-trump-perche-usa-cina-interessi-strategici-15836525/",
       "excerpt": "Dalla nuova dottrina Monroe alle presunte basi di intelligence cinesi, passando per gli interessi economici e il contenzioso sulle proprietà confiscate: le ragioni strategiche e politiche dello scontro e il valore simbolico della caduta del regime castrista per il presidente americano",
       "publishedAt": "2026-12-25T13:05:00Z",
@@ -32,9 +144,9 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Bloccato a 3700 metri sul Cervino chiede aiuto la notte di Natale: forte vento, difficili soccorsi",
+      "title": "Bloccato a 3700 metri sul Cervino la notte di Natale: salvato dopo difficili soccorsi per il vento",
       "url": "https://www.lastampa.it/aosta/2026/12/25/news/bloccato_a_3700_metri_sul_cervino_chiede_aiuto_la_notte_di_natale_forte_vento_difficili_soccorsi-15836482/",
-      "excerpt": "Alpinista polacco impegnato sulla Cresta del Leone. Due tentativi di recupero non riusciti per le raffiche a 160 km/h",
+      "excerpt": "Alpinista polacco impegnato sulla Cresta del Leone. Due tentativi di recupero non riusciti per le raffiche a 160 km/h, poi la svolta",
       "publishedAt": "2026-12-25T11:26:00Z",
       "dateEvidence": "feed:published"
     },
@@ -43,6 +155,13 @@
       "url": "https://www.lastampa.it/esteri/2026/12/25/video/trump_melania_bambino_telefonata_babbo_natale-15836476/",
       "excerpt": "«Hai mai sentito parlare di Melania, la first lady?». La risposta del bambino di otto anni spiazza Donald Trump: «No». «Oh no, è terribile», replica il presidente americano, prima di passare la parola alla moglie, che augura buon Natale alla famiglia. Il siparietto è avvenuto durante le tradizionali telefonate della vi",
       "publishedAt": "2026-12-25T11:23:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Un albero di Natale a 2.500 anni luce: lo scatto scintillante della NASA",
+      "url": "https://www.lastampa.it/scienza/2026/12/25/news/un_albero_di_natale_a_2500_anni_luce_lo_scatto_scintillante_della_nasa-15836459/",
+      "excerpt": "A 2.500 anni luce dalla Terra, la NASA ha condiviso l'immagine dell'ammasso stellare NGC 2264 in cui giovani stelle di 1-5 milioni di anni brillano ai raggi X su un fondo di gas e polvere in falsi colori verdi",
+      "publishedAt": "2026-12-25T10:48:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -60,14 +179,7 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Santi Francesi, il loro Sanremo \"centrifuga\" e la previsione sul 2027: \"Ecco chi vincerà\"",
-      "url": "https://www.lastampa.it/spettacoli/2026/12/25/video/santi_francesi_sanremo_pronostico_podio_futura-15836449/",
-      "excerpt": "Ospiti della terza puntata di Futura, il format de La Stampa dedicato alla ricerca dei nuovi talenti musicali, i Santi Francesi ricordano la loro esperienza al Festival di Sanremo del 2024, dove hanno partecipato con il brano L'amore in bocca. Una «centrifuga», raccontano, faticosa dal punto di vista fisico e mentale, ",
-      "publishedAt": "2026-12-25T10:18:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Neve record a Natale in Alto Adige, ma in Piemonte e Valle d’Aosta è estate: oltre 20 gradi",
+      "title": "Neve da record in Alto Adige: in Valle Aurina scesi 137 centimetri",
       "url": "https://www.lastampa.it/plus/rubriche/questione-di-tempo/2026/12/25/news/neve_record_a_natale_in_alto_adige_fino_a_137_centimetri_in_valle_aurina_italia_divisa_in_due-15836441/",
       "excerpt": "Mai un manto nevoso così abbondante dal 1981 nel giorno di Natale. Altre precipitazioni attese nelle prossime ore, mentre il Nord-Ovest fa i conti con temperature miti per effetto del Foehn",
       "publishedAt": "2026-12-25T10:06:00Z",
@@ -116,7 +228,7 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Cuba, senza più turisti: arrivi giù del 67%, è il peggior anno dal 1993. Sette catene alberghiere hanno lasciato l’isola",
+      "title": "Cuba senza più turisti: arrivi giù del 67%. Sette catene alberghiere lasciano l’isola",
       "url": "https://www.lastampa.it/viaggi/mondo/2026/12/25/news/cuba_senza_turisti-15836396/",
       "excerpt": "Per decenni è stata una delle mete più desiderate dei Caraibi, con le spiagge bianche di Varadero, le strade colorate dell'Avana e il fascino senza tempo delle sue città coloniali.Oggi, ...",
       "publishedAt": "2026-12-25T07:03:00Z",
@@ -165,24 +277,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Finlandia: “Abbattuto nei nostri cieli un missile russo”. Helsinki convoca l'ambasciatore. Nato e Ue contro Putin: “Irresponsabile”",
+      "title": "Finlandia: “Abbattuto un missile russo”. Nato e Ue accusano Putin. Alle 22.01 scade la tregua",
       "url": "https://www.lastampa.it/esteri/2026/12/25/diretta/guerra_russia_ucraina_news_oggi-15836350/",
-      "excerpt": "Accuse reciproche di violazioni della tregua fra Kiev e Mosca. Trump: «L’Ucraina riceverà missili Patriot». Putin firma un decreto sulla coscrizione militare nel 2027, riguarderà 286.000 russi tra i 18 e i 30 anni",
+      "excerpt": "Finlandia: “Abbattuto un missile russo”. Nato e Ue accusano Putin. Alle 22.01 scade la tregua",
       "publishedAt": "2026-12-24T23:01:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Biella, incidente sulla superstrada all’uscita di Valdengo, grave una bimba di 10 anni",
-      "url": "https://www.lastampa.it/biella/2026/12/24/news/incidente_superstrada_valdengo_bambina_ferita-15836297/",
-      "excerpt": "La piccola è stata trasportata in ospedale in codice rosso",
-      "publishedAt": "2026-12-24T15:17:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Fatiha, il telefono controllato, le minacce e la fuga: cosa emerge dagli atti dell’inchiesta",
-      "url": "https://www.lastampa.it/cronaca/2026/12/24/news/omicidio_citta_sant_angelo-15836295/",
-      "excerpt": "L’udienza preliminare era fissata per il 26 gennaio. Secondo gli inquirenti, la convocazione avrebbe fatto scattare la violenza; due giorni dopo l’uomo avrebbe raggiunto la figlia in Abruzzo. Gli investigatori cercano di capire come l’abbia trovata",
-      "publishedAt": "2026-12-24T15:16:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -190,104 +288,6 @@
       "url": "https://www.lastampa.it/torino/2026/12/24/news/fuochi_artificiali_arrivo_droga_leggende_metropolitane-15836090/",
       "excerpt": "Da Borgo Vittoria a Barriera di Milano, esplosioni a orari fissi e residenti esasperati. Ma l’arrivo della droga non c’entra nulla",
       "publishedAt": "2026-12-24T05:22:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Via i fondi per l’integrazione dei migranti. Comuni in rivolta: “Finiranno per strada”",
-      "url": "https://www.lastampa.it/cronaca/2026/12/24/news/via_i_fondi_per_l_integrazione_dei_migranti_comuni_in_rivolta_finiranno_per_strada-15835927/",
-      "excerpt": "Tagli del 27 per cento ai finanziamenti per i progetti nel 2027. Migliaia di centri di accoglienza rischiano di chiudere",
-      "publishedAt": "2026-12-24T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Gianluca Pessotto: “Corigliano, Rigo, Del Fabro e gli altri. Così nasce la Juve del futuro”",
-      "url": "https://www.lastampa.it/sport/2026/12/24/news/gianluca_pessotto_corigliano_rigo_del_fabro_e_gli_altri_cosi_nasce_la_juve_del_futuro-15835973/",
-      "excerpt": "Il dirigente e i campioni del mondo: “Per capire il club possono vedere la sfida del ’96 con il Real”",
-      "publishedAt": "2026-12-24T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Rottamazione di multe, Imu, Tari e bollo auto: nuova chance nel 2027, chi può aderire e quanto si paga",
-      "url": "https://www.lastampa.it/economia/2026/12/24/news/rottamazione-multe-imu-tari-bollo-auto-2027-come-funziona-15835699/",
-      "excerpt": "Un emendamento alla legge di Bilancio riapre la sanatoria per Comuni e Regioni rimasti fuori dalla prima finestra. Delibere entro il 31 marzo, domande a luglio e pagamenti fino a 54 rate bimestrali. Ecco quali debiti si possono sanare e quali sconti sono previsti",
-      "publishedAt": "2026-12-24T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Con le Feste torna l’esodo, la Riviera presa d’assalto dai turisti",
-      "url": "https://www.lastampa.it/savona/2026/12/24/news/con_le_feste_torna_l_esodo_riviera_all_assalto_dei_turisti-15835680/",
-      "excerpt": "Sulla A6 rimosso lo scambio di carreggiata tra Altare e la connessione con la A10. Tra Ceva e Millesimo persiste il restringimento. Niente cantieri da Savona a Ponente",
-      "publishedAt": "2026-12-24T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Flessioni a torso nudo e neve strofinata sulla pelle: l'addestramento estremo dei marine cinesi",
-      "url": "https://www.lastampa.it/esteri/2026/12/23/video/addestramento_estremo_marine_cinesi_neve_torso_nudo-15835507/",
-      "excerpt": "Corrono e strisciano sulla neve a torso nudo, fanno flessioni e addominali e si strofinano la neve direttamente sulla pelle. Le immagini, diffuse dall'agenzia China News Service, mostrano l'addestramento dei fanti di marina cinesi a temperature sotto zero. I militari scandiscono il ritmo degli esercizi contando ad alta",
-      "publishedAt": "2026-12-23T13:12:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Dentro la limousine scelta da Putin: il premier armeno non resiste alla tentazione di filmare",
-      "url": "https://www.lastampa.it/esteri/2026/12/23/video/limousine_putin_premier_armeno-15835487/",
-      "excerpt": "Smartphone alla mano, il primo ministro armeno Nikol Pashinyan si improvvisa blogger e mostra gli interni di una Aurus Senat, la limousine di rappresentanza russa utilizzata anche da Vladimir Putin. Nel video, girato il 22 dicembre a San Pietroburgo in occasione del vertice del Consiglio economico supremo eurasiatico, ",
-      "publishedAt": "2026-12-23T12:30:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "iPhone comprato con soldi pubblici e 53 milioni alle parrocchie: la rabbia della deputata siciliana",
-      "url": "https://www.lastampa.it/politica/2026/12/23/video/valentina_chinnici_rabbia_iphone_parrocchie_manovra_sicilia-15835472/",
-      "excerpt": "Il caso dell'iPhone acquistato con fondi pubblici e i milioni destinati alle parrocchie. Fa discutere l'intervento di Valentina Chinnici, deputata regionale del Pd, durante l'esame della legge di stabilità 2027-2029 dell'Assemblea regionale siciliana, approvata domenica 20 dicembre con 34 voti favorevoli e tre astensio",
-      "publishedAt": "2026-12-23T12:03:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Caregiver, via libera alla legge: fino a 400 euro al mese per chi assiste un familiare. A chi spettano?",
-      "url": "https://www.lastampa.it/politica/2026/12/23/news/legge_caregiver_contributi_requisiti_isee_beneficiari-15835462/",
-      "excerpt": "Le misure partiranno da gennaio 2027 tramite la piattaforma Inps. Previste anche nuove tutele sul lavoro. Ma attenti ai requisiti, non tutti hanno diritto al contributo",
-      "publishedAt": "2026-12-23T11:29:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Morgan Freeman su Clint Eastwood: \"Non lo sopporto\". Ma i motivi sono tutti da ridere",
-      "url": "https://www.lastampa.it/spettacoli/2026/12/23/video/morgan_freeman_clint_eastwood-15835423/",
-      "excerpt": "«Probabilmente ho lavorato con lui per l'ultima volta nella mia vita, perché non lo sopporto». Con queste parole Morgan Freeman descriveva, fingendo insofferenza, la sua esperienza sul set con Clint Eastwood. Durante la conferenza stampa di presentazione di Invictus a Madrid, nel gennaio 2010, l'attore che interpretava",
-      "publishedAt": "2026-12-23T10:18:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Legge 104, la riforma entra in vigore: cosa cambia dal 1° gennaio",
-      "url": "https://www.lastampa.it/tuttosoldi/2026/12/23/news/legge_104_riforma_assistenza_disabili-15834883/",
-      "excerpt": "Terminata la fase di sperimentazione diventa operativa in tutta Italia la riforma della disabilità. Cambiano la valutazione di base e le modalità operative",
-      "publishedAt": "2026-12-23T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Sulle piste come in auto, le 14 regole della montagna per sciare in sicurezza",
-      "url": "https://www.lastampa.it/cronaca/2026/12/23/news/sulle_piste_come_in_auto_le_14_regole_della_montagna_per_sciare_in_sicurezza-15835144/",
-      "excerpt": "Casco, sorpassi e velocità: ecco il codice di condotta sulla neve. Sanzioni fino a mille euro per chi trasgredisce",
-      "publishedAt": "2026-12-23T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Lanciano un frigorifero dal balcone e si schianta in strada, la denuncia sui social",
-      "url": "https://www.lastampa.it/cronaca/2026/12/22/video/peschici_frigorifero_video-15834768/",
-      "excerpt": "Un frigorifero scaraventato dal balcone di un'abitazione finisce in strada. È accaduto a Peschici, sul Gargano, in provincia di Foggia. Nelle immagini si vedono alcune persone spingere l'elettrodomestico oltre la ringhiera del balcone, fino a farlo precipitare al suolo. Il video è diventato virale, suscitando numerose ",
-      "publishedAt": "2026-12-22T14:49:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Antonella Elia si fa rasare i capelli durante la chemioterapia: \"Un cambiamento inevitabile\"",
-      "url": "https://www.lastampa.it/spettacoli/2026/12/21/video/antonella_elia_capelli_rasati_chemioterapia_tumore_parrucca-15834067/",
-      "excerpt": "«È iniziato un processo di trasformazione. Un cambiamento inevitabile, direi». Così inizia il video che Antonella Elia ha pubblicato sui suoi canali social, in cui si mostra mentre si fa rasare i capelli a zero. La conduttrice televisiva, che nei mesi scorsi aveva raccontato di essere stata operata per un tumore ovaric",
-      "publishedAt": "2026-12-21T17:17:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "\"Da te non voglio niente\": la discriminazione al bancone e le reazioni dei clienti",
-      "url": "https://www.lastampa.it/cronaca/2026/12/20/video/esperimento_sociale_milano_discriminazioni_razzismo_sessismo_omofobia_grassofobia-15833131/",
-      "excerpt": "Se la discriminazione colpisce un’altra persona, quanto ci riguarda? Al Nespresso Flagship Store & Bar di piazza Cordusio, a Milano, quattro interpreti mettono in scena episodi di razzismo, sessismo, omofobia e grassofobia davanti a clienti ignari della finzione. Le loro reazioni spontanee sono al centro di Fuori Luogo",
-      "publishedAt": "2026-12-20T12:24:00Z",
       "dateEvidence": "feed:published"
     }
   ],
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.79
+  "durationSeconds": 0.75
 }

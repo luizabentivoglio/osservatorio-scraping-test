@@ -4,24 +4,24 @@
   "sourceId": "coldiretti",
   "originUrl": "https://www.coldiretti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-25T14:20:20.820992Z",
+  "collectedAt": "2026-12-25T20:12:55.445725Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "Natale: 2,9 miliardi a tavola, pranzo a casa",
+      "url": "https://www.coldiretti.it/economia/natale-29-miliardi-a-tavola-pranzo-a-casa",
+      "excerpt": "Indagine Coldiretti/Ixè: il 96% ha pranzato in casa, 7 persone in media a tavola. Panettone ha battuto pandoro",
+      "publishedAt": "2026-12-25T15:39:19Z",
+      "dateEvidence": "meta:article:published_time"
+    },
+    {
       "title": "Natale solidale: 1 italiano su 5 dona cibo",
       "url": "https://www.coldiretti.it/economia/natale-solidale-1-italiano-su-5-dona-cibo",
       "excerpt": "Indagine Coldiretti/Ixè: il 24% per Natale donerà a un'associazione, torna la Spesa sospesa nei mercati contadini di Campagna Amica",
       "publishedAt": "2026-12-24T08:44:24Z",
-      "dateEvidence": "meta:article:published_time"
-    },
-    {
-      "title": "Natale: pesce in 7 tavole su 10 per la Vigilia",
-      "url": "https://www.coldiretti.it/economia/natale-pesce-in-7-tavole-su-10-per-la-vigilia",
-      "excerpt": "Coldiretti/Ixè sul cenone del 24 dicembre: 1 italiano su 3 solo pesce. I consigli di Coldiretti Pesca per sceglierlo fresco e made in Italy",
-      "publishedAt": "2026-12-23T08:34:59Z",
       "dateEvidence": "meta:article:published_time"
     },
     {
@@ -58,11 +58,11 @@
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/natale-solidale-1-italiano-su-5-dona-cibo",
+      "url": "https://www.coldiretti.it/economia/natale-29-miliardi-a-tavola-pranzo-a-casa",
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/natale-pesce-in-7-tavole-su-10-per-la-vigilia",
+      "url": "https://www.coldiretti.it/economia/natale-solidale-1-italiano-su-5-dona-cibo",
       "status": 200
     }
   ],
@@ -71,5 +71,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.coldiretti.it/",
-  "durationSeconds": 7.38
+  "durationSeconds": 8.63
 }
