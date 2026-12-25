@@ -4,7 +4,7 @@
   "sourceId": "comune-bollate",
   "originUrl": "https://comune.bollate.mi.it/it/news",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-24T20:17:47.815418Z",
+  "collectedAt": "2026-12-25T02:47:22.399515Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -22,27 +22,6 @@
       "url": "https://comune.bollate.mi.it/it/news/le-luci-raccontano-il-natale-diventa-una-fiaba-da-scoprire-in-citta",
       "excerpt": "Sito ufficiale Comune di Bollate",
       "publishedAt": "2026-12-15T00:00:00Z",
-      "dateEvidence": "html:news-date-label"
-    },
-    {
-      "title": "Consultazioni aperte per il Piano Integrato Attività e Organizzazione (PIAO) 2027/2029",
-      "url": "https://comune.bollate.mi.it/it/news/piao-2096533",
-      "excerpt": "Sito ufficiale Comune di Bollate",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "dateEvidence": "html:news-date-label"
-    },
-    {
-      "title": "Mercato di Cassina Nuova. Ecco cosa cambia",
-      "url": "https://comune.bollate.mi.it/it/news/mercato-2096568",
-      "excerpt": "Sito ufficiale Comune di Bollate",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "dateEvidence": "html:news-date-label"
-    },
-    {
-      "title": "Carta d’identità cartacea: dal 1° febbraio 2027 non sarà più valida.",
-      "url": "https://comune.bollate.mi.it/it/news/carta-didentita-cartacea-dal-1-febbraio-2027-non-sara-piu-valida",
-      "excerpt": "Sito ufficiale Comune di Bollate",
-      "publishedAt": "2026-12-11T00:00:00Z",
       "dateEvidence": "html:news-date-label"
     }
   ],
@@ -80,10 +59,10 @@
       "status": 200
     }
   ],
-  "message": "5 notizie recenti con data verificata; copertura parziale.",
+  "message": "2 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comune.bollate.mi.it/it/news",
-  "durationSeconds": 4.72
+  "durationSeconds": 5.33
 }

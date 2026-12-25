@@ -4,7 +4,7 @@
   "sourceId": "piu-uno",
   "originUrl": "https://piu.uno/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-24T20:18:42.676852Z",
+  "collectedAt": "2026-12-25T02:48:12.183026Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -15,13 +15,6 @@
       "url": "https://piu.uno/partecipa/eventi/11-dicembre-ernesto-maria-ruffini-e-matteo-lepore-dialogo-sullitalia-delluguaglianza",
       "excerpt": "Venerdì 11 dicembre, Ernesto Maria Ruffini, fondatore di Più Uno, e Matteo Lepore, Sindaco di Bologna, si incontrano per un dialogo sul futuro della politica e sulle sfide per un’Italia più giusta e inclusiva. L’incontro sarà introdotto da Francesco Ferroni, segretario regionale di Più Uno Emilia-Romagna, e moderato da",
       "publishedAt": "2026-12-11T18:00:00Z",
-      "dateEvidence": "html:publication-time"
-    },
-    {
-      "title": "Canto di Natale all’Umberto I · Più Uno",
-      "url": "https://piu.uno/notizie/canto-di-natale-allumberto-i",
-      "excerpt": "Nel dicembre del 1843 Charles Dickens pubblicò il suo Canto di Natale. È la storia di Ebenezer Scrooge, un vecchio ricco londinese che conta il denaro e non vede le persone. In una sola notte riceve la visita di tre spiriti, quello del Natale passato, quello del Natale presente e quello del Natale futuro. Al mattino si",
-      "publishedAt": "2026-12-11T00:00:00Z",
       "dateEvidence": "html:publication-time"
     }
   ],
@@ -59,10 +52,10 @@
       "status": 200
     }
   ],
-  "message": "2 notizie recenti con data verificata; copertura parziale.",
+  "message": "1 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://piu.uno/",
-  "durationSeconds": 3.6
+  "durationSeconds": 3.69
 }

@@ -4,52 +4,52 @@
   "sourceId": "il-post",
   "originUrl": "https://www.ilpost.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-24T20:18:17.560474Z",
+  "collectedAt": "2026-12-25T02:47:51.891904Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "Questa settimana le alluvioni nella capitale della Repubblica Democratica del Congo hanno causato almeno 115 morti",
+      "url": "https://www.ilpost.it/2026/12/24/alluvioni-congo-kinshasa/?bitPosition=1",
+      "excerpt": "Questa settimana le alluvioni nella capitale della Repubblica Democratica del Congo hanno causato almeno 115 morti Le alluvioni dovute alle forti piogge di questa settimana a Kinshasa, l’enorme capitale della Repubblica Democratica del Congo, hanno causato almeno 115 morti, secondo un resoconto del ministero della Salu",
+      "publishedAt": "2026-12-24T21:26:20Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Negli Stati Uniti ci sono migliaia di voli in ritardo o cancellati a causa del maltempo",
+      "url": "https://www.ilpost.it/2026/12/24/stati-uniti-voli-cancellati-maltempo-natale/?bitPosition=2",
+      "excerpt": "Negli Stati Uniti ci sono migliaia di voli in ritardo o cancellati a causa del maltempo Negli Stati Uniti alla vigilia di Natale, un giorno con molti spostamenti, oltre 5.700 voli sono in ritardo e più di 600 sono stati cancellati a causa del maltempo. Entrambe le coste sono state interessate da tempeste e forti nevica",
+      "publishedAt": "2026-12-24T21:08:56Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Khalifa Haftar ha annunciato il passaggio della carica di capo dell’esercito della Libia orientale al figlio Saddam",
+      "url": "https://www.ilpost.it/2026/12/24/khalifa-haftar-passaggio-capo-esercito-libia-saddam/?bitPosition=3",
+      "excerpt": "Khalifa Haftar ha annunciato il passaggio della carica di capo dell’esercito della Libia orientale al figlio Saddam Il generale Khalifa Haftar, che controlla la parte orientale della Libia, ha annunciato il passaggio della carica di capo dell’esercito a suo figlio Saddam Haftar, trasferendogli quindi il potere nel terr",
+      "publishedAt": "2026-12-24T19:43:20Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
       "title": "I 26 minatori bloccati da un’alluvione in una miniera in Bolivia sono stati soccorsi",
-      "url": "https://www.ilpost.it/2026/12/24/salvataggio-minatori-alluvione-bolivia/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/24/salvataggio-minatori-alluvione-bolivia/?bitPosition=4",
       "excerpt": "I 26 minatori bloccati da un’alluvione in una miniera in Bolivia sono stati soccorsi In Bolivia sono stati soccorsi i 26 minatori rimasti bloccati per due giorni in una miniera d’oro. Un altro minatore che si trovava con loro è morto. Le forti piogge in corso nel paese negli ultimi giorni avevano causato un’inondazione",
       "publishedAt": "2026-12-24T17:00:31Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "In Sudafrica un fulmine ha ucciso 6 persone e ne ha ferite almeno 11 durante un torneo di calcio",
-      "url": "https://www.ilpost.it/2026/12/24/sudafrica-fulmine-uccide-sei-persone-11-feriti/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/24/sudafrica-fulmine-uccide-sei-persone-11-feriti/?bitPosition=5",
       "excerpt": "In Sudafrica un fulmine ha ucciso 6 persone e ne ha ferite almeno 11 durante un torneo di calcio Mercoledì a Raphahlelo, un villaggio rurale nella provincia sudafricana del Limpopo, un fulmine ha ucciso sei persone e ne ha ferite almeno 11 durante un torneo di calcio dilettantistico. Alcune persone sono ancora ricovera",
       "publishedAt": "2026-12-24T16:36:37Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "Tutte ma proprio tutte le 800 misure minuscole nella legge di bilancio",
-      "url": "https://www.ilpost.it/2026/12/24/mance-legge-di-bilancio-2027/?homepagePosition=0",
-      "excerpt": "Come e dove la destra spera di racimolare consensi con le cosiddette “mance”, tra un corso di buone maniere e la copertura di un campo da bocce",
-      "publishedAt": "2026-12-24T16:23:12Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Russia e Ucraina si sono accusate reciprocamente di aver violato la tregua di Natale",
-      "url": "https://www.ilpost.it/2026/12/24/russia-ucraina-violazione-tregua-di-natale/?bitPosition=3",
-      "excerpt": "Russia e Ucraina si sono accusate reciprocamente di aver violato la tregua di Natale Giovedì Russia e Ucraina si sono accusate a vicenda di aver violato la tregua di Natale, che era cominciata il 24 dicembre ed era stata accettata da entrambi i paesi con la mediazione degli Stati Uniti. Il presidente ucraino Volodymyr ",
-      "publishedAt": "2026-12-24T13:22:54Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Cosa è rimasto e cosa no nella legge di bilancio, in sette punti",
-      "url": "https://www.ilpost.it/2026/12/22/legge-di-bilancio-2027-cosa-ce/?homepagePosition=0.1&referrerPost=3765685",
-      "excerpt": "Come sono cambiate le misure sulle tasse e sui giovani, il condono e tutto il resto: un po' di ordine sulle questioni principali",
-      "publishedAt": "2026-12-22T16:47:15Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Come funzionano le nuove regole per andare in pensione prima",
-      "url": "https://www.ilpost.it/2026/12/21/nuove-regole-pensionamento-anticipato-quota-103-e-quota-102/?homepagePosition=0.2&referrerPost=3765685",
-      "excerpt": "La legge di bilancio permetterà di farlo a 64 anni, rinunciando però a una quota di soldi: quali sono i requisiti e quanto costerà allo Stato",
-      "publishedAt": "2026-12-21T15:45:52Z",
+      "title": "Sta arrivando",
+      "url": "https://www.ilpost.it/2026/12/24/sta-arrivando-3/?homepagePosition=0",
+      "excerpt": "Fotografie di addobbi e preparativi natalizi in giro per il mondo, per entrare nell'atmosfera",
+      "publishedAt": "2026-12-24T15:53:01Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -63,27 +63,27 @@
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/24/mance-legge-di-bilancio-2027/?homepagePosition=0",
+      "url": "https://www.ilpost.it/2026/12/24/sta-arrivando-3/?homepagePosition=0",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/22/legge-di-bilancio-2027-cosa-ce/?homepagePosition=0.1&referrerPost=3765685",
+      "url": "https://www.ilpost.it/2026/12/24/alluvioni-congo-kinshasa/?bitPosition=1",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/21/nuove-regole-pensionamento-anticipato-quota-103-e-quota-102/?homepagePosition=0.2&referrerPost=3765685",
+      "url": "https://www.ilpost.it/2026/12/24/stati-uniti-voli-cancellati-maltempo-natale/?bitPosition=2",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/24/salvataggio-minatori-alluvione-bolivia/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/24/khalifa-haftar-passaggio-capo-esercito-libia-saddam/?bitPosition=3",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/24/sudafrica-fulmine-uccide-sei-persone-11-feriti/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/24/salvataggio-minatori-alluvione-bolivia/?bitPosition=4",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/24/russia-ucraina-violazione-tregua-di-natale/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/24/sudafrica-fulmine-uccide-sei-persone-11-feriti/?bitPosition=5",
       "status": 200
     }
   ],

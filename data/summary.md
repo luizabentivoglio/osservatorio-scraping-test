@@ -12,7 +12,7 @@
 | cnr | error | html | 0 | connection_error |
 | coldiretti | ok | trafilatura | 3 | — |
 | commissione-europea | blocked | html | 0 | rate_limited |
-| comune-bollate | ok | trafilatura | 5 | — |
+| comune-bollate | ok | trafilatura | 2 | — |
 | confcommercio | ok | trafilatura | 2 | — |
 | confindustria | ok | trafilatura | 2 | — |
 | consiglio-ue | blocked | html | 0 | access_restricted |
@@ -43,22 +43,22 @@
 | istituto-bruno-leoni | ok | trafilatura | 5 | — |
 | italia-domani-rizzo | ok | trafilatura | 3 | — |
 | italia-viva | blocked | html | 0 | access_restricted |
-| la-stampa | ok | rss | 40 | — |
+| la-stampa | blocked | html | 0 | access_restricted |
 | legambiente | ok | trafilatura | 0 | — |
-| libera | ok | html | 3 | — |
+| libera | ok | html | 2 | — |
 | mef | ok | trafilatura | 1 | — |
 | msf | ok | trafilatura | 6 | — |
-| osservatorio-cpi | ok | trafilatura | 6 | — |
+| osservatorio-cpi | ok | trafilatura | 5 | — |
 | oxfam | ok | trafilatura | 3 | — |
 | pagella-politica | ok | trafilatura | 6 | — |
 | palazzo-chigi | ok | rss | 10 | — |
 | parlamento-europeo | blocked | html | 0 | access_restricted |
-| partito-liberaldemocratico | ok | trafilatura | 4 | — |
+| partito-liberaldemocratico | blocked | html | 0 | robots_disallowed |
 | patt | ok | rss | 0 | — |
 | patto-nord | error | html | 0 | http_error |
 | pillole-economia | blocked | html | 0 | access_restricted |
 | piu-europa | blocked | html | 0 | access_restricted |
-| piu-uno | ok | trafilatura | 2 | — |
+| piu-uno | ok | trafilatura | 1 | — |
 | pri | no_feed | crawl4ai | 0 | parsing_error |
 | quirinale | blocked | html | 0 | access_restricted |
 | rassegnally | blocked | html | 0 | access_restricted |
@@ -67,7 +67,7 @@
 | senato | no_feed | crawl4ai | 0 | parsing_error |
 | sud-chiama-nord | blocked | html | 0 | access_restricted |
 | svp | ok | trafilatura | 0 | — |
-| tgr-lombardia | no_feed | crawl4ai | 0 | parsing_error |
-| wwf | ok | trafilatura | 6 | — |
+| tgr-lombardia | ok | crawl4ai | 0 | — |
+| wwf | ok | trafilatura | 1 | — |
 
 Le date sono verificate nei feed o nei metadati di pubblicazione dei singoli articoli. Nessun dato personale dell’archivio è letto o pubblicato.

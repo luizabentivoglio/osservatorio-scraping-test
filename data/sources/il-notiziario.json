@@ -4,12 +4,19 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-24T20:18:17.182269Z",
+  "collectedAt": "2026-12-25T02:47:51.806281Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "Dramma la notte di Natale a Paderno: giovane muore sotto al treno a Palazzolo",
+      "url": "https://www.ilnotiziario.net/dramma-notte-natale-paderno-muore-treno-palazzolo/",
+      "excerpt": "Dramma la notte di Natale a Paderno Dugnano. Una donna è morta investita da un treno nel tratto di ferrovia poco prima del...",
+      "publishedAt": "2026-12-25T00:32:48Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Garbagnate, incendio sul tetto di una villetta: vigili del fuoco al lavoro",
       "url": "https://www.ilnotiziario.net/garbagnate-incendio-sul-tetto-di-una-villetta-vigili-del-fuoco-al-lavoro/",
@@ -107,13 +114,6 @@
       "excerpt": "Incendio in casa all’alba di oggi, 23 dicembre: 2 morti e 3 feriti in una abitazione di Cabiate (Co). Risveglio drammatico...",
       "publishedAt": "2026-12-23T06:44:13Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Milano, sequestrati droga e oltre 160mila euro: arrestato un 28enne",
-      "url": "https://www.ilnotiziario.net/milano-sequestrati-droga-e-oltre-160mila-euro-arrestato-un-28enne/",
-      "excerpt": "Milano, sequestrati droga e oltre 160mila euro: arrestato un 28enne Un ingente quantitativo di sostanze stupefacenti, oltre...",
-      "publishedAt": "2026-12-22T16:48:30Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.94
+  "durationSeconds": 1.68
 }

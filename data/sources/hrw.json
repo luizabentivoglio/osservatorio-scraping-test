@@ -4,7 +4,7 @@
   "sourceId": "hrw",
   "originUrl": "https://www.hrw.org/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-24T20:18:12.584627Z",
+  "collectedAt": "2026-12-25T02:47:45.852280Z",
   "status": "blocked",
   "diagnosticCode": "access_restricted",
   "method": "html",
@@ -19,5 +19,5 @@
   "message": "HTTP 403: accesso limitato dalla fonte",
   "httpStatus": 403,
   "failedUrl": "https://www.hrw.org/robots.txt",
-  "durationSeconds": 0.07
+  "durationSeconds": 0.16
 }

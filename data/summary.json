@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T20:19:03.092399+00:00",
+  "generatedAt": "2026-12-25T02:48:38.594826+00:00",
   "sourceCount": 67,
-  "ok": 36,
-  "items": 147,
+  "ok": 35,
+  "items": 92,
   "results": [
     {
       "sourceId": "amnesty",
@@ -110,10 +110,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "5 notizie recenti con data verificata; copertura parziale.",
+      "message": "2 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 6,
-      "itemCount": 5
+      "itemCount": 2
     },
     {
       "sourceId": "confcommercio",
@@ -417,13 +417,13 @@
     },
     {
       "sourceId": "la-stampa",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "access_restricted",
+      "message": "HTTP 403: accesso limitato dalla fonte",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 40
+      "itemCount": 0
     },
     {
       "sourceId": "legambiente",
@@ -443,7 +443,7 @@
       "message": "Titoli, link e date di pubblicazione verificati nelle schede ufficiali delle notizie.",
       "candidateCount": null,
       "datedCount": 4,
-      "itemCount": 3
+      "itemCount": 2
     },
     {
       "sourceId": "mef",
@@ -470,10 +470,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "6 notizie recenti con data verificata; copertura parziale.",
+      "message": "5 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
-      "datedCount": 6,
-      "itemCount": 6
+      "datedCount": 5,
+      "itemCount": 5
     },
     {
       "sourceId": "oxfam",
@@ -517,13 +517,13 @@
     },
     {
       "sourceId": "partito-liberaldemocratico",
-      "status": "ok",
-      "method": "trafilatura",
-      "diagnosticCode": null,
-      "message": "4 notizie recenti con data verificata; copertura parziale.",
-      "candidateCount": 9,
-      "datedCount": 4,
-      "itemCount": 4
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "robots_disallowed",
+      "message": "Percorso escluso da robots.txt",
+      "candidateCount": null,
+      "datedCount": null,
+      "itemCount": 0
     },
     {
       "sourceId": "patt",
@@ -570,10 +570,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "2 notizie recenti con data verificata; copertura parziale.",
+      "message": "1 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 6,
-      "itemCount": 2
+      "itemCount": 1
     },
     {
       "sourceId": "pri",
@@ -590,7 +590,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "Verifica interattiva richiesta",
+      "message": "Browser HTTP 403",
       "candidateCount": 11,
       "datedCount": 0,
       "itemCount": 0
@@ -657,12 +657,12 @@
     },
     {
       "sourceId": "tgr-lombardia",
-      "status": "no_feed",
+      "status": "ok",
       "method": "crawl4ai",
-      "diagnosticCode": "parsing_error",
-      "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
-      "candidateCount": 0,
-      "datedCount": 0,
+      "diagnosticCode": null,
+      "message": "Pagina resa con Crawl4AI; metadati degli articoli e date verificati.",
+      "candidateCount": 11,
+      "datedCount": 6,
       "itemCount": 0
     },
     {
@@ -670,10 +670,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "6 notizie recenti con data verificata; copertura parziale.",
+      "message": "1 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
-      "datedCount": 6,
-      "itemCount": 6
+      "datedCount": 1,
+      "itemCount": 1
     }
   ]
 }

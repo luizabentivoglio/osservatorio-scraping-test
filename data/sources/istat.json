@@ -4,7 +4,7 @@
   "sourceId": "istat",
   "originUrl": "https://www.istat.it/",
   "configuredFeedUrl": "https://www.istat.it/feed/",
-  "collectedAt": "2026-12-24T20:18:16.666155Z",
+  "collectedAt": "2026-12-25T02:47:50.476585Z",
   "status": "error",
   "diagnosticCode": "timeout",
   "method": "html",
@@ -14,7 +14,7 @@
   "message": "Timeout della fonte",
   "httpStatus": null,
   "failedUrl": "https://www.istat.it/robots.txt",
-  "durationSeconds": 12.85,
+  "durationSeconds": 13.11,
   "attemptErrors": [
     {
       "url": "https://www.istat.it/feed/",

@@ -4,92 +4,20 @@
   "sourceId": "partito-liberaldemocratico",
   "originUrl": "https://partitoliberaldemocratico.com/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-24T20:18:34.720802Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "trafilatura",
+  "collectedAt": "2026-12-25T02:48:09.464606Z",
+  "status": "blocked",
+  "diagnosticCode": "robots_disallowed",
+  "method": "html",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "Sull’ servono le gare, non prezzi decisi dalla burocrazia. Nell’intervista a La",
-      "url": "https://partitoliberaldemocratico.com/sull-servono-le-gare-non-prezzi-decisi-dalla-burocrazia-nellintervista-a-la/",
-      "excerpt": "Sull’ servono le gare, non prezzi decisi dalla burocrazia. Nell’intervista a La Partito Liberaldemocratico",
-      "publishedAt": "2026-12-24T17:28:47Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "🎅🏻 Caro Babbo Natale, quest’anno abbiamo una lista dei desideri un po’ partico",
-      "url": "https://partitoliberaldemocratico.com/%f0%9f%8e%85%f0%9f%8f%bb-caro-babbo-natale-questanno-abbiamo-una-lista-dei-desideri-un-po-partico/",
-      "excerpt": "🎅🏻 Caro Babbo Natale, quest’anno abbiamo una lista dei desideri un po’ partico Partito Liberaldemocratico",
-      "publishedAt": "2026-12-24T13:11:22Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Diamo il benvenuto nel Partito Liberaldemocratico a Ugo Bruno Gambardella, ex se",
-      "url": "https://partitoliberaldemocratico.com/diamo-il-benvenuto-nel-partito-liberaldemocratico-a-ugo-bruno-gambardella-ex-se/",
-      "excerpt": "Diamo il benvenuto nel Partito Liberaldemocratico a Ugo Bruno Gambardella, ex se Partito Liberaldemocratico",
-      "publishedAt": "2026-12-21T08:41:44Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "La Commissione sulla transizione demografica ha fotografato bene il problema: 44",
-      "url": "https://partitoliberaldemocratico.com/la-commissione-sulla-transizione-demografica-ha-fotografato-bene-il-problema-44/",
-      "excerpt": "La Commissione sulla transizione demografica ha fotografato bene il problema: 44 Partito Liberaldemocratico",
-      "publishedAt": "2026-12-18T10:12:23Z",
-      "dateEvidence": "jsonld:datePublished"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://partitoliberaldemocratico.com/robots.txt",
       "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/sull-servono-le-gare-non-prezzi-decisi-dalla-burocrazia-nellintervista-a-la/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/%f0%9f%8e%85%f0%9f%8f%bb-caro-babbo-natale-questanno-abbiamo-una-lista-dei-desideri-un-po-partico/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/diamo-il-benvenuto-nel-partito-liberaldemocratico-a-ugo-bruno-gambardella-ex-se/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/la-commissione-sulla-transizione-demografica-ha-fotografato-bene-il-problema-44/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/proposte/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/tesseramento/",
-      "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [
-    {
-      "url": "https://partitoliberaldemocratico.com/proposte/",
-      "title": "Le Nostre Campagne",
-      "h1": "Proposte concrete",
-      "dates": []
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/tesseramento/",
-      "title": "Tesseramento",
-      "h1": "T e s s e r a m e n t o",
-      "dates": []
-    }
-  ],
-  "candidateCount": 9,
-  "datedCount": 4,
-  "listingUrl": "https://partitoliberaldemocratico.com/",
-  "durationSeconds": 8.35
+  "message": "Percorso escluso da robots.txt",
+  "httpStatus": null,
+  "failedUrl": "https://partitoliberaldemocratico.com/",
+  "durationSeconds": 0.12
 }
