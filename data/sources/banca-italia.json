@@ -4,21 +4,24 @@
   "sourceId": "banca-italia",
   "originUrl": "https://www.bancaditalia.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-25T20:12:49.317988Z",
-  "status": "error",
-  "diagnosticCode": "timeout",
+  "collectedAt": "2026-12-26T02:39:54.856646Z",
+  "status": "blocked",
+  "diagnosticCode": "robots_disallowed",
   "method": "html",
   "feedUrl": null,
   "items": [],
-  "attempts": [],
-  "message": "Timeout della fonte",
-  "httpStatus": null,
-  "failedUrl": "https://www.bancaditalia.it/robots.txt",
-  "durationSeconds": 12.22,
-  "attemptErrors": [
+  "attempts": [
     {
-      "url": "https://www.bancaditalia.it/util/index.rss.html?lingua=it&sezione=%2Fmedia%2Fnotizia",
-      "code": "timeout"
+      "url": "https://www.bancaditalia.it/robots.txt",
+      "status": 301
+    },
+    {
+      "url": "https://www.bancaditalia.it/homepage/robots.txt",
+      "status": 200
     }
-  ]
+  ],
+  "message": "Percorso escluso da robots.txt",
+  "httpStatus": null,
+  "failedUrl": "https://www.bancaditalia.it/util/index.rss.html?lingua=it&sezione=%2Fmedia%2Fnotizia",
+  "durationSeconds": 0.84
 }

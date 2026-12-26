@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T20:14:07.514009+00:00",
+  "generatedAt": "2026-12-26T02:41:15.158328+00:00",
   "sourceCount": 67,
-  "ok": 36,
-  "items": 191,
+  "ok": 33,
+  "items": 182,
   "results": [
     {
       "sourceId": "amnesty",
@@ -37,10 +37,10 @@
     },
     {
       "sourceId": "banca-italia",
-      "status": "error",
+      "status": "blocked",
       "method": "html",
-      "diagnosticCode": "timeout",
-      "message": "Timeout della fonte",
+      "diagnosticCode": "robots_disallowed",
+      "message": "Percorso escluso da robots.txt",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -87,13 +87,13 @@
     },
     {
       "sourceId": "coldiretti",
-      "status": "ok",
-      "method": "trafilatura",
-      "diagnosticCode": null,
-      "message": "3 notizie recenti con data verificata; copertura parziale.",
-      "candidateCount": 12,
-      "datedCount": 6,
-      "itemCount": 3
+      "status": "error",
+      "method": "html",
+      "diagnosticCode": "timeout",
+      "message": "Timeout della fonte",
+      "candidateCount": null,
+      "datedCount": null,
+      "itemCount": 0
     },
     {
       "sourceId": "commissione-europea",
@@ -161,7 +161,7 @@
       "method": "crawl4ai",
       "diagnosticCode": "parsing_error",
       "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
-      "candidateCount": 1,
+      "candidateCount": 2,
       "datedCount": 0,
       "itemCount": 0
     },
@@ -400,19 +400,19 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "3 notizie recenti con data verificata; copertura parziale.",
+      "message": "2 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 7,
       "datedCount": 3,
-      "itemCount": 3
+      "itemCount": 2
     },
     {
       "sourceId": "italia-viva",
-      "status": "blocked",
-      "method": "html",
-      "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
-      "candidateCount": null,
-      "datedCount": null,
+      "status": "no_feed",
+      "method": "crawl4ai",
+      "diagnosticCode": "parsing_error",
+      "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
+      "candidateCount": 12,
+      "datedCount": 0,
       "itemCount": 0
     },
     {
@@ -470,10 +470,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "5 notizie recenti con data verificata; copertura parziale.",
+      "message": "6 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
-      "datedCount": 5,
-      "itemCount": 5
+      "datedCount": 6,
+      "itemCount": 6
     },
     {
       "sourceId": "oxfam",
@@ -557,12 +557,12 @@
     },
     {
       "sourceId": "piu-europa",
-      "status": "blocked",
-      "method": "html",
-      "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
-      "candidateCount": null,
-      "datedCount": null,
+      "status": "no_feed",
+      "method": "crawl4ai",
+      "diagnosticCode": "parsing_error",
+      "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
+      "candidateCount": 12,
+      "datedCount": 0,
       "itemCount": 0
     },
     {
@@ -647,12 +647,12 @@
     },
     {
       "sourceId": "svp",
-      "status": "ok",
-      "method": "trafilatura",
-      "diagnosticCode": null,
-      "message": "0 notizie recenti con data verificata; copertura parziale.",
-      "candidateCount": 12,
-      "datedCount": 1,
+      "status": "error",
+      "method": "html",
+      "diagnosticCode": "timeout",
+      "message": "Timeout della fonte",
+      "candidateCount": null,
+      "datedCount": null,
       "itemCount": 0
     },
     {
@@ -667,13 +667,13 @@
     },
     {
       "sourceId": "wwf",
-      "status": "ok",
-      "method": "trafilatura",
-      "diagnosticCode": null,
-      "message": "6 notizie recenti con data verificata; copertura parziale.",
-      "candidateCount": 12,
-      "datedCount": 6,
-      "itemCount": 6
+      "status": "error",
+      "method": "html",
+      "diagnosticCode": "http_error",
+      "message": "HTTP 503",
+      "candidateCount": null,
+      "datedCount": null,
+      "itemCount": 0
     }
   ]
 }

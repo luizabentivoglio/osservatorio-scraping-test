@@ -4,7 +4,7 @@
   "sourceId": "italia-domani-rizzo",
   "originUrl": "https://www.italiadomanirizzo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-25T20:13:27.290133Z",
+  "collectedAt": "2026-12-26T02:40:31.160086Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -22,13 +22,6 @@
       "url": "https://www.italiadomanirizzo.it/marco-rizzo-smaschera-la-narrazione-dei-media-sulla-tragedia/",
       "excerpt": "Il leader di Italia Domani Marco Rizzo contesta le insinuazioni della stampa sulle esplosioni nella fabbrica di armi serba e ricorda i precedenti sul caso Nord Stream.",
       "publishedAt": "2026-12-13T00:00:00Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Campania, Italia Domani con Marco Rizzo: «Il pareggio di bilancio non basta» - Italia Domani",
-      "url": "https://www.italiadomanirizzo.it/criscuolo-italia-domani-in-campania-il-pareggio-di-bilancio/",
-      "excerpt": "Per Italia Domani di Marco Rizzo i conti in ordine della Giunta Fico non risolvono l'emergenza sanità in Campania: il coordinatore Criscuolo denuncia liste d'attesa e cure negate.",
-      "publishedAt": "2026-12-12T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -74,7 +67,7 @@
       "status": 200
     }
   ],
-  "message": "3 notizie recenti con data verificata; copertura parziale.",
+  "message": "2 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.italiadomanirizzo.it/il-partito/",
@@ -195,5 +188,5 @@
   "candidateCount": 7,
   "datedCount": 3,
   "listingUrl": "https://www.italiadomanirizzo.it/",
-  "durationSeconds": 8.05
+  "durationSeconds": 6.61
 }

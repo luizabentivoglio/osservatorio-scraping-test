@@ -4,10 +4,10 @@
   "sourceId": "italia-viva",
   "originUrl": "https://www.italiaviva.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-25T20:13:28.298850Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
+  "collectedAt": "2026-12-26T02:40:31.205710Z",
+  "status": "no_feed",
+  "diagnosticCode": "parsing_error",
+  "method": "crawl4ai",
   "feedUrl": null,
   "items": [],
   "attempts": [
@@ -17,11 +17,143 @@
     },
     {
       "url": "https://www.italiaviva.it/",
-      "status": 403
+      "status": 200
+    },
+    {
+      "url": "https://www.italiaviva.it/boschi_basta_bandierine_un_partito_solo_non_puo_condizionare_coalizione",
+      "status": 200
+    },
+    {
+      "url": "https://www.italiaviva.it/provinciali_potenza_polese_iv_il_risultato_di_casa_riformista_un_segnale_di_fiducia_pronti_a_lavorare_con_responsabilit_per_il_bene_del_territorio",
+      "status": 200
+    },
+    {
+      "url": "https://www.italiaviva.it/tidei_cuba_resistenza_creativa_popolo",
+      "status": 200
+    },
+    {
+      "url": "https://www.italiaviva.it/un_anno_dalla_parte_delle_donne",
+      "status": 200
+    },
+    {
+      "url": "https://www.italiaviva.it/legge_di_bilancio_2022_le_proposte_di_italia_viva",
+      "status": 200
+    },
+    {
+      "url": "https://www.italiaviva.it/cesvi",
+      "status": 200
+    },
+    {
+      "url": "https://www.italiaviva.it/boschi_basta_bandierine_un_partito_solo_non_puo_condizionare_coalizione",
+      "status": 200
+    },
+    {
+      "url": "https://www.italiaviva.it/provinciali_potenza_polese_iv_il_risultato_di_casa_riformista_un_segnale_di_fiducia_pronti_a_lavorare_con_responsabilit_per_il_bene_del_territorio",
+      "status": 200
+    },
+    {
+      "url": "https://www.italiaviva.it/tidei_cuba_resistenza_creativa_popolo",
+      "status": 200
+    },
+    {
+      "url": "https://www.italiaviva.it/un_anno_dalla_parte_delle_donne",
+      "status": 200
+    },
+    {
+      "url": "https://www.italiaviva.it/legge_di_bilancio_2022_le_proposte_di_italia_viva",
+      "status": 200
+    },
+    {
+      "url": "https://www.italiaviva.it/cesvi",
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://www.italiaviva.it/",
-  "durationSeconds": 0.53
+  "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
+  "candidateSamples": [
+    {
+      "url": "https://www.italiaviva.it/boschi_basta_bandierine_un_partito_solo_non_puo_condizionare_coalizione",
+      "title": "parlamento Boschi: «Basta bandierine. Un partito da solo non può condizionare la coalizione»",
+      "h1": "Boschi: «Basta bandierine. Un partito da solo non può condizionare la coalizione»",
+      "dates": [
+        {
+          "tag": "time",
+          "class": [
+            "time"
+          ],
+          "text": "19/12/26",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.italiaviva.it/provinciali_potenza_polese_iv_il_risultato_di_casa_riformista_un_segnale_di_fiducia_pronti_a_lavorare_con_responsabilit_per_il_bene_del_territorio",
+      "title": "territori Provinciali Potenza, Polese (IV): “Il risultato di Casa Riformista è un segnale di fiducia: pronti a lavorare con responsabilità per il bene del territorio.”",
+      "h1": "Provinciali Potenza, Polese (IV): “Il risultato di Casa Riformista è un segnale di fiducia: pronti a lavorare con responsabilità per il bene del terri",
+      "dates": [
+        {
+          "tag": "time",
+          "class": [
+            "time"
+          ],
+          "text": "10/03/26",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.italiaviva.it/tidei_cuba_resistenza_creativa_popolo",
+      "title": "economia Tidei: «Cuba, la resistenza creativa di un popolo»",
+      "h1": "Tidei: «Cuba, la resistenza creativa di un popolo»",
+      "dates": [
+        {
+          "tag": "time",
+          "class": [
+            "time"
+          ],
+          "text": "27/11/26",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.italiaviva.it/un_anno_dalla_parte_delle_donne",
+      "title": "Un anno dalla parte delle donne",
+      "h1": null,
+      "dates": [
+        {
+          "tag": "div",
+          "class": [
+            "date-full-post"
+          ],
+          "text": "08/03/22",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.italiaviva.it/legge_di_bilancio_2022_le_proposte_di_italia_viva",
+      "title": "Legge di Bilancio 2022, le proposte di Italia Viva",
+      "h1": null,
+      "dates": [
+        {
+          "tag": "div",
+          "class": [
+            "date-full-post"
+          ],
+          "text": "24/12/21",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.italiaviva.it/cesvi",
+      "title": "Sostieni Cesvi e Hostages and Missing FAMILIES FORUM",
+      "h1": "Sostieni CESVI e Hostages and Missing FAMILIES FORUM",
+      "dates": []
+    }
+  ],
+  "candidateCount": 12,
+  "datedCount": 0,
+  "listingUrl": "https://www.italiaviva.it/",
+  "durationSeconds": 3.74
 }

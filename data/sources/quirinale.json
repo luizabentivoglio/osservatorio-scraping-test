@@ -4,7 +4,7 @@
   "sourceId": "quirinale",
   "originUrl": "https://www.quirinale.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-25T20:13:44.079669Z",
+  "collectedAt": "2026-12-26T02:40:53.280764Z",
   "status": "blocked",
   "diagnosticCode": "access_restricted",
   "method": "html",
@@ -19,5 +19,5 @@
   "message": "HTTP 403: accesso limitato dalla fonte",
   "httpStatus": 403,
   "failedUrl": "https://www.quirinale.it/robots.txt",
-  "durationSeconds": 0.51
+  "durationSeconds": 0.4
 }

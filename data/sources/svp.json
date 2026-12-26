@@ -4,89 +4,15 @@
   "sourceId": "svp",
   "originUrl": "https://www.svp.eu/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-25T20:13:50.287313Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "trafilatura",
+  "collectedAt": "2026-12-26T02:40:55.074362Z",
+  "status": "error",
+  "diagnosticCode": "timeout",
+  "method": "html",
   "feedUrl": null,
   "items": [],
-  "attempts": [
-    {
-      "url": "https://www.svp.eu/robots.txt",
-      "status": 200
-    },
-    {
-      "url": "https://www.svp.eu/",
-      "status": 301
-    },
-    {
-      "url": "https://www.svp.eu/de/wilkommen-bei-uns-1.html",
-      "status": 200
-    },
-    {
-      "url": "https://www.svp.eu/de/partei/organisation-943.html",
-      "status": 200
-    },
-    {
-      "url": "https://www.svp.eu/de/partei/wahlergebnisse-939.html",
-      "status": 200
-    },
-    {
-      "url": "https://www.svp.eu/de/mediathek/zis-949.html",
-      "status": 200
-    },
-    {
-      "url": "https://www.svp.eu/de/mitgliedschaft-901.html",
-      "status": 301
-    },
-    {
-      "url": "https://www.svp.eu/de/mitgliedschaft/schritt-eins-903.html",
-      "status": 200
-    },
-    {
-      "url": "https://www.svp.eu/de/kontakt/mitarbeiterinnen-953.html",
-      "status": 200
-    },
-    {
-      "url": "https://www.svp.eu/de/svp-ortsausschuesse-als-seismographen-der-suedtiroler-gesellschaft--1-5509.html",
-      "status": 200
-    }
-  ],
-  "message": "0 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [
-    {
-      "url": "https://www.svp.eu/de/partei/organisation-943.html",
-      "title": "Organisation",
-      "h1": "Organisation",
-      "dates": []
-    },
-    {
-      "url": "https://www.svp.eu/de/partei/wahlergebnisse-939.html",
-      "title": "Wahlergebnisse",
-      "h1": "Wahlergebnisse",
-      "dates": []
-    },
-    {
-      "url": "https://www.svp.eu/de/mediathek/zis-949.html",
-      "title": "Zukunft in Südtirol",
-      "h1": "Zukunft in Südtirol",
-      "dates": []
-    },
-    {
-      "url": "https://www.svp.eu/de/mitgliedschaft/schritt-eins-903.html",
-      "title": "Mitgliedschaft",
-      "h1": "Schritt 1",
-      "dates": []
-    },
-    {
-      "url": "https://www.svp.eu/de/kontakt/mitarbeiterinnen-953.html",
-      "title": "MitarbeiterInnen",
-      "h1": "MitarbeiterInnen",
-      "dates": []
-    }
-  ],
-  "candidateCount": 12,
-  "datedCount": 1,
-  "listingUrl": "https://www.svp.eu/de/wilkommen-bei-uns-1.html",
-  "durationSeconds": 4.86
+  "attempts": [],
+  "message": "Timeout della fonte",
+  "httpStatus": null,
+  "failedUrl": "https://www.svp.eu/robots.txt",
+  "durationSeconds": 6.04
 }

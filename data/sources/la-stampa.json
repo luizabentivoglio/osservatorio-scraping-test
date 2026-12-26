@@ -4,12 +4,54 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-25T20:13:28.826481Z",
+  "collectedAt": "2026-12-26T02:40:33.165118Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
+    {
+      "title": "Cede il ghiaccio del lago di St. Moritz, feriti alcuni italiani",
+      "url": "https://www.lastampa.it/cronaca/2026/12/26/news/st_moritz_ghiaccio_lago_italiani_feriti-15836618/",
+      "excerpt": "L'incidente nel primo pomeriggio di ieri, alcune delle persone soccorse sono state trasportate all’ospedale Samedan",
+      "publishedAt": "2026-12-25T22:46:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Tregua finita, subito attacco a Kiev. Finlandia: missile russo abbattuto e spazio aereo violato da un caccia",
+      "url": "https://www.lastampa.it/esteri/2026/12/26/diretta/guerra_russia_ucraina_news_oggi-15836615/",
+      "excerpt": "Helsinki: “Non riteniamo che si sia trattato di un attacco deliberato contro di noi”",
+      "publishedAt": "2026-12-25T22:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Israele ha fissato al 15 aprile il disarmo di Hamas nella Striscia di Gaza",
+      "url": "https://www.lastampa.it/esteri/2026/12/25/news/israele_ha_fissato_al_15_aprile_il_disarmo_di_hamas_nella_striscia_di_gaza-15836611/",
+      "excerpt": "La mossa del premier Eisenkot dopo l’incontro dei giorni scorsi con Trump",
+      "publishedAt": "2026-12-25T20:51:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Sardegna, 37enne arriva al pronto soccorso in fin di vita e muore: ascoltato l’ex fidanzato",
+      "url": "https://www.lastampa.it/cronaca/2026/12/25/news/sardegna_37enne_arriva_al_pronto_soccorso_in_fin_di_vita_e_muore_ascoltato_l_ex_fidanzato-15836609/",
+      "excerpt": "La donna, Silvia Congia, era madre di una bambina di 7 anni",
+      "publishedAt": "2026-12-25T20:08:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Esplosione in una miniera illegale in India: almeno 5 morti, ma si teme per altri lavoratori",
+      "url": "https://www.lastampa.it/esteri/2026/12/25/news/esplosione_in_una_miniera_illegale_in_india_almeno_5_morti_ma_si_teme_per_altri_lavoratori-15836607/",
+      "excerpt": "Soccorritori al lavoro nello stato Nord orientale di Meghalaya",
+      "publishedAt": "2026-12-25T19:50:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il Natale solidale di Sant’Egidio: 80 mila pasti serviti in tutta Italia",
+      "url": "https://www.lastampa.it/cronaca/2026/12/25/news/il_natale_solidale_di_sant_egidio_80_mila_pasti_serviti_in_tutta_italia-15836605/",
+      "excerpt": "L’iniziativa rivolta alle persone in difficoltà economica, famigliare e ai rifugiati. Coinvolti 70 Paesi del mondo",
+      "publishedAt": "2026-12-25T19:12:00Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Investito da un'auto nel Torinese, muore a 73 anni",
       "url": "https://www.lastampa.it/torino/2026/12/25/news/torino_pancalieri_provinciale_incidente_mortale-15836603/",
@@ -25,7 +67,7 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Il messaggio di Re Carlo per Natale: “L’intelligenza artificiale non eclissi l’umanità”",
+      "title": "Il messaggio di Re Carlo: “L’intelligenza artificiale non eclissi l’umanità”",
       "url": "https://www.lastampa.it/esteri/2026/12/25/news/il_messaggio_di_re_carlo_per_natale_l_intelligenza_artificiale_non_eclissi_l_umanita-15836583/",
       "excerpt": "«Le nuove tecnologie si sviluppano a un ritmo sempre più serrato con il potere di rivoluzionare il mondo, apportare un bene immenso, ma anche di causare grandi danni»",
       "publishedAt": "2026-12-25T16:52:00Z",
@@ -46,7 +88,7 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Incidente a Montegrosso d’Asti nel giorno di Natale, grave un bimbo di 4 anni",
+      "title": "Incidente a Montegrosso d’Asti: grave un bimbo di 4 anni",
       "url": "https://www.lastampa.it/asti/2026/12/25/news/incidente_a_montechiaro_d_asti_grave_un_bimbo_di_4_anni-15836573/",
       "excerpt": "Il piccolo viaggiava insieme al padre che ha riportato lievi ferite. Il bambino è stato trasferito al Regina Margherita di Torino",
       "publishedAt": "2026-12-25T15:42:00Z",
@@ -67,7 +109,7 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Il caldo fuori stagione di Natale: più di 20°C nel Torinese, il record a Domodossola",
+      "title": "Il caldo fuori stagione di Natale: più di 20°C nel Torinese, il primato a Domodossola",
       "url": "https://www.lastampa.it/verbano-cusio-ossola/2026/12/25/news/il_caldo_fuori_stagione_di_natale_regala_il_record_di_25_gradi_a_domodossola-15836548/",
       "excerpt": "Un fenomeno determinato dall’Anticiclone più vento di foehn. Alte temperature anche in valle di Susa, a Torino e in molti centri del Piemonte",
       "publishedAt": "2026-12-25T14:51:00Z",
@@ -247,48 +289,6 @@
       "excerpt": "Tanti pensieri sono intimi, firmati da ragazzi e rivolti ai propri famigliari. Sono scritti anche su fazzoletti, scontrini o biglietti del bus. Un bimbo lo dedica “alla stazione dei treni”",
       "publishedAt": "2026-12-25T05:53:00Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Natale da collezione: la febbre delle figurine sportive conquista gli adulti e vale una fortuna",
-      "url": "https://www.lastampa.it/sport/2026/12/25/news/natale_da_collezione_la_febbre_delle_figurine_sportive_conquista_gli_adulti_e_vale_una_fortuna-15836373/",
-      "excerpt": "«Durante l’anno riceviamo solitamente ordini da 50 euro, ma per le feste la cifra arriva anche a 200», raccontano Alessandro Provera e Riccardo Ardizzone, titolari dell'azienda vercellese del settore Warcard",
-      "publishedAt": "2026-12-25T05:38:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Uccise con la ricina a Natale, un anno dopo il giallo è ancora senza soluzione: cosa sappiamo",
-      "url": "https://www.lastampa.it/cronaca/2026/12/25/news/ricina_giallo_un_anno_di_misteri_indagini-15836367/",
-      "excerpt": "Centinaia di interrogatori, piste familiari e ricerche sul dark web: ma non si conoscono né l'autore del delitto né il modo in cui la sostanza è arrivata in casa",
-      "publishedAt": "2026-12-25T05:31:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Casa 2027: ecco i bonus edilizi che restano. La cedolare secca si allarga",
-      "url": "https://www.lastampa.it/tuttosoldi/2026/12/25/news/casa_2027_bonus_edilizi-15836284/",
-      "excerpt": "Il 2027 sarà un anno di conferme e di novità per chi possiede una casa, sia sul fronte dei lavori sia su quello degli affitti. Lo dice la legge di Bilancio (da approvare entro il 31)",
-      "publishedAt": "2026-12-25T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Lo strano dono di un antico Babbo Natale",
-      "url": "https://www.lastampa.it/cultura/2026/12/25/news/lo_strano_dono_di_un_antico_babbo_natale-15836306/",
-      "excerpt": "Nel celebre fantasy di C.S. Lewis (Le cronache di Narnia) si trattava di armi per difendersi dalla strega cattiva. Un caso unico nella ricca tradizione di storie natalizie, e che improvvisamente torna d’attualità. Da leggere nel Campo largo?",
-      "publishedAt": "2026-12-25T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Finlandia: “Abbattuto un missile russo”. Nato e Ue accusano Putin. Alle 22.01 scade la tregua",
-      "url": "https://www.lastampa.it/esteri/2026/12/25/diretta/guerra_russia_ucraina_news_oggi-15836350/",
-      "excerpt": "Finlandia: “Abbattuto un missile russo”. Nato e Ue accusano Putin. Alle 22.01 scade la tregua",
-      "publishedAt": "2026-12-24T23:01:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "“Arriva la droga”: il mistero dei fuochi d’artificio di notte tra feste e leggende metropolitane",
-      "url": "https://www.lastampa.it/torino/2026/12/24/news/fuochi_artificiali_arrivo_droga_leggende_metropolitane-15836090/",
-      "excerpt": "Da Borgo Vittoria a Barriera di Milano, esplosioni a orari fissi e residenti esasperati. Ma l’arrivo della droga non c’entra nulla",
-      "publishedAt": "2026-12-24T05:22:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.75
+  "durationSeconds": 0.66
 }

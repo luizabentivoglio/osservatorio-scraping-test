@@ -4,7 +4,7 @@
   "sourceId": "emergency",
   "originUrl": "https://www.emergency.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-25T20:13:14.271805Z",
+  "collectedAt": "2026-12-26T02:40:19.700052Z",
   "status": "no_feed",
   "diagnosticCode": "parsing_error",
   "method": "crawl4ai",
@@ -25,11 +25,11 @@
     },
     {
       "url": "https://www.emergency.it/panettone/",
-      "status": 200
+      "status": 415
     },
     {
       "url": "https://www.emergency.it/natale/",
-      "status": 200
+      "status": 415
     },
     {
       "url": "https://www.emergency.it/io-obietto/",
@@ -45,27 +45,22 @@
     }
   ],
   "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
-  "candidateSamples": [
-    {
-      "url": "https://www.emergency.it/panettone/",
-      "title": "“Un Panettone Fatto per Bene”",
-      "h1": "Il \"Panettone Fatto per Bene\"",
-      "dates": []
-    },
-    {
-      "url": "https://www.emergency.it/natale/",
-      "title": "Negozi di Natale di EMERGENCY",
-      "h1": "Negozi di Natale di EMERGENCY",
-      "dates": []
-    }
-  ],
+  "candidateSamples": [],
   "candidateCount": 0,
   "datedCount": 0,
   "listingUrl": "https://www.emergency.it/",
-  "durationSeconds": 4.53,
+  "durationSeconds": 3.84,
   "attemptErrors": [
     {
       "url": "https://www.emergency.it/blog/articoli/anche-durante-la-guerra-garantire-cure-di-base-e-possibile/",
+      "code": "http_error"
+    },
+    {
+      "url": "https://www.emergency.it/panettone/",
+      "code": "http_error"
+    },
+    {
+      "url": "https://www.emergency.it/natale/",
       "code": "http_error"
     },
     {
