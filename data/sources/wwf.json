@@ -4,12 +4,27 @@
   "sourceId": "wwf",
   "originUrl": "https://www.wwf.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-26T02:40:56.523651Z",
-  "status": "error",
-  "diagnosticCode": "http_error",
-  "method": "html",
+  "collectedAt": "2026-12-26T09:08:10.883681Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "trafilatura",
   "feedUrl": null,
-  "items": [],
+  "items": [
+    {
+      "title": "Passi avanti per il Parco Nazionale della Costa dei Trabocchi e Teatina",
+      "url": "https://www.wwf.it/pandanews/ambiente/avanti-parco-nazionale-costa-teatina/",
+      "excerpt": "Questa mattina il Ministero dell’Ambiente e della Sicurezza Energetica ha notificato al WWF Italia il decreto firmato dal Ministro Pichetto Fratin",
+      "publishedAt": "2026-12-23T16:47:32Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Oasi WWF, il bilancio 2026 della lotta ai crimini di natura",
+      "url": "https://www.wwf.it/pandanews/animali/oasi-wwf-crimini-di-natura/",
+      "excerpt": "I CRAS rappresentano un presidio fondamentale per la tutela della biodiversità, offrendo cure e riabilitazione agli animali in difficoltà",
+      "publishedAt": "2026-12-22T10:25:18Z",
+      "dateEvidence": "jsonld:datePublished"
+    }
+  ],
   "attempts": [
     {
       "url": "https://www.wwf.it/robots.txt",
@@ -17,11 +32,55 @@
     },
     {
       "url": "https://www.wwf.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/animali/strage-animali-selvatici-lombardia/",
+      "status": 503
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/ambiente/avanti-parco-nazionale-costa-teatina/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/animali/oasi-wwf-crimini-di-natura/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/animali/caccia-toscana-tortora-dal-collare/",
+      "status": 503
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/ambiente/no-al-condono-edilizio-e-al-meccanismo-del-silenzio-assenso/",
+      "status": 503
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/animali/lupi-avvelenati-in-abruzzo-wwf/",
       "status": 503
     }
   ],
-  "message": "HTTP 503",
-  "httpStatus": 503,
-  "failedUrl": "https://www.wwf.it/",
-  "durationSeconds": 0.75
+  "message": "2 notizie recenti con data verificata; copertura parziale.",
+  "candidateSamples": [],
+  "candidateCount": 12,
+  "datedCount": 2,
+  "listingUrl": "https://www.wwf.it/",
+  "durationSeconds": 5.17,
+  "attemptErrors": [
+    {
+      "url": "https://www.wwf.it/pandanews/animali/strage-animali-selvatici-lombardia/",
+      "code": "http_error"
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/animali/caccia-toscana-tortora-dal-collare/",
+      "code": "http_error"
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/ambiente/no-al-condono-edilizio-e-al-meccanismo-del-silenzio-assenso/",
+      "code": "http_error"
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/animali/lupi-avvelenati-in-abruzzo-wwf/",
+      "code": "http_error"
+    }
+  ]
 }
