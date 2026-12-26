@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T09:08:24.293614+00:00",
+  "generatedAt": "2026-12-26T16:42:19.758685+00:00",
   "sourceCount": 67,
   "ok": 35,
-  "items": 130,
+  "items": 200,
   "results": [
     {
       "sourceId": "amnesty",
@@ -57,13 +57,13 @@
     },
     {
       "sourceId": "camera",
-      "status": "ok",
-      "method": "trafilatura",
-      "diagnosticCode": null,
-      "message": "6 notizie recenti con data verificata; copertura parziale.",
-      "candidateCount": 12,
-      "datedCount": 6,
-      "itemCount": 6
+      "status": "error",
+      "method": "html",
+      "diagnosticCode": "http_error",
+      "message": "HTTP 503",
+      "candidateCount": null,
+      "datedCount": null,
+      "itemCount": 0
     },
     {
       "sourceId": "cisl",
@@ -77,23 +77,23 @@
     },
     {
       "sourceId": "cnr",
-      "status": "error",
-      "method": "html",
-      "diagnosticCode": "connection_error",
-      "message": "SSLError",
+      "status": "ok",
+      "method": "rss",
+      "diagnosticCode": null,
+      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 0
+      "itemCount": 19
     },
     {
       "sourceId": "coldiretti",
-      "status": "ok",
-      "method": "trafilatura",
-      "diagnosticCode": null,
-      "message": "3 notizie recenti con data verificata; copertura parziale.",
-      "candidateCount": 12,
-      "datedCount": 6,
-      "itemCount": 3
+      "status": "error",
+      "method": "html",
+      "diagnosticCode": "timeout",
+      "message": "Timeout della fonte",
+      "candidateCount": null,
+      "datedCount": null,
+      "itemCount": 0
     },
     {
       "sourceId": "commissione-europea",
@@ -200,20 +200,20 @@
       "status": "error",
       "method": "html",
       "diagnosticCode": "connection_error",
-      "message": "ConnectionError",
+      "message": "SSLError",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
     },
     {
       "sourceId": "emergency",
-      "status": "ok",
-      "method": "trafilatura",
-      "diagnosticCode": null,
-      "message": "1 notizie recenti con data verificata; copertura parziale.",
-      "candidateCount": 10,
-      "datedCount": 2,
-      "itemCount": 1
+      "status": "no_feed",
+      "method": "crawl4ai",
+      "diagnosticCode": "parsing_error",
+      "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
+      "candidateCount": 0,
+      "datedCount": 0,
+      "itemCount": 0
     },
     {
       "sourceId": "eurostat",
@@ -227,13 +227,13 @@
     },
     {
       "sourceId": "factanza",
-      "status": "blocked",
-      "method": "html",
-      "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "status": "ok",
+      "method": "rss",
+      "diagnosticCode": null,
+      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 0
+      "itemCount": 2
     },
     {
       "sourceId": "fanpage",
@@ -267,13 +267,13 @@
     },
     {
       "sourceId": "good-morning-italia",
-      "status": "blocked",
-      "method": "html",
-      "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "status": "ok",
+      "method": "rss",
+      "diagnosticCode": null,
+      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 0
+      "itemCount": 2
     },
     {
       "sourceId": "greenpeace",
@@ -347,10 +347,10 @@
     },
     {
       "sourceId": "ispi",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "access_restricted",
+      "message": "HTTP 403: accesso limitato dalla fonte",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -407,12 +407,12 @@
     },
     {
       "sourceId": "italia-viva",
-      "status": "blocked",
-      "method": "html",
-      "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
-      "candidateCount": null,
-      "datedCount": null,
+      "status": "no_feed",
+      "method": "crawl4ai",
+      "diagnosticCode": "parsing_error",
+      "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
+      "candidateCount": 12,
+      "datedCount": 0,
       "itemCount": 0
     },
     {
@@ -527,10 +527,10 @@
     },
     {
       "sourceId": "patt",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
+      "status": "error",
+      "method": "html",
+      "diagnosticCode": "http_error",
+      "message": "HTTP 415",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -547,22 +547,22 @@
     },
     {
       "sourceId": "pillole-economia",
-      "status": "blocked",
-      "method": "html",
-      "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "status": "ok",
+      "method": "rss",
+      "diagnosticCode": null,
+      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 0
+      "itemCount": 2
     },
     {
       "sourceId": "piu-europa",
-      "status": "blocked",
-      "method": "html",
-      "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
-      "candidateCount": null,
-      "datedCount": null,
+      "status": "no_feed",
+      "method": "crawl4ai",
+      "diagnosticCode": "parsing_error",
+      "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
+      "candidateCount": 12,
+      "datedCount": 0,
       "itemCount": 0
     },
     {
@@ -590,30 +590,30 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "Browser HTTP 403",
-      "candidateCount": 11,
-      "datedCount": 0,
+      "message": "HTTP 403: accesso limitato dalla fonte",
+      "candidateCount": null,
+      "datedCount": null,
       "itemCount": 0
     },
     {
       "sourceId": "rassegnally",
-      "status": "blocked",
-      "method": "html",
-      "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "status": "ok",
+      "method": "rss",
+      "diagnosticCode": null,
+      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 0
+      "itemCount": 11
     },
     {
       "sourceId": "regione-lombardia",
-      "status": "blocked",
-      "method": "html",
-      "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "status": "ok",
+      "method": "rss",
+      "diagnosticCode": null,
+      "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 0
+      "itemCount": 40
     },
     {
       "sourceId": "reuters",
@@ -657,12 +657,12 @@
     },
     {
       "sourceId": "tgr-lombardia",
-      "status": "ok",
+      "status": "no_feed",
       "method": "crawl4ai",
-      "diagnosticCode": null,
-      "message": "Pagina resa con Crawl4AI; metadati degli articoli e date verificati.",
-      "candidateCount": 11,
-      "datedCount": 6,
+      "diagnosticCode": "parsing_error",
+      "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
+      "candidateCount": 0,
+      "datedCount": 0,
       "itemCount": 0
     },
     {
@@ -670,10 +670,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "2 notizie recenti con data verificata; copertura parziale.",
+      "message": "6 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
-      "datedCount": 2,
-      "itemCount": 2
+      "datedCount": 6,
+      "itemCount": 6
     }
   ]
 }

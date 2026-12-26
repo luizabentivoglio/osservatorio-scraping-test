@@ -4,11 +4,11 @@
   "sourceId": "ispi",
   "originUrl": "https://www.ispionline.it/it",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-26T09:07:41.398395Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "rss",
-  "feedUrl": "https://www.ispionline.it/it/feed",
+  "collectedAt": "2026-12-26T16:41:31.891220Z",
+  "status": "blocked",
+  "diagnosticCode": "access_restricted",
+  "method": "html",
+  "feedUrl": null,
   "items": [],
   "attempts": [
     {
@@ -17,13 +17,11 @@
     },
     {
       "url": "https://www.ispionline.it/it",
-      "status": 200
-    },
-    {
-      "url": "https://www.ispionline.it/it/feed",
-      "status": 200
+      "status": 403
     }
   ],
-  "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 1.13
+  "message": "HTTP 403: accesso limitato dalla fonte",
+  "httpStatus": 403,
+  "failedUrl": "https://www.ispionline.it/it",
+  "durationSeconds": 0.55
 }

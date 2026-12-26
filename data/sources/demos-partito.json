@@ -4,15 +4,15 @@
   "sourceId": "demos-partito",
   "originUrl": "https://www.democraziasolidale.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-26T09:07:25.918774Z",
+  "collectedAt": "2026-12-26T16:41:23.113188Z",
   "status": "error",
   "diagnosticCode": "connection_error",
   "method": "html",
   "feedUrl": null,
   "items": [],
   "attempts": [],
-  "message": "ConnectionError",
+  "message": "SSLError",
   "httpStatus": null,
   "failedUrl": "https://www.democraziasolidale.it/robots.txt",
-  "durationSeconds": 6.22
+  "durationSeconds": 0.52
 }
