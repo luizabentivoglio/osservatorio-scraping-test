@@ -4,15 +4,72 @@
   "sourceId": "coldiretti",
   "originUrl": "https://www.coldiretti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-26T16:41:06.772395Z",
-  "status": "error",
-  "diagnosticCode": "timeout",
-  "method": "html",
+  "collectedAt": "2026-12-26T22:27:48.961705Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "trafilatura",
   "feedUrl": null,
-  "items": [],
-  "attempts": [],
-  "message": "Timeout della fonte",
-  "httpStatus": null,
-  "failedUrl": "https://www.coldiretti.it/robots.txt",
-  "durationSeconds": 6.13
+  "items": [
+    {
+      "title": "Santo Stefano: 8 famiglie su 10 riciclano gli avanzi",
+      "url": "https://www.coldiretti.it/economia/santo-stefano-8-famiglie-su-10-riciclano-gli-avanzi",
+      "excerpt": "Indagine Coldiretti/Ixè: il 97% ritiene importante non buttare cibo a Natale. I consigli dei cuochi contadini di Campagna Amica",
+      "publishedAt": "2026-12-26T17:57:01Z",
+      "dateEvidence": "meta:article:published_time"
+    },
+    {
+      "title": "Natale: 2,9 miliardi a tavola, pranzo a casa",
+      "url": "https://www.coldiretti.it/economia/natale-29-miliardi-a-tavola-pranzo-a-casa",
+      "excerpt": "Indagine Coldiretti/Ixè: il 96% ha pranzato in casa, 7 persone in media a tavola. Panettone ha battuto pandoro",
+      "publishedAt": "2026-12-25T15:39:19Z",
+      "dateEvidence": "meta:article:published_time"
+    },
+    {
+      "title": "PACE = PANE, 15mila agricoltori Coldiretti a San Pietro",
+      "url": "https://www.coldiretti.it/economia/pace-pane-15mila-agricoltori-coldiretti-a-san-pietro",
+      "excerpt": "L'appello degli agricoltori a Papa Leone XIV: i soldi del riarmo alla ricerca agricola, per il diritto al cibo e la salute dei cittadini",
+      "publishedAt": "2026-12-13T08:39:33Z",
+      "dateEvidence": "meta:article:published_time"
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://www.coldiretti.it/robots.txt",
+      "status": 404
+    },
+    {
+      "url": "https://www.coldiretti.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/pace-pane-15mila-agricoltori-coldiretti-a-san-pietro",
+      "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/proteine-artificiali-da-fitto-e-varhelyi-impegno-a-tenere-alta-lattenzione",
+      "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/cibo-artificiale-gesmundo-no-al-disegno-orwelliano-che-vuole-cancellare-lagricoltura",
+      "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/coldiretti-in-2mila-in-piazza-a-bruxelles-per-fermare-la-proteina-artificiale-che-vuole-uccidere-lagricoltura",
+      "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/santo-stefano-8-famiglie-su-10-riciclano-gli-avanzi",
+      "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/natale-29-miliardi-a-tavola-pranzo-a-casa",
+      "status": 200
+    }
+  ],
+  "message": "3 notizie recenti con data verificata; copertura parziale.",
+  "candidateSamples": [],
+  "candidateCount": 12,
+  "datedCount": 6,
+  "listingUrl": "https://www.coldiretti.it/",
+  "durationSeconds": 10.61
 }

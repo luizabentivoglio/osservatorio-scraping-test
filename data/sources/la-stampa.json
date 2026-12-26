@@ -4,24 +4,45 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-26T16:41:39.468008Z",
+  "collectedAt": "2026-12-26T22:28:24.933720Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
     {
-      "title": "L’autopsia su Fatiha El Haouzi: “Colpita con accanimento. È morta per shock emorragico, più di 6 coltellate”",
-      "url": "https://www.lastampa.it/cronaca/2026/12/26/news/l_autopsia_su_fatiha_el_haouzi_colpita_con_accanimento_e_morta_per_shock_emorragico_piu_di_6_coltellate-15836824/",
-      "excerpt": "Per il gip sussiste la premeditazione: “Mohamed El Haouzi voleva assoggettare la figlia in quanto donna”",
-      "publishedAt": "2026-12-26T15:26:00Z",
+      "title": "La grande meteora nei cieli del Piemonte, ecco le istruzioni per riconoscere i frammenti",
+      "url": "https://www.lastampa.it/scienza/2026/12/26/news/la_grande_meteora_nei_cieli_del_piemonte_ecco_le_istruzioni_per_riconoscere_i_frammenti-15837052/",
+      "excerpt": "Chiara Lamberti, responsabile della comunicazione della Rete “Prisma”: «La stima sul calcolo della massa finale varia tra i 100 e i 700 grammi con una velocità di 4 chilometri al secondo»",
+      "publishedAt": "2026-12-26T20:03:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Nba: la prima volta dei James avversari, vince papà LeBron",
-      "url": "https://www.lastampa.it/sport/2026/12/26/news/nba_basket_james_avversari_papa_lebron_figlio_bronny-15836798/",
-      "excerpt": "L’inedita sfida nel campionato Usa: Philadelphia batte i Lakers, The King meglio di Bronny",
-      "publishedAt": "2026-12-26T14:34:00Z",
+      "title": "Nel Vercellese è partita la caccia al meteorite di Natale",
+      "url": "https://www.lastampa.it/vercelli/2026/12/26/news/spazio_natale_meteorite_nasa-15836990/",
+      "excerpt": "La rete di sorveglianza Prisma chiede di fotografare e raccogliere i frammenti caduti la notte tra il 21 e il 22 dicembre: “Di importanza fondamentale per gli studi sul sistema solare”",
+      "publishedAt": "2026-12-26T19:13:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La famiglia Castro, i generali, i vertici del partito Comunista: ecco chi comanda oggi a Cuba",
+      "url": "https://www.lastampa.it/esteri/2026/12/26/news/la_famiglia_castro_i_generali_i_vertici_del_partito_comunista_ecco_chi_comanda_oggi_a_cuba-15836902/",
+      "excerpt": "Sono otto i principali profili che regnano a l'Avana con uno schema di potere poliedrico",
+      "publishedAt": "2026-12-26T17:29:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Muore a 56 anni Pierangelo Boatti, signore del Pinot Nero in Oltrepò Pavese",
+      "url": "https://www.lastampa.it/sapore/2026/12/26/news/pierangelo_boatti_morto_signore_pinot_nero_oltrepo_pavese-15836870/",
+      "excerpt": "L’imprenditore vitivinicolo ha fatto dello spumante metodo classico a base Pinot Nero il simbolo del territorio",
+      "publishedAt": "2026-12-26T16:38:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Quaranta feriti sulle piste da sci del Trentino: grave una bambina di sei anni",
+      "url": "https://www.lastampa.it/cronaca/2026/12/26/news/quaranta_feriti_sulle_piste_da_sci_del_trentino_grave_una_bambina_di_sei_anni-15836867/",
+      "excerpt": "A Madonna di Campiglio dal 6 gennaio entra in vigore il numero ideale degli accessi per ottimizzare i flussi",
+      "publishedAt": "2026-12-26T16:29:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -29,20 +50,6 @@
       "url": "https://www.lastampa.it/cronaca/2026/12/26/video/sembra_lantartide_ma_siamo_in_abruzzo_lo_spettacolo_a_quasi_2800_metri_sul_monte_amaro-15836796/",
       "excerpt": "La croce di vetta completamente ricoperta di ghiaccio, le montagne innevate che emergono da un mare di nuvole e il cielo terso. È il panorama che si apre dalla cima del Monte Amaro, in Abruzzo, immortalato da Denis Pantalone e condiviso su Instagram a pochi giorni da Natale. Con i suoi 2.793 metri di altitudine, il Mon",
       "publishedAt": "2026-12-26T14:23:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Una banda di hacker investe 30 dollari e riesce ad attaccare 25 banche",
-      "url": "https://www.lastampa.it/esteri/2026/12/26/news/cyber_crime_low_cost_banche_ai_attacchi_finanziari-15836785/",
-      "excerpt": "Richiesti anche riscatti in bitcoin. L’indagine svolta dai ricercatori di Microsoft",
-      "publishedAt": "2026-12-26T14:11:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Precipita con il parapendio nel Varesotto: morta una ragazza di 24 anni",
-      "url": "https://www.lastampa.it/cronaca/2026/12/26/news/precipita_con_il_parapendio_nel_varesotto_morta_una_ragazza_di_24_anni-15836781/",
-      "excerpt": "L’incidente in una zona boschiva, inutili i soccorsi",
-      "publishedAt": "2026-12-26T14:02:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -74,7 +81,7 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Studente palestinese di 19 anni rapinato e accoltellato da una banda di giovani a Roma Termini",
+      "title": "Studente palestinese di 19 anni rapinato e accoltellato a Roma Termini, due fermati",
       "url": "https://www.lastampa.it/cronaca/2026/12/26/news/roma_termini_studente_palestinese_derubato_accoltellato-15836750/",
       "excerpt": "Trasportato in codice rosso all’Umberto I, non è in pericolo di vita. L’aggressione è avvenuta poco dopo la mezzanotte. Rubati orologio e telefono",
       "publishedAt": "2026-12-26T11:41:00Z",
@@ -88,13 +95,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Una lunga fila sotto la neve: in Alto Adige i turisti ignorano i cartelli sul rischio valanghe",
-      "url": "https://www.lastampa.it/cronaca/2026/12/26/news/casere_turisti_ignorano_rischio_valanga-15836734/",
-      "excerpt": "Una foto scattata a Casere in Alta Valle Aurina ha indignato Stephanie Mulser, rappresentante degli Schützen altoatesini: “Come si fa a essere così stupidi?”",
-      "publishedAt": "2026-12-26T10:54:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Trovato morto a 45 anni Jonatan Bartoletti, il fantino “Scompiglio” del Palio di Siena",
       "url": "https://www.lastampa.it/cronaca/2026/12/26/news/palio_di_siena_in_lutto_trovato_morto_a_45_anni_jonatan_bartoletti_detto_scompiglio-15836732/",
       "excerpt": "In carriera lo aveva vinto cinque volte. Restano da accertare le circostanze e le cause del decesso",
@@ -102,31 +102,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Il Papa: “Si chiede la pace ma si vuole la guerra. Cristiani perseguitati e feriti”",
-      "url": "https://www.lastampa.it/esteri/2026/12/26/news/il_papa_si_chiede_la_pace_ma_si_vuole_la_guerra_cristiani_perseguitati_e_feriti-15836716/",
-      "excerpt": "Leone XIV a San Pietro nella solennità del primo martire della storia: «La forza dell’amore di Cristo vince la violenza e la morte»",
-      "publishedAt": "2026-12-26T10:12:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Cinesettimana, la malasanità in \"Salute!\" e in un cartoon la tenacia di Mary Anning prima donna paleontologa",
       "url": "https://www.lastampa.it/rubriche/cinesettimana/2026/12/26/video/cinesettimana_la_malasanita_in_salute_e_in_un_cartoon_la_tenacia_di_mary_anning_prima_donna_paleontologa-15836712/",
       "excerpt": "Per questo Natale, Cinesettimana, vi propone un paio di pellicole: il nuovo film di Riccardo Milani \"Salute!\" con Antonio Albanese e Virginia Raffaele, commedia all'italiana sulla malasanità e poi per la regia del belga Marcel Barelli un cartone, \"Mary Anning - cacciatrice di fossili\", che porta sul grande schermo l’in",
       "publishedAt": "2026-12-26T10:07:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Morto a 99 anni Kazuo Odachi, l’ultimo kamikaze. Sopravvisse a sette missioni suicide",
-      "url": "https://www.lastampa.it/esteri/2026/12/26/news/kazuo_odachi_morto_ultimo_kamikaze_giapponese-15836706/",
-      "excerpt": "Pilota della Marina imperiale giapponese durante la Seconda guerra mondiale, si preparava a partire per l’ottava missione quando arrivò l’annuncio della resa del Giappone",
-      "publishedAt": "2026-12-26T09:50:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Dolomiti, valanga travolge l'auto a 2mila metri d'altezza: le immagini dall'elicottero",
-      "url": "https://www.lastampa.it/cronaca/2026/12/26/video/dolomiti_una_valanga_travolge_lauto_a_2mila_metri_daltezza_le_immagini_dallelicottero-15836700/",
-      "excerpt": "Una valanga ha travolto e sommerso di neve un'auto a circa 2mila metri di quota, a soli 200 metri dal Passo Fedaia, nel comune di Rocca Pietore, nel Bellunese. Le due persone a bordo sono riuscite a uscire autonomamente dall'abitacolo, entrambe illese. I vigili del fuoco le hanno accompagnate al Rifugio Fedaia e hanno ",
-      "publishedAt": "2026-12-26T09:39:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -144,45 +123,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Il mistero di Silvia Congia, morta dopo la violenta caduta da un’auto in corsa",
-      "url": "https://www.lastampa.it/cronaca/2026/12/26/news/il_mistero_di_silvia_congia_morta_dopo_la_violenta_caduta_da_un_auto_in_corsa-15836693/",
-      "excerpt": "Indagini in corso per risalire a quanto accaduto nella notte di Natale: sotto torchio in caserma l’ex compagno della donna di 37 anni",
-      "publishedAt": "2026-12-26T09:21:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Mandibola ricostruita in titanio, progettata al computer e realizzata su misura per un diciottenne",
       "url": "https://www.lastampa.it/torino/2026/12/26/news/mandibola_ricostruita_in_titanio_progettata_al_computer_e_realizzata_su_misura_per_un_diciottenne-15836685/",
       "excerpt": "Un complesso intervento alle Molinette: il giovane paziente era affetto da una rarissima malformazione cranio-facciale",
       "publishedAt": "2026-12-26T09:02:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "“Su Gaza Trump ha fretta, ma disarmare Hamas è più facile a dirsi che a farsi”",
-      "url": "https://www.lastampa.it/esteri/2026/12/26/news/l_assassinio_dello_scienziato_a_teheran_probabile_che_in_iran_eisenkot_preferisca_vecchi_metodi-15836675/",
-      "excerpt": "L’analista Michael Milshtein: «Eisenkot potrebbe considerare il ritiro dalla Siria un prezzo da pagare a Washington per aver in cambio sostegno sull’Iran. L’assassinio dello scienziato a Teheran? Probabile che il premier israeliano preferisca vecchi metodi»",
-      "publishedAt": "2026-12-26T08:50:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Btp, nel 2027 rendimenti ancora interessanti. Ma occhi puntati sullo spread",
-      "url": "https://www.lastampa.it/tuttosoldi/2026/12/26/news/btp_nel_2027_rendimenti_ancora_interessanti_ma_occhi_puntati_sullo_spread-15836669/",
-      "excerpt": "Cedole ancora appetibili, differenziale con il Bund atteso a 90 punti base nella seconda metà dell’anno. Le elezioni in Italia e Francia e il rischio di nuovi choc energetici potrebbero alimentare la volatilità",
-      "publishedAt": "2026-12-26T08:39:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "L’inverno che sembra estate: caldo record in Piemonte e zero termico a 4 mila metri",
-      "url": "https://www.lastampa.it/nord-ovest/2026/12/26/news/l_inverno_che_sembra_estate_caldo_record_nei_giorni_delle_feste_e_zero_termico_a_4_mila_metri-15836661/",
-      "excerpt": "Il meteorologo Andrea Vuolo: “Un nuovo capitolo della climatologia alpina del Nord-Ovest”. A Torino solo nel 1753 un 25 dicembre con temperature più elevate",
-      "publishedAt": "2026-12-26T08:10:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "A Natale l’attivista trans Viola Mercurio si è incatenata davanti a Palazzo Chigi, cos’è successo",
-      "url": "https://www.lastampa.it/cronaca/2026/12/26/news/a_natale_l_attivista_trans_viola_mercurio_si_incatena_davanti_a_palazzo_chigi_cos_e_successo-15836653/",
-      "excerpt": "La studentessa della Sapienza e attivista transgender che un anno fa ha iniziato la transizione, sta proseguendo la sua protesta contro le discriminazioni nell’accesso alla casa",
-      "publishedAt": "2026-12-26T07:28:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -200,13 +144,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Ponti 2027, brutte notizie sul calendario: addio weekend lunghi. Ecco quali date si salvano",
-      "url": "https://www.lastampa.it/economia/2026/12/26/news/ponti_2027_brutte_notizie_sul_calendario_addio_weekend_lunghi_ecco_quali_date_si_salvano-15836637/",
-      "excerpt": "Tra festività che cadono nel fine settimana e ponti azzerati a Natale e Ferragosto, il nuovo anno si preannuncia difficile per allungare le vacanze",
-      "publishedAt": "2026-12-26T05:51:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "A Cuba avvistata una nave da guerra Usa. L’Avana: “Se fanno un passo falso ci sarà l’inferno”",
       "url": "https://www.lastampa.it/esteri/2026/12/26/news/cuba_avvistata_nave_guerra_americana_uss_hershel_woody_williams-15836630/",
       "excerpt": "Il governo dell’isola risponde alle minacce del presidente Usa (che ora deve fare i conti anche con le critiche interne)",
@@ -221,16 +158,9 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Panico a St. Moritz, cede il ghiaccio del lago: i turisti precipitano nelle acque gelide",
-      "url": "https://www.lastampa.it/cronaca/2026/12/26/news/st_moritz_ghiaccio_lago_italiani_feriti-15836618/",
-      "excerpt": "L'incidente nel primo pomeriggio di ieri: tutti salvi, feriti due italiani",
-      "publishedAt": "2026-12-25T22:46:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Tregua finita, riprendono gli attacchi russi: morti e feriti. A Kiev in migliaia senza acqua e riscaldamento",
+      "title": "Tregua finita, Zelensky: “Mosca prepara un massiccio attacco”. Tusk: drone russo nei nostri cieli",
       "url": "https://www.lastampa.it/esteri/2026/12/26/diretta/guerra_russia_ucraina_news_oggi-15836615/",
-      "excerpt": "Il cessate il fuoco per il Natale è scaduto e le esplosioni sono tornate a farsi sentire in Ucraina",
+      "excerpt": "Missile russo, la Finlandia non esclude nessuno scenario. A Kiev migliaia senza acqua e riscaldamento",
       "publishedAt": "2026-12-25T22:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -242,9 +172,9 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Incidente a Montegrosso d’Asti: grave un bimbo di 4 anni",
+      "title": "Incidente a Montegrosso d’Asti nel giorno di Natale, morto il bimbo di 4 anni",
       "url": "https://www.lastampa.it/asti/2026/12/25/news/incidente_a_montechiaro_d_asti_grave_un_bimbo_di_4_anni-15836573/",
-      "excerpt": "Il piccolo viaggiava insieme al padre che ha riportato lievi ferite. Il bambino è stato trasferito al Regina Margherita di Torino",
+      "excerpt": "Il piccolo, Lorenzo Cammarata, viaggiava insieme al padre che ha riportato lievi ferite. Il piccolo era ricoverato al Regina Margherita di Torino",
       "publishedAt": "2026-12-25T15:42:00Z",
       "dateEvidence": "feed:published"
     },
@@ -289,6 +219,62 @@
       "excerpt": "Il caso dell'iPhone acquistato con fondi pubblici e i milioni destinati alle parrocchie. Fa discutere l'intervento di Valentina Chinnici, deputata regionale del Pd, durante l'esame della legge di stabilità 2027-2029 dell'Assemblea regionale siciliana, approvata domenica 20 dicembre con 34 voti favorevoli e tre astensio",
       "publishedAt": "2026-12-23T12:03:00Z",
       "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Lanciano un frigorifero dal balcone e si schianta in strada, la denuncia sui social",
+      "url": "https://www.lastampa.it/cronaca/2026/12/22/video/peschici_frigorifero_video-15834768/",
+      "excerpt": "Un frigorifero scaraventato dal balcone di un'abitazione finisce in strada. È accaduto a Peschici, sul Gargano, in provincia di Foggia. Nelle immagini si vedono alcune persone spingere l'elettrodomestico oltre la ringhiera del balcone, fino a farlo precipitare al suolo. Il video è diventato virale, suscitando numerose ",
+      "publishedAt": "2026-12-22T14:49:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "\"Da te non voglio niente\": la discriminazione al bancone e le reazioni dei clienti",
+      "url": "https://www.lastampa.it/cronaca/2026/12/20/video/esperimento_sociale_milano_discriminazioni_razzismo_sessismo_omofobia_grassofobia-15833131/",
+      "excerpt": "Se la discriminazione colpisce un’altra persona, quanto ci riguarda? Al Nespresso Flagship Store & Bar di piazza Cordusio, a Milano, quattro interpreti mettono in scena episodi di razzismo, sessismo, omofobia e grassofobia davanti a clienti ignari della finzione. Le loro reazioni spontanee sono al centro di Fuori Luogo",
+      "publishedAt": "2026-12-20T12:24:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "In corsia fa tutto l’Ai: ascolta i pazienti e suggerisce le cure",
+      "url": "https://www.lastampa.it/specchio/rubriche/scienza-e-salute/2026/12/13/news/in_corsia_fa_tutto_l_ai_ascolta_i_pazienti_e_suggerisce_le_cure-15823957/",
+      "excerpt": "Gli scenari in ospedale che diventano già realtà",
+      "publishedAt": "2026-12-12T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Partner sbagliati e altri auto-sabotaggi: la trasgressione è nel Dna?",
+      "url": "https://www.lastampa.it/specchio/rubriche/societa/2026/12/13/news/partner_sbagliati_e_altri_auto-sabotaggi_la_trasgressione_e_nel_dna-15823883/",
+      "excerpt": "Ci sono cazzate che richiedono anni di preparazione e altre che concretizziamo in una manciata di secondi. Alcune le commettiamo con nonchalance, altre le reiteriamo nonostante ...",
+      "publishedAt": "2026-12-12T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Facili, veloci e gustose dieci tartine per Natale: “Il salmone è l’evergreen”",
+      "url": "https://www.lastampa.it/specchio/rubriche/sapore/2026/12/13/news/facili_veloci_e_gustose_dieci_tartine_per_natale_il_salmone_e_l_evergreen-15823876/",
+      "excerpt": "Come fare bella figura in pochi minuti. L’esperto: «Meglio non esagerare»",
+      "publishedAt": "2026-12-12T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Gabriela Hearst: “Nel mondo di oggi non c’è spazio per gli snob . Conta restare umani”",
+      "url": "https://www.lastampa.it/specchio/rubriche/domenica-con/2026/12/13/news/gabriela_hearst_nel_mondo_di_oggi_non_c_e_spazio_per_gli_snob__conta_restare_umani-15823867/",
+      "excerpt": "La stilista uruguaiana che vive a New York, già direttrice creativa di Chloé, si racconta",
+      "publishedAt": "2026-12-12T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La libertà di essere criptici e prolissi",
+      "url": "https://www.lastampa.it/specchio/rubriche/fuori-strada/2026/12/13/news/la_liberta_di_essere_criptici_e_prolissi-15823946/",
+      "excerpt": "Avverto una graduale dispersione di ciò che ci rende diversi dagli altri. È un patrimonio che giorno dopo giorno ci lasciamo alle spalle, come se camminassimo con un ...",
+      "publishedAt": "2026-12-12T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Erige Sehiri: Sono ancora qui a fare film sulla Tunisia che si crede bianca e non si sente africana",
+      "url": "https://www.lastampa.it/specchio/rubriche/a-tu-per-tu/2026/12/13/news/erige_sehiri_sono_ancora_qui_a_fare_film_sulla_tunisia_che_si_crede_bianca_e_non_si_sente_africana-15823919/",
+      "excerpt": "La regista è una delle voci più interessanti della nuova generazione",
+      "publishedAt": "2026-12-12T23:00:00Z",
+      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -302,5 +288,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.64
+  "durationSeconds": 0.98
 }

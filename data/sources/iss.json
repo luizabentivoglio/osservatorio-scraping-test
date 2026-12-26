@@ -4,7 +4,7 @@
   "sourceId": "iss",
   "originUrl": "https://www.iss.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-26T16:41:35.853449Z",
+  "collectedAt": "2026-12-26T22:28:22.807966Z",
   "status": "error",
   "diagnosticCode": "connection_error",
   "method": "html",
@@ -14,5 +14,5 @@
   "message": "ConnectionError",
   "httpStatus": null,
   "failedUrl": "https://www.iss.it/robots.txt",
-  "durationSeconds": 0.63
+  "durationSeconds": 0.82
 }

@@ -4,52 +4,45 @@
   "sourceId": "il-post",
   "originUrl": "https://www.ilpost.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-26T16:41:35.098593Z",
+  "collectedAt": "2026-12-26T22:28:21.405126Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Cuba si prepara a un possibile attacco statunitense",
-      "url": "https://www.ilpost.it/2026/12/26/cuba-preparazione-operazione-militare-stati-uniti/?homepagePosition=0",
-      "excerpt": "L'esercito ha aggiornato i piani di difesa e all'Avana ci sono sempre più militari per strada, in un paese già molto provato dal blocco del petrolio",
-      "publishedAt": "2026-12-26T15:08:00Z",
+      "title": "Hezbollah ha bloccato l’aeroporto di Beirut in un’altra manifestazione contro il governo libanese",
+      "url": "https://www.ilpost.it/2026/12/26/aeroporto-beirut-hezbollah/?bitPosition=1",
+      "excerpt": "Hezbollah ha bloccato l’aeroporto di Beirut in un’altra manifestazione contro il governo libanese Sabato in Libano i sostenitori del partito e gruppo paramilitare Hezbollah hanno bloccato l’accesso all’aeroporto di Beirut, la capitale del paese, costruendo un terrapieno di sabbia, spazzatura e pneumatici incendiati che",
+      "publishedAt": "2026-12-26T18:21:36Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "È morto Jonatan Bartoletti, uno dei più forti fantini del Palio di Siena",
-      "url": "https://www.ilpost.it/2026/12/26/jonatan-bartoletti-scompiglio-morto-fantino-palio-siena/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/26/jonatan-bartoletti-scompiglio-morto-fantino-palio-siena/?bitPosition=2",
       "excerpt": "È morto Jonatan Bartoletti, uno dei più forti fantini del Palio di Siena Jonatan Bartoletti, uno dei fantini più forti e vincenti degli ultimi anni, è stato trovato morto in casa sua, nel comune toscano di Serravalle Pistoiese, la mattina di sabato 26 dicembre. Non sono chiare le cause della sua morte. Bartoletti aveva",
       "publishedAt": "2026-12-26T12:30:52Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "Almeno 56 soldati del Ciad sono stati uccisi in un attacco del gruppo jihadista Boko Haram",
-      "url": "https://www.ilpost.it/2026/12/26/attacco-boko-haram-soldati-ciad/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/26/attacco-boko-haram-soldati-ciad/?bitPosition=3",
       "excerpt": "Almeno 56 soldati del Ciad sono stati uccisi in un attacco del gruppo jihadista Boko Haram L’esercito del Ciad ha detto che almeno 56 soldati sono stati uccisi giovedì in un attacco del gruppo jihadista Boko Haram nella regione del lago Ciad. I feriti sono 145, tre dei quali gravi. È uno degli attacchi più gravi subiti",
       "publishedAt": "2026-12-26T12:24:12Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
+      "title": "Le persone migranti bloccate a Ceuta stanno cercando di raggiungere l’Europa",
+      "url": "https://www.ilpost.it/2026/12/26/migranti-ceuta-spagna-trafficanti/?homepagePosition=0",
+      "excerpt": "Pagano migliaia di euro ai trafficanti e viaggiano su gommoni sovraffollati: la Spagna ha aumentato i controlli per fermarle",
+      "publishedAt": "2026-12-26T08:13:56Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
       "title": "In Brasile almeno 14 persone sono morte nell’incendio di una casa di riposo",
-      "url": "https://www.ilpost.it/2026/12/26/incendio-casa-riposo-brasile-morti/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/26/incendio-casa-riposo-brasile-morti/?bitPosition=4",
       "excerpt": "In Brasile almeno 14 persone sono morte nell’incendio di una casa di riposo Almeno 14 persone sono morte e otto sono state ferite nell’incendio di una casa di riposo a Porto Belo, una cittadina di quasi 32mila abitanti sulla costa dello stato di Santa Catarina, nel sud del Brasile. I vigili del fuoco sono intervenuti p",
       "publishedAt": "2026-12-26T07:51:49Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Tre persone sono morte intossicate nell’incendio di una casa vicino a Cagliari",
-      "url": "https://www.ilpost.it/2026/12/26/tre-persone-morte-incendio-cagliari-papa-mamma-figlio/?bitPosition=4",
-      "excerpt": "Tre persone sono morte intossicate nell’incendio di una casa vicino a Cagliari Nella notte tra venerdì 25 e sabato 26 dicembre una coppia e il figlio di otto anni sono morti nell’incendio della loro casa a Maracalagonis, un comune della città metropolitana di Cagliari, in Sardegna. Secondo le prime ricostruzioni sono m",
-      "publishedAt": "2026-12-26T07:05:32Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Trump dice che deciderà nelle prossime settimane se attaccare Cuba",
-      "url": "https://www.ilpost.it/2026/12/24/trump-decisione-attacco-cuba/?homepagePosition=0.1&referrerPost=3766809",
-      "excerpt": "Dopo che da giorni sembrano intensificarsi preparativi militari statunitensi",
-      "publishedAt": "2026-12-24T19:06:14Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -63,34 +56,34 @@
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/26/cuba-preparazione-operazione-militare-stati-uniti/?homepagePosition=0",
+      "url": "https://www.ilpost.it/2026/12/26/migranti-ceuta-spagna-trafficanti/?homepagePosition=0",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/24/trump-decisione-attacco-cuba/?homepagePosition=0.1&referrerPost=3766809",
+      "url": "https://www.ilpost.it/2026/09/13/juan-vivas-ceuta-crisi-migranti/?homepagePosition=0.1&referrerPost=3762231",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/26/jonatan-bartoletti-scompiglio-morto-fantino-palio-siena/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/26/aeroporto-beirut-hezbollah/?bitPosition=1",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/26/attacco-boko-haram-soldati-ciad/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/26/jonatan-bartoletti-scompiglio-morto-fantino-palio-siena/?bitPosition=2",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/26/incendio-casa-riposo-brasile-morti/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/26/attacco-boko-haram-soldati-ciad/?bitPosition=3",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/26/tre-persone-morte-incendio-cagliari-papa-mamma-figlio/?bitPosition=4",
+      "url": "https://www.ilpost.it/2026/12/26/incendio-casa-riposo-brasile-morti/?bitPosition=4",
       "status": 200
     }
   ],
-  "message": "6 notizie recenti con data verificata; copertura parziale.",
+  "message": "5 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.ilpost.it/",
-  "durationSeconds": 3.52
+  "durationSeconds": 3.53
 }

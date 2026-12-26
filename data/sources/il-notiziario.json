@@ -4,12 +4,118 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-26T16:41:34.468926Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
+  "collectedAt": "2026-12-26T22:28:21.246617Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://www.ilnotiziario.net/feed/",
+  "items": [
+    {
+      "title": "Senago, 59enne con metanfetamine e cocaina denunciato per spaccio",
+      "url": "https://www.ilnotiziario.net/senago-59enne-con-metanfetamine-e-cocaina-denunciato-per-spaccio/",
+      "excerpt": "Senago, 59enne con metanfetamine e cocaina denunciato per spaccio. Un intervento tempestivo della Polizia Locale nel Parco Groane...",
+      "publishedAt": "2026-12-26T12:11:52Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il Natale di fuoco che le Groane non dimenticano: 25 dicembre 1944, l’incubo di “Pippo” sulla polveriera",
+      "url": "https://www.ilnotiziario.net/il-natale-di-fuoco-che-le-groane-non-dimenticano-25-dicembre-1944-lincubo-di-pippo-sulla-polveriera/",
+      "excerpt": "Il Natale sotto le bombe del 1944: quando “Pippo” prese di mira la Polveriera delle Groane Tra i sentieri silenziosi...",
+      "publishedAt": "2026-12-26T09:04:32Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Lainate: Controlli alla vigilia, trovato con droga in auto",
+      "url": "https://www.ilnotiziario.net/lainate-controlli-alla-vigilia-trovato-con-droga-in-auto/",
+      "excerpt": "Durante un ordinario servizio di pattugliamento e presidio del territorio, effettuato la vigilia di Natale, gli agenti della...",
+      "publishedAt": "2026-12-26T08:50:27Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rho, Santo Stefano sui pattini e domenica c’è “Frozen”",
+      "url": "https://www.ilnotiziario.net/rho-santo-stefano-sui-pattini-e-domenica-ce-frozen/",
+      "excerpt": "Continua la magia delle feste in piazza Visconti a Rho, dove la pista di pattinaggio sul ghiaccio allestita ormai da un mese è...",
+      "publishedAt": "2026-12-26T08:14:24Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Nel film di Natale, “Bentornati al Sud”, c’è anche Matteo Maiolani, di Cogliate",
+      "url": "https://www.ilnotiziario.net/nel-film-di-natale-bentornati-al-sud-ce-anche-matteo-maiolani-di-cogliate/",
+      "excerpt": "Nel cast di uno dei film più attesi di Natale, “Bentornati al Sud”, c’è Matteo Maiolani, attore di Cogliate. Un...",
+      "publishedAt": "2026-12-26T07:37:24Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Alla guida ubriaco e con patente revocata, fermato e denunciato a Senago",
+      "url": "https://www.ilnotiziario.net/alla-guida-ubriaco-e-con-patente-revocata-fermato-e-denunciato-a-senago/",
+      "excerpt": "Ubriaco alla guida e con patente revocata , fermato e denunciato dalla Polizia locale di Senago. I controlli della Polizia Locale...",
+      "publishedAt": "2026-12-26T07:00:06Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Malpensa, furti tra i passeggeri al Terminal 1: due arresti",
+      "url": "https://www.ilnotiziario.net/malpensa-furti-tra-i-passeggeri-al-terminal-1-due-arresti/",
+      "excerpt": "Malpensa, furti tra i passeggeri al Terminal 1: due arresti Due distinti episodi di furto all’aeroporto di Milano Malpensa...",
+      "publishedAt": "2026-12-25T18:07:43Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rho: Natale di follia, esce di casa e spacca un’auto",
+      "url": "https://www.ilnotiziario.net/rho-natale-di-follia-esce-di-casa-e-spacca-unauto/",
+      "excerpt": "Invece di mettersi a tavola per il pranzo di Natale, scende in strada e spacca una macchina in sosta. È successo alle 12.30 di...",
+      "publishedAt": "2026-12-25T16:54:07Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Arese, truffe con telefonate da finti carabinieri e impiegati comunali",
+      "url": "https://www.ilnotiziario.net/arese-truffe-con-telefonate-da-finti-carabinieri-e-impiegati-comunali/",
+      "excerpt": "Arese, truffe con telefonate da finti carabinieri e impiegati comunali. SMS a rischio truffa. Sì, in questi giorni telefonate con...",
+      "publishedAt": "2026-12-25T11:58:03Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rho, ancora vandalismi in centro: incendiati diversi cassonetti",
+      "url": "https://www.ilnotiziario.net/rho-ancora-vandalismi-in-centro-incendiati-diversi-cassonetti/",
+      "excerpt": "Rho, ancora vandalismi in centro: incendiati diversi cassonetti. Dopo i danneggiamenti del fine settimana ai danni di ristoranti...",
+      "publishedAt": "2026-12-25T09:57:35Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dramma la notte di Natale a Paderno: giovane muore sotto al treno a Palazzolo",
+      "url": "https://www.ilnotiziario.net/dramma-notte-natale-paderno-muore-treno-palazzolo/",
+      "excerpt": "Dramma la notte di Natale a Paderno Dugnano. Una donna è morta investita da un treno nel tratto di ferrovia poco prima del...",
+      "publishedAt": "2026-12-25T00:32:48Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Garbagnate, incendio sul tetto di una villetta: vigili del fuoco al lavoro",
+      "url": "https://www.ilnotiziario.net/garbagnate-incendio-sul-tetto-di-una-villetta-vigili-del-fuoco-al-lavoro/",
+      "excerpt": "A Garbagnate un incendio sul tetto di una villetta ha creato apprensione nel pomeriggio con i vigili del fuoco subito...",
+      "publishedAt": "2026-12-24T17:16:16Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Milano, paura per un incendio in un palazzo, evacuati i residenti",
+      "url": "https://www.ilnotiziario.net/milano-paura-per-un-incendio-in-un-palazzo-evacuati-i-residenti/",
+      "excerpt": "Milano, paura per un incendio in un palazzo, evacuati i residenti Un incendio è divampato nella mattinata di oggi, intorno alle...",
+      "publishedAt": "2026-12-24T07:24:58Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Regalo di Natale: ecco i nuovi T-Red; Rho, furti e vandalismi nei negozi in centro – ANTEPRIMA",
+      "url": "https://www.ilnotiziario.net/regalo-di-natale-ecco-i-nuovi-t-red-rho-furti-e-vandalismi-nei-negozi-in-centro-anteprima/",
+      "excerpt": "IL NOTIZIARIO È IN EDICOLA E ONLINE! Torna in edicola e online il nuovo numero del nostro settimanale con fatti, notizie di...",
+      "publishedAt": "2026-12-24T06:37:03Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Milano, notte di rapine e violenze, due arresti e quattro fermi",
+      "url": "https://www.ilnotiziario.net/milano-notte-di-rapine-e-violenze-due-arresti-e-quattro-fermi/",
+      "excerpt": "Milano, notte di rapine e violenze, due arresti e quattro fermi Una notte segnata da due rapine e da una presunta ritorsione tra...",
+      "publishedAt": "2026-12-23T13:47:28Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
   "attempts": [
     {
       "url": "https://www.ilnotiziario.net/robots.txt",
@@ -17,11 +123,9 @@
     },
     {
       "url": "https://www.ilnotiziario.net/feed/",
-      "status": 403
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://www.ilnotiziario.net/feed/",
-  "durationSeconds": 0.63
+  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+  "durationSeconds": 1.56
 }

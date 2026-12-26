@@ -4,12 +4,20 @@
   "sourceId": "emergency",
   "originUrl": "https://www.emergency.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-26T16:41:23.638328Z",
-  "status": "no_feed",
-  "diagnosticCode": "parsing_error",
-  "method": "crawl4ai",
+  "collectedAt": "2026-12-26T22:28:08.744104Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "trafilatura",
   "feedUrl": null,
-  "items": [],
+  "items": [
+    {
+      "title": "Anche durante la guerra, garantire cure di base è possibile.",
+      "url": "https://www.emergency.it/blog/articoli/anche-durante-la-guerra-garantire-cure-di-base-e-possibile/",
+      "excerpt": "Anche durante la guerra, garantire cure di base è possibile. Un articolo pubblicato su “The Lancet Primary Care”, una delle più autorevoli riviste scientifiche internazionali in ambito medico-sanitario, analizza il modello di assistenza sanitaria di base che sviluppiamo in Ucraina. Ho incontrato molte persone che erano",
+      "publishedAt": "2026-12-16T10:45:15Z",
+      "dateEvidence": "jsonld:datePublished"
+    }
+  ],
   "attempts": [
     {
       "url": "https://www.emergency.it/robots.txt",
@@ -21,7 +29,7 @@
     },
     {
       "url": "https://www.emergency.it/blog/articoli/anche-durante-la-guerra-garantire-cure-di-base-e-possibile/",
-      "status": 415
+      "status": 200
     },
     {
       "url": "https://www.emergency.it/panettone/",
@@ -29,54 +37,50 @@
     },
     {
       "url": "https://www.emergency.it/natale/",
-      "status": 415
+      "status": 200
     },
     {
       "url": "https://www.emergency.it/io-obietto/",
-      "status": 415
+      "status": 200
     },
     {
       "url": "https://www.emergency.it/tessera/",
-      "status": 415
+      "status": 200
     },
     {
       "url": "https://www.emergency.it/blog/dai-progetti/kurdistan-iracheno-il-programma-di-formazione-dei-tecnici-ortopedici-etiopi/",
-      "status": 415
+      "status": 200
     }
   ],
-  "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
+  "message": "1 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.emergency.it/panettone/",
       "title": "“Un Panettone Fatto per Bene”",
       "h1": "Il \"Panettone Fatto per Bene\"",
       "dates": []
-    }
-  ],
-  "candidateCount": 0,
-  "datedCount": 0,
-  "listingUrl": "https://www.emergency.it/",
-  "durationSeconds": 3.9,
-  "attemptErrors": [
-    {
-      "url": "https://www.emergency.it/blog/articoli/anche-durante-la-guerra-garantire-cure-di-base-e-possibile/",
-      "code": "http_error"
     },
     {
       "url": "https://www.emergency.it/natale/",
-      "code": "http_error"
+      "title": "Negozi di Natale di EMERGENCY",
+      "h1": "Negozi di Natale di EMERGENCY",
+      "dates": []
     },
     {
       "url": "https://www.emergency.it/io-obietto/",
-      "code": "http_error"
+      "title": "“io obietto”: firma la LIP per il diritto all’obiezione di coscienza alla guerra",
+      "h1": null,
+      "dates": []
     },
     {
       "url": "https://www.emergency.it/tessera/",
-      "code": "http_error"
-    },
-    {
-      "url": "https://www.emergency.it/blog/dai-progetti/kurdistan-iracheno-il-programma-di-formazione-dei-tecnici-ortopedici-etiopi/",
-      "code": "http_error"
+      "title": "Fai la Tessera di EMERGENCY",
+      "h1": "Tessera di EMERGENCY",
+      "dates": []
     }
-  ]
+  ],
+  "candidateCount": 10,
+  "datedCount": 2,
+  "listingUrl": "https://www.emergency.it/",
+  "durationSeconds": 7.45
 }

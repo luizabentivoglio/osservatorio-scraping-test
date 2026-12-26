@@ -4,7 +4,7 @@
   "sourceId": "quirinale",
   "originUrl": "https://www.quirinale.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-26T16:41:55.697820Z",
+  "collectedAt": "2026-12-26T22:28:40.219541Z",
   "status": "blocked",
   "diagnosticCode": "access_restricted",
   "method": "html",
@@ -13,11 +13,140 @@
   "attempts": [
     {
       "url": "https://www.quirinale.it/robots.txt",
-      "status": 403
+      "status": 404
+    },
+    {
+      "url": "https://www.quirinale.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/auguri-mattarella-militari-italiani-impegnati-missioni-operazioni-italia-estero-2",
+      "status": 200
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-cerimonia-per-scambio-auguri-fine-anno-rappresentanti-istituzioni-forze-politiche-societa-civile-2",
+      "status": 200
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/quirinale-presepe-napoletano-albero-provincia-belluno",
+      "status": 200
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-concerto-natale-senato",
+      "status": 200
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/doni-natale-presidente-mattarella-incontra-bambini-case-famiglia",
+      "status": 200
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/nostra-repubblica-compie-ottant-anni-1",
+      "status": 200
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/auguri-mattarella-militari-italiani-impegnati-missioni-operazioni-italia-estero-2",
+      "status": 200
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-cerimonia-per-scambio-auguri-fine-anno-rappresentanti-istituzioni-forze-politiche-societa-civile-2",
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://www.quirinale.it/robots.txt",
-  "durationSeconds": 0.17
+  "message": "Browser HTTP 403",
+  "candidateSamples": [
+    {
+      "url": "https://www.quirinale.it/it/notizie/auguri-mattarella-militari-italiani-impegnati-missioni-operazioni-italia-estero-2",
+      "title": "Gli auguri di Mattarella ai militari italiani impegnati in missioni e operazioni in Italia e all'estero Il Presidente della Repubblica, Sergio Mattarella, ha rivolto i tradizionali auguri per le prossime festività a tutti i militari italiani impegnati in missioni e operazioni sul territorio nazional",
+      "h1": "Gli auguri di Mattarella ai militari italiani impegnati in missioni e operazioni in Italia e all'estero",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "date-label"
+          ],
+          "text": "Roma, 22/12/2026 (II mandato)",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-cerimonia-per-scambio-auguri-fine-anno-rappresentanti-istituzioni-forze-politiche-societa-civile-2",
+      "title": "Il Presidente Sergio Mattarella rivolge il suo indirizzo di saluto in occasione della cerimonia per lo scambio degli auguri di fine anno con i rappresentanti delle istituzioni, delle forze politiche e della società civile",
+      "h1": "Il Presidente Mattarella alla cerimonia per lo scambio di auguri di fine anno con i rappresentanti delle Istituzioni, delle forze politiche e della so",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "date-label"
+          ],
+          "text": "Palazzo del Quirinale, 21/12/2026 (II mandato)",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/quirinale-presepe-napoletano-albero-provincia-belluno",
+      "title": "Il Presepe ispirato alla grande tradizione artistica napoletana del '700",
+      "h1": "Al Quirinale il Presepe napoletano e l'Albero dalla provincia di Belluno",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "date-label"
+          ],
+          "text": "Roma, 22/12/2026 (II mandato)",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/presidente-mattarella-concerto-natale-senato",
+      "title": "Roma - Il Presidente Sergio Mattarella in occasione del Concerto di Natale, eseguito dall’Orchestra “Luigi Cherubini”, dirige e racconta “Prova d’Orchestra” il M° Riccardo Muti, oggi 20 dicembre 2026.",
+      "h1": "Il Presidente Mattarella al Concerto di Natale al Senato",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "date-label"
+          ],
+          "text": "Roma, 20/12/2026 (II mandato)",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/doni-natale-presidente-mattarella-incontra-bambini-case-famiglia",
+      "title": "Il Presidente Sergio Mattarella nel corso dell'incontro, in occasione delle festività natalizie, con i bambini delle Case Famiglia",
+      "h1": "\"Doni di Natale\", il Presidente Mattarella incontra i bambini delle case famiglia",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "date-label"
+          ],
+          "text": "Palazzo del Quirinale, 16/12/2026 (II mandato)",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.quirinale.it/it/notizie/nostra-repubblica-compie-ottant-anni-1",
+      "title": "I Volti della Repubblica",
+      "h1": "La nostra Repubblica compie Ottant’anni",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "date-label"
+          ],
+          "text": "Roma, 24/05/2026 (II mandato)",
+          "datetime": null
+        }
+      ]
+    }
+  ],
+  "candidateCount": 11,
+  "datedCount": 0,
+  "listingUrl": "https://www.quirinale.it/",
+  "durationSeconds": 4.64
 }
