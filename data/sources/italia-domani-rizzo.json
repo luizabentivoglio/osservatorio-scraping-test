@@ -4,7 +4,7 @@
   "sourceId": "italia-domani-rizzo",
   "originUrl": "https://www.italiadomanirizzo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-26T22:28:23.624940Z",
+  "collectedAt": "2026-12-27T01:57:43.198960Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -15,13 +15,6 @@
       "url": "https://www.italiadomanirizzo.it/marco-rizzo-a-giulianova-italia-domani-in-campo-per-il-popol/",
       "excerpt": "A Giulianova Marco Rizzo denuncia il tradimento della sinistra neoliberista e chiarisce la linea di Italia Domani: fermare le armi e difendere gli italiani dai diktat esteri.",
       "publishedAt": "2026-12-16T00:00:00Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Marco Rizzo smaschera la narrazione dei media sulla tragedia in Serbia - Italia Domani",
-      "url": "https://www.italiadomanirizzo.it/marco-rizzo-smaschera-la-narrazione-dei-media-sulla-tragedia/",
-      "excerpt": "Il leader di Italia Domani Marco Rizzo contesta le insinuazioni della stampa sulle esplosioni nella fabbrica di armi serba e ricorda i precedenti sul caso Nord Stream.",
-      "publishedAt": "2026-12-13T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -67,7 +60,7 @@
       "status": 200
     }
   ],
-  "message": "2 notizie recenti con data verificata; copertura parziale.",
+  "message": "1 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.italiadomanirizzo.it/il-partito/",
@@ -188,5 +181,5 @@
   "candidateCount": 7,
   "datedCount": 3,
   "listingUrl": "https://www.italiadomanirizzo.it/",
-  "durationSeconds": 7.38
+  "durationSeconds": 7.59
 }

@@ -19,7 +19,7 @@
 | copernicus | error | html | 0 | invalid_url |
 | coraggio-italia | no_feed | crawl4ai | 0 | parsing_error |
 | corte-conti | no_feed | crawl4ai | 0 | parsing_error |
-| dc-rotondi | ok | rss | 2 | — |
+| dc-rotondi | error | html | 0 | timeout |
 | demos-media | ok | trafilatura | 0 | — |
 | demos-partito | ok | rss | 0 | — |
 | emergency | ok | trafilatura | 1 | — |
@@ -41,10 +41,10 @@
 | iss | error | html | 0 | connection_error |
 | istat | ok | rss | 10 | — |
 | istituto-bruno-leoni | ok | trafilatura | 5 | — |
-| italia-domani-rizzo | ok | trafilatura | 2 | — |
+| italia-domani-rizzo | ok | trafilatura | 1 | — |
 | italia-viva | blocked | html | 0 | access_restricted |
-| la-stampa | ok | rss | 38 | — |
-| legambiente | ok | trafilatura | 0 | — |
+| la-stampa | ok | rss | 40 | — |
+| legambiente | error | html | 0 | timeout |
 | libera | ok | html | 2 | — |
 | mef | ok | trafilatura | 1 | — |
 | msf | ok | trafilatura | 6 | — |
