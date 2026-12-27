@@ -4,7 +4,7 @@
   "sourceId": "piu-europa",
   "originUrl": "https://www.piueuropa.eu/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-27T09:28:41.438132Z",
+  "collectedAt": "2026-12-27T17:08:11.828476Z",
   "status": "blocked",
   "diagnosticCode": "access_restricted",
   "method": "html",
@@ -23,5 +23,5 @@
   "message": "HTTP 403: accesso limitato dalla fonte",
   "httpStatus": 403,
   "failedUrl": "https://www.piueuropa.eu/",
-  "durationSeconds": 0.67
+  "durationSeconds": 0.51
 }

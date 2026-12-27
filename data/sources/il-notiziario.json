@@ -4,12 +4,33 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-27T09:29:15.769213Z",
+  "collectedAt": "2026-12-27T17:08:48.248234Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "The Chosen, finale fra i Sassi di Matera. E con I Re Magi si torna alle origini",
+      "url": "https://www.ilnotiziario.net/the-chosen-finale-fra-i-sassi-di-matera-e-con-i-re-magi-si-torna-alle-origini/",
+      "excerpt": "di Stefano Di Maria È travolgente l’ultimo episodio della sesta stagione di THE CHOSEN. Dopo avere seguito per tanti episodi la...",
+      "publishedAt": "2026-12-27T15:24:01Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Gerenzano dice addio a Pier Aldo Grisetti, ex presidente della Gerenzanese",
+      "url": "https://www.ilnotiziario.net/gerenzano-dice-addio-a-pier-aldo-grisetti-ex-presidente-della-gerenzanese/",
+      "excerpt": "Gerenzano piange Pier Aldo Grisetti, imprenditore scomparso a 75 anni, il cui nome è legato non soltanto alla vita economica del...",
+      "publishedAt": "2026-12-27T14:42:36Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Appello dal canile di Limbiate: “Fa freddo, abbiamo bisogno di coperte”",
+      "url": "https://www.ilnotiziario.net/appello-dal-canile-di-limbiate-fa-freddo-abbiamo-bisogno-di-coperte/",
+      "excerpt": "Il freddo dell’inverno si fa sentire e dal rifugio “La Fenice” di Limbiate arriva un appello alla solidarietà....",
+      "publishedAt": "2026-12-27T14:27:54Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Bollate, quasi cento tonnellate di rifiuti abbandonati",
       "url": "https://www.ilnotiziario.net/bollate-quasi-cento-tonnellate-di-rifiuti-abbandonati/",
@@ -93,27 +114,6 @@
       "excerpt": "Invece di mettersi a tavola per il pranzo di Natale, scende in strada e spacca una macchina in sosta. È successo alle 12.30 di...",
       "publishedAt": "2026-12-25T16:54:07Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Arese, truffe con telefonate da finti carabinieri e impiegati comunali",
-      "url": "https://www.ilnotiziario.net/arese-truffe-con-telefonate-da-finti-carabinieri-e-impiegati-comunali/",
-      "excerpt": "Arese, truffe con telefonate da finti carabinieri e impiegati comunali. SMS a rischio truffa. Sì, in questi giorni telefonate con...",
-      "publishedAt": "2026-12-25T11:58:03Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Rho, ancora vandalismi in centro: incendiati diversi cassonetti",
-      "url": "https://www.ilnotiziario.net/rho-ancora-vandalismi-in-centro-incendiati-diversi-cassonetti/",
-      "excerpt": "Rho, ancora vandalismi in centro: incendiati diversi cassonetti. Dopo i danneggiamenti del fine settimana ai danni di ristoranti...",
-      "publishedAt": "2026-12-25T09:57:35Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Dramma la notte di Natale a Paderno: giovane muore sotto al treno a Palazzolo",
-      "url": "https://www.ilnotiziario.net/dramma-notte-natale-paderno-muore-treno-palazzolo/",
-      "excerpt": "Dramma la notte di Natale a Paderno Dugnano. Una donna è morta investita da un treno nel tratto di ferrovia poco prima del...",
-      "publishedAt": "2026-12-25T00:32:48Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.68
+  "durationSeconds": 1.93
 }

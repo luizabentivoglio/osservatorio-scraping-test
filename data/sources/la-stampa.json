@@ -4,16 +4,107 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-27T09:29:19.056784Z",
+  "collectedAt": "2026-12-27T17:08:51.541484Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
     {
-      "title": "Simone Inzaghi operato d’urgenza, la moglie: solo un’appendicite, tra 4 giorni torna in Arabia",
-      "url": "https://www.lastampa.it/sport/2026/12/27/news/simone_inzaghi_operato_d_urgenza_la_moglie_solo_un_appendicite_tra_4_giorni_torna_in_arabia-15837209/",
-      "excerpt": "Un intervento chirurgico d'urgenza, poi le rassicurazioni della famiglia",
+      "title": "Missili di Israele sul Libano: ucciso il capo di Stato maggiore di Hezbollah",
+      "url": "https://www.lastampa.it/esteri/2026/12/27/news/missili_di_israele_sul_libano_ucciso_il_capo_di_stato_maggiore_di_hezbollah-15837324/",
+      "excerpt": "Bilal Abu Issa è il terzo comandante eliminato dall’inizio della guerra. L’organizzazione: «Ci saranno conseguenze pericolose»",
+      "publishedAt": "2026-12-27T15:11:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La morte del fantino Jonatan Bartoletti è ancora un mistero: tutti gli aspetti da chiarire",
+      "url": "https://www.lastampa.it/cronaca/2026/12/27/news/morte_del_fantino_jonatan_bartoletti_mistero_indagini-15837322/",
+      "excerpt": "Dal Natale con la famiglia al decesso, in corso gli accertamenti della procura Pistoia che domani deciderà se fare o no l’autopsia",
+      "publishedAt": "2026-12-27T15:10:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Scialpinista e guida alpina muore travolto da una valanga in Alto Adige",
+      "url": "https://www.lastampa.it/cronaca/2026/12/27/news/scialpinista_e_guida_alpina_muore_travolto_da_una_valanga_in_alto_adige-15837310/",
+      "excerpt": "Markus Staffler (di Cremes) aveva 53 anni. Fatale un incidente durante un’escursione il giorno di Natale",
+      "publishedAt": "2026-12-27T14:53:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Attacco Usa a Cuba: come potrebbe avvenire e quali sono i piani di Trump",
+      "url": "https://www.lastampa.it/esteri/2026/12/27/news/attacco_usa_a_cuba_come_potrebbe_avvenire_e_quali_sono_i_piani_di_trump-15837286/",
+      "excerpt": "Le ipotesi vanno da un intervento congiunto di forze aeree, navali e terrestri, a una strategia finalizzata a ottenere concessioni economiche e politiche",
+      "publishedAt": "2026-12-27T13:24:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La figlia di Kim Jong Un scia con un lungo cappotto di pelle tra gli applausi dei gerarchi",
+      "url": "https://www.lastampa.it/esteri/2026/12/27/video/la_figlia_di_kim_jong_un_scia_con_un_lungo_cappotto_di_pelle_tra_gli_applausi_dei_gerarchi-15837277/",
+      "excerpt": "Un lungo cappotto di pelle con inserti in pelliccia al posto della tradizionale tuta da sci. Ju Ae, la figlia adolescente di Kim Jong Un, scende lungo la pista e si ferma davanti ai genitori, tra i sorrisi del padre e gli applausi degli alti funzionari del regime. Le immagini, diffuse dalla televisione di Stato nordcor",
+      "publishedAt": "2026-12-27T12:52:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cremona, lite tra giovani in piazza: accoltellato ragazzo di 23 anni, non è in pericolo di vita",
+      "url": "https://www.lastampa.it/cronaca/2026/12/27/news/cremona_lite_tra_giovani_in_piazza_accoltellato_ragazzo_di_23_anni_e_gravissimo-15837274/",
+      "excerpt": "La droga è un possibile movente. Uno dei due aggressori è già stato arrestato",
+      "publishedAt": "2026-12-27T12:15:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Morto a 29 anni al fronte l’ostacolista ucraino Viktor Solianov: “Ha sacrificato la sua vita”",
+      "url": "https://www.lastampa.it/esteri/2026/12/27/news/morto_a_29_anni_al_fronte_l_ostacolista_ucraino_viktor_solianov_ha_sacrificato_la_sua_vita-15837264/",
+      "excerpt": "La Federazione di atletica leggera: «Eterno rispetto al nostro eroe per il coraggio e la dedizione dimostrati nella lotta per il Paese»",
+      "publishedAt": "2026-12-27T11:30:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Da Torino sul Sicilia Express con meno di 30 euro: il treno per Palermo e Catania sfida il caro voli",
+      "url": "https://www.lastampa.it/torino/2026/12/27/news/sicilia-express-torino-palermo-catania-prezzi-capodanno-15837262/",
+      "excerpt": "Partito da Porta Nuova il secondo e ultimo convoglio dell’anno: oltre 24 ore di viaggio col desiderio di riabbracciare le famiglie per i giorni di festa",
+      "publishedAt": "2026-12-27T11:20:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Piovono cristalli dal cielo: lo spettacolo a meno 40 gradi centigradi",
+      "url": "https://www.lastampa.it/esteri/2026/12/27/video/piovono_cristalli_dal_cielo_lo_spettacolo_a_meno_40_gradi_centigradi-15837257/",
+      "excerpt": "Un lancio d’acqua calda disegna nell’aria una nube illuminata dal sole: è l’attrazione che richiama i turisti ad Arctic Village, nel territorio di Mohe, nell’estremo nord della Cina, dove in inverno le temperature possono scendere sotto i − 40 gradi centigradi. Il fenomeno nasce dalla combinazione tra evaporazione e ra",
+      "publishedAt": "2026-12-27T10:38:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Corsa all’oro in Sardegna, dopo trent’anni torna l’incubo trivelle a Osilo",
+      "url": "https://www.lastampa.it/economia/2026/12/27/news/corsa_all_oro_in_sardegna_dopo_trent_anni_torna_l_incubo_trivelle_a_osilo-15837255/",
+      "excerpt": "Il nuovo progetto di ricerca mineraria a Osilo interessa oltre 3mila ettari di territorio",
+      "publishedAt": "2026-12-27T10:26:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Anche Bannon e i Maga frenano Trump su Cuba: “La nostra base ne ha abbastanza di guerre”",
+      "url": "https://www.lastampa.it/esteri/2026/12/27/news/anche_bannon_e_i_maga_frenano_trump_su_cuba_la_nostra_base_ne_ha_abbastanza_di_guerre-15837252/",
+      "excerpt": "Il senatore repubblicano della Louisiana Bill Cassidy: «Un attacco preventivo dovrebbe essere approvato dal Congresso, a meno che non esista una minaccia imminente per gli Stati Uniti»",
+      "publishedAt": "2026-12-27T10:15:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "I cannoni della neve artificiale presentano il conto: 100 mila euro a stagione per ogni pista da sci",
+      "url": "https://www.lastampa.it/torino/2026/12/27/news/bardonecchia_sestriere_sauze_costo_cannoni_neve_artificiale_acqua_bacini_artificiali-15837228/",
+      "excerpt": "La Vialattea ha investito oltre 20 milioni per rinnovare e potenziare gli impianti",
+      "publishedAt": "2026-12-27T09:12:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Taiwan, il treno deraglia vicino alla stazione: il video girato dall'interno della carrozza",
+      "url": "https://www.lastampa.it/esteri/2026/12/27/video/taiwan_il_treno_deraglia_vicino_alla_stazione_il_video_girato_dallinterno_della_carrozza-15837217/",
+      "excerpt": "La carrozza sobbalza violentemente e l’inquadratura oscilla mentre un passeggero continua a filmare dall’interno del treno. Le immagini mostrano i momenti del deragliamento dell’espresso Tze-Chiang 132, nei pressi della stazione di Liuying, a Tainan, nel sud di Taiwan. Il carrello della nona carrozza è uscito dai binar",
+      "publishedAt": "2026-12-27T08:52:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Saldi invernali 2027, quando iniziano? Ecco date, durata e regole per evitare brutte sorprese",
+      "url": "https://www.lastampa.it/economia/2026/12/27/news/saldi_invernali_2027_quando_iniziano_ecco_date_durata_e_regole_per_evitare_brutte_sorprese-15837207/",
+      "excerpt": "In gran parte delle regioni italiane le vendite promozionali sono previste dal 5 gennaio. Fanno però eccezione alcune regioni",
       "publishedAt": "2026-12-27T08:20:00Z",
       "dateEvidence": "feed:published"
     },
@@ -46,23 +137,16 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Manovra, come cambia la busta paga: tutte le novità da gennaio",
-      "url": "https://www.lastampa.it/economia/2026/12/27/news/manovra_come_cambia_busta_paga_novita_gennaio-15837009/",
-      "excerpt": "Dal 2027 scattano le norme fiscali per il ceto medio e i giovani, novità anche per gli autonomi",
-      "publishedAt": "2026-12-27T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La tregua usata per logorare: così Mosca misura la tolleranza della Nato",
-      "url": "https://www.lastampa.it/esteri/2026/12/27/news/la_tregua_usata_per_logorare_mosca_non_cerca_la_de-escalation_e_misura_la_tolleranza_della_nato-15837061/",
-      "excerpt": "Dall’Ucraina al Mar Baltico: il Cremlino punta sull’intimidazione",
-      "publishedAt": "2026-12-27T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Armi all’Ucraina: solo un italiano su tre è a favore. Le intenzioni di voto per le politiche",
       "url": "https://www.lastampa.it/politica/2026/12/27/news/un_italiano_su_due_si_dichiara_contrario_all_invio_di_armi_all_ucraina-15836939/",
       "excerpt": "Nelle intenzioni di voto il Campo largo avanti di un punto percentuale. Ma gli elettori del centrosinistra preoccupati dai contrasti tra i partiti",
+      "publishedAt": "2026-12-27T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Manovra, come cambia la busta paga: tutte le novità da gennaio",
+      "url": "https://www.lastampa.it/economia/2026/12/27/news/manovra_come_cambia_busta_paga_novita_gennaio-15837009/",
+      "excerpt": "Dal 2027 scattano le norme fiscali per il ceto medio e i giovani, novità anche per gli autonomi",
       "publishedAt": "2026-12-27T03:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -88,23 +172,16 @@
       "dateEvidence": "feed:published"
     },
     {
+      "title": "Eleonora Palmieri, sopravvissuta a Crans Montana: “Ogni giorno combatto le cicatrici, mi manca il sole”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/27/news/eleonora_sopravvissuta_a_crans_ogni_giorno_combatto_le_cicatrici_oggi_cerco_solo_normalita-15837017/",
+      "excerpt": "La veterinaria di Rimini ferita nel rogo di un anno fa: «Non so se riprenderò la manualità di prima, voglio solo normalità. A Capodanno una cena tra amici»",
+      "publishedAt": "2026-12-27T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
       "title": "Gli incoscienti della montagna, tra escursioni proibite e passeggiate sul ghiaccio",
       "url": "https://www.lastampa.it/cronaca/2026/12/27/news/gli_incoscienti_della_montagna_tra_escursioni_proibite_e_passeggiate_sul_ghiaccio-15836969/",
       "excerpt": "Allarme in Alto Adige: ignorati i cartelli di pericolo valanghe. A St. Moritz dieci italiani salvati dopo essere caduti nel lago vietato",
-      "publishedAt": "2026-12-27T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Eleonora Palmieri, sopravvissuta a Crans Montana: “Ogni giorno combatto le cicatrici, cerco solo normalità”",
-      "url": "https://www.lastampa.it/cronaca/2026/12/27/news/eleonora_sopravvissuta_a_crans_ogni_giorno_combatto_le_cicatrici_oggi_cerco_solo_normalita-15837017/",
-      "excerpt": "La veterinaria di Rimini ferita nel rogo di un anno fa: «Non so se riprenderò la manualità di prima, mi manca il sole. A Capodanno una cena tra amici»",
-      "publishedAt": "2026-12-27T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Gabrielli: “Impedire le primarie ai piccoli è un errore. Senza il centro è impossibile vincere”",
-      "url": "https://www.lastampa.it/politica/2026/12/27/news/gabrielli_impedire_le_primarie_ai_piccoli_e_un_errore_senza_il_centro_e_impossibile_vincere-15837000/",
-      "excerpt": "L’ex prefetto: «Bisognerebbe inserire il doppio turno ai gazebo per aprire la platea alla società civile»",
       "publishedAt": "2026-12-27T03:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -146,7 +223,7 @@
     {
       "title": "Politiche, Scajola frena il nipote Marco: “Forza Italia punterà su una donna”",
       "url": "https://www.lastampa.it/imperia-sanremo/2026/12/27/news/politiche_scajola_frena_il_nipote_marco_forza_italia_puntera_su_una_donna-15836909/",
-      "excerpt": "La rivelazione a margine della festa di Natale: in pole position ci sarebbe la figlia Lucia",
+      "excerpt": "La rivelazione a margine della festa di Natale: in pole position ci sarebbe la figlia del presidente della Provincia, Lucia",
       "publishedAt": "2026-12-27T03:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -165,23 +242,16 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Un drone abbattuto nel territorio della Polonia. Tusk: probabilmente è russo",
+      "title": "Putin: “Pronti a ripristinare relazioni con l’Europa. Mi fido di Trump”. Almeno 13 morti in Ucraina",
       "url": "https://www.lastampa.it/esteri/2026/12/27/diretta/guerra_russia_ucraina_news_oggi-15837118/",
-      "excerpt": "Ancora missili russi dopo la tregua Natale. Zelensky: «Mosca prepara un attacco massiccio». La Moldavia: sconfinamenti di due droni nel nostro spazio aereo",
+      "excerpt": "Polonia: «Revocato l’allarme aereo al confine ucraino»",
       "publishedAt": "2026-12-26T23:18:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Dalla piazza al carcere: così in Russia il regime zittisce gli oppositori",
-      "url": "https://www.lastampa.it/specchio/rubriche/il-reportage/2026/12/27/news/dalla_piazza_al_carcere_cosi_il_regime_zittisce_gli_oppositori-15835962/",
-      "excerpt": "Nei primi 10 mesi del 2026 nelle prigioni russe sono morti 16 detenuti politici",
-      "publishedAt": "2026-12-26T23:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Pianeti lenti e di traverso. Ma il 2027 è tutto nostro: sfidiamoli, vinceremo",
-      "url": "https://www.lastampa.it/specchio/temi/2026/12/27/news/pianeti_lenti_e_di_traverso_ma_il_2027_e_tutto_nostro_sfidiamoli_vinceremo-15836010/",
-      "excerpt": "Cambiamenti, svolte, crescita, maturazione, ampliamento di vedute. Siamo abituati a questi termini, quando leggiamo previsioni astrologiche. E ci rassereniamo, addirittura ...",
+      "title": "Marina Spadafora: “Mia suocera era Audrey Hepburn e non avevo visto neanche un suo film”",
+      "url": "https://www.lastampa.it/specchio/rubriche/a-tu-per-tu/2026/12/27/news/mia_suocera_era_audrey_hepburn_e_non_avevo_visto_neanche_un_suo_film-15835944/",
+      "excerpt": "La stilista: “Sono nata a Bolzano, in mezzo alla natura. Poi sono andata a LA e lì ho conosciuto Sean, il figlio di Hepburn e Mel Ferrer”",
       "publishedAt": "2026-12-26T23:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -193,23 +263,16 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Il sequestro di Paul Getty III e il riscatto miliardario mai più recuperato",
-      "url": "https://www.lastampa.it/specchio/rubriche/i-grandi-gialli/2026/12/27/news/il_sequestro_di_paul_getty_e_il_riscatto_miliardario_mai_piu_recuperato-15835951/",
-      "excerpt": "Nel 1973 la ’ndrangheta rapì e torturò il giovane rampollo",
+      "title": "Swinging, again: piccole storie d’amore degli italiani a Londra",
+      "url": "https://www.lastampa.it/specchio/rubriche/societa/2026/12/27/news/swinging_again_piccole_storie_d_amore_degli_italiani_a_londra-15835901/",
+      "excerpt": "Con 600mila nostri conterranei, Londra resta “la quinta più grande città italiana al mondo”",
       "publishedAt": "2026-12-26T23:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Ormai derubrichiamo il progetto matrimoniale a un post di Instagram",
-      "url": "https://www.lastampa.it/specchio/rubriche/amore-moderno/2026/12/27/news/l_amore_moderno-15835934/",
-      "excerpt": "Buongiorno Maria,finalmente ho deciso di scriverle,dopo tante volte che ho pensato di farlo. Penso che scrivere sia anche un modo per oggettivare il proprio problema e renderlo meno ...",
-      "publishedAt": "2026-12-26T23:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Decreto armi a Kiev, Salvini tratta il sì e stavolta non diserta",
-      "url": "https://www.lastampa.it/politica/2026/12/27/news/decreto_armi_a_kiev_salvini_tratta_il_si_e_stavolta_sara_in_cdm-15837033/",
-      "excerpt": "Il leghista sarà in Consiglio dei ministri per l’ok, non come nel 2025. FI chiede garanzie. E Meloni studia la trappola per Pd e M5S",
+      "title": "I presagi di Kepler e le costellazioni al servizio dei potenti di turno",
+      "url": "https://www.lastampa.it/specchio/temi/2026/12/27/news/i_presagi_di_kepler_e_le_costellazioni_al_servizio_dei_potenti_di_turno-15835990/",
+      "excerpt": "Johannes Kepler è stato un astronomo, astrologo, matematico, cosmologo, e teologo luterano tedesco: scoprì le leggi che regolano i movimenti dei pianeti",
       "publishedAt": "2026-12-26T23:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -221,73 +284,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Swinging, again: piccole storie d’amore degli italiani a Londra",
-      "url": "https://www.lastampa.it/specchio/rubriche/societa/2026/12/27/news/swinging_again_piccole_storie_d_amore_degli_italiani_a_londra-15835901/",
-      "excerpt": "Con 600mila nostri conterranei, Londra resta “la quinta più grande città italiana al mondo”",
+      "title": "Pianeti lenti e di traverso. Ma il 2027 è tutto nostro: sfidiamoli, vinceremo",
+      "url": "https://www.lastampa.it/specchio/temi/2026/12/27/news/pianeti_lenti_e_di_traverso_ma_il_2027_e_tutto_nostro_sfidiamoli_vinceremo-15836010/",
+      "excerpt": "Cambiamenti, svolte, crescita, maturazione, ampliamento di vedute. Siamo abituati a questi termini, quando leggiamo previsioni astrologiche. E ci rassereniamo, addirittura ...",
       "publishedAt": "2026-12-26T23:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Marina Spadafora: “Mia suocera era Audrey Hepburn e non avevo visto neanche un suo film”",
-      "url": "https://www.lastampa.it/specchio/rubriche/a-tu-per-tu/2026/12/27/news/mia_suocera_era_audrey_hepburn_e_non_avevo_visto_neanche_un_suo_film-15835944/",
-      "excerpt": "La stilista: “Sono nata a Bolzano, in mezzo alla natura. Poi sono andata a LA e lì ho conosciuto Sean, il figlio di Hepburn e Mel Ferrer”",
-      "publishedAt": "2026-12-26T23:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Teniamoci stretta la realtà, non durerà per sempre",
-      "url": "https://www.lastampa.it/specchio/rubriche/fuori-strada/2026/12/27/news/teniamoci_stretta_la_realta_non_durera_per_sempre-15835969/",
-      "excerpt": "Mai sottovalutare i tesori che si possono incontrare scavando dove non guarda nessuno",
-      "publishedAt": "2026-12-26T23:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Gabriele Finaldi: “Chi entra alla National Gallery ci resta almeno 2 ore”",
-      "url": "https://www.lastampa.it/specchio/rubriche/domenica-con/2026/12/27/news/chi_entra_alla_national_gallery_ci_resta_almeno_2_ore-15835879/",
-      "excerpt": "Il direttore della National Gallery di Londra: “Negli ultimi due decenni i quadri sono diventati occasioni per un selfie: non abbiamo La Gioconda, ma I girasoli di Van Gogh”",
-      "publishedAt": "2026-12-26T23:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Una luce da Nobel ridarà la vista a chi non vede",
-      "url": "https://www.lastampa.it/specchio/rubriche/scienza-e-salute/2026/12/27/news/una_luce_da_nobel_ridara_la_vista_a_chi_non_vede-15835979/",
-      "excerpt": "Parlano Deisseroth, Hegemann e Nagel, i tre pionieri dell’optogenetica",
-      "publishedAt": "2026-12-26T23:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Sulla luna coi maccheroni al formaggio",
-      "url": "https://www.lastampa.it/specchio/rubriche/parlare-a-tavola/2026/12/27/news/sulla_luna_coi_maccheroni_al_formaggio-15835882/",
-      "excerpt": "«Che fai tu, luna, in ciel? dimmi, che fai, Silenziosa luna?» (Canto notturno di un pastore errante dell’Asia di Giacomo Leopardi). La luna protagonista indiscussa di componimenti ...",
-      "publishedAt": "2026-12-26T23:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La grande meteora nei cieli del Piemonte, ecco le istruzioni per riconoscere i frammenti",
-      "url": "https://www.lastampa.it/scienza/2026/12/26/news/la_grande_meteora_nei_cieli_del_piemonte_ecco_le_istruzioni_per_riconoscere_i_frammenti-15837052/",
-      "excerpt": "Chiara Lamberti, responsabile della comunicazione della Rete “Prisma”: «La stima sul calcolo della massa finale varia tra i 100 e i 700 grammi con una velocità di 4 chilometri al secondo»",
-      "publishedAt": "2026-12-26T20:03:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Nel Vercellese è partita la caccia al meteorite di Natale",
-      "url": "https://www.lastampa.it/vercelli/2026/12/26/news/spazio_natale_meteorite_nasa-15836990/",
-      "excerpt": "La rete di sorveglianza Prisma chiede di fotografare e raccogliere i frammenti caduti la notte tra il 21 e il 22 dicembre: “Di importanza fondamentale per gli studi sul sistema solare”",
-      "publishedAt": "2026-12-26T19:13:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Sembra l'Antartide, ma siamo in Abruzzo: lo spettacolo a quasi 2.800 metri sul Monte Amaro",
-      "url": "https://www.lastampa.it/cronaca/2026/12/26/video/sembra_lantartide_ma_siamo_in_abruzzo_lo_spettacolo_a_quasi_2800_metri_sul_monte_amaro-15836796/",
-      "excerpt": "La croce di vetta completamente ricoperta di ghiaccio, le montagne innevate che emergono da un mare di nuvole e il cielo terso. È il panorama che si apre dalla cima del Monte Amaro, in Abruzzo, immortalato da Denis Pantalone e condiviso su Instagram a pochi giorni da Natale. Con i suoi 2.793 metri di altitudine, il Mon",
-      "publishedAt": "2026-12-26T14:23:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La collina \"precipita\" nella valle sottostante: la frana porta con sé alberi e vegetazione",
-      "url": "https://www.lastampa.it/esteri/2026/12/26/video/la_collina_precipita_nella_valle_sottostante_la_frana_porta_con_se_alberi_e_vegetazione-15836780/",
-      "excerpt": "Il fianco della collina cede e una massa di terra e vegetazione precipita a valle: due telecamere di videosorveglianza riprendono da angolazioni diverse la frana avvenuta il 25 dicembre a Mandeh, nella provincia indonesiana di Sumatra Occidentale. L’Agenzia nazionale indonesiana per la gestione dei disastri ha conferma",
-      "publishedAt": "2026-12-26T13:10:00Z",
       "dateEvidence": "feed:published"
     }
   ],
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.04
+  "durationSeconds": 0.94
 }
