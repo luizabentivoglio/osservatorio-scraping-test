@@ -4,30 +4,177 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-27T01:57:43.875362Z",
+  "collectedAt": "2026-12-27T09:29:19.056784Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
     {
-      "title": "Ancora missili russi dopo la tregua Natale. Zelensky: “Mosca prepara un attacco massiccio”",
+      "title": "Simone Inzaghi operato d’urgenza, la moglie: solo un’appendicite, tra 4 giorni torna in Arabia",
+      "url": "https://www.lastampa.it/sport/2026/12/27/news/simone_inzaghi_operato_d_urgenza_la_moglie_solo_un_appendicite_tra_4_giorni_torna_in_arabia-15837209/",
+      "excerpt": "Un intervento chirurgico d'urgenza, poi le rassicurazioni della famiglia",
+      "publishedAt": "2026-12-27T08:20:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Usa nella morsa del gelo, il Natale diventa un incubo: almeno 30 morti e migliaia di voli cancellati",
+      "url": "https://www.lastampa.it/esteri/2026/12/27/news/usa_nella_morsa_del_gelo_il_natale_diventa_un_incubo_almeno_30_morti_e_migliaia_di_voli_cancellati-15837188/",
+      "excerpt": "Quasi mezzo milione le persone senza elettricità, soprattutto nel Sud degli Stati Uniti. Secondo la Federal Aviation Administration (FAA), i piani di viaggio sono stati stravolti",
+      "publishedAt": "2026-12-27T07:25:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Da Digger a Supergirl e Desert Warrior: 10 dei più grandi flop cinematografici del 2026",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/27/news/da_digger_a_supergirl_e_desert_warrior_10_dei_piu_grandi_flop_cinematografici_del_2026-15837178/",
+      "excerpt": "Tra progetti d’autore incompresi, budget eccessivi e pubblico selettivo né i nomi da Oscar né le proprietà intellettuali consolidate sono bastati a evitare perdite milionarie",
+      "publishedAt": "2026-12-27T06:50:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La montagna fa il tutto esaurito: sold out sulle piste, ma il caldo record minaccia lo sci",
+      "url": "https://www.lastampa.it/torino/2026/12/27/news/sci_montagna_sold_out_sulle_piste_caldo_record_neve_artificiale-15837143/",
+      "excerpt": "Le 42 stazioni piemontesi propongono investimenti per 1,15 miliardi di euro, di cui 404 milioni nel Torinese. Secondo le proiezioni di Météo-France sotto i duemila metri in futuro anche la neve artificiale potrebbe non bastare",
+      "publishedAt": "2026-12-27T05:31:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Vietato usare i cani per chiedere l’elemosina: la stretta della Regione Piemonte contro lo sfruttamento",
+      "url": "https://www.lastampa.it/torino/2026/12/27/news/elemosina_cani_vietati_clochard_regione_disabato_sfruttamento-15837130/",
+      "excerpt": "La modifica alla legge del Piemonte distingue il racket dai clochard che vivono con il proprio cucciolo. Addio anche all’uso della catena",
+      "publishedAt": "2026-12-27T05:19:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Manovra, come cambia la busta paga: tutte le novità da gennaio",
+      "url": "https://www.lastampa.it/economia/2026/12/27/news/manovra_come_cambia_busta_paga_novita_gennaio-15837009/",
+      "excerpt": "Dal 2027 scattano le norme fiscali per il ceto medio e i giovani, novità anche per gli autonomi",
+      "publishedAt": "2026-12-27T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La tregua usata per logorare: così Mosca misura la tolleranza della Nato",
+      "url": "https://www.lastampa.it/esteri/2026/12/27/news/la_tregua_usata_per_logorare_mosca_non_cerca_la_de-escalation_e_misura_la_tolleranza_della_nato-15837061/",
+      "excerpt": "Dall’Ucraina al Mar Baltico: il Cremlino punta sull’intimidazione",
+      "publishedAt": "2026-12-27T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Armi all’Ucraina: solo un italiano su tre è a favore. Le intenzioni di voto per le politiche",
+      "url": "https://www.lastampa.it/politica/2026/12/27/news/un_italiano_su_due_si_dichiara_contrario_all_invio_di_armi_all_ucraina-15836939/",
+      "excerpt": "Nelle intenzioni di voto il Campo largo avanti di un punto percentuale. Ma gli elettori del centrosinistra preoccupati dai contrasti tra i partiti",
+      "publishedAt": "2026-12-27T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "John Grisham, il nuovo thriller nell’America ferita: “Trump guida una setta”",
+      "url": "https://www.lastampa.it/cultura/2026/12/27/news/john_grisham_il_nuovo_thriller_nell_america_ferita_trump_guida_una_setta-15837037/",
+      "excerpt": "Il grande scrittore da oltre 300 milioni di copie: «Devo tutto a mia madre che passava il tempo a leggerci libri»",
+      "publishedAt": "2026-12-27T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Da spietato a redentore, Clint Eastwood ha capovolto la maschera di Sergio Leone",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/27/news/da_spietato_a_redentore_clint_eastwood_ha_capovolto_la_maschera_di_sergio_leone-15836931/",
+      "excerpt": "L’attore ha fatto evolvere la figura dell’eroe incarnata nei western",
+      "publishedAt": "2026-12-27T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Le donne sparite dal cinema italiano: il disinteresse peggio della misoginia",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/27/news/le_donne_sparite_dal_cinema_italiano_il_disinteresse_peggio_della_misoginia-15836949/",
+      "excerpt": "Nei film di oggi sono ancelle narrative, esistono solo in relazione agli uomini",
+      "publishedAt": "2026-12-27T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Gli incoscienti della montagna, tra escursioni proibite e passeggiate sul ghiaccio",
+      "url": "https://www.lastampa.it/cronaca/2026/12/27/news/gli_incoscienti_della_montagna_tra_escursioni_proibite_e_passeggiate_sul_ghiaccio-15836969/",
+      "excerpt": "Allarme in Alto Adige: ignorati i cartelli di pericolo valanghe. A St. Moritz dieci italiani salvati dopo essere caduti nel lago vietato",
+      "publishedAt": "2026-12-27T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Eleonora Palmieri, sopravvissuta a Crans Montana: “Ogni giorno combatto le cicatrici, cerco solo normalità”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/27/news/eleonora_sopravvissuta_a_crans_ogni_giorno_combatto_le_cicatrici_oggi_cerco_solo_normalita-15837017/",
+      "excerpt": "La veterinaria di Rimini ferita nel rogo di un anno fa: «Non so se riprenderò la manualità di prima, mi manca il sole. A Capodanno una cena tra amici»",
+      "publishedAt": "2026-12-27T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Gabrielli: “Impedire le primarie ai piccoli è un errore. Senza il centro è impossibile vincere”",
+      "url": "https://www.lastampa.it/politica/2026/12/27/news/gabrielli_impedire_le_primarie_ai_piccoli_e_un_errore_senza_il_centro_e_impossibile_vincere-15837000/",
+      "excerpt": "L’ex prefetto: «Bisognerebbe inserire il doppio turno ai gazebo per aprire la platea alla società civile»",
+      "publishedAt": "2026-12-27T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Unicredit apre il cantiere per la governance: due tedeschi in cda, il rebus della presidenza",
+      "url": "https://www.lastampa.it/economia/2026/12/27/news/unicredit_apre_il_cantiere_per_la_governance_due_tedeschi_in_cda-15837013/",
+      "excerpt": "Pier Carlo Padoan lascerà ad aprile, sarà il garante dei soci per mantenere equilibrio nel rinnovamento",
+      "publishedAt": "2026-12-27T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "EssiLux cresce in America: compra New Look Vision e conquista 500 negozi",
+      "url": "https://www.lastampa.it/economia/2026/12/27/news/essilorluxottica_cresce_america_new_look_vision_500_negozi-15837024/",
+      "excerpt": "Il colosso italo-francese avanza in Usa e Canada con il gruppo dell’occhialeria. L’ad Milleri: valorizzeremo il gruppo con competenze, relazioni e la spinta dell’Ai",
+      "publishedAt": "2026-12-27T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Via al mercato, caccia a Endrick, Juve e Roma puntano su Dorgu",
+      "url": "https://www.lastampa.it/sport/2026/12/27/news/via_al_mercato_caccia_a_endrick_juve_e_roma_puntano_su_dorgu-15837085/",
+      "excerpt": "Domani via alla sessione invernale: big obbligate a rinforzarsi, tra esigenze tattiche e Fair Play",
+      "publishedAt": "2026-12-27T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Chi è André: lo voleva il Milan, a un passo dalla Juve, giocherà nel Napoli",
+      "url": "https://www.lastampa.it/plus/rubriche/il-mercato-non-si-ferma-mai/2026/12/27/news/tutto_su_andre_lo_voleva_il_milan_a_un_passo_dalla_juve_giochera_nel_napoli_tra_cause_e_minacce-15836988/",
+      "excerpt": "La tormentata storia del centrocampista brasiliano pronto ad approdare al Maradona dal Corinthians: finito nel mirino dei tifosi, il primo colpo per Allegri sarà lui, affare da oltre 10 milioni. Vicinissimo a Milan e Juve, la terza volta è quella buona per arrivare in Serie A",
+      "publishedAt": "2026-12-27T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Un difensore e un terzino destro: i nomi su cui punta il Toro",
+      "url": "https://www.lastampa.it/sport/2026/12/27/news/toro_mercato_ebosse_castagne-15837076/",
+      "excerpt": "I granata tra esuberi e urgenze: possibile investimento sul 18enne Zarrella. La rescissione di Rodriguez libera un posto: piace anche Nieling del Modena",
+      "publishedAt": "2026-12-27T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Politiche, Scajola frena il nipote Marco: “Forza Italia punterà su una donna”",
+      "url": "https://www.lastampa.it/imperia-sanremo/2026/12/27/news/politiche_scajola_frena_il_nipote_marco_forza_italia_puntera_su_una_donna-15836909/",
+      "excerpt": "La rivelazione a margine della festa di Natale: in pole position ci sarebbe la figlia Lucia",
+      "publishedAt": "2026-12-27T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cogne, referendum in fabbrica il 14 gennaio: che cosa sta succedendo",
+      "url": "https://www.lastampa.it/aosta/2026/12/27/news/cogne_referendum_il_14_gennaio_di_piu_non_potevamo_ottenere-15836982/",
+      "excerpt": "Sindacati e azienda hanno firmato l’ipotesi per il rinnovo del contratto integrativo dopo 15 tesissimi incontri. Le difficoltà maggiori della trattativa hanno riguardato gli straordinari: dai manager aperture quasi nulle",
+      "publishedAt": "2026-12-27T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dating app, la promessa dell'amore diventa ansia: perché cercare un partner ci fa stare male?",
+      "url": "https://www.lastampa.it/speciale/benessere/amore-non-e-solo-amare/2026/12/27/video/valeria_randone_tristezza_app_dating_online-15831734/",
+      "excerpt": "Dating app, la promessa dell'amore diventa ansia: perché cercare un partner ci fa stare male?. Ecco l'analisi della dottoressa Valeria Randone, psicologo e sessuologo clinico a Catania, Milano e online (www.valeriarandone.it), autrice della rubrica \"Amore non è solo amare\" (clicca qui) e del libro \"L'aggiustatrice di c",
+      "publishedAt": "2026-12-27T02:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Un drone abbattuto nel territorio della Polonia. Tusk: probabilmente è russo",
       "url": "https://www.lastampa.it/esteri/2026/12/27/diretta/guerra_russia_ucraina_news_oggi-15837118/",
-      "excerpt": "Allo scadere della tregua di Natale, durata 48 ore, la guerra in Ucraina è ricominciata. Era passata solo un'ora dalla fine del cessate il fuoco natalizio quando i missili ...",
+      "excerpt": "Ancora missili russi dopo la tregua Natale. Zelensky: «Mosca prepara un attacco massiccio». La Moldavia: sconfinamenti di due droni nel nostro spazio aereo",
       "publishedAt": "2026-12-26T23:18:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Decreto armi a Kiev, Salvini tratta il sì e stavolta non diserta",
-      "url": "https://www.lastampa.it/politica/2026/12/27/news/decreto_armi_a_kiev_salvini_tratta_il_si_e_stavolta_sara_in_cdm-15837033/",
-      "excerpt": "Il leghista sarà in Consiglio dei ministri per l’ok, non come nel 2025. FI chiede garanzie. E Meloni studia la trappola per Pd e M5S",
-      "publishedAt": "2026-12-26T23:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Caregiver in rivolta contro la nuova legge: “La cura non si misura in reddito e ore”",
-      "url": "https://www.lastampa.it/cronaca/2026/12/27/news/caregiver_in_rivolta_contro_la_nuova_legge_la_cura_non_si_misura_in_reddito_e_ore-15836976/",
-      "excerpt": "I dubbi dei familiari delle persone non autosufficienti: “Il testo non risponde ai nostri bisogni, siamo delusi”",
+      "title": "Dalla piazza al carcere: così in Russia il regime zittisce gli oppositori",
+      "url": "https://www.lastampa.it/specchio/rubriche/il-reportage/2026/12/27/news/dalla_piazza_al_carcere_cosi_il_regime_zittisce_gli_oppositori-15835962/",
+      "excerpt": "Nei primi 10 mesi del 2026 nelle prigioni russe sono morti 16 detenuti politici",
       "publishedAt": "2026-12-26T23:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -39,9 +186,9 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Dalla piazza al carcere: così il regime zittisce gli oppositori",
-      "url": "https://www.lastampa.it/specchio/rubriche/il-reportage/2026/12/27/news/dalla_piazza_al_carcere_cosi_il_regime_zittisce_gli_oppositori-15835962/",
-      "excerpt": "Nei primi 10 mesi del 2026 nelle prigioni russe sono morti 16 detenuti politici",
+      "title": "Le modelle inesistenti",
+      "url": "https://www.lastampa.it/specchio/rubriche/cose-brutte/2026/12/27/news/le_modelle_inesistenti-15835868/",
+      "excerpt": "Una modella fatta con l’AI non deve affamarsi fino alla confusione. Non deve uscire a tarda sera in locali rumorosi, con uomini maleducati dagli orologi enormi. Non deve, per arrotondare o ...",
       "publishedAt": "2026-12-26T23:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -56,6 +203,20 @@
       "title": "Ormai derubrichiamo il progetto matrimoniale a un post di Instagram",
       "url": "https://www.lastampa.it/specchio/rubriche/amore-moderno/2026/12/27/news/l_amore_moderno-15835934/",
       "excerpt": "Buongiorno Maria,finalmente ho deciso di scriverle,dopo tante volte che ho pensato di farlo. Penso che scrivere sia anche un modo per oggettivare il proprio problema e renderlo meno ...",
+      "publishedAt": "2026-12-26T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Decreto armi a Kiev, Salvini tratta il sì e stavolta non diserta",
+      "url": "https://www.lastampa.it/politica/2026/12/27/news/decreto_armi_a_kiev_salvini_tratta_il_si_e_stavolta_sara_in_cdm-15837033/",
+      "excerpt": "Il leghista sarà in Consiglio dei ministri per l’ok, non come nel 2025. FI chiede garanzie. E Meloni studia la trappola per Pd e M5S",
+      "publishedAt": "2026-12-26T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Francia e Italia, il capo dei servizi esteri russi Naryshkin e la guerra alle elezioni in Europa",
+      "url": "https://www.lastampa.it/specchio/rubriche/provocazioni/2026/12/27/news/e_bravo_serghej-15835871/",
+      "excerpt": "Il discorso del capo del SVR alla riunione dei capi dei servizi segreti della CSI. Ormai l’interferenza di Mosca sul voto di Parigi e Roma è aperta. I putiniani del Belpaese gongolano",
       "publishedAt": "2026-12-26T23:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -95,13 +256,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Le modelle inesistenti",
-      "url": "https://www.lastampa.it/specchio/rubriche/cose-brutte/2026/12/27/news/le_modelle_inesistenti-15835868/",
-      "excerpt": "Una modella fatta con l’AI non deve affamarsi fino alla confusione. Non deve uscire a tarda sera in locali rumorosi, con uomini maleducati dagli orologi enormi. Non deve, per arrotondare o ...",
-      "publishedAt": "2026-12-26T23:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Sulla luna coi maccheroni al formaggio",
       "url": "https://www.lastampa.it/specchio/rubriche/parlare-a-tavola/2026/12/27/news/sulla_luna_coi_maccheroni_al_formaggio-15835882/",
       "excerpt": "«Che fai tu, luna, in ciel? dimmi, che fai, Silenziosa luna?» (Canto notturno di un pastore errante dell’Asia di Giacomo Leopardi). La luna protagonista indiscussa di componimenti ...",
@@ -123,27 +277,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "La famiglia Castro, i generali, i vertici del partito Comunista: ecco chi comanda oggi a Cuba",
-      "url": "https://www.lastampa.it/esteri/2026/12/26/news/la_famiglia_castro_i_generali_i_vertici_del_partito_comunista_ecco_chi_comanda_oggi_a_cuba-15836902/",
-      "excerpt": "Sono otto i principali profili che regnano a l'Avana con uno schema di potere poliedrico",
-      "publishedAt": "2026-12-26T17:29:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Muore a 56 anni Pierangelo Boatti, signore del Pinot Nero in Oltrepò Pavese",
-      "url": "https://www.lastampa.it/sapore/2026/12/26/news/pierangelo_boatti_morto_signore_pinot_nero_oltrepo_pavese-15836870/",
-      "excerpt": "L’imprenditore vitivinicolo ha fatto dello spumante metodo classico a base Pinot Nero il simbolo del territorio",
-      "publishedAt": "2026-12-26T16:38:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Quaranta feriti sulle piste da sci del Trentino: grave una bambina di sei anni",
-      "url": "https://www.lastampa.it/cronaca/2026/12/26/news/quaranta_feriti_sulle_piste_da_sci_del_trentino_grave_una_bambina_di_sei_anni-15836867/",
-      "excerpt": "A Madonna di Campiglio dal 6 gennaio entra in vigore il numero ideale degli accessi per ottimizzare i flussi",
-      "publishedAt": "2026-12-26T16:29:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Sembra l'Antartide, ma siamo in Abruzzo: lo spettacolo a quasi 2.800 metri sul Monte Amaro",
       "url": "https://www.lastampa.it/cronaca/2026/12/26/video/sembra_lantartide_ma_siamo_in_abruzzo_lo_spettacolo_a_quasi_2800_metri_sul_monte_amaro-15836796/",
       "excerpt": "La croce di vetta completamente ricoperta di ghiaccio, le montagne innevate che emergono da un mare di nuvole e il cielo terso. È il panorama che si apre dalla cima del Monte Amaro, in Abruzzo, immortalato da Denis Pantalone e condiviso su Instagram a pochi giorni da Natale. Con i suoi 2.793 metri di altitudine, il Mon",
@@ -155,139 +288,6 @@
       "url": "https://www.lastampa.it/esteri/2026/12/26/video/la_collina_precipita_nella_valle_sottostante_la_frana_porta_con_se_alberi_e_vegetazione-15836780/",
       "excerpt": "Il fianco della collina cede e una massa di terra e vegetazione precipita a valle: due telecamere di videosorveglianza riprendono da angolazioni diverse la frana avvenuta il 25 dicembre a Mandeh, nella provincia indonesiana di Sumatra Occidentale. L’Agenzia nazionale indonesiana per la gestione dei disastri ha conferma",
       "publishedAt": "2026-12-26T13:10:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Le 10 auto più vendute di sempre. Ecco i numeri che fanno la storia",
-      "url": "https://www.lastampa.it/motori/2026/12/26/news/le_10_auto_piu_vendute_di_sempre_ecco_i_numeri_che_fanno_la_storia-15836766/",
-      "excerpt": "Una delle poche classifiche senza auto cinesi. Ma ancora per quanto?",
-      "publishedAt": "2026-12-26T12:51:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "El Cangrejo, chi è il nipote di Raúl Castro che potrebbe trattare con Washington il futuro di Cuba",
-      "url": "https://www.lastampa.it/esteri/2026/12/26/news/cuba_usa_el_cangrejo_chi_e_il_nipote_di_raul_castro-15836758/",
-      "excerpt": "Le promesse di apertura economica, i rapporti con gli imprenditori dell’esilio cubano e il tentativo di salvare il sistema politico nato dalla Rivoluzione",
-      "publishedAt": "2026-12-26T12:42:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Ripete il gesto antiviolenza 19 volte nel negozio: una sconosciuta la nota e la salva dal compagno",
-      "url": "https://www.lastampa.it/esteri/2026/12/26/video/ripete_il_gesto_antiviolenza_19_volte_nel_negozio_una_sconosciuta_la_nota_e_la_salva_dal_compagno-15836752/",
-      "excerpt": "Accanto al compagno, tra gli scaffali di un negozio di Slough, in Inghilterra, una giovane ripete per 19 volte il segnale di richiesta d’aiuto: il pollice ripiegato nel palmo e le altre dita che si chiudono sopra. Una cliente nota il gesto, ne cerca il significato su internet e, dopo aver tentato di coinvolgere il pers",
-      "publishedAt": "2026-12-26T11:54:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Studente palestinese di 19 anni rapinato e accoltellato a Roma Termini, due fermati",
-      "url": "https://www.lastampa.it/cronaca/2026/12/26/news/roma_termini_studente_palestinese_derubato_accoltellato-15836750/",
-      "excerpt": "Trasportato in codice rosso all’Umberto I, non è in pericolo di vita. L’aggressione è avvenuta poco dopo la mezzanotte. Rubati orologio e telefono",
-      "publishedAt": "2026-12-26T11:41:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Scoperta la tomba del figlio di Ramses II: le immagini all'interno della camera funeraria",
-      "url": "https://www.lastampa.it/esteri/2026/12/26/video/egitto_scoperta_la_tomba_del_figlio_di_ramses_ii_le_immagini_allinterno_della_camera_funeraria-15836739/",
-      "excerpt": "Gli archeologi lo cercavano da decenni. A Saqqara, a sud del Cairo, è stato ritrovato il sarcofago di Khaemwaset, figlio del faraone Ramses II e considerato uno dei primi restauratori di monumenti della storia. Il principe, vissuto circa 3.200 anni fa, si dedicò alla conservazione delle opere dei suoi antenati. Nella c",
-      "publishedAt": "2026-12-26T11:02:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Trovato morto a 45 anni Jonatan Bartoletti, il fantino “Scompiglio” del Palio di Siena",
-      "url": "https://www.lastampa.it/cronaca/2026/12/26/news/palio_di_siena_in_lutto_trovato_morto_a_45_anni_jonatan_bartoletti_detto_scompiglio-15836732/",
-      "excerpt": "In carriera lo aveva vinto cinque volte. Restano da accertare le circostanze e le cause del decesso",
-      "publishedAt": "2026-12-26T10:43:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Cinesettimana, la malasanità in \"Salute!\" e in un cartoon la tenacia di Mary Anning prima donna paleontologa",
-      "url": "https://www.lastampa.it/rubriche/cinesettimana/2026/12/26/video/cinesettimana_la_malasanita_in_salute_e_in_un_cartoon_la_tenacia_di_mary_anning_prima_donna_paleontologa-15836712/",
-      "excerpt": "Per questo Natale, Cinesettimana, vi propone un paio di pellicole: il nuovo film di Riccardo Milani \"Salute!\" con Antonio Albanese e Virginia Raffaele, commedia all'italiana sulla malasanità e poi per la regia del belga Marcel Barelli un cartone, \"Mary Anning - cacciatrice di fossili\", che porta sul grande schermo l’in",
-      "publishedAt": "2026-12-26T10:07:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Si tuffa nell'acqua gelata per sfuggire all'arresto: rischia di morire e viene salvato dagli agenti",
-      "url": "https://www.lastampa.it/esteri/2026/12/26/video/si_tuffa_nellacqua_gelata_per_sfuggire_allarresto_rischia_di_morire_e_viene_salvato_dagli_agenti-15836698/",
-      "excerpt": "Si getta nelle acque gelide del Brayford Pool per sfuggire agli agenti, ma il tentativo di fuga finisce con un intervento di soccorso. È successo a Lincoln, in Inghilterra. Nel filmato diffuso dalla polizia locale si vede l’uomo nuotare nel bacino mentre un agente gli lancia un salvagente. La squadra di soccorso acquat",
-      "publishedAt": "2026-12-26T09:38:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Case in montagna, Dolomiti e Valle d’Aosta trainano il mercato. Sestriere in frenata",
-      "url": "https://www.lastampa.it/nord-ovest/2026/12/26/news/case_montagna_dolomiti_valle_d_aosta_sestriere-15836694/",
-      "excerpt": "La ricerca di Realadvisor su 38 località italiane. A Cortina il prezzo medio sfiora i 15 mila euro al metro quadro",
-      "publishedAt": "2026-12-26T09:27:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Mandibola ricostruita in titanio, progettata al computer e realizzata su misura per un diciottenne",
-      "url": "https://www.lastampa.it/torino/2026/12/26/news/mandibola_ricostruita_in_titanio_progettata_al_computer_e_realizzata_su_misura_per_un_diciottenne-15836685/",
-      "excerpt": "Un complesso intervento alle Molinette: il giovane paziente era affetto da una rarissima malformazione cranio-facciale",
-      "publishedAt": "2026-12-26T09:02:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Padre, madre e figlio di 8 anni morti nell’incendio di casa innescato da un caricabatterie",
-      "url": "https://www.lastampa.it/cronaca/2026/12/26/news/rogo_nella_notte_a_maracalagonis_morti_intossicati_padre_madre_e_il_figlio_di_8_anni-15836646/",
-      "excerpt": "La tragedia nella notte tra Natale e Santo Stefano. L'allarme è scattato verso le 2 quando la donna (poi deceduta) ha chiamato i vigili del fuoco. Scampato l’altro figlio di 14 anni",
-      "publishedAt": "2026-12-26T06:42:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Chip, la vendetta della Cina spaventa l’Occidente: “Per colpa di Trump scateneremo il caos”",
-      "url": "https://www.lastampa.it/economia/2026/12/26/news/chip_la_vendetta_della_cina_spaventa_l_occidente_per_colpa_di_trump_scateneremo_il_caos-15836643/",
-      "excerpt": "Rabbia contro le nuove restrizioni Usa. Pechino prepara ritorsioni su terre rare e componenti ottici. E potrebbe vietare all’olandese ASML di vendere i suoi macchinari",
-      "publishedAt": "2026-12-26T06:35:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "A Cuba avvistata una nave da guerra Usa. L’Avana: “Se fanno un passo falso ci sarà l’inferno”",
-      "url": "https://www.lastampa.it/esteri/2026/12/26/news/cuba_avvistata_nave_guerra_americana_uss_hershel_woody_williams-15836630/",
-      "excerpt": "Il governo dell’isola risponde alle minacce del presidente Usa (che ora deve fare i conti anche con le critiche interne)",
-      "publishedAt": "2026-12-26T05:36:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Natalità e famiglie, nel 2027 più aiuti per i figli: dal conto per i neonati al bonus mamme",
-      "url": "https://www.lastampa.it/economia/2026/12/26/news/legge_bilancio_2027_aiuti_figli_natalita_famiglie_bonus_mamme-15836563/",
-      "excerpt": "Nella Legge di Bilancio un pacchetto per le famiglie. Obiettivo: contributi immediati e forme di risparmio nel lungo periodo",
-      "publishedAt": "2026-12-26T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Investito da un'auto nel Torinese, muore a 73 anni",
-      "url": "https://www.lastampa.it/torino/2026/12/25/news/torino_pancalieri_provinciale_incidente_mortale-15836603/",
-      "excerpt": "L’incidente nel pomeriggio sulla provinciale 149. Inutili i soccorsi: era stato inviato l’elicottero. Il conducente della vettura è stato portato in ospedale",
-      "publishedAt": "2026-12-25T18:12:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Incidente a Montegrosso d’Asti nel giorno di Natale, morto il bimbo di 4 anni",
-      "url": "https://www.lastampa.it/asti/2026/12/25/news/incidente_a_montechiaro_d_asti_grave_un_bimbo_di_4_anni-15836573/",
-      "excerpt": "Il piccolo, Lorenzo Cammarata, viaggiava insieme al padre che ha riportato lievi ferite. Il piccolo era ricoverato al Regina Margherita di Torino",
-      "publishedAt": "2026-12-25T15:42:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Babbo Natale in manette: avrebbe causato un incidente da ubriaco. Il surreale dialogo con gli agenti",
-      "url": "https://www.lastampa.it/esteri/2026/12/25/video/babbo_natale_arrestato_seattle_polizia_incidente-15836543/",
-      "excerpt": "Un uomo vestito da Babbo Natale è stato arrestato per sospetta guida in stato di ebbrezza dopo un incidente su una strada innevata a North Bend, nei pressi di Seattle, nello Stato di Washington. Le immagini riprese dalla bodycam di un agente dell'ufficio dello sceriffo della contea di King mostrano l'uomo in costume ro",
-      "publishedAt": "2026-12-25T14:14:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Santi Francesi, la scelta di cambiare: \"Non vogliamo i soldi\". Ecco perché",
-      "url": "https://www.lastampa.it/spettacoli/2026/12/25/video/santi_francesi_futura_soldi_musica_cambio_etichetta-15836533/",
-      "excerpt": "Ospiti della terza puntata di Futura, il format de La Stampa dedicato alla scoperta dei nuovi talenti musicali, i Santi Francesi tornano dopo un periodo di silenzio e riflessione con il nuovo album I nostri muri le montagne, pubblicato il 4 dicembre. Alessandro De Santis e Mario Francese raccontano le difficoltà di tro",
-      "publishedAt": "2026-12-25T13:56:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La perquisizione in giardino e l'inaspettata scoperta nel barbecue: le immagini del sequestro",
-      "url": "https://www.lastampa.it/cronaca/2026/12/25/video/siderno_armi_nascoste_barbecue_carabinieri_arresto-15836529/",
-      "excerpt": "Una pistola nascosta nel barbecue e un fucile artigianale in un vecchio tubo dell'acqua. È quanto scoperto dai carabinieri di Siderno, nel Reggino, durante una perquisizione domiciliare condotta con il supporto dello Squadrone eliportato Cacciatori «Calabria». Nel giardino dell'abitazione i militari hanno rinvenuto una",
-      "publishedAt": "2026-12-25T13:22:00Z",
       "dateEvidence": "feed:published"
     }
   ],
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.94
+  "durationSeconds": 1.04
 }

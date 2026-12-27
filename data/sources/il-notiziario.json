@@ -4,12 +4,40 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-27T01:57:40.180685Z",
+  "collectedAt": "2026-12-27T09:29:15.769213Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "Bollate, quasi cento tonnellate di rifiuti abbandonati",
+      "url": "https://www.ilnotiziario.net/bollate-quasi-cento-tonnellate-di-rifiuti-abbandonati/",
+      "excerpt": "Bollate, quasi cento tonnellate di rifiuti abbandonati. Un terreno privato di circa 920 metri quadrati interamente occupato da...",
+      "publishedAt": "2026-12-27T09:20:30Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rho, muore in moto: il risarcimento arriva dopo 3 anni",
+      "url": "https://www.ilnotiziario.net/rho-muore-in-moto-il-risarcimento-arriva-dopo-3-anni/",
+      "excerpt": "Rho, muore in moto: il risarcimento arriva dopo 3 anni. Dopo anni di attese e una lotta giudiziaria, la famiglia di Michael...",
+      "publishedAt": "2026-12-27T08:19:01Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rho: Vetrine distrutte e cassonetti bruciati, preso il responsabile",
+      "url": "https://www.ilnotiziario.net/rho-vetrine-distrutte-e-cassonetti-bruciati-preso-il-responsabile/",
+      "excerpt": "Individuato l’uomo ritenuto responsabile degli episodi di vandalismo che, nei giorni prima di Natale hanno interessato il centro...",
+      "publishedAt": "2026-12-27T08:10:02Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Incidente sulla provinciale a Ceriano Laghetto, 7 coinvolti, strada chiusa e 2 giovani in ospedale",
+      "url": "https://www.ilnotiziario.net/incidente-sulla-provinciale-a-ceriano-laghetto-7-coinvolti-strada-chiusa-e-2-giovani-in-ospedale/",
+      "excerpt": "Grande spavento ma fortunatamente nessuna conseguenza grave nella serata di ieri, Santo Stefano, a Ceriano Laghetto, dove un...",
+      "publishedAt": "2026-12-27T07:18:28Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Senago, 59enne con metanfetamine e cocaina denunciato per spaccio",
       "url": "https://www.ilnotiziario.net/senago-59enne-con-metanfetamine-e-cocaina-denunciato-per-spaccio/",
@@ -86,34 +114,6 @@
       "excerpt": "Dramma la notte di Natale a Paderno Dugnano. Una donna è morta investita da un treno nel tratto di ferrovia poco prima del...",
       "publishedAt": "2026-12-25T00:32:48Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Garbagnate, incendio sul tetto di una villetta: vigili del fuoco al lavoro",
-      "url": "https://www.ilnotiziario.net/garbagnate-incendio-sul-tetto-di-una-villetta-vigili-del-fuoco-al-lavoro/",
-      "excerpt": "A Garbagnate un incendio sul tetto di una villetta ha creato apprensione nel pomeriggio con i vigili del fuoco subito...",
-      "publishedAt": "2026-12-24T17:16:16Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Milano, paura per un incendio in un palazzo, evacuati i residenti",
-      "url": "https://www.ilnotiziario.net/milano-paura-per-un-incendio-in-un-palazzo-evacuati-i-residenti/",
-      "excerpt": "Milano, paura per un incendio in un palazzo, evacuati i residenti Un incendio è divampato nella mattinata di oggi, intorno alle...",
-      "publishedAt": "2026-12-24T07:24:58Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Regalo di Natale: ecco i nuovi T-Red; Rho, furti e vandalismi nei negozi in centro – ANTEPRIMA",
-      "url": "https://www.ilnotiziario.net/regalo-di-natale-ecco-i-nuovi-t-red-rho-furti-e-vandalismi-nei-negozi-in-centro-anteprima/",
-      "excerpt": "IL NOTIZIARIO È IN EDICOLA E ONLINE! Torna in edicola e online il nuovo numero del nostro settimanale con fatti, notizie di...",
-      "publishedAt": "2026-12-24T06:37:03Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Milano, notte di rapine e violenze, due arresti e quattro fermi",
-      "url": "https://www.ilnotiziario.net/milano-notte-di-rapine-e-violenze-due-arresti-e-quattro-fermi/",
-      "excerpt": "Milano, notte di rapine e violenze, due arresti e quattro fermi Una notte segnata da due rapine e da una presunta ritorsione tra...",
-      "publishedAt": "2026-12-23T13:47:28Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.93
+  "durationSeconds": 1.68
 }

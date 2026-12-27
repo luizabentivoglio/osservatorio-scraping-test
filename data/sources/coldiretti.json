@@ -4,7 +4,7 @@
   "sourceId": "coldiretti",
   "originUrl": "https://www.coldiretti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-27T01:57:05.198457Z",
+  "collectedAt": "2026-12-27T09:28:46.945053Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -22,13 +22,6 @@
       "url": "https://www.coldiretti.it/economia/natale-29-miliardi-a-tavola-pranzo-a-casa",
       "excerpt": "Indagine Coldiretti/Ixè: il 96% ha pranzato in casa, 7 persone in media a tavola. Panettone ha battuto pandoro",
       "publishedAt": "2026-12-25T15:39:19Z",
-      "dateEvidence": "meta:article:published_time"
-    },
-    {
-      "title": "PACE = PANE, 15mila agricoltori Coldiretti a San Pietro",
-      "url": "https://www.coldiretti.it/economia/pace-pane-15mila-agricoltori-coldiretti-a-san-pietro",
-      "excerpt": "L'appello degli agricoltori a Papa Leone XIV: i soldi del riarmo alla ricerca agricola, per il diritto al cibo e la salute dei cittadini",
-      "publishedAt": "2026-12-13T08:39:33Z",
       "dateEvidence": "meta:article:published_time"
     }
   ],
@@ -66,10 +59,10 @@
       "status": 200
     }
   ],
-  "message": "3 notizie recenti con data verificata; copertura parziale.",
+  "message": "2 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.coldiretti.it/",
-  "durationSeconds": 12.68
+  "durationSeconds": 9.26
 }

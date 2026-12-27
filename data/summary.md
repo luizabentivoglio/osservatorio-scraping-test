@@ -9,8 +9,8 @@
 | breaking-italy | ok | trafilatura | 1 | — |
 | camera | ok | trafilatura | 6 | — |
 | cisl | blocked | html | 0 | robots_disallowed |
-| cnr | ok | rss | 19 | — |
-| coldiretti | ok | trafilatura | 3 | — |
+| cnr | error | html | 0 | connection_error |
+| coldiretti | ok | trafilatura | 2 | — |
 | commissione-europea | blocked | html | 0 | rate_limited |
 | comune-bollate | ok | trafilatura | 2 | — |
 | confcommercio | ok | trafilatura | 2 | — |
@@ -19,7 +19,7 @@
 | copernicus | error | html | 0 | invalid_url |
 | coraggio-italia | no_feed | crawl4ai | 0 | parsing_error |
 | corte-conti | no_feed | crawl4ai | 0 | parsing_error |
-| dc-rotondi | error | html | 0 | timeout |
+| dc-rotondi | ok | rss | 2 | — |
 | demos-media | ok | trafilatura | 0 | — |
 | demos-partito | ok | rss | 0 | — |
 | emergency | ok | trafilatura | 1 | — |
@@ -44,7 +44,7 @@
 | italia-domani-rizzo | ok | trafilatura | 1 | — |
 | italia-viva | blocked | html | 0 | access_restricted |
 | la-stampa | ok | rss | 40 | — |
-| legambiente | error | html | 0 | timeout |
+| legambiente | ok | trafilatura | 0 | — |
 | libera | ok | html | 2 | — |
 | mef | ok | trafilatura | 1 | — |
 | msf | ok | trafilatura | 6 | — |
@@ -53,7 +53,7 @@
 | pagella-politica | ok | trafilatura | 6 | — |
 | palazzo-chigi | ok | rss | 10 | — |
 | parlamento-europeo | blocked | html | 0 | access_restricted |
-| partito-liberaldemocratico | ok | trafilatura | 4 | — |
+| partito-liberaldemocratico | blocked | html | 0 | robots_disallowed |
 | patt | ok | rss | 0 | — |
 | patto-nord | error | html | 0 | http_error |
 | pillole-economia | blocked | html | 0 | access_restricted |
