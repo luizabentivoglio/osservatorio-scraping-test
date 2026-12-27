@@ -4,45 +4,52 @@
   "sourceId": "il-post",
   "originUrl": "https://www.ilpost.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-27T17:08:48.250445Z",
+  "collectedAt": "2026-12-27T22:41:42.805269Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Come si contrabbanda un microchip",
-      "url": "https://www.ilpost.it/2026/12/27/contrabbando-nvidia-chip-stati-uniti-metodi/?homepagePosition=0",
-      "excerpt": "Servono scatole anonime, etichette false e soprattutto un intermediario, il ruolo di cui è sospettata Megaspeed, la società al centro del caso Nvidia",
-      "publishedAt": "2026-12-27T15:12:34Z",
+      "title": "Negli ultimi tre giorni in Bolivia 13 persone sono morte per le ondate di calore causate da El Niño",
+      "url": "https://www.ilpost.it/2026/12/27/bolivia-el-nino-13-morti/?bitPosition=1",
+      "excerpt": "Negli ultimi tre giorni in Bolivia 13 persone sono morte per le ondate di calore causate da El Niño Negli ultimi tre giorni in Bolivia tredici persone sono morte per le ondate di calore causate da El Niño, il fenomeno climatico che deriva dal riscaldamento periodico della temperatura dell’oceano Pacifico, e che quest’a",
+      "publishedAt": "2026-12-27T18:46:17Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "In Camerun almeno undici persone sono morte nella calca prima di un concerto del rapper francese Tiakola",
-      "url": "https://www.ilpost.it/2026/12/27/morti-calca-camerun-concerto-tiakola/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/27/morti-calca-camerun-concerto-tiakola/?bitPosition=2",
       "excerpt": "In Camerun almeno undici persone sono morte nella calca prima di un concerto del rapper francese Tiakola Almeno undici persone sono morte nella calca che si è creata sabato sera a Yaoundé, la capitale del Camerun, prima di un concerto del rapper francese Tiakola, che è stato poi annullato. Il governo ha confermato che ",
       "publishedAt": "2026-12-27T13:28:06Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "Il presidente ucraino Zelensky si aspetta un attacco massiccio della Russia prima di Capodanno",
-      "url": "https://www.ilpost.it/2026/12/27/zelensky-attacco-russia-capodanno/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/27/zelensky-attacco-russia-capodanno/?bitPosition=3",
       "excerpt": "Il presidente ucraino Zelensky si aspetta un attacco massiccio della Russia prima di Capodanno Il presidente ucraino Volodymyr Zelensky ha detto che la Russia potrebbe compiere un attacco «massiccio» sull’Ucraina pochi giorni prima di Capodanno. Lo ha detto sabato 26 dicembre nel suo videomessaggio quotidiano, citando ",
       "publishedAt": "2026-12-27T10:45:25Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "La tennista Mirra Andreeva ha vinto The Six, un torneo di esibizione tra le giocatrici più forti al mondo",
-      "url": "https://www.ilpost.it/2026/12/27/tennis-torneo-esibizione-the-six-mirra-andreeva/?bitPosition=3",
-      "excerpt": "La tennista Mirra Andreeva ha vinto The Six, un torneo di esibizione tra le giocatrici più forti al mondo La 19enne russa Mirra Andreeva ha vinto il torneo di esibizione The Six, giocato tra il 25 e il 27 dicembre a Incheon, in Corea del Sud, tra sei delle migliori tenniste al mondo. C’erano tutte e tre le prime tennis",
-      "publishedAt": "2026-12-27T07:29:24Z",
+      "title": "Tutte le oltre 200 misure della legge di bilancio, in un grafico",
+      "url": "https://www.ilpost.it/2026/12/27/grafico-legge-bilancio-2027/?homepagePosition=0",
+      "excerpt": "Dal bollo auto alle pensioni fino alla pesca, con le spiegazioni e gli approfondimenti del Post per capirle meglio",
+      "publishedAt": "2026-12-27T09:33:27Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "Un’altra audizione pesante al Senato sul caso Nvidia",
-      "url": "https://www.ilpost.it/2026/12/17/unaltra-audizione-pesante-al-senato-sul-caso-nvidia/?homepagePosition=0.2&referrerPost=3767030",
-      "excerpt": "Democratici e Repubblicani hanno accusato il segretario al Commercio Howard Lutnick di negligenza, lui si è difeso in modo poco convincente",
-      "publishedAt": "2026-12-17T16:25:23Z",
+      "title": "I parlamentari-sindaci che hanno messo nella legge di bilancio fondi per i loro comuni",
+      "url": "https://www.ilpost.it/2026/12/25/parlamentari-sindaci-fondi-legge-bilancio-comuni/?homepagePosition=0.1&referrerPost=3767036",
+      "excerpt": "Per un percorso benessere, una palestra o l'acquisto di una ex cava: in due casi li hanno chiesti loro, negli altri il loro partito",
+      "publishedAt": "2026-12-25T15:37:48Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Cosa è rimasto e cosa no nella legge di bilancio, in sette punti",
+      "url": "https://www.ilpost.it/2026/12/22/legge-di-bilancio-2027-cosa-ce/?homepagePosition=0.2&referrerPost=3767036",
+      "excerpt": "Come sono cambiate le misure sulle tasse e sui giovani, il condono e tutto il resto: un po' di ordine sulle questioni principali",
+      "publishedAt": "2026-12-22T16:47:15Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -56,34 +63,34 @@
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/27/contrabbando-nvidia-chip-stati-uniti-metodi/?homepagePosition=0",
+      "url": "https://www.ilpost.it/2026/12/27/grafico-legge-bilancio-2027/?homepagePosition=0",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/11/15/huang-nvidia-megaspeed-contrabbando/?homepagePosition=0.1&referrerPost=3767030",
+      "url": "https://www.ilpost.it/2026/12/25/parlamentari-sindaci-fondi-legge-bilancio-comuni/?homepagePosition=0.1&referrerPost=3767036",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/17/unaltra-audizione-pesante-al-senato-sul-caso-nvidia/?homepagePosition=0.2&referrerPost=3767030",
+      "url": "https://www.ilpost.it/2026/12/22/legge-di-bilancio-2027-cosa-ce/?homepagePosition=0.2&referrerPost=3767036",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/27/morti-calca-camerun-concerto-tiakola/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/27/bolivia-el-nino-13-morti/?bitPosition=1",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/27/zelensky-attacco-russia-capodanno/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/27/morti-calca-camerun-concerto-tiakola/?bitPosition=2",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/27/tennis-torneo-esibizione-the-six-mirra-andreeva/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/27/zelensky-attacco-russia-capodanno/?bitPosition=3",
       "status": 200
     }
   ],
-  "message": "5 notizie recenti con data verificata; copertura parziale.",
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.ilpost.it/",
-  "durationSeconds": 3.73
+  "durationSeconds": 3.53
 }

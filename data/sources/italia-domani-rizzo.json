@@ -4,12 +4,26 @@
   "sourceId": "italia-domani-rizzo",
   "originUrl": "https://www.italiadomanirizzo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-27T17:08:50.814555Z",
+  "collectedAt": "2026-12-27T22:41:44.229595Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Milano e disuguaglianze: salari sopra la media ma la festa è per pochi - Italia Domani",
+      "url": "https://www.italiadomanirizzo.it/milano-e-disuguaglianze-salari-sopra-la-media-ma-la-festa-e/",
+      "excerpt": "A Milano stipendi mediamente più elevati non significano benessere per tutti: le disuguaglianze crescono e la ricchezza resta riservata a una ristretta minoranza.",
+      "publishedAt": "2026-12-27T00:00:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Liste d'attesa in Valle d'Aosta: approvato il piano ma i cittadini attendono ancora - Italia Domani",
+      "url": "https://www.italiadomanirizzo.it/liste-d-attesa-in-valle-d-aosta-approvato-il-piano-ma-i-citt/",
+      "excerpt": "In Valle d'Aosta viene varato un nuovo piano per ridurre le liste d'attesa nella sanità pubblica, ma per gli utenti i tempi per accedere alle cure restano ancora troppo lunghi.",
+      "publishedAt": "2026-12-26T00:00:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Marco Rizzo a Giulianova: Italia Domani in campo per il popolo contro le élite - Italia Domani",
       "url": "https://www.italiadomanirizzo.it/marco-rizzo-a-giulianova-italia-domani-in-campo-per-il-popol/",
@@ -28,15 +42,15 @@
       "status": 200
     },
     {
+      "url": "https://www.italiadomanirizzo.it/milano-e-disuguaglianze-salari-sopra-la-media-ma-la-festa-e/",
+      "status": 200
+    },
+    {
+      "url": "https://www.italiadomanirizzo.it/liste-d-attesa-in-valle-d-aosta-approvato-il-piano-ma-i-citt/",
+      "status": 200
+    },
+    {
       "url": "https://www.italiadomanirizzo.it/marco-rizzo-a-giulianova-italia-domani-in-campo-per-il-popol/",
-      "status": 200
-    },
-    {
-      "url": "https://www.italiadomanirizzo.it/marco-rizzo-smaschera-la-narrazione-dei-media-sulla-tragedia/",
-      "status": 200
-    },
-    {
-      "url": "https://www.italiadomanirizzo.it/marco-rizzo-contro-il-pd-dai-cancelli-della-fiat-ai-carri-de/",
       "status": 200
     },
     {
@@ -60,7 +74,7 @@
       "status": 200
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "3 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.italiadomanirizzo.it/il-partito/",
@@ -84,6 +98,38 @@
           "class": [
             "elementor-post__meta-data"
           ],
+          "text": "27 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "elementor-post-date"
+          ],
+          "text": "27 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "div",
+          "class": [
+            "elementor-post__meta-data"
+          ],
+          "text": "26 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "elementor-post-date"
+          ],
+          "text": "26 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "div",
+          "class": [
+            "elementor-post__meta-data"
+          ],
           "text": "16 Dicembre 2026",
           "datetime": null
         },
@@ -141,38 +187,6 @@
             "elementor-post-date"
           ],
           "text": "12 Dicembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "div",
-          "class": [
-            "elementor-post__meta-data"
-          ],
-          "text": "11 Dicembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "span",
-          "class": [
-            "elementor-post-date"
-          ],
-          "text": "11 Dicembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "div",
-          "class": [
-            "elementor-post__meta-data"
-          ],
-          "text": "10 Dicembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "span",
-          "class": [
-            "elementor-post-date"
-          ],
-          "text": "10 Dicembre 2026",
           "datetime": null
         }
       ]
@@ -181,5 +195,5 @@
   "candidateCount": 7,
   "datedCount": 3,
   "listingUrl": "https://www.italiadomanirizzo.it/",
-  "durationSeconds": 6.1
+  "durationSeconds": 6.0
 }
