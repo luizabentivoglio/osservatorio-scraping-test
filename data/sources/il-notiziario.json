@@ -4,14 +4,42 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-28T10:26:08.584222Z",
+  "collectedAt": "2026-12-28T21:19:56.504196Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
     {
-      "title": "Paderno Dugnano, maxi emergenza per una fuga di gas, strada chiusa",
+      "title": "Aereo sorvola più volte Saronno, Cogliate, Turate e Lomazzo: cosa ci faceva?",
+      "url": "https://www.ilnotiziario.net/aereo-sorvola-piu-volte-saronno-cogliate-turate-e-lomazzo-cosa-ci-faceva/",
+      "excerpt": "Aereo sorvola più volte Saronno, Cogliate, Turate e Lomazzo: cosa ci faceva? Diversi passaggi e continui cambi di direzione nei...",
+      "publishedAt": "2026-12-28T15:11:52Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rho: Allarme vandalismi, distrutta anche la vetrina della Bakery",
+      "url": "https://www.ilnotiziario.net/rho-allarme-vandalismi-distrutta-anche-la-vetrina-della-bakery/",
+      "excerpt": "Allarme vandalismi nel centro di Rho. Dopo il ristorante Mezzo Litro di vicolo Pomè, i cassonetti bruciati nel posteggio...",
+      "publishedAt": "2026-12-28T13:54:10Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Milano, rissa in corso Como, sette giovani denunciati",
+      "url": "https://www.ilnotiziario.net/milano-rissa-in-corso-como-sette-giovani-denunciati/",
+      "excerpt": "Milano, rissa in corso Como, sette giovani denunciati Sette giovani denunciati e tre feriti, uno dei quali trasportato in...",
+      "publishedAt": "2026-12-28T12:30:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Capodanno, l’allerta dei Vigili del Fuoco: «Attenzione ai botti»",
+      "url": "https://www.ilnotiziario.net/capodanno-lallerta-dei-vigili-del-fuoco-attenzione-ai-botti/",
+      "excerpt": "Capodanno, l’allerta dei Vigili del Fuoco: «Attenzione ai botti» Con l’arrivo di Capodanno, torna l’attenzione...",
+      "publishedAt": "2026-12-28T11:15:37Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Paderno Dugnano, maxi emergenza per una fuga di gas, strada chiusa |VIDEO",
       "url": "https://www.ilnotiziario.net/paderno-dugnano-maxi-emergenza-per-una-fuga-di-gas-strada-chiusa/",
       "excerpt": "Paderno Dugnano, maxi emergenza per una fuga di gas, strada chiusa Momenti di preoccupazione nella mattinata di oggi, lunedì 28...",
       "publishedAt": "2026-12-28T10:17:40Z",
@@ -86,34 +114,6 @@
       "excerpt": "Senago, 59enne con metanfetamine e cocaina denunciato per spaccio. Un intervento tempestivo della Polizia Locale nel Parco Groane...",
       "publishedAt": "2026-12-26T12:11:52Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il Natale di fuoco che le Groane non dimenticano: 25 dicembre 1944, l’incubo di “Pippo” sulla polveriera",
-      "url": "https://www.ilnotiziario.net/il-natale-di-fuoco-che-le-groane-non-dimenticano-25-dicembre-1944-lincubo-di-pippo-sulla-polveriera/",
-      "excerpt": "Il Natale sotto le bombe del 1944: quando “Pippo” prese di mira la Polveriera delle Groane Tra i sentieri silenziosi...",
-      "publishedAt": "2026-12-26T09:04:32Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Lainate: Controlli alla vigilia, trovato con droga in auto",
-      "url": "https://www.ilnotiziario.net/lainate-controlli-alla-vigilia-trovato-con-droga-in-auto/",
-      "excerpt": "Durante un ordinario servizio di pattugliamento e presidio del territorio, effettuato la vigilia di Natale, gli agenti della...",
-      "publishedAt": "2026-12-26T08:50:27Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Rho, Santo Stefano sui pattini e domenica c’è “Frozen”",
-      "url": "https://www.ilnotiziario.net/rho-santo-stefano-sui-pattini-e-domenica-ce-frozen/",
-      "excerpt": "Continua la magia delle feste in piazza Visconti a Rho, dove la pista di pattinaggio sul ghiaccio allestita ormai da un mese è...",
-      "publishedAt": "2026-12-26T08:14:24Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Nel film di Natale, “Bentornati al Sud”, c’è anche Matteo Maiolani, di Cogliate",
-      "url": "https://www.ilnotiziario.net/nel-film-di-natale-bentornati-al-sud-ce-anche-matteo-maiolani-di-cogliate/",
-      "excerpt": "Nel cast di uno dei film più attesi di Natale, “Bentornati al Sud”, c’è Matteo Maiolani, attore di Cogliate. Un...",
-      "publishedAt": "2026-12-26T07:37:24Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.03
+  "durationSeconds": 1.56
 }

@@ -4,12 +4,19 @@
   "sourceId": "emergency",
   "originUrl": "https://www.emergency.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-28T10:25:54.181628Z",
+  "collectedAt": "2026-12-28T21:19:43.113223Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "EMERGENCY sull’attacco a Cuba",
+      "url": "https://www.emergency.it/blog/pace-e-diritti/emergency-sullattacco-a-cuba/",
+      "excerpt": "EMERGENCY sull’attacco a Cuba Ieri notte aerei militari statunitensi hanno bombardato il porto dell’Avana, colpendo un’installazione militare e un cantiere navale. Il presidente degli Stati Uniti Donald Trump ha definito l’operazione come un “attacco di precisione”, giustificandolo con l’esistenza di un presunto progra",
+      "publishedAt": "2026-12-28T16:57:10Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Anche durante la guerra, garantire cure di base è possibile.",
       "url": "https://www.emergency.it/blog/articoli/anche-durante-la-guerra-garantire-cure-di-base-e-possibile/",
@@ -32,14 +39,6 @@
       "status": 200
     },
     {
-      "url": "https://www.emergency.it/panettone/",
-      "status": 200
-    },
-    {
-      "url": "https://www.emergency.it/natale/",
-      "status": 200
-    },
-    {
       "url": "https://www.emergency.it/io-obietto/",
       "status": 200
     },
@@ -48,24 +47,20 @@
       "status": 200
     },
     {
+      "url": "https://www.emergency.it/blog/pace-e-diritti/emergency-sullattacco-a-cuba/",
+      "status": 200
+    },
+    {
       "url": "https://www.emergency.it/blog/dai-progetti/kurdistan-iracheno-il-programma-di-formazione-dei-tecnici-ortopedici-etiopi/",
+      "status": 200
+    },
+    {
+      "url": "https://www.emergency.it/progetti/gaza-assistenza-sanitaria/",
       "status": 200
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "2 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
-    {
-      "url": "https://www.emergency.it/panettone/",
-      "title": "“Un Panettone Fatto per Bene”",
-      "h1": "Il \"Panettone Fatto per Bene\"",
-      "dates": []
-    },
-    {
-      "url": "https://www.emergency.it/natale/",
-      "title": "Negozi di Natale di EMERGENCY",
-      "h1": "Negozi di Natale di EMERGENCY",
-      "dates": []
-    },
     {
       "url": "https://www.emergency.it/io-obietto/",
       "title": "“io obietto”: firma la LIP per il diritto all’obiezione di coscienza alla guerra",
@@ -77,10 +72,49 @@
       "title": "Fai la Tessera di EMERGENCY",
       "h1": "Tessera di EMERGENCY",
       "dates": []
+    },
+    {
+      "url": "https://www.emergency.it/progetti/gaza-assistenza-sanitaria/",
+      "title": "Scopri il nostro lavoro a Gaza",
+      "h1": "Gaza: assistenza sanitaria di base alla popolazione della Striscia",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "entry-date"
+          ],
+          "text": "2 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "p",
+          "class": [
+            "entry-date"
+          ],
+          "text": "15 Ottobre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "p",
+          "class": [
+            "entry-date"
+          ],
+          "text": "10 Marzo 2026",
+          "datetime": null
+        },
+        {
+          "tag": "p",
+          "class": [
+            "entry-date"
+          ],
+          "text": "22 Gennaio 2026",
+          "datetime": null
+        }
+      ]
     }
   ],
-  "candidateCount": 10,
-  "datedCount": 2,
+  "candidateCount": 8,
+  "datedCount": 3,
   "listingUrl": "https://www.emergency.it/",
-  "durationSeconds": 7.47
+  "durationSeconds": 7.22
 }

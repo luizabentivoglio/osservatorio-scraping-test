@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T10:26:58.795759+00:00",
+  "generatedAt": "2026-12-28T21:20:41.810836+00:00",
   "sourceCount": 67,
-  "ok": 37,
-  "items": 142,
+  "ok": 36,
+  "items": 159,
   "results": [
     {
       "sourceId": "amnesty",
@@ -77,13 +77,13 @@
     },
     {
       "sourceId": "cnr",
-      "status": "error",
-      "method": "html",
-      "diagnosticCode": "connection_error",
-      "message": "SSLError",
+      "status": "ok",
+      "method": "rss",
+      "diagnosticCode": null,
+      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 0
+      "itemCount": 19
     },
     {
       "sourceId": "coldiretti",
@@ -97,23 +97,23 @@
     },
     {
       "sourceId": "commissione-europea",
-      "status": "blocked",
-      "method": "html",
-      "diagnosticCode": "rate_limited",
-      "message": "HTTP 429: accesso limitato dalla fonte",
-      "candidateCount": null,
-      "datedCount": null,
-      "itemCount": 0
+      "status": "ok",
+      "method": "trafilatura",
+      "diagnosticCode": null,
+      "message": "1 notizie recenti con data verificata; copertura parziale.",
+      "candidateCount": 4,
+      "datedCount": 1,
+      "itemCount": 1
     },
     {
       "sourceId": "comune-bollate",
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "2 notizie recenti con data verificata; copertura parziale.",
+      "message": "3 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 6,
-      "itemCount": 2
+      "itemCount": 3
     },
     {
       "sourceId": "confcommercio",
@@ -177,13 +177,13 @@
     },
     {
       "sourceId": "dc-rotondi",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
+      "status": "error",
+      "method": "html",
+      "diagnosticCode": "timeout",
+      "message": "Timeout della fonte",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 2
+      "itemCount": 0
     },
     {
       "sourceId": "demos-media",
@@ -210,10 +210,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "1 notizie recenti con data verificata; copertura parziale.",
-      "candidateCount": 10,
-      "datedCount": 2,
-      "itemCount": 1
+      "message": "2 notizie recenti con data verificata; copertura parziale.",
+      "candidateCount": 8,
+      "datedCount": 3,
+      "itemCount": 2
     },
     {
       "sourceId": "eurostat",
@@ -257,10 +257,10 @@
     },
     {
       "sourceId": "futuro-nazionale",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
+      "status": "error",
+      "method": "html",
+      "diagnosticCode": "robots_unavailable",
+      "message": "robots.txt non verificabile",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -300,10 +300,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "3 notizie recenti con data verificata; copertura parziale.",
+      "message": "1 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 6,
-      "itemCount": 3
+      "itemCount": 1
     },
     {
       "sourceId": "il-fatto",
@@ -443,7 +443,7 @@
       "message": "Titoli, link e date di pubblicazione verificati nelle schede ufficiali delle notizie.",
       "candidateCount": null,
       "datedCount": 4,
-      "itemCount": 2
+      "itemCount": 3
     },
     {
       "sourceId": "mef",
@@ -460,10 +460,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "5 notizie recenti con data verificata; copertura parziale.",
+      "message": "4 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 6,
-      "itemCount": 5
+      "itemCount": 4
     },
     {
       "sourceId": "osservatorio-cpi",
@@ -667,13 +667,13 @@
     },
     {
       "sourceId": "wwf",
-      "status": "ok",
-      "method": "trafilatura",
-      "diagnosticCode": null,
-      "message": "1 notizie recenti con data verificata; copertura parziale.",
-      "candidateCount": 12,
-      "datedCount": 1,
-      "itemCount": 1
+      "status": "error",
+      "method": "html",
+      "diagnosticCode": "timeout",
+      "message": "Timeout della fonte",
+      "candidateCount": null,
+      "datedCount": null,
+      "itemCount": 0
     }
   ]
 }

@@ -4,12 +4,19 @@
   "sourceId": "comune-bollate",
   "originUrl": "https://comune.bollate.mi.it/it/news",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-28T10:25:42.468636Z",
+  "collectedAt": "2026-12-28T21:19:23.842453Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Avviso pubblico per la ricerca di personale comunale",
+      "url": "https://comune.bollate.mi.it/it/news/ricerca-personale-2101853",
+      "excerpt": "Sito ufficiale Comune di Bollate",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "dateEvidence": "html:news-date-label"
+    },
     {
       "title": "Avviso pubblico Chiosco Parco Martin Luther King",
       "url": "https://comune.bollate.mi.it/it/news/avviso-pubblico-2056751-2075513-2101350",
@@ -35,6 +42,10 @@
       "status": 200
     },
     {
+      "url": "https://comune.bollate.mi.it/it/news/ricerca-personale-2101853",
+      "status": 200
+    },
+    {
       "url": "https://comune.bollate.mi.it/it/news/avviso-pubblico-2056751-2075513-2101350",
       "status": 200
     },
@@ -53,16 +64,12 @@
     {
       "url": "https://comune.bollate.mi.it/it/news/carta-didentita-cartacea-dal-1-febbraio-2027-non-sara-piu-valida",
       "status": 200
-    },
-    {
-      "url": "https://comune.bollate.mi.it/it/news/polizia-locale-2094902",
-      "status": 200
     }
   ],
-  "message": "2 notizie recenti con data verificata; copertura parziale.",
+  "message": "3 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comune.bollate.mi.it/it/news",
-  "durationSeconds": 3.84
+  "durationSeconds": 4.86
 }

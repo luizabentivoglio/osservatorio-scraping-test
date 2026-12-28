@@ -4,12 +4,26 @@
   "sourceId": "istat",
   "originUrl": "https://www.istat.it/",
   "configuredFeedUrl": "https://www.istat.it/feed/",
-  "collectedAt": "2026-12-28T10:26:07.837208Z",
+  "collectedAt": "2026-12-28T21:19:55.160009Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.istat.it/feed/",
   "items": [
+    {
+      "title": "Procedura negoziata sotto soglia- Licenze sistema integrato di Cyber Security con funzionalità EDR e XDR basato sul prodotto ACSIA SOS",
+      "url": "https://www.istat.it/bando-di-gara/procedura-negoziata-sotto-soglia-licenze-sistema-integrato-di-cyber-security-con-funzionalita-edr-e-xdr-basato-sul-prodotto-acsia-sos/",
+      "excerpt": "Online la Delibera a contrarre",
+      "publishedAt": "2026-12-28T11:10:11Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "#IstatNewsletter",
+      "url": "https://www.istat.it/newsletter/online-istatnewsletter-la-newsletter-dellistat/",
+      "excerpt": "Online il numero 48 del 2026. Lascia la tua email e riceverai ogni lunedì tutti gli aggiornamenti del sito Istat",
+      "publishedAt": "2026-12-28T10:51:45Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "La struttura del costo del lavoro in Italia",
       "url": "https://www.istat.it/comunicato-stampa/la-struttura-del-costo-del-lavoro-in-italia-anno-2024/",
@@ -65,20 +79,6 @@
       "excerpt": "Disponibili i metadati relativi al periodo II trimestre 2026 - III trimestre 2026",
       "publishedAt": "2026-12-21T12:07:03Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Licenze d’uso della piattaforma Deque Systems",
-      "url": "https://www.istat.it/bando-di-gara/licenze-duso-della-piattaforma-deque-systems/",
-      "excerpt": "Online la delibera di affidamento",
-      "publishedAt": "2026-12-21T11:38:01Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Indicatori territoriali per le politiche di sviluppo",
-      "url": "https://www.istat.it/sistema-informativo-6/banca-dati-territoriale-per-le-politiche-di-sviluppo/",
-      "excerpt": "Online l'aggiornamento del sistema informativo territoriale",
-      "publishedAt": "2026-12-21T11:14:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -92,5 +92,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 2.47
+  "durationSeconds": 3.82
 }

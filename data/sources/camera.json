@@ -4,14 +4,21 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-28T10:25:37.930091Z",
+  "collectedAt": "2026-12-28T21:19:17.717550Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Audizione su emergenza covid, lunedi alle 10.30 diretta webtv",
+      "title": "Dal 30 dicembre su RaiPlay “Ricordati ragazza”, il film di Claudia Gerini sulle conquiste delle donne. Ascani: “Occasione di conoscenza accessibile a tutti, parità è questione democratica”",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65229",
+      "excerpt": "Sarà disponibile su RaiPlay a partire dal 30 dicembre “Ricordati ragazza”, il film diretto da C...",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
+    {
+      "title": "Audizione su emergenza covid",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65226",
       "excerpt": "Lunedì 28 dicembre, alle ore 10.30, presso l’aula del II piano di Palazzo San Macuto, la Commiss...",
       "publishedAt": "2026-12-28T00:00:00Z",
@@ -44,13 +51,6 @@
       "excerpt": "La Camera ha approvato il disegno di legge: Bilancio di previsione dello Stato per l'anno finanziari...",
       "publishedAt": "2026-12-22T00:00:00Z",
       "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "L'Europa a Montecitorio. Calendario dal 21 al 27 dicembre",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65191",
-      "excerpt": "notizia pubblicata il 22 Dicembre 2026 Le attività della Camera dei deputati in materia di Unione Europea",
-      "publishedAt": "2026-12-22T00:00:00Z",
-      "dateEvidence": "html:publication-label"
     }
   ],
   "attempts": [
@@ -60,6 +60,10 @@
     },
     {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65229",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65177",
       "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65191",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
-  "durationSeconds": 4.15
+  "durationSeconds": 4.2
 }

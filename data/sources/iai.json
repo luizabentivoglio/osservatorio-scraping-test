@@ -4,7 +4,7 @@
   "sourceId": "iai",
   "originUrl": "https://www.iai.it/it",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-28T10:26:03.832815Z",
+  "collectedAt": "2026-12-28T21:19:50.581563Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -15,20 +15,6 @@
       "url": "https://www.iai.it/it/pubblicazioni/c05/non-e-il-momento-di-tagliare-la-difesa-comune",
       "excerpt": "Pubblichiamo un commento a firma dei membri dell’Armament Industry European Research (Ares) Group, una rete di esperti europei di difesa e politica industriale della difesa, nata nel 2016 e coordinata dall’Istituto francese di relazioni internazionali e strategiche (Iris).",
       "publishedAt": "2026-12-17T12:00:00Z",
-      "dateEvidence": "html:publication-time"
-    },
-    {
-      "title": "The G20’s Make-or-Break Moment",
-      "url": "https://www.iai.it/it/pubblicazioni/c05/g20s-make-or-break-moment",
-      "excerpt": "The G20 has already failed twice this year to agree unanimously on a final communiqué, and the Miami summit risks meeting the same fate.",
-      "publishedAt": "2026-12-14T12:00:00Z",
-      "dateEvidence": "html:publication-time"
-    },
-    {
-      "title": "Lower Tariffs, Higher Carbon Costs: Can The EU-India Trade Deal and CBAM Coexist?",
-      "url": "https://www.iai.it/it/pubblicazioni/c05/lower-tariffs-higher-carbon-costs-can-eu-india-trade-deal-and-cbam-coexist",
-      "excerpt": "The EU-India FTA and CBAM hit Indian steel. A small tariff goes, a charge of about 23 per cent comes.The first model to run the two together finds no conflict: the EU-India FTA keeps its gains, emissions do not rise.Each policy was assessed on its own.",
-      "publishedAt": "2026-12-14T12:00:00Z",
       "dateEvidence": "html:publication-time"
     }
   ],
@@ -66,10 +52,10 @@
       "status": 200
     }
   ],
-  "message": "3 notizie recenti con data verificata; copertura parziale.",
+  "message": "1 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.iai.it/it/pubblicazioni/lista/iai-commentaries",
-  "durationSeconds": 4.5
+  "durationSeconds": 5.92
 }

@@ -4,7 +4,7 @@
   "sourceId": "msf",
   "originUrl": "https://www.medicisenzafrontiere.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-28T10:26:13.981660Z",
+  "collectedAt": "2026-12-28T21:20:02.826427Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -36,13 +36,6 @@
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/nasce-shift-think-tank-msf-italia-per-ripensare-azione-umanitaria/",
       "excerpt": "Medici Senza Frontiere lancia SHIFT, il nuovo think tank che nasce per promuovere ricerca e riflessione critica sull'azione umanitaria – il primo centro studi del genere in Italia. SHIFT - il nostro nuovo centro studi Come organizzazione umanitaria che opera in contesti di emergenza e di conflitto, denunciare pubblicam",
       "publishedAt": "2026-12-16T16:00:53Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "CPR, rapporto MSF: “La detenzione amministrativa è incompatibile con la tutela della salute”",
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/cpr-rapporto-msf-la-detenzione-amministrativa-e-incompatibile-con-la-tutela-della-salute/",
-      "excerpt": "Rapporto MSF “Nuoce gravemente alla salute” Una raccolta sistematica di dati sulle condizioni sanitarie nei CPR. 136 istanze di accesso civico generalizzato, testimonianze dirette, interviste a esperti e visite del personale MSF all’interno dei Centri. Il trattenimento nei Centri di Permanenza per i Rimpatri nuoce alla",
-      "publishedAt": "2026-12-14T10:35:56Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -80,10 +73,10 @@
       "status": 200
     }
   ],
-  "message": "5 notizie recenti con data verificata; copertura parziale.",
+  "message": "4 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.medicisenzafrontiere.it/",
-  "durationSeconds": 3.82
+  "durationSeconds": 3.68
 }

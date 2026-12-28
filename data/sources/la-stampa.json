@@ -4,24 +4,136 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-28T10:26:10.826360Z",
+  "collectedAt": "2026-12-28T21:19:59.506331Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
     {
-      "title": "Quando l’omicidio di una donna è femminicidio, cosa prevede l’articolo 577-bis",
-      "url": "https://www.lastampa.it/torino/2026/12/28/news/femminicidio_quando_si_configura_articolo_577_bis_graziella_carena-15837801/",
-      "excerpt": "Al momento sull’uccisione di Graziella Carena la polizia «non ha riscontrato le circostanze previste dalla norma»: non basta che si tratti di una donna, conta il movente",
-      "publishedAt": "2026-12-28T08:59:00Z",
+      "title": "Tenta di uccidere la moglie nella villa dei Loro Piana, arrestato dopo un incidente",
+      "url": "https://www.lastampa.it/vercelli/2026/12/28/news/tenta_di_uccidere_la_moglie_nella_villa_dei_loro_piana_arrestato_dopo_un_incidente-15838271/",
+      "excerpt": "Protagonista è il custode della residenza della famiglia",
+      "publishedAt": "2026-12-28T19:25:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Cuba, il risveglio dell’Avana dopo l’attacco americano: “È calato il silenzio come in un cimitero”",
-      "url": "https://www.lastampa.it/esteri/2026/12/28/news/cuba_l_avana_attacco_usa-15837795/",
-      "excerpt": "L’incertezza di una popolazione già stremata dalla crisi economica, tra il desiderio di cambiamento politico e la paura della guerra",
-      "publishedAt": "2026-12-28T08:43:00Z",
+      "title": "Addio Antonio Starita, maestro della vera pizza napoletana",
+      "url": "https://www.lastampa.it/sapore/2026/12/28/news/morto_antonio_starita_maestro_vera_pizza_napoletana-15838242/",
+      "excerpt": "Per oltre sessant’anni ha guidato la storica pizzeria di famiglia a Materdei, contribuendo a portare la tradizione partenopea nel mondo. Nel locale fu girato “L’oro di Napoli” di De Sica con Sophia Loren. Nel 2012 aveva aperto a Manhattan Don Antonio by Starita con Roberto Caporuscio",
+      "publishedAt": "2026-12-28T18:25:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Raoul Bova lascia “Don Matteo”: “Non è stata una mia scelta”",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/28/news/raoul_bova_lascia_don_matteo_non_e_stata_una_mia_scelta-15838233/",
+      "excerpt": "L’attore: \"Avrei immaginato una conclusione diversa per un percorso al quale ho dedicato anni della mia vita”",
+      "publishedAt": "2026-12-28T18:14:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "“La gente spera in una svolta, ma ha paura della guerra”. Parla un italiano bloccato all’Avana",
+      "url": "https://www.lastampa.it/esteri/2026/12/28/news/cuba_paura_guerra_testimonianza_italiano_bloccato_avana-15838225/",
+      "excerpt": "Salvatore Fortunato, uno dei 1.500 connazionali sull’isola, descrive la vita nella capitale: «Comprare carne di maiale costa un terzo di uno stipendio»",
+      "publishedAt": "2026-12-28T18:09:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Omicidio-suicidio a Castiglione del Lago",
+      "url": "https://www.lastampa.it/cronaca/2026/12/28/news/omicidio_suicidio_castiglione_del_lago-15838205/",
+      "excerpt": "E’ l’ipotesi più accreditata (ma non ci sono certezze) per spiegare la tragedia in provincia di Perugia. Le vittime sono una donna e la sua badante. Sui loro corpi nessun segno evidente di violenza",
+      "publishedAt": "2026-12-28T17:39:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Super Musetti, batte Alcaraz in 2 set e va in finale al Six Kings Slam. Se la vedrà con Djokovic",
+      "url": "https://www.lastampa.it/sport/2026/12/28/news/musetti_alcaraz_six_kings_slam_risultato-15838186/",
+      "excerpt": "L’azzurro si giocherà il titolo del torneo esibizione di Riad, vinto nelle prime due edizioni da Sinner: “La Coppa Davis mi ha dato fiducia”",
+      "publishedAt": "2026-12-28T17:25:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Momenti di tensione al presidio per Cuba, accerchiata una manifestante anti Castro",
+      "url": "https://www.lastampa.it/torino/2026/12/28/video/momenti_di_tensione_al_presidio_per_cuba_accerchiata_una_manifestante_anti_castro-15838148/",
+      "excerpt": "Tra i manifestanti scesi in piazza a Torino al fianco del popolo cubano, dopo l'attacco degli Stati Uniti, c'è anche chi espone manifesti contro la dittatura castrista. Una di loro urla la sua rabbia nei confronti di una dinastia che controlla l'isola da oltre mezzo secolo ma subito viene accerchiata e zittita. Video d",
+      "publishedAt": "2026-12-28T16:53:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cuba, stop Ue ai voli: cosa può fare chi ha già il viaggio prenotato e chi si trova sull’isola",
+      "url": "https://www.lastampa.it/esteri/2026/12/28/news/voli_cuba_sospesi_ue_rimborsi_viaggi_prenotati_cosa_fare-15837992/",
+      "excerpt": "Le regole sui rimborsi e i consigli di Federconsumatori",
+      "publishedAt": "2026-12-28T14:46:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Tempo stabile fino a metà settimana, poi fine anno con la pioggia",
+      "url": "https://www.lastampa.it/cronaca/2026/12/28/news/meteo_capodanno_2027_pevisioni_pioggia_neve_alpi_prealpi-15837988/",
+      "excerpt": "Dal 30 dicembre previste anche nevicate su Alpi e Prealpi",
+      "publishedAt": "2026-12-28T14:32:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Così svaligiano una gioielleria in 60 secondi: le immagini del blitz della banda",
+      "url": "https://www.lastampa.it/cronaca/2026/12/28/video/cosi_svaligiano_una_gioielleria_in_60_secondi_le_immagini_del_blitz_della_banda-15837943/",
+      "excerpt": "Bastano 60 secondi per fare irruzione nella gioielleria, arraffare i preziosi e dileguarsi, coprendosi la fuga con una nube di polvere sprigionata dagli estintori per ostacolare la visuale di testimoni e forze dell'ordine. Le immagini diffuse dai carabinieri mostrano la banda in azione. Al gruppo vengono attribuiti alm",
+      "publishedAt": "2026-12-28T13:47:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Maldini, segnali di pace: “Ho il Milan nel cuore, è la mia famiglia”",
+      "url": "https://www.lastampa.it/sport/2026/12/28/news/paolo_maldini_milan_dubai-15837932/",
+      "excerpt": "L’ex capitano e dirigente rossonero parla della sua storia da Dubai, durante il World Sports Summit, a oltre anni dall’addio velenoso. “Ho imparato da grandi persone: Baresi e Berlusconi”",
+      "publishedAt": "2026-12-28T13:34:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "A Torino scatta il semaforo antismog arancio: fermi i diesel Euro 5. Cosa c’è da sapere",
+      "url": "https://www.lastampa.it/torino/2026/12/28/news/semaforo_antismog_torino_blocco_diesel_euro_5_29_dicembre-15837925/",
+      "excerpt": "Il provvedimento in vigore da martedì 29 dicembre, mercoledì previsto nuovo controllo",
+      "publishedAt": "2026-12-28T13:25:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Da idolo del Fantacalcio ad allenatore senza panchina: Zé Maria a caccia di lavoro su LinkedIn",
+      "url": "https://www.lastampa.it/sport/2026/12/28/news/ex_calciatore_ze_maria_cerca_lavoro_linkedin_allenatore-15837911/",
+      "excerpt": "L’ex terzino brasiliano di Inter, Parma e Perugia: “Parlo quattro lingue e sono disponibile per un progetto in Italia o Europa”",
+      "publishedAt": "2026-12-28T12:51:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Chi era Graziella Carena, uccisa a coltellate dal marito",
+      "url": "https://www.lastampa.it/torino/2026/12/28/news/fiaccolata_nichelino_graziella_carena_uccisa_torino-15837898/",
+      "excerpt": "Una fiaccolata in ricordo della donna organizzata al comitato del quartiere Boschetto di Nichelino",
+      "publishedAt": "2026-12-28T12:31:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "2027: nuvole ma non tempesta, dice l’Intelligenza Artificiale",
+      "url": "https://www.lastampa.it/speciale/scienza/il-cielo/2026/12/28/news/2027_nuvole_ma_non_tempesta_dice_l_intelligenza_artificiale-15837889/",
+      "excerpt": "Abbiamo interrogato Perplexity. Per non essendo il Verbo, è sempre meglio degli oroscopi che imperversano in questi giorni. Consigli di lettura per capire dove va il futuro",
+      "publishedAt": "2026-12-28T12:16:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il testimone: \"La prima bomba ci ha svegliati, poi abbiamo visto due droni\"",
+      "url": "https://www.lastampa.it/esteri/2026/12/28/video/attacco_usa_a_cuba_il_testimone_la_prima_bomba_ci_ha_svegliati_poi_abbiamo_visto_due_droni-15837875/",
+      "excerpt": "\"Quando abbiamo guardato verso il punto da cui provenivano i rumori delle bombe, abbiamo visto passare due droni\". Manuel Sanchez, un senzatetto che trascorreva la notte per le strade dell'Avana, racconta i primi istanti dell'attacco militare americano contro Cuba. A svegliare lui e le altre persone che dormivano all'a",
+      "publishedAt": "2026-12-28T11:42:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "“Diamo armi a Cuba e arrestiamo Trump”: la reazione di Di Battista all’attacco Usa",
+      "url": "https://www.lastampa.it/politica/2026/12/28/news/usa_attacco_cuba_di_battista_arrestiamo_trump-15837854/",
+      "excerpt": "«Vanno date armi ai cubani per difendersi dall'aggressore e va spiccato un mandato d'arresto per Trump!». Lo scrive sui social Alessandro Di Battista. ...",
+      "publishedAt": "2026-12-28T10:28:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Senza scuole, medici e trasporti: in Piemonte 372 comuni a rischio estinzione",
+      "url": "https://www.lastampa.it/nord-ovest/2026/12/28/news/piemonte_372_comuni_senza_servizi_essenziali_studio_unito-15837825/",
+      "excerpt": "La crisi colpisce l’arco alpino, l’Appennino alessandrino e le colline tra Langhe astigiane e Monferrato. Un quarto dei centri non supera i 230 abitanti con uno spopolamento doppio rispetto al resto della regione",
+      "publishedAt": "2026-12-28T09:45:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -32,6 +144,13 @@
       "dateEvidence": "feed:published"
     },
     {
+      "title": "Flightradar24: i movimenti degli aerei militari Usa al largo dell'Avana",
+      "url": "https://www.lastampa.it/esteri/2026/12/28/video/attacco-usa-cuba-rotte-aerei-militari-flightradar24-avana-15837786/",
+      "excerpt": "Dalle 5.30 alle 8 del mattino, ora di Greenwich, il sito di monitoraggio del traffico aereo Flightradar24 ha registrato i movimenti di diverse aerocisterne militari statunitensi in prossimità delle coste cubane. Velivoli utilizzati per rifornire in volo altri aerei militari, la cui presenza è stata rilevata prima e dur",
+      "publishedAt": "2026-12-28T08:37:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
       "title": "Trump, la spallata al regime cubano",
       "url": "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/28/news/trump_la_spallata_al_regime_cubano-15837783/",
       "excerpt": "Con l'attacco militare contro le basi di droni e missili nel porto dell'Avana il presidente Trump punta a rovesciare un regime ostile agli Stati Uniti dal 1959, affermando l'egemonia ...",
@@ -39,136 +158,31 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Fiamme e panico nel centro dell'Avana: le immagini della capitale subito dopo l'attacco Usa",
-      "url": "https://www.lastampa.it/esteri/2026/12/28/video/le_fiamme_nel_centro_dellavana_dopo_lattacco_usa-15837778/",
-      "excerpt": "Le fiamme illuminano la notte dell’Avana, mentre una densa colonna di fumo si alza sopra gli edifici della capitale cubana. Sono le immagini diffuse dopo l’attacco militare degli Stati Uniti contro l’isola, all’alba del 28 dicembre. Alcuni residenti del quartiere di Luyanó e delle zone vicine alla baia hanno riferito d",
-      "publishedAt": "2026-12-28T08:31:00Z",
+      "title": "Le strade vuote e il panico della gente: \"Le senti anche tu? Queste sono bombe\"",
+      "url": "https://www.lastampa.it/esteri/2026/12/28/video/le_strade_vuote_e_le_voci_della_gente_durante_il_raid_americano_a_cuba_le_senti_anche_tu_queste_sono_bombe-15837774/",
+      "excerpt": "Il panico per le strade di Cuba: gli abitanti spaventati guardano il cielo mentre da lontano si sente chiaro il rumore di alcune esplosioni. Il governo americano, ditro indicazione del presidente Donald Trumo, ha condotto un'attacco a obiettivi mirati sull'isola all'alba del 28 dicembre.",
+      "publishedAt": "2026-12-28T08:21:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Cuba, il dissidente Ferrer: “Il regime è nel panico, Washington non deve fermarsi”",
-      "url": "https://www.lastampa.it/esteri/2026/12/28/news/cuba_il_dissidente_ferrer_il_regime_e_nel_panico_dopo_il_raid_washington_non_deve_fermarsi-15837770/",
-      "excerpt": "L’attivista: “Il 90 per cento della popolazione vuole che questa azione vada fino in fondo”",
-      "publishedAt": "2026-12-28T08:15:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Turista uccisa in hotel a Milano, fermato l'uomo che era con lei",
-      "url": "https://www.lastampa.it/milano/2026/12/28/news/uccisa_dopo_aggressione_in_albergo_in_centro_a_milano_un_fermo-15837760/",
-      "excerpt": "Il 31enne era nella camera di fianco al cadavere della connazionale di 42 anni",
-      "publishedAt": "2026-12-28T08:04:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Apprensione per i 600 italiani a Cuba. Tajani: “L’Italia chiede agli Usa di fermare gli attacchi”",
-      "url": "https://www.lastampa.it/esteri/2026/12/28/news/usa_cuba_tajani_italiani_escalation_meloni-15837751/",
-      "excerpt": "Il ministro degli Esteri sta seguendo gli sviluppi della nuova fase della crisi a Cuba in costante raccordo con il presidente del Consiglio Giorgia Meloni",
-      "publishedAt": "2026-12-28T07:59:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Attacco chirurgico o invasione dell'isola: che cosa farà ora Trump",
+      "title": "Attacco chirurgico senza invasione dell'isola: la strategia obbligata degli Stati Uniti",
       "url": "https://www.lastampa.it/esteri/2026/12/28/news/trump_cuba_attacco_chirurgico_invasione_strategia-15837733/",
       "excerpt": "Carles Kupchan, docente della Georgetown University ed esperto del Council on Foreign Relations, sentito ieri da La Stampa, aveva previsto che la strategia Trump potrebbe essere quella della «tensione»",
       "publishedAt": "2026-12-28T07:40:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "I Geran-2 capaci di colpire Washington e il Texas: quali armi cubane sono state distrutte",
-      "url": "https://www.lastampa.it/esteri/2026/12/28/news/cuba_usa_armi_distrutte_droni_geran_2-15837725/",
-      "excerpt": "Secondo la ricostruzione del presidente Usa, il governo dell’Avana avrebbe assemblato e testato diversi tipi di droni d’attacco, sia anfibi sia aerei, potenzialmente in grado di minacciare direttamente gli Stati Uniti",
-      "publishedAt": "2026-12-28T07:28:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Gli Stati Uniti hanno attaccato Cuba. Trump: “Distrutti droni e missili, non ci saranno altri raid”. L'Avana: “Patria o morte, vinceremo”",
+      "title": "Attacco a Cuba, Trump: “L'isola una base di spionaggio”. Meloni: “Sostegno al popolo cubano per la libertà, ma no escalation”",
       "url": "https://www.lastampa.it/esteri/2026/12/28/diretta/attacco_usa_cuba_trump_oggi_notizie-15837695/",
-      "excerpt": "Il presidente Usa: «A L’Avana intollerabile dittatura». Tajani: «Convocata per le 10,30 una riunione su Cuba»",
+      "excerpt": "Il presidente Usa: “Intollerabile dittatura, l’isola una base di spionaggio”. Condanna di Europa e Cina",
       "publishedAt": "2026-12-28T06:23:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "“Non firmo la legge sui chip, danneggia i rapporti con la Cina”: Trump fa retromarcia, ma non serve",
-      "url": "https://www.lastampa.it/economia/2026/12/28/news/non_firmo_la_legge_sui_chip_danneggia_i_rapporti_con_la_cina_trump_fa_retromarcia_ma_non_serve-15837662/",
-      "excerpt": "La stretta scatterà ugualmente il 2 gennaio",
-      "publishedAt": "2026-12-28T05:44:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Stefano Turolla da 11 anni canta per strada, a Natale gli hanno rubato la chitarra: “Vi prego aiutatemi”",
-      "url": "https://www.lastampa.it/torino/2026/12/28/news/da_11_anni_ha_scelto_la_strada_come_palcoscenico_a_natale_gli_hanno_rubato_chitarra_e_microfoni-15837651/",
-      "excerpt": "Stefano Turolla aveva posato l’attrezzatura nel bagagliaio dell’auto. L’appello: “Aiutatemi a ritrovarla, vale duemila euro”",
-      "publishedAt": "2026-12-28T05:25:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Davide Pompa, chi è l'insospettabile che ha ucciso la moglie Graziella Carena",
+      "title": "Davide Pompa, chi è l'uomo che ha ucciso la moglie Graziella Carena",
       "url": "https://www.lastampa.it/torino/2026/12/28/news/graziella_carena_uccisa_dal_marito_i_vicini_mai_avremo_potuto_pensare_a_un_fatto_del_genere-15837638/",
-      "excerpt": "Assassinata a coltellate da Davide Pompa nella casa di corso Sebastopoli a Torino: “Lui era chiuso, ma gentile”. I vicini: “Mai avremo potuto pensare a un fatto del genere”",
+      "excerpt": "Assassinata a coltellate nella casa di corso Sebastopoli a Torino. I vicini: “Mai avremmo potuto pensare a un fatto del genere”",
       "publishedAt": "2026-12-28T04:28:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Charles Kupchan: “Trump vuole entrare nella Storia, è credibile un cambio di regime”",
-      "url": "https://www.lastampa.it/esteri/2026/12/28/news/charles_kupchan_trump_vuole_entrare_nella_storia_cuba-15837575/",
-      "excerpt": "L’ex consigliere di Obama: «Dopo la débâcle in Iran, va in cerca di riscatto. Cuba avrà un nuovo governo entro la fine del mandato Trump. Al tycoon non importa del Congresso dem",
-      "publishedAt": "2026-12-28T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Per capire la crisi cubana bisogna guardare a Pechino",
-      "url": "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/28/news/cuba_crisi_pechino_trump_stati_uniti-15837530/",
-      "excerpt": "Per comprendere perché Trump voglia chiudere a Cuba l’ultima partita della Guerra fredda occorre guardare a Pechino. Per comprendere come intenda affrontare la Cina nell’Indo- ...",
-      "publishedAt": "2026-12-28T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "L'offensiva sull'isola che fa felice Putin",
-      "url": "https://www.lastampa.it/esteri/2026/12/28/news/il_bluff_di_mosca_che_punta_su_trump_per_lui_sono_gli_europei_a_dover_cedere-15837583/",
-      "excerpt": "La crisi nel Mar dei Caraibi, come già Venezuela e Iran, potrebbe distogliere il fuoco dall’Ucraina",
-      "publishedAt": "2026-12-28T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il potere del possesso e la libertà delle donne ridotta a clandestinità",
-      "url": "https://www.lastampa.it/cronaca/2026/12/28/news/la_clandestinita_di_fatiha_e_fatima_e_il_potere_assoluto_dell_assassino-15837527/",
-      "excerpt": "Cosa ci insegna la vicenda dell’uomo che ha ucciso l’ex moglie e la figlia tra La Spezia e Pescara",
-      "publishedAt": "2026-12-28T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Pensioni 2027, chi avrà la rivalutazione e quanto vale: tutti i calcoli",
-      "url": "https://www.lastampa.it/tuttosoldi/2026/12/28/news/pensioni_gennaio_2027_aumenti_adeguamento_simulazione-15837272/",
-      "excerpt": "Le cifre degli aumenti a partire dall’adeguamento del 3,2%. Le regole per il contributo da 300 euro riservato agli over 75 e il bonus per chi rinvia l’uscita",
-      "publishedAt": "2026-12-28T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Bollette, pedaggi e voli: ecco le mini rivoluzioni in calendario nel 2027",
-      "url": "https://www.lastampa.it/tuttosoldi/2026/12/28/news/pensioni_bollette_pedaggi_voli_rivoluzioni_2027-15837535/",
-      "excerpt": "Tra i cambiamenti previsti dalla legge di Bilancio e dall’Ue targhe personalizzate e la parità salariale",
-      "publishedAt": "2026-12-28T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "“Me lo ha chiesto Berlusconi”. Ora Scajola vuole mandare in parlamento la figlia Lucia",
-      "url": "https://www.lastampa.it/imperia-sanremo/2026/12/28/news/elezioni_politiche_scajola_lancia_la_figlia_lucia_me_l_ha_chiesto_berlusconi-15837406/",
-      "excerpt": "Dopo il nipote Marco nella giunta regionale della Liguria, un nuovo esponente della dinastia pronta alla carriera politica. «È una tosta. Ha la preparazione culturale e professionale per stare in Parlamento»",
-      "publishedAt": "2026-12-28T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "McCain, l’ereditiera porta in tribunale l’impero delle patatine: contesa da un miliardo di dollari",
-      "url": "https://www.lastampa.it/sapore/2026/12/28/news/guerra_patatine_mccain_ereditiera_causa_tribunale_un_miliardo_dollari-15837565/",
-      "excerpt": "Eleanor McCain, titolare dell’8,72% del colosso canadese che produce una patatina fritta su quattro nel mondo, chiede di uscire dall’azienda di famiglia e accusa i parenti di averle offerto una cifra molto inferiore al valore della sua quota",
-      "publishedAt": "2026-12-28T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Covid, la grande fuga dal vaccino: solo quattro fragili su cento risultano protetti contro il virus",
-      "url": "https://www.lastampa.it/cronaca/2026/12/28/news/covid_la_grande_fuga_dal_vaccino_solo_quattro_fragili_su_cento_risultano_protetti_contro_il_virus-15837521/",
-      "excerpt": "L’allarme negli ospedali: troppi medici in corsia indifesi anche dall’influenza",
-      "publishedAt": "2026-12-28T03:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -193,13 +207,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Boom degli integratori alimentari proteici: “In Italia la creatina vale 4 milioni”",
-      "url": "https://www.lastampa.it/economia/2026/12/28/news/boom_integratori_alimentari_proteici_creatina-15837494/",
-      "excerpt": "Oltre 35 milioni di italiani usa prodotti energizzanti per la dieta. Gli acquisti passano più dalle farmacie che online",
-      "publishedAt": "2026-12-28T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Juve, l’ora del tridente",
       "url": "https://www.lastampa.it/sport/2026/12/28/news/juve_l_ora_del_tridente-15837569/",
       "excerpt": "I bianconeri vogliono ripartire da Yildiz con Woltemade e Kolo Muani. Il piano di Spalletti può prendere forma: ma occhio al Ps",
@@ -207,23 +214,16 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Giovanni Franzoni: “Sono un timido, amo la musica e il sonno. Zoppico ancora ma a Bormio ci provo”",
-      "url": "https://www.lastampa.it/sport/2026/12/28/news/giovanni_franzoni_sono_un_timido_amo_la_musica_e_il_sonno_zoppico_ancora_ma_a_bormio_ci_provo-15837557/",
-      "excerpt": "L’azzurro torna in discesa sulla “Stelvio”, la pista dove un anno fa ha vinto l’argento olimpico davanti a Paris",
+      "title": "Covid, la grande fuga dal vaccino: solo quattro fragili su cento risultano protetti contro il virus",
+      "url": "https://www.lastampa.it/cronaca/2026/12/28/news/covid_la_grande_fuga_dal_vaccino_solo_quattro_fragili_su_cento_risultano_protetti_contro_il_virus-15837521/",
+      "excerpt": "L’allarme negli ospedali: troppi medici in corsia indifesi anche dall’influenza",
       "publishedAt": "2026-12-28T03:00:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Saronni: “Il dialetto con Enzo Ferrari e le biciclette dei record. Colnago, il mio amico geniale”",
-      "url": "https://www.lastampa.it/sport/2026/12/28/news/saronni_ricordo_colnago_intervista-15837505/",
-      "excerpt": "Il campione ricorda il costruttore: “Passione e idee, amava i giovani”",
-      "publishedAt": "2026-12-28T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "L’ad di Alpitour World: “Crisi e rincari non frenano la voglia di vacanza, noi flessibili”",
-      "url": "https://www.lastampa.it/economia/2026/12/28/news/l_ad_di_alpitour_world_crisi_e_rincari_non_frenano_la_voglia_di_vacanza-15837498/",
-      "excerpt": "Gabriele Burgio: “Pesa l’energia, ma crescono i clienti premium. Guardiamo con ottimismo al futuro”",
+      "title": "“Me lo ha chiesto Berlusconi”. Ora Scajola vuole mandare in parlamento la figlia Lucia",
+      "url": "https://www.lastampa.it/imperia-sanremo/2026/12/28/news/elezioni_politiche_scajola_lancia_la_figlia_lucia_me_l_ha_chiesto_berlusconi-15837406/",
+      "excerpt": "Dopo il nipote Marco nella giunta regionale della Liguria, un nuovo esponente della dinastia pronta alla carriera politica. «È una tosta. Ha la preparazione culturale e professionale per stare in Parlamento»",
       "publishedAt": "2026-12-28T03:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -235,13 +235,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Stop ai nuovi alloggi. La stretta di Courmayeur all’edificazione selvaggia",
-      "url": "https://www.lastampa.it/aosta/2026/12/28/news/courmayeur_cementificazione_turismo_edilizia-15837307/",
-      "excerpt": "Giro di vite del Comune, stop ai nuovi alloggi per favorire le ristrutturazioni e le abitazioni dei lavoratori stagionali. In 15 anni realizzati 80 mila metri cubi di fabbricati. “Non possiamo crescere all’infinito”",
-      "publishedAt": "2026-12-28T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "I primi “cacciatori” di meteoriti in azione tra Villata e Borgo Vercelli",
       "url": "https://www.lastampa.it/vercelli/2026/12/28/news/meteoriti_spazio_luna_astronauti_stelle-15837510/",
       "excerpt": "L’Istituto nazionale di astrofisica: preziosi per gli studi, fotografateli e raccoglieteli",
@@ -249,38 +242,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Svetlana, dalla Russia senza amore: la trappola di Epstein per l’emiro del Qatar",
-      "url": "https://www.lastampa.it/esteri/2026/12/28/news/svetlana_epstein_emiro_qatar_trappola-15837477/",
-      "excerpt": "Così il finanziere tentò di agganciare e dossierare Tamim Al Thani",
-      "publishedAt": "2026-12-27T23:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Mosca bombarda un ponte autostradale nella regione di Kharkiv. Raid su Kiev e Zaporizhzhia",
+      "title": "Finlandia, Putin chiama Stubb: “Il missile russo ha violato lo spazio aereo per guasto tecnico”",
       "url": "https://www.lastampa.it/esteri/2026/12/28/diretta/guerra_russia_ucraina_news_oggi-15837585/",
-      "excerpt": "Polonia: «Revocato l’allarme aereo al confine ucraino». Era scattato dopo gli attacchi al confine. Bluff di Putin: «Pronti a parlare con l’Europa. Pace subito, mi fido di Trump»",
+      "excerpt": "Mosca bombarda un ponte autostradale a Kharkiv. Zelensky: preparano un nuovo attacco con 70 missili. Raid su Kiev e Zaporizhzhia. Lo zar nega che un drone russo sia entrato il 26 dicembre nello spazio aereo polacco",
       "publishedAt": "2026-12-27T22:01:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Torino, uccide la moglie Graziella Carena a coltellate: “Non ho capito più niente”. L'uomo non è accusato di femminicidio",
-      "url": "https://www.lastampa.it/torino/2026/12/27/news/uccide_la_moglie_a_torino_arrestato_un_uomo_di_56_anni-15837513/",
-      "excerpt": "Il delitto nella camera da letto dell’abitazione nel quartiere Santa Rita a Torino. L’omicida chiama il 112: «Ho dato di matto, non ne potevo più»",
-      "publishedAt": "2026-12-27T19:21:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Six Kings Slam, Musetti liquida Medvedev in 2 set: ora c’è Alcaraz. Bene anche Zverev",
-      "url": "https://www.lastampa.it/sport/2026/12/27/news/musetti_medvedev_six_kings_slam_risulato-15837439/",
-      "excerpt": "L’azzurro ha vinto 7-5 6-3 nel ricco torneo esibizione in Arabia Saudita. In semifinale trova lo spagnolo. Il tedesco n.1 al mondo sfiderà Djokovic",
-      "publishedAt": "2026-12-27T17:58:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Piovono cristalli dal cielo: lo spettacolo a meno 40 gradi centigradi",
-      "url": "https://www.lastampa.it/esteri/2026/12/27/video/piovono_cristalli_dal_cielo_lo_spettacolo_a_meno_40_gradi_centigradi-15837257/",
-      "excerpt": "Un lancio d’acqua calda disegna nell’aria una nube illuminata dal sole: è l’attrazione che richiama i turisti ad Arctic Village, nel territorio di Mohe, nell’estremo nord della Cina, dove in inverno le temperature possono scendere sotto i − 40 gradi centigradi. Il fenomeno nasce dalla combinazione tra evaporazione e ra",
-      "publishedAt": "2026-12-27T10:38:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -288,6 +253,41 @@
       "url": "https://www.lastampa.it/esteri/2026/12/27/video/taiwan_il_treno_deraglia_vicino_alla_stazione_il_video_girato_dallinterno_della_carrozza-15837217/",
       "excerpt": "La carrozza sobbalza violentemente e l’inquadratura oscilla mentre un passeggero continua a filmare dall’interno del treno. Le immagini mostrano i momenti del deragliamento dell’espresso Tze-Chiang 132, nei pressi della stazione di Liuying, a Tainan, nel sud di Taiwan. Il carrello della nona carrozza è uscito dai binar",
       "publishedAt": "2026-12-27T08:52:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Manovra, come cambia la busta paga: tutte le novità da gennaio",
+      "url": "https://www.lastampa.it/economia/2026/12/27/news/manovra_come_cambia_busta_paga_novita_gennaio-15837009/",
+      "excerpt": "Dal 2027 scattano le norme fiscali per il ceto medio e i giovani, novità anche per gli autonomi",
+      "publishedAt": "2026-12-27T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dating app, la promessa dell'amore diventa ansia: perché cercare un partner ci fa stare male?",
+      "url": "https://www.lastampa.it/speciale/benessere/amore-non-e-solo-amare/2026/12/27/video/valeria_randone_tristezza_app_dating_online-15831734/",
+      "excerpt": "Dating app, la promessa dell'amore diventa ansia: perché cercare un partner ci fa stare male?. Ecco l'analisi della dottoressa Valeria Randone, psicologo e sessuologo clinico a Catania, Milano e online (www.valeriarandone.it), autrice della rubrica \"Amore non è solo amare\" (clicca qui) e del libro \"L'aggiustatrice di c",
+      "publishedAt": "2026-12-27T02:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Pianeti lenti e di traverso. Ma il 2027 è tutto nostro: sfidiamoli, vinceremo",
+      "url": "https://www.lastampa.it/specchio/temi/2026/12/27/news/pianeti_lenti_e_di_traverso_ma_il_2027_e_tutto_nostro_sfidiamoli_vinceremo-15836010/",
+      "excerpt": "Cambiamenti, svolte, crescita, maturazione, ampliamento di vedute. Siamo abituati a questi termini, quando leggiamo previsioni astrologiche. E ci rassereniamo, addirittura ...",
+      "publishedAt": "2026-12-26T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Gabriele Finaldi: “Chi entra alla National Gallery ci resta almeno 2 ore”",
+      "url": "https://www.lastampa.it/specchio/rubriche/domenica-con/2026/12/27/news/chi_entra_alla_national_gallery_ci_resta_almeno_2_ore-15835879/",
+      "excerpt": "Il direttore della National Gallery di Londra: “Negli ultimi due decenni i quadri sono diventati occasioni per un selfie: non abbiamo La Gioconda, ma I girasoli di Van Gogh”",
+      "publishedAt": "2026-12-26T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Teniamoci stretta la realtà, non durerà per sempre",
+      "url": "https://www.lastampa.it/specchio/rubriche/fuori-strada/2026/12/27/news/teniamoci_stretta_la_realta_non_durera_per_sempre-15835969/",
+      "excerpt": "Mai sottovalutare i tesori che si possono incontrare scavando dove non guarda nessuno",
+      "publishedAt": "2026-12-26T23:00:00Z",
       "dateEvidence": "feed:published"
     }
   ],
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.64
+  "durationSeconds": 1.02
 }

@@ -4,12 +4,19 @@
   "sourceId": "libera",
   "originUrl": "https://www.libera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-28T10:26:12.122314Z",
+  "collectedAt": "2026-12-28T21:20:00.533148Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "html",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Contro l’aggressione a Cuba, difendiamo il diritto internazionale e l’umanità.",
+      "url": "https://www.libera.it/it-schede-2888-contro_l_aggressione_a_cuba_difendiamo_il_diritto_internazionale_e_l_umanita",
+      "excerpt": "Alle istituzioni italiane ed europee chiediamo una condanna senza esitazioni e un intervento immediato in ogni sede diplomatica.",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "dateEvidence": "html:dated-news-card"
+    },
     {
       "title": "Legge di Bilancio, salta la tutela previdenziale per i testimoni di giustizia",
       "url": "https://www.libera.it/it-schede-2887-legge_di_bilancio_salta_la_tutela_previdenziale_per_i_testimoni_di_giustizia",
@@ -38,5 +45,5 @@
   "message": "Titoli, link e date di pubblicazione verificati nelle schede ufficiali delle notizie.",
   "datedCount": 4,
   "listingUrl": "https://www.libera.it/",
-  "durationSeconds": 2.62
+  "durationSeconds": 3.87
 }
