@@ -4,12 +4,19 @@
   "sourceId": "camera",
   "originUrl": "https://www.camera.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-28T02:24:59.634362Z",
+  "collectedAt": "2026-12-28T10:25:37.930091Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Audizione su emergenza covid, lunedi alle 10.30 diretta webtv",
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65226",
+      "excerpt": "Lunedì 28 dicembre, alle ore 10.30, presso l’aula del II piano di Palazzo San Macuto, la Commiss...",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "dateEvidence": "html:publication-label"
+    },
     {
       "title": "Discussione generale su ratifica Italia - Svizzera",
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65219",
@@ -44,13 +51,6 @@
       "excerpt": "notizia pubblicata il 22 Dicembre 2026 Le attività della Camera dei deputati in materia di Unione Europea",
       "publishedAt": "2026-12-22T00:00:00Z",
       "dateEvidence": "html:publication-label"
-    },
-    {
-      "title": "Copasir, audizione Valensise",
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65189",
-      "excerpt": "Alle 13.30, presso l'Aula del VI piano di Palazzo San Macuto, il Copasir ha svolto l'audizione, ai s...",
-      "publishedAt": "2026-12-22T00:00:00Z",
-      "dateEvidence": "html:publication-label"
     }
   ],
   "attempts": [
@@ -60,6 +60,10 @@
     },
     {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina",
+      "status": 200
+    },
+    {
+      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65226",
       "status": 200
     },
     {
@@ -81,10 +85,6 @@
     {
       "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65191",
       "status": 200
-    },
-    {
-      "url": "https://comunicazione.camera.it/archivio-prima-pagina/19-65189",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comunicazione.camera.it/archivio-prima-pagina",
-  "durationSeconds": 4.02
+  "durationSeconds": 4.15
 }

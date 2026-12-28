@@ -4,12 +4,33 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-28T02:25:27.515714Z",
+  "collectedAt": "2026-12-28T10:26:08.584222Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "Paderno Dugnano, maxi emergenza per una fuga di gas, strada chiusa",
+      "url": "https://www.ilnotiziario.net/paderno-dugnano-maxi-emergenza-per-una-fuga-di-gas-strada-chiusa/",
+      "excerpt": "Paderno Dugnano, maxi emergenza per una fuga di gas, strada chiusa Momenti di preoccupazione nella mattinata di oggi, lunedì 28...",
+      "publishedAt": "2026-12-28T10:17:40Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "«Vienna? per le feste meglio Rho». Ma lo scivolone sulla foto…",
+      "url": "https://www.ilnotiziario.net/vienna-per-le-feste-meglio-rho-ma-lo-scivolone-sulla-foto/",
+      "excerpt": "«Ma perché spendere un capitale per farsi qualche giorno a Vienna quando a pochi chilometri dalla City abbiamo tutto ‘sto...",
+      "publishedAt": "2026-12-28T08:22:47Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Lainate, scontro tra due auto sulla SP 119, sei feriti",
+      "url": "https://www.ilnotiziario.net/lainate-scontro-tra-due-auto-sulla-sp-119-sei-feriti/",
+      "excerpt": "Scontro tra due auto nella tarda serata di ieri, domenica 27 dicembre, sulla Strada Provinciale 119, nel territorio di Lainate al...",
+      "publishedAt": "2026-12-28T07:11:02Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "The Chosen, finale fra i Sassi di Matera. E con I Re Magi si torna alle origini",
       "url": "https://www.ilnotiziario.net/the-chosen-finale-fra-i-sassi-di-matera-e-con-i-re-magi-si-torna-alle-origini/",
@@ -93,27 +114,6 @@
       "excerpt": "Nel cast di uno dei film più attesi di Natale, “Bentornati al Sud”, c’è Matteo Maiolani, attore di Cogliate. Un...",
       "publishedAt": "2026-12-26T07:37:24Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Alla guida ubriaco e con patente revocata, fermato e denunciato a Senago",
-      "url": "https://www.ilnotiziario.net/alla-guida-ubriaco-e-con-patente-revocata-fermato-e-denunciato-a-senago/",
-      "excerpt": "Ubriaco alla guida e con patente revocata , fermato e denunciato dalla Polizia locale di Senago. I controlli della Polizia Locale...",
-      "publishedAt": "2026-12-26T07:00:06Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Malpensa, furti tra i passeggeri al Terminal 1: due arresti",
-      "url": "https://www.ilnotiziario.net/malpensa-furti-tra-i-passeggeri-al-terminal-1-due-arresti/",
-      "excerpt": "Malpensa, furti tra i passeggeri al Terminal 1: due arresti Due distinti episodi di furto all’aeroporto di Milano Malpensa...",
-      "publishedAt": "2026-12-25T18:07:43Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Rho: Natale di follia, esce di casa e spacca un’auto",
-      "url": "https://www.ilnotiziario.net/rho-natale-di-follia-esce-di-casa-e-spacca-unauto/",
-      "excerpt": "Invece di mettersi a tavola per il pranzo di Natale, scende in strada e spacca una macchina in sosta. È successo alle 12.30 di...",
-      "publishedAt": "2026-12-25T16:54:07Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.99
+  "durationSeconds": 1.03
 }

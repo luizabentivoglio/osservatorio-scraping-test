@@ -4,7 +4,7 @@
   "sourceId": "msf",
   "originUrl": "https://www.medicisenzafrontiere.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-28T02:25:33.508296Z",
+  "collectedAt": "2026-12-28T10:26:13.981660Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -44,13 +44,6 @@
       "excerpt": "Rapporto MSF “Nuoce gravemente alla salute” Una raccolta sistematica di dati sulle condizioni sanitarie nei CPR. 136 istanze di accesso civico generalizzato, testimonianze dirette, interviste a esperti e visite del personale MSF all’interno dei Centri. Il trattenimento nei Centri di Permanenza per i Rimpatri nuoce alla",
       "publishedAt": "2026-12-14T10:35:56Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Serbia, esplosioni a Barič: MSF dona beni di prima necessità alle famiglie evacuate",
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/serbia-esplosioni-baric-msf-dona-beni-prima-necessita-famiglie-evacuate/",
-      "excerpt": "A seguito delle esplosioni che hanno interessato lo stabilimento Prva Iskra a Barič, in Serbia, Medici Senza Frontiere ha donato beni di prima necessità alle persone evacuate e ospitate nella vicina città di Obrenovac, tra cui coperte, sacchi a pelo, abiti e kit per l’igiene personale. Una donazione per le persone evac",
-      "publishedAt": "2026-12-14T09:02:46Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -87,10 +80,10 @@
       "status": 200
     }
   ],
-  "message": "6 notizie recenti con data verificata; copertura parziale.",
+  "message": "5 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.medicisenzafrontiere.it/",
-  "durationSeconds": 3.79
+  "durationSeconds": 3.82
 }

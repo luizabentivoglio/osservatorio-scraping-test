@@ -4,7 +4,7 @@
   "sourceId": "corte-conti",
   "originUrl": "https://www.corteconti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-28T02:25:08.883818Z",
+  "collectedAt": "2026-12-28T10:25:49.891208Z",
   "status": "no_feed",
   "diagnosticCode": "parsing_error",
   "method": "crawl4ai",
@@ -36,11 +36,11 @@
       "status": 200
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=a7114043-2509-467a-9dc8-bcf9bf5cd67a",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=802a4e0a-0ee7-4749-a416-5c20f5cf8063",
       "status": 200
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=e2c9837a-d3a0-4f72-a0ac-b501d603f0e2",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=b88db900-e1ee-4bd1-9023-606a1464b2bc",
       "status": 200
     },
     {
@@ -60,11 +60,11 @@
       "status": 200
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=a7114043-2509-467a-9dc8-bcf9bf5cd67a",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=802a4e0a-0ee7-4749-a416-5c20f5cf8063",
       "status": 200
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=e2c9837a-d3a0-4f72-a0ac-b501d603f0e2",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=b88db900-e1ee-4bd1-9023-606a1464b2bc",
       "status": 200
     }
   ],
@@ -95,13 +95,13 @@
       "dates": []
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=a7114043-2509-467a-9dc8-bcf9bf5cd67a",
-      "title": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, A N. 32 UNITÀ DI PERSONALE NON DIRIGENZIALE DA INQUADRARE NELL’AREA DELLE ELEVATE PROFESSIONALITÀ DELLA CORTE DEI CONTI E DELL’AVVOCATURA DELLO STATO Leggi di più",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=802a4e0a-0ee7-4749-a416-5c20f5cf8063",
+      "title": "CORTE CONTI: LA GESTIONE FINANZIARIA 2023-2025 DEGLI ENTI LOCALI Leggi di più",
       "h1": "Corte dei conti",
       "dates": []
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=e2c9837a-d3a0-4f72-a0ac-b501d603f0e2",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=b88db900-e1ee-4bd1-9023-606a1464b2bc",
       "title": "CONCORSO PUBBLICO, PER TITOLI ED ESAMI, A N. 32 UNITÀ DI PERSONALE NON DIRIGENZIALE DA INQUADRARE NELL’AREA DELLE ELEVATE PROFESSIONALITÀ DELLA CORTE DEI CONTI E DELL’AVVOCATURA DELLO STATO Leggi di più",
       "h1": "Corte dei conti",
       "dates": []
@@ -110,5 +110,5 @@
   "candidateCount": 12,
   "datedCount": 0,
   "listingUrl": "https://www.corteconti.it/",
-  "durationSeconds": 4.58
+  "durationSeconds": 4.02
 }

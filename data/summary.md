@@ -36,7 +36,7 @@
 | il-notiziario | ok | rss | 15 | — |
 | il-post | ok | trafilatura | 6 | — |
 | ingv | ok | rss | 1 | — |
-| ispi | blocked | html | 0 | access_restricted |
+| ispi | ok | rss | 0 | — |
 | ispra | ok | rss | 0 | — |
 | iss | error | html | 0 | connection_error |
 | istat | ok | rss | 10 | — |
@@ -47,7 +47,7 @@
 | legambiente | ok | trafilatura | 0 | — |
 | libera | ok | html | 2 | — |
 | mef | ok | trafilatura | 1 | — |
-| msf | ok | trafilatura | 6 | — |
+| msf | ok | trafilatura | 5 | — |
 | osservatorio-cpi | ok | trafilatura | 6 | — |
 | oxfam | ok | trafilatura | 2 | — |
 | pagella-politica | ok | trafilatura | 6 | — |
@@ -67,7 +67,7 @@
 | senato | no_feed | crawl4ai | 0 | parsing_error |
 | sud-chiama-nord | blocked | html | 0 | access_restricted |
 | svp | ok | trafilatura | 0 | — |
-| tgr-lombardia | ok | crawl4ai | 0 | — |
-| wwf | ok | trafilatura | 6 | — |
+| tgr-lombardia | no_feed | crawl4ai | 0 | parsing_error |
+| wwf | ok | trafilatura | 1 | — |
 
 Le date sono verificate nei feed o nei metadati di pubblicazione dei singoli articoli. Nessun dato personale dell’archivio è letto o pubblicato.
