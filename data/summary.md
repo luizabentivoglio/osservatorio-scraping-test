@@ -9,12 +9,12 @@
 | breaking-italy | ok | trafilatura | 1 | — |
 | camera | ok | trafilatura | 6 | — |
 | cisl | blocked | html | 0 | robots_disallowed |
-| cnr | ok | rss | 19 | — |
+| cnr | error | html | 0 | connection_error |
 | coldiretti | ok | trafilatura | 2 | — |
 | commissione-europea | blocked | html | 0 | rate_limited |
 | comune-bollate | ok | trafilatura | 2 | — |
 | confcommercio | ok | trafilatura | 2 | — |
-| confindustria | ok | trafilatura | 2 | — |
+| confindustria | ok | trafilatura | 1 | — |
 | consiglio-ue | blocked | html | 0 | access_restricted |
 | copernicus | error | html | 0 | invalid_url |
 | coraggio-italia | no_feed | crawl4ai | 0 | parsing_error |
@@ -24,11 +24,11 @@
 | demos-partito | ok | rss | 0 | — |
 | emergency | ok | trafilatura | 1 | — |
 | eurostat | blocked | html | 0 | robots_disallowed |
-| factanza | ok | rss | 2 | — |
+| factanza | blocked | html | 0 | access_restricted |
 | fanpage | blocked | html | 0 | access_restricted |
 | forza-italia | ok | trafilatura | 0 | — |
-| futuro-nazionale | error | html | 0 | robots_unavailable |
-| good-morning-italia | ok | rss | 2 | — |
+| futuro-nazionale | ok | rss | 0 | — |
+| good-morning-italia | blocked | html | 0 | access_restricted |
 | greenpeace | ok | trafilatura | 2 | — |
 | hrw | blocked | html | 0 | access_restricted |
 | iai | ok | trafilatura | 3 | — |
@@ -56,18 +56,18 @@
 | partito-liberaldemocratico | ok | trafilatura | 4 | — |
 | patt | ok | rss | 0 | — |
 | patto-nord | error | html | 0 | http_error |
-| pillole-economia | ok | rss | 1 | — |
+| pillole-economia | blocked | html | 0 | access_restricted |
 | piu-europa | blocked | html | 0 | access_restricted |
 | piu-uno | ok | trafilatura | 0 | — |
 | pri | no_feed | crawl4ai | 0 | parsing_error |
 | quirinale | blocked | html | 0 | access_restricted |
-| rassegnally | ok | rss | 11 | — |
-| regione-lombardia | ok | rss | 40 | — |
+| rassegnally | blocked | html | 0 | access_restricted |
+| regione-lombardia | blocked | html | 0 | access_restricted |
 | reuters | blocked | html | 0 | robots_disallowed |
 | senato | no_feed | crawl4ai | 0 | parsing_error |
 | sud-chiama-nord | blocked | html | 0 | access_restricted |
 | svp | ok | trafilatura | 0 | — |
-| tgr-lombardia | no_feed | crawl4ai | 0 | parsing_error |
+| tgr-lombardia | ok | crawl4ai | 0 | — |
 | wwf | ok | trafilatura | 6 | — |
 
 Le date sono verificate nei feed o nei metadati di pubblicazione dei singoli articoli. Nessun dato personale dell’archivio è letto o pubblicato.

@@ -4,12 +4,40 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-27T22:41:45.866618Z",
+  "collectedAt": "2026-12-28T02:25:29.300413Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
+    {
+      "title": "Svetlana, dalla Russia senza amore: la trappola di Epstein per l’emiro del Qatar",
+      "url": "https://www.lastampa.it/esteri/2026/12/28/news/svetlana_epstein_emiro_qatar_trappola-15837477/",
+      "excerpt": "Così il finanziere tentò di agganciare e dossierare Tamim Al Thani",
+      "publishedAt": "2026-12-27T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La vera missione di Galliani: riportare gli italiani a giocare in Serie A",
+      "url": "https://www.lastampa.it/sport/2026/12/28/news/galliani_rivoluzione_serie_a_italiani_in_campo-15837548/",
+      "excerpt": "Gli esempi non mancano, serve un asse reale tra Figc, Lega e governo",
+      "publishedAt": "2026-12-27T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Bluff di Putin: “Pronti a parlare con l’Europa. Pace subito, mi fido di Trump”. In Ucraina 14 morti",
+      "url": "https://www.lastampa.it/esteri/2026/12/28/diretta/guerra_russia_ucraina_news_oggi-15837585/",
+      "excerpt": "Polonia: «Revocato l’allarme aereo al confine ucraino». Era scattato dopo gli attacchi al confine",
+      "publishedAt": "2026-12-27T22:01:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Trump: “La stretta sui chip può portare alla Terza guerra mondiale”. E attacca la Fed",
+      "url": "https://www.lastampa.it/esteri/2026/12/27/news/trump_attacco_fed_nemico_usa_no_cina_russia-15837600/",
+      "excerpt": "Il presidente americano mette in guardia i repubblicani sulla legge che rafforza i controlli sull’export di semiconduttori verso la Cina: «Perché avviare una battaglia con Pechino?». Poi accusa la banca centrale di frenare l’economia",
+      "publishedAt": "2026-12-27T21:46:00Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Militari, mezzi e budget. Perché tra Cuba e Stati Uniti sarebbe una sfida impari: ecco i numeri",
       "url": "https://www.lastampa.it/esteri/2026/12/27/news/militari_mezzi_e_budget_perche_tra_cuba_e_stati_uniti_sarebbe_una_sfida_impari_ecco_i_numeri-15837579/",
@@ -74,13 +102,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "I Mondiali dei calciatori ucraini amputati: “Il calcio ci aiuta ad accettare questa condizione”",
-      "url": "https://www.lastampa.it/milano/2026/12/27/news/i_mondiali_dei_calciatori_ucraini_amputati_il_calcio_ci_aiuta_ad_accettare_questa_condizione-15837369/",
-      "excerpt": "Dopo essersi arruolati, Valentyn e Oleksandr hanno perso una gamba al fronte. Il calcio ha permesso loro di tornare in campo, fino a vestire la maglia della nazionale: «Vogliamo mostrare al mondo cosa significa la guerra».",
-      "publishedAt": "2026-12-27T16:31:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Missili di Israele sul Libano: ucciso il capo di Stato maggiore di Hezbollah",
       "url": "https://www.lastampa.it/esteri/2026/12/27/news/missili_di_israele_sul_libano_ucciso_il_capo_di_stato_maggiore_di_hezbollah-15837324/",
       "excerpt": "Bilal Abu Issa è il terzo comandante eliminato dall’inizio della guerra. L’organizzazione: «Ci saranno conseguenze pericolose»",
@@ -134,13 +155,6 @@
       "url": "https://www.lastampa.it/esteri/2026/12/27/video/piovono_cristalli_dal_cielo_lo_spettacolo_a_meno_40_gradi_centigradi-15837257/",
       "excerpt": "Un lancio d’acqua calda disegna nell’aria una nube illuminata dal sole: è l’attrazione che richiama i turisti ad Arctic Village, nel territorio di Mohe, nell’estremo nord della Cina, dove in inverno le temperature possono scendere sotto i − 40 gradi centigradi. Il fenomeno nasce dalla combinazione tra evaporazione e ra",
       "publishedAt": "2026-12-27T10:38:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Anche Bannon e i Maga frenano Trump su Cuba: “La nostra base ne ha abbastanza di guerre”",
-      "url": "https://www.lastampa.it/esteri/2026/12/27/news/anche_bannon_e_i_maga_frenano_trump_su_cuba_la_nostra_base_ne_ha_abbastanza_di_guerre-15837252/",
-      "excerpt": "Il senatore repubblicano della Louisiana Bill Cassidy: «Un attacco preventivo dovrebbe essere approvato dal Congresso, a meno che non esista una minaccia imminente per gli Stati Uniti»",
-      "publishedAt": "2026-12-27T10:15:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -228,13 +242,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Putin: “Pronti a ripristinare relazioni con l’Europa. Mi fido di Trump”. Almeno 14 morti in Ucraina",
-      "url": "https://www.lastampa.it/esteri/2026/12/27/diretta/guerra_russia_ucraina_news_oggi-15837118/",
-      "excerpt": "Polonia: «Revocato l’allarme aereo al confine ucraino»",
-      "publishedAt": "2026-12-26T23:18:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Marina Spadafora: “Mia suocera era Audrey Hepburn e non avevo visto neanche un suo film”",
       "url": "https://www.lastampa.it/specchio/rubriche/a-tu-per-tu/2026/12/27/news/mia_suocera_era_audrey_hepburn_e_non_avevo_visto_neanche_un_suo_film-15835944/",
       "excerpt": "La stilista: “Sono nata a Bolzano, in mezzo alla natura. Poi sono andata a LA e lì ho conosciuto Sean, il figlio di Hepburn e Mel Ferrer”",
@@ -282,13 +289,6 @@
       "excerpt": "Il direttore della National Gallery di Londra: “Negli ultimi due decenni i quadri sono diventati occasioni per un selfie: non abbiamo La Gioconda, ma I girasoli di Van Gogh”",
       "publishedAt": "2026-12-26T23:00:00Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Teniamoci stretta la realtà, non durerà per sempre",
-      "url": "https://www.lastampa.it/specchio/rubriche/fuori-strada/2026/12/27/news/teniamoci_stretta_la_realta_non_durera_per_sempre-15835969/",
-      "excerpt": "Mai sottovalutare i tesori che si possono incontrare scavando dove non guarda nessuno",
-      "publishedAt": "2026-12-26T23:00:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.79
+  "durationSeconds": 0.77
 }

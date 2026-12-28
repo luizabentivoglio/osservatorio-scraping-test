@@ -4,7 +4,7 @@
   "sourceId": "confindustria",
   "originUrl": "https://www.confindustria.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-27T22:41:17.194870Z",
+  "collectedAt": "2026-12-28T02:25:05.623226Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -15,13 +15,6 @@
       "url": "https://www.confindustria.it/comunicati-stampa/ricerca-e-sviluppo-confindustria-premia-12-campioni-dellinnovazione-industriale",
       "excerpt": "Roma, 15 dicembre 2026 – Sono 12 le aziende premiate da Confindustria nell’ambito della XV edizione del “Premio Imprese per Innovazione”, il riconoscimento destinato alle imprese che hanno investito con successo in ricerca, sviluppo e innovazione, che dalla sua istituzione ha coinvolto oltre 2.500 imprese. Le imprese p",
       "publishedAt": "2026-12-15T00:00:00Z",
-      "dateEvidence": "html:press-release-header"
-    },
-    {
-      "title": "ETS, ORSINI: BENE L’ITALIA A BRUXELLES, ORA UNA RIFORMA A TUTELA DELL’INDUSTRIA",
-      "url": "https://www.confindustria.it/comunicati-stampa/ets-orsini-bene-litalia-a-bruxelles-ora-una-riforma-a-tutela-dellindustria",
-      "excerpt": "Roma, 12 dicembre 2026 – “Sulla revisione del mercato europeo del carbonio (ETS), ieri a Bruxelles l’Italia ha fatto bene a guidare e mantenere compatta la minoranza di blocco, non lasciando passare un compromesso al ribasso che non avrebbe affatto tutelato la nostra industria”, così in una nota il presidente di Confin",
-      "publishedAt": "2026-12-14T00:00:00Z",
       "dateEvidence": "html:press-release-header"
     }
   ],
@@ -59,10 +52,10 @@
       "status": 200
     }
   ],
-  "message": "2 notizie recenti con data verificata; copertura parziale.",
+  "message": "1 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.confindustria.it/comunicati-stampa",
-  "durationSeconds": 5.2
+  "durationSeconds": 4.03
 }

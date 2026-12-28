@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T22:42:25.146917+00:00",
+  "generatedAt": "2026-12-28T02:26:09.248323+00:00",
   "sourceCount": 67,
-  "ok": 41,
-  "items": 224,
+  "ok": 37,
+  "items": 148,
   "results": [
     {
       "sourceId": "amnesty",
@@ -20,7 +20,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -30,7 +30,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -40,7 +40,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "robots_disallowed",
-      "message": "Percorso escluso da robots.txt",
+      "message": "Percorso escluso da robots.txt; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -70,20 +70,20 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "robots_disallowed",
-      "message": "Percorso escluso da robots.txt",
+      "message": "Percorso escluso da robots.txt; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
     },
     {
       "sourceId": "cnr",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+      "status": "error",
+      "method": "html",
+      "diagnosticCode": "connection_error",
+      "message": "SSLError",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 19
+      "itemCount": 0
     },
     {
       "sourceId": "coldiretti",
@@ -100,7 +100,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "rate_limited",
-      "message": "HTTP 429: accesso limitato dalla fonte",
+      "message": "HTTP 429: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -130,17 +130,17 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "2 notizie recenti con data verificata; copertura parziale.",
+      "message": "1 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 6,
-      "itemCount": 2
+      "itemCount": 1
     },
     {
       "sourceId": "consiglio-ue",
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -220,27 +220,27 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "robots_disallowed",
-      "message": "Percorso escluso da robots.txt",
+      "message": "Percorso escluso da robots.txt; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
     },
     {
       "sourceId": "factanza",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "access_restricted",
+      "message": "HTTP 403: accesso limitato dalla fonte",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 2
+      "itemCount": 0
     },
     {
       "sourceId": "fanpage",
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -257,23 +257,23 @@
     },
     {
       "sourceId": "futuro-nazionale",
-      "status": "error",
-      "method": "html",
-      "diagnosticCode": "robots_unavailable",
-      "message": "robots.txt non verificabile",
+      "status": "ok",
+      "method": "rss",
+      "diagnosticCode": null,
+      "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
     },
     {
       "sourceId": "good-morning-italia",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "access_restricted",
+      "message": "HTTP 403: accesso limitato dalla fonte",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 2
+      "itemCount": 0
     },
     {
       "sourceId": "greenpeace",
@@ -290,7 +290,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -310,7 +310,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "robots_disallowed",
-      "message": "Percorso escluso da robots.txt",
+      "message": "Percorso escluso da robots.txt; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -350,7 +350,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -410,7 +410,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -510,7 +510,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -547,20 +547,20 @@
     },
     {
       "sourceId": "pillole-economia",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "access_restricted",
+      "message": "HTTP 403: accesso limitato dalla fonte",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 1
+      "itemCount": 0
     },
     {
       "sourceId": "piu-europa",
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -590,37 +590,37 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
     },
     {
       "sourceId": "rassegnally",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "access_restricted",
+      "message": "HTTP 403: accesso limitato dalla fonte",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 11
+      "itemCount": 0
     },
     {
       "sourceId": "regione-lombardia",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "access_restricted",
+      "message": "HTTP 403: accesso limitato dalla fonte",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 40
+      "itemCount": 0
     },
     {
       "sourceId": "reuters",
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "robots_disallowed",
-      "message": "Percorso escluso da robots.txt",
+      "message": "Percorso escluso da robots.txt; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -640,7 +640,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "HTTP 403: accesso limitato dalla fonte",
+      "message": "HTTP 403: accesso limitato dalla fonte; prossimo controllo dopo quattro ore.",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -657,12 +657,12 @@
     },
     {
       "sourceId": "tgr-lombardia",
-      "status": "no_feed",
+      "status": "ok",
       "method": "crawl4ai",
-      "diagnosticCode": "parsing_error",
-      "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
-      "candidateCount": 0,
-      "datedCount": 0,
+      "diagnosticCode": null,
+      "message": "Pagina resa con Crawl4AI; metadati degli articoli e date verificati.",
+      "candidateCount": 11,
+      "datedCount": 6,
       "itemCount": 0
     },
     {
