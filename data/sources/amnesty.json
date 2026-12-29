@@ -4,7 +4,7 @@
   "sourceId": "amnesty",
   "originUrl": "https://www.amnesty.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-29T04:26:18.359739Z",
+  "collectedAt": "2026-12-29T15:29:37.488168Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -22,13 +22,6 @@
       "url": "https://www.amnesty.it/una-birraia-contro-loccupazione-a-taybeh/",
       "excerpt": "La testimonianza di Madees Khoury, birraia palestinese che deve fare ogni giorni i conti con l'occupazione israeliana.",
       "publishedAt": "2026-12-23T15:47:31Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Cina: i crimini contro l’umanità nello Xinjiang continuano",
-      "url": "https://www.amnesty.it/cina-i-crimini-contro-lumanita-nello-xinjiang-continuano/",
-      "excerpt": "Uiguri, kazaki e altri gruppi etnici a maggioranza musulmana continuano a subire violazioni dei diritti umani massicce e sistematiche.",
-      "publishedAt": "2026-12-15T13:46:14Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -66,7 +59,7 @@
       "status": 200
     }
   ],
-  "message": "3 notizie recenti con data verificata; copertura parziale.",
+  "message": "2 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.amnesty.it/appelli/gaza-proteggere-i-diritti-delle-donne-palestinesi/",
@@ -90,5 +83,5 @@
   "candidateCount": 12,
   "datedCount": 3,
   "listingUrl": "https://www.amnesty.it/",
-  "durationSeconds": 5.83
+  "durationSeconds": 6.5
 }

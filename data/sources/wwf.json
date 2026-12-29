@@ -4,12 +4,26 @@
   "sourceId": "wwf",
   "originUrl": "https://www.wwf.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-29T04:27:16.860040Z",
+  "collectedAt": "2026-12-29T15:30:39.424947Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "2026: il clima presenta il conto, la natura resiste e la politica arretra",
+      "url": "https://www.wwf.it/pandanews/ambiente/2026-il-clima-presenta-il-conto-la-natura-resiste-e-la-politica-arretra/",
+      "excerpt": "Dalla COP31 senza svolta sui combustibili fossili alle minacce alla biodiversità: il bilancio di un anno di contraddizioni",
+      "publishedAt": "2026-12-29T10:08:40Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Avvelenamenti di fauna nel milanese, il WWF scrive alla Prefettura",
+      "url": "https://www.wwf.it/pandanews/animali/avvelenamenti-fauna-milanese/",
+      "excerpt": "Oltre 90 animali selvatici morti, preoccupa anche la dispersione di sostanze potenzialmente tossiche in un'area agricola",
+      "publishedAt": "2026-12-29T09:40:56Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Capodanno senza botti: facciamo pace con la notte di San Silvestro",
       "url": "https://www.wwf.it/pandanews/animali/capodanno-senza-botti-facciamo-pace-con-la-notte-di-san-silvestro/",
@@ -37,20 +51,6 @@
       "excerpt": "I CRAS rappresentano un presidio fondamentale per la tutela della biodiversità, offrendo cure e riabilitazione agli animali in difficoltà",
       "publishedAt": "2026-12-22T10:25:18Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Caccia, sulla tortora dal collare il TAR Toscana dà ragione alle associazioni",
-      "url": "https://www.wwf.it/pandanews/animali/caccia-toscana-tortora-dal-collare/",
-      "excerpt": "La tortora selvatica, specie migratrice in forte declino, è facilmente confondibile con quella dal collare",
-      "publishedAt": "2026-12-18T10:23:47Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "No al condono edilizio e al meccanismo del silenzio assenso",
-      "url": "https://www.wwf.it/pandanews/ambiente/no-al-condono-edilizio-e-al-meccanismo-del-silenzio-assenso/",
-      "excerpt": "Insieme ad altre associazioni lanciamo un appello alla Presidente del Consiglio Giorgia Meloni, chiedendo di stralciare il condono edilizio",
-      "publishedAt": "2026-12-18T10:05:18Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -60,6 +60,14 @@
     },
     {
       "url": "https://www.wwf.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/ambiente/2026-il-clima-presenta-il-conto-la-natura-resiste-e-la-politica-arretra/",
+      "status": 200
+    },
+    {
+      "url": "https://www.wwf.it/pandanews/animali/avvelenamenti-fauna-milanese/",
       "status": 200
     },
     {
@@ -77,14 +85,6 @@
     {
       "url": "https://www.wwf.it/pandanews/animali/oasi-wwf-crimini-di-natura/",
       "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/caccia-toscana-tortora-dal-collare/",
-      "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/ambiente/no-al-condono-edilizio-e-al-meccanismo-del-silenzio-assenso/",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.wwf.it/",
-  "durationSeconds": 4.21
+  "durationSeconds": 7.52
 }

@@ -4,24 +4,24 @@
   "sourceId": "coldiretti",
   "originUrl": "https://www.coldiretti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-29T04:26:23.596659Z",
+  "collectedAt": "2026-12-29T15:29:41.953749Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "Capodanno: cenone da 93 euro a famiglia, -11%",
+      "url": "https://www.coldiretti.it/economia/capodanno-cenone-da-93-euro-a-famiglia-11",
+      "excerpt": "Per Capodanno il 79% festeggia in casa, sette commensali in media. Agriturismi in crescita del 6%, lenticchie e spumante in tavola",
+      "publishedAt": "2026-12-29T08:53:31Z",
+      "dateEvidence": "meta:article:published_time"
+    },
+    {
       "title": "Santo Stefano: 8 famiglie su 10 riciclano gli avanzi",
       "url": "https://www.coldiretti.it/economia/santo-stefano-8-famiglie-su-10-riciclano-gli-avanzi",
       "excerpt": "Indagine Coldiretti/Ixè: il 97% ritiene importante non buttare cibo a Natale. I consigli dei cuochi contadini di Campagna Amica",
       "publishedAt": "2026-12-26T17:57:01Z",
-      "dateEvidence": "meta:article:published_time"
-    },
-    {
-      "title": "Natale: 2,9 miliardi a tavola, pranzo a casa",
-      "url": "https://www.coldiretti.it/economia/natale-29-miliardi-a-tavola-pranzo-a-casa",
-      "excerpt": "Indagine Coldiretti/Ixè: il 96% ha pranzato in casa, 7 persone in media a tavola. Panettone ha battuto pandoro",
-      "publishedAt": "2026-12-25T15:39:19Z",
       "dateEvidence": "meta:article:published_time"
     }
   ],
@@ -51,11 +51,11 @@
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/santo-stefano-8-famiglie-su-10-riciclano-gli-avanzi",
+      "url": "https://www.coldiretti.it/economia/capodanno-cenone-da-93-euro-a-famiglia-11",
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/natale-29-miliardi-a-tavola-pranzo-a-casa",
+      "url": "https://www.coldiretti.it/economia/santo-stefano-8-famiglie-su-10-riciclano-gli-avanzi",
       "status": 200
     }
   ],
@@ -64,5 +64,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.coldiretti.it/",
-  "durationSeconds": 9.78
+  "durationSeconds": 9.73
 }

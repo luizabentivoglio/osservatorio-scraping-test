@@ -4,12 +4,26 @@
   "sourceId": "istat",
   "originUrl": "https://www.istat.it/",
   "configuredFeedUrl": "https://www.istat.it/feed/",
-  "collectedAt": "2026-12-29T04:26:51.461546Z",
+  "collectedAt": "2026-12-29T15:30:11.435465Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.istat.it/feed/",
   "items": [
+    {
+      "title": "CIG BE7B1F2C2A – Servizio di registrazione su supporti informatici dei dati dei modelli cartacei ed elettronici e servizi strumentali relativi alle indagini statistiche dell’Istat della durata di 52 mesi",
+      "url": "https://www.istat.it/bando-di-gara/cig-be7b1f2c2a-servizio-di-registrazione-su-supporti-informatici-dei-dati-dei-modelli-cartacei-ed-elettronici-e-servizi-strumentali-relativi-alle-indagini-statistiche-dellistat-della-durata/",
+      "excerpt": "Online i documenti della gara",
+      "publishedAt": "2026-12-29T10:05:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Disuguaglianze nella mortalità per causa in Italia secondo caratteristiche demografiche, sociali e territoriali – Anno 2023",
+      "url": "https://www.istat.it/tavole-di-dati/disuguaglianze-nella-mortalita-per-causa-in-italia-secondo-caratteristiche-demografiche-sociali-e-territoriali-anno-2023/",
+      "excerpt": "Le disuguaglianze sociali nella mortalità per cause di morte. Aggiornamento per l’anno 2023",
+      "publishedAt": "2026-12-29T10:00:00Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Procedura negoziata sotto soglia- Licenze sistema integrato di Cyber Security con funzionalità EDR e XDR basato sul prodotto ACSIA SOS",
       "url": "https://www.istat.it/bando-di-gara/procedura-negoziata-sotto-soglia-licenze-sistema-integrato-di-cyber-security-con-funzionalita-edr-e-xdr-basato-sul-prodotto-acsia-sos/",
@@ -25,7 +39,7 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "La struttura del costo del lavoro in Italia",
+      "title": "La struttura del costo del lavoro in Italia – Anno 2024",
       "url": "https://www.istat.it/comunicato-stampa/la-struttura-del-costo-del-lavoro-in-italia-anno-2024/",
       "excerpt": "Per le unità economiche con oltre 1.000 dipendenti, il costo del lavoro orario è pari in media a 34,9 euro, circa 11 euro in più di quello rilevato per le unità economiche con 10-49 dipendenti (23,8 euro)",
       "publishedAt": "2026-12-28T10:00:00Z",
@@ -65,20 +79,6 @@
       "excerpt": "Pubblicato sul Portale inPA l'esito delle prove orali del concorso pubblico per Tecnologo di III livello area G e area E, sessioni del 21 dicembre 2026",
       "publishedAt": "2026-12-22T08:18:03Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "CIG BBB3DD1E38 – Servizio di vigilanza armata fissa sedi Istat di Roma",
-      "url": "https://www.istat.it/bando-di-gara/cig-bbb3dd1e38-avviso-di-indizione-gara-servizio-di-vigilanza-armata-fissa-da-remoto-delle-sedi-istat-situate-nel-territorio-di-roma/",
-      "excerpt": "Online la stipula del contratto",
-      "publishedAt": "2026-12-22T08:08:56Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Forze di Lavoro - dati longitudinali a 3 mesi",
-      "url": "https://www.istat.it/microdati/rilevazione-sulle-forze-di-lavoro-dati-longitudinali-a-3-mesi-di-distanza/",
-      "excerpt": "Disponibili i metadati relativi al periodo II trimestre 2026 - III trimestre 2026",
-      "publishedAt": "2026-12-21T12:07:03Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -92,5 +92,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 2.91
+  "durationSeconds": 2.85
 }

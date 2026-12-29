@@ -4,12 +4,26 @@
   "sourceId": "msf",
   "originUrl": "https://www.medicisenzafrontiere.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-29T04:26:58.317830Z",
+  "collectedAt": "2026-12-29T15:30:17.984912Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Sud Sudan, MSF sospende temporaneamente attività nelle cliniche di Boma e Maruwa dopo 2 attacchi armati",
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/sud-sudan-msf-sospende-temporaneamente-attivita-cliniche-boma-maruwa-dopo-2-attacchi-armati/",
+      "excerpt": "A seguito di 2 attacchi armati, Medici Senza Frontiere ha sospeso temporaneamente tutte le attività nelle cliniche di Boma e Maruwa, nell’area amministrativa di Greater Pibor, Sud Sudan, a partire dal 18 dicembre 2026. Durante le incursioni nei compound di MSF, alcuni membri dello staff, impegnati a fornire assistenza ",
+      "publishedAt": "2026-12-29T14:51:24Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "RDC/Sud Kivu: continui attacchi a ospedali e strutture sanitarie. MSF: “A rischio l’accesso alle cure per migliaia di persone”",
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/rdc-sud-kivu-continui-attacchi-ospedali-strutture-sanitarie-msf-rischio-accesso-cure-migliaia-persone/",
+      "excerpt": "Nel Sud Kivu, nella parte orientale della Repubblica Democratica del Congo, l’intensificarsi dei combattimenti tra le Forze Armate della RDC, i Wazalendo e il Fronte per la Ricostruzione della Nazione, insieme ai ripetuti attacchi alle strutture sanitarie, sta costringendo pazienti e operatori sanitari a fuggire, limit",
+      "publishedAt": "2026-12-28T14:19:02Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Biscotti Senza Frontiere 2026: grazie a chi ha riempito le piazze",
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/news-e-storie-news-biscotti-senza-frontiere-come-e-andata/",
@@ -49,6 +63,14 @@
       "status": 200
     },
     {
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/sud-sudan-msf-sospende-temporaneamente-attivita-cliniche-boma-maruwa-dopo-2-attacchi-armati/",
+      "status": 200
+    },
+    {
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/rdc-sud-kivu-continui-attacchi-ospedali-strutture-sanitarie-msf-rischio-accesso-cure-migliaia-persone/",
+      "status": 200
+    },
+    {
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/news-e-storie-news-biscotti-senza-frontiere-come-e-andata/",
       "status": 200
     },
@@ -63,20 +85,12 @@
     {
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/nasce-shift-think-tank-msf-italia-per-ripensare-azione-umanitaria/",
       "status": 200
-    },
-    {
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/cpr-rapporto-msf-la-detenzione-amministrativa-e-incompatibile-con-la-tutela-della-salute/",
-      "status": 200
-    },
-    {
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/serbia-esplosioni-baric-msf-dona-beni-prima-necessita-famiglie-evacuate/",
-      "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.medicisenzafrontiere.it/",
-  "durationSeconds": 3.62
+  "durationSeconds": 3.83
 }

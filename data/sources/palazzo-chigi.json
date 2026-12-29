@@ -4,12 +4,26 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-29T04:27:04.872932Z",
+  "collectedAt": "2026-12-29T15:30:24.910456Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.governo.it/feed/rss",
   "items": [
+    {
+      "title": "Convocazione del Consiglio dei Ministri n. 204",
+      "url": "https://www.governo.it/it/articolo/convocazione-del-consiglio-dei-ministri-n-204/33374",
+      "excerpt": "Il Consiglio dei ministri è convocato oggi, martedì 29 dicembre 2026, alle ore 13.30 a Palazzo Chigi, per l'esame del seguente ordine del giorno:",
+      "publishedAt": "2026-12-29T12:06:51Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Consiglio dei Ministri n. 204",
+      "url": "https://www.governo.it/it/articolo/consiglio-dei-ministri-n-204/33373",
+      "excerpt": "Si è svolta, a Palazzo Chigi, la riunione del Consiglio dei Ministri.",
+      "publishedAt": "2026-12-29T12:04:10Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Cuba, nota di Palazzo Chigi",
       "url": "https://www.governo.it/it/articolo/cuba-nota-di-palazzo-chigi/33370",
@@ -65,20 +79,6 @@
       "excerpt": "Si è svolta, a Palazzo Chigi, la riunione del Consiglio dei Ministri, iniziata presso la Sala del Governo della Camera dei deputati. All'interno del comunicato stampa i provvedimenti approvati.",
       "publishedAt": "2026-12-22T12:24:43Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Convocazione del Consiglio dei Ministri n. 203",
-      "url": "https://www.governo.it/it/articolo/convocazione-del-consiglio-dei-ministri-n-203/33345",
-      "excerpt": "Il Consiglio dei ministri è convocato oggi, martedì 22 dicembre 2026. Ore 17:30 - Sala del Governo (Camera dei deputati): nota di variazioni al Bilancio di previsione dello Stato per l'anno finanziario 2027 e Bilancio pluriennale per il triennio 2027-2029 (Economia e finanze). Dalle ore 18:00 - Palazzo Chigi:",
-      "publishedAt": "2026-12-22T12:24:03Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Piano Mattei, a Palazzo Chigi la settima riunione della Cabina di regia",
-      "url": "https://www.governo.it/it/articolo/piano-mattei-palazzo-chigi-la-settima-riunione-della-cabina-di-regia/33343",
-      "excerpt": "Si è svolta oggi a Palazzo Chigi la settima riunione della Cabina di regia del Piano Mattei per l’Africa, presieduta dal Vicepresidente del Consiglio dei Ministri e Ministro degli Affari Esteri e della Cooperazione Internazionale, Antonio Tajani.",
-      "publishedAt": "2026-12-21T17:08:22Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.09
+  "durationSeconds": 30.13
 }

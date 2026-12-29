@@ -4,12 +4,26 @@
   "sourceId": "pagella-politica",
   "originUrl": "https://pagellapolitica.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-29T04:27:04.306397Z",
+  "collectedAt": "2026-12-29T15:30:23.426542Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Mandare 12 Eurofighter italiani in Ucraina non è così facile",
+      "url": "https://pagellapolitica.it/articoli/eurofighter-italiani-in-ucraina",
+      "excerpt": "Crosetto ha smentito la presenza dei caccia nell’ultimo pacchetto di aiuti e una fonte della difesa ha detto a...",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
+      "title": "Meloni ha moltiplicato i fondi per le “mancette” dei parlamentari",
+      "url": "https://pagellapolitica.it/articoli/governo-meloni-mancette-legge-di-bilancio",
+      "excerpt": "Il governo ha aumentato da dieci a 60 i milioni che deputati e senatori possono destinare ogni anno ai loro...",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
     {
       "title": "Le dieci misure più importanti della legge di Bilancio approvata dalla Camera",
       "url": "https://pagellapolitica.it/articoli/misure-importanti-legge-di-bilancio-2027",
@@ -37,20 +51,6 @@
       "excerpt": "Il ministro ha ridimensionato le responsabilità di Trump, mentre in passato aveva usato toni più duri contro...",
       "publishedAt": "2026-12-22T00:00:00Z",
       "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Che cosa sappiamo dell’accordo sul programma del campo largo",
-      "url": "https://pagellapolitica.it/articoli/campo-largo-accordo-programma",
-      "excerpt": "I partiti della coalizione hanno annunciato un’intesa molto generica sul sostegno all’Ucraina e sulla patrimoniale,...",
-      "publishedAt": "2026-12-22T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Cosa può fare davvero l’UE contro le Big Tech",
-      "url": "https://pagellapolitica.it/articoli/ue-big-tech-tik-tok-multa",
-      "excerpt": "La multa da quasi 2 miliardi a TikTok è solo l’ultimo esempio di come l’Unione stia cercando di regolare il potere...",
-      "publishedAt": "2026-12-21T00:00:00Z",
-      "dateEvidence": "html:post-date"
     }
   ],
   "attempts": [
@@ -60,6 +60,14 @@
     },
     {
       "url": "https://pagellapolitica.it/articoli",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/eurofighter-italiani-in-ucraina",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/governo-meloni-mancette-legge-di-bilancio",
       "status": 200
     },
     {
@@ -77,14 +85,6 @@
     {
       "url": "https://pagellapolitica.it/articoli/lollobrigida-farm-bill",
       "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/campo-largo-accordo-programma",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/ue-big-tech-tik-tok-multa",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 6,
   "datedCount": 6,
   "listingUrl": "https://pagellapolitica.it/articoli",
-  "durationSeconds": 5.06
+  "durationSeconds": 8.25
 }

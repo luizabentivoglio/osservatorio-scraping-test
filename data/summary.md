@@ -2,11 +2,11 @@
 
 | Fonte | Stato | Metodo | Notizie | Diagnosi |
 | --- | --- | --- | ---: | --- |
-| amnesty | ok | trafilatura | 3 | — |
+| amnesty | ok | trafilatura | 2 | — |
 | ap-news | blocked | html | 0 | access_restricted |
 | azione | blocked | html | 0 | access_restricted |
 | banca-italia | blocked | html | 0 | robots_disallowed |
-| breaking-italy | ok | trafilatura | 1 | — |
+| breaking-italy | ok | trafilatura | 2 | — |
 | camera | ok | trafilatura | 6 | — |
 | cisl | blocked | html | 0 | robots_disallowed |
 | cnr | error | html | 0 | connection_error |
@@ -47,7 +47,7 @@
 | legambiente | ok | trafilatura | 0 | — |
 | libera | ok | html | 3 | — |
 | mef | ok | trafilatura | 1 | — |
-| msf | ok | trafilatura | 4 | — |
+| msf | ok | trafilatura | 6 | — |
 | osservatorio-cpi | ok | trafilatura | 6 | — |
 | oxfam | ok | trafilatura | 2 | — |
 | pagella-politica | ok | trafilatura | 6 | — |
