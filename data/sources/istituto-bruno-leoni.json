@@ -4,12 +4,19 @@
   "sourceId": "istituto-bruno-leoni",
   "originUrl": "https://www.brunoleoni.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-29T15:30:12.706663Z",
+  "collectedAt": "2026-12-29T23:57:33.002840Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Buona fine e buon inizio dall’Istituto Bruno Leoni",
+      "url": "https://www.brunoleoni.it/buona-fine-e-buon-inizio-dallistituto-bruno-leoni/",
+      "excerpt": "Per tornare alla crescita non servono programmi mirabolanti",
+      "publishedAt": "2026-12-29T21:15:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Il Nord produttivo che Roma ha smesso di ascoltare",
       "url": "https://www.brunoleoni.it/il-nord-produttivo-che-roma-ha-smesso-di-ascoltare/",
@@ -37,13 +44,6 @@
       "excerpt": "Per potersi permettere una exit tax l’Italia dovrebbe essere molto più attrattiva, e i segnali in quella direzione sono pochi",
       "publishedAt": "2026-12-23T10:52:23Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Idroelettrico: non è col controllo dei prezzi che si aggrediscono le rendite",
-      "url": "https://www.brunoleoni.it/idroelettrico-non-e-col-controllo-dei-prezzi-che-si-aggrediscono-le-rendite/",
-      "excerpt": "Non capire come funziona un mercato aggiungerà problemi a un mercato che ne ha già molti",
-      "publishedAt": "2026-12-21T21:15:00Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -64,7 +64,7 @@
       "status": 200
     },
     {
-      "url": "https://www.brunoleoni.it/idroelettrico-non-e-col-controllo-dei-prezzi-che-si-aggrediscono-le-rendite/",
+      "url": "https://www.brunoleoni.it/buona-fine-e-buon-inizio-dallistituto-bruno-leoni/",
       "status": 200
     },
     {
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.brunoleoni.it/",
-  "durationSeconds": 5.62
+  "durationSeconds": 5.52
 }

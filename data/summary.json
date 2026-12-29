@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T15:30:55.038793+00:00",
+  "generatedAt": "2026-12-29T23:58:15.986074+00:00",
   "sourceCount": 67,
-  "ok": 36,
-  "items": 142,
+  "ok": 38,
+  "items": 146,
   "results": [
     {
       "sourceId": "amnesty",
@@ -50,10 +50,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "2 notizie recenti con data verificata; copertura parziale.",
+      "message": "1 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
-      "datedCount": 2,
-      "itemCount": 2
+      "datedCount": 1,
+      "itemCount": 1
     },
     {
       "sourceId": "camera",
@@ -97,13 +97,13 @@
     },
     {
       "sourceId": "commissione-europea",
-      "status": "blocked",
-      "method": "html",
-      "diagnosticCode": "rate_limited",
-      "message": "HTTP 429: accesso limitato dalla fonte",
-      "candidateCount": null,
-      "datedCount": null,
-      "itemCount": 0
+      "status": "ok",
+      "method": "trafilatura",
+      "diagnosticCode": null,
+      "message": "1 notizie recenti con data verificata; copertura parziale.",
+      "candidateCount": 4,
+      "datedCount": 1,
+      "itemCount": 1
     },
     {
       "sourceId": "comune-bollate",
@@ -183,7 +183,7 @@
       "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 1
+      "itemCount": 0
     },
     {
       "sourceId": "demos-media",
@@ -450,10 +450,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "1 notizie recenti con data verificata; copertura parziale.",
+      "message": "2 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 11,
       "datedCount": 6,
-      "itemCount": 1
+      "itemCount": 2
     },
     {
       "sourceId": "msf",
@@ -517,13 +517,13 @@
     },
     {
       "sourceId": "partito-liberaldemocratico",
-      "status": "blocked",
-      "method": "html",
-      "diagnosticCode": "robots_disallowed",
-      "message": "Percorso escluso da robots.txt",
-      "candidateCount": null,
-      "datedCount": null,
-      "itemCount": 0
+      "status": "ok",
+      "method": "trafilatura",
+      "diagnosticCode": null,
+      "message": "4 notizie recenti con data verificata; copertura parziale.",
+      "candidateCount": 9,
+      "datedCount": 4,
+      "itemCount": 4
     },
     {
       "sourceId": "patt",
@@ -590,7 +590,7 @@
       "status": "blocked",
       "method": "html",
       "diagnosticCode": "access_restricted",
-      "message": "Browser HTTP 403",
+      "message": "Verifica interattiva richiesta",
       "candidateCount": 11,
       "datedCount": 0,
       "itemCount": 0

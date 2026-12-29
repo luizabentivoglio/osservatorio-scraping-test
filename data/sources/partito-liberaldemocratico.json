@@ -4,20 +4,92 @@
   "sourceId": "partito-liberaldemocratico",
   "originUrl": "https://partitoliberaldemocratico.com/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-29T15:30:26.121318Z",
-  "status": "blocked",
-  "diagnosticCode": "robots_disallowed",
-  "method": "html",
+  "collectedAt": "2026-12-29T23:57:47.222340Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "trafilatura",
   "feedUrl": null,
-  "items": [],
+  "items": [
+    {
+      "title": "𝗜𝗹 𝗧𝗲𝗺𝗽𝗼 𝗲 𝗜𝘁𝗮𝗹𝗶𝗮𝗢𝗴𝗴𝗶 𝗽𝗮𝗿𝗹𝗮𝗻𝗼 𝗱𝗶 𝗻𝗼𝗶. Oggi due quo",
+      "url": "https://partitoliberaldemocratico.com/%f0%9d%97%9c%f0%9d%97%b9-%f0%9d%97%a7%f0%9d%97%b2%f0%9d%97%ba%f0%9d%97%bd%f0%9d%97%bc-%f0%9d%97%b2-%f0%9d%97%9c%f0%9d%98%81%f0%9d%97%ae%f0%9d%97%b9%f0%9d%97%b6%f0%9d%97%ae%f0%9d%97%a2%f0%9d%97%b4/",
+      "excerpt": "𝗜𝗹 𝗧𝗲𝗺𝗽𝗼 𝗲 𝗜𝘁𝗮𝗹𝗶𝗮𝗢𝗴𝗴𝗶 𝗽𝗮𝗿𝗹𝗮𝗻𝗼 𝗱𝗶 𝗻𝗼𝗶. Oggi due quo Partito Liberaldemocratico",
+      "publishedAt": "2026-12-29T18:55:53Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "La libertà non è una questione di schieramento. Si può essere radicalmente contr",
+      "url": "https://partitoliberaldemocratico.com/la-liberta-non-e-una-questione-di-schieramento-si-puo-essere-radicalmente-contr-2/",
+      "excerpt": "La libertà non è una questione di schieramento. Si può essere radicalmente contr Partito Liberaldemocratico",
+      "publishedAt": "2026-12-29T11:24:45Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "La libertà non è una questione di schieramento. Si può essere radicalmente contr",
+      "url": "https://partitoliberaldemocratico.com/la-liberta-non-e-una-questione-di-schieramento-si-puo-essere-radicalmente-contr/",
+      "excerpt": "La libertà non è una questione di schieramento. Si può essere radicalmente contr Partito Liberaldemocratico",
+      "publishedAt": "2026-12-29T09:52:01Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Sull’ servono le gare, non prezzi decisi dalla burocrazia. Nell’intervista a La",
+      "url": "https://partitoliberaldemocratico.com/sull-servono-le-gare-non-prezzi-decisi-dalla-burocrazia-nellintervista-a-la/",
+      "excerpt": "Sull’ servono le gare, non prezzi decisi dalla burocrazia. Nell’intervista a La Partito Liberaldemocratico",
+      "publishedAt": "2026-12-24T17:28:47Z",
+      "dateEvidence": "jsonld:datePublished"
+    }
+  ],
   "attempts": [
     {
       "url": "https://partitoliberaldemocratico.com/robots.txt",
       "status": 200
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/",
+      "status": 200
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/%f0%9d%97%9c%f0%9d%97%b9-%f0%9d%97%a7%f0%9d%97%b2%f0%9d%97%ba%f0%9d%97%bd%f0%9d%97%bc-%f0%9d%97%b2-%f0%9d%97%9c%f0%9d%98%81%f0%9d%97%ae%f0%9d%97%b9%f0%9d%97%b6%f0%9d%97%ae%f0%9d%97%a2%f0%9d%97%b4/",
+      "status": 200
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/la-liberta-non-e-una-questione-di-schieramento-si-puo-essere-radicalmente-contr-2/",
+      "status": 200
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/la-liberta-non-e-una-questione-di-schieramento-si-puo-essere-radicalmente-contr/",
+      "status": 200
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/sull-servono-le-gare-non-prezzi-decisi-dalla-burocrazia-nellintervista-a-la/",
+      "status": 200
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/proposte/",
+      "status": 200
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/tesseramento/",
+      "status": 200
     }
   ],
-  "message": "Percorso escluso da robots.txt",
-  "httpStatus": null,
-  "failedUrl": "https://partitoliberaldemocratico.com/",
-  "durationSeconds": 0.1
+  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "candidateSamples": [
+    {
+      "url": "https://partitoliberaldemocratico.com/proposte/",
+      "title": "Le Nostre Campagne",
+      "h1": "Proposte concrete",
+      "dates": []
+    },
+    {
+      "url": "https://partitoliberaldemocratico.com/tesseramento/",
+      "title": "Tesseramento",
+      "h1": "T e s s e r a m e n t o",
+      "dates": []
+    }
+  ],
+  "candidateCount": 9,
+  "datedCount": 4,
+  "listingUrl": "https://partitoliberaldemocratico.com/",
+  "durationSeconds": 3.89
 }

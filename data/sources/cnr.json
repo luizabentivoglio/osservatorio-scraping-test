@@ -4,21 +4,30 @@
   "sourceId": "cnr",
   "originUrl": "https://www.cnr.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-29T15:29:49.748625Z",
+  "collectedAt": "2026-12-29T23:57:03.623614Z",
   "status": "error",
   "diagnosticCode": "connection_error",
   "method": "html",
   "feedUrl": null,
   "items": [],
-  "attempts": [],
+  "attempts": [
+    {
+      "url": "https://www.cnr.it/robots.txt",
+      "status": 200
+    },
+    {
+      "url": "https://www.cnr.it/it/news/rss",
+      "status": 502
+    }
+  ],
   "message": "SSLError",
   "httpStatus": null,
-  "failedUrl": "https://www.cnr.it/robots.txt",
-  "durationSeconds": 0.95,
+  "failedUrl": "https://www.cnr.it/it/news",
+  "durationSeconds": 20.42,
   "attemptErrors": [
     {
       "url": "https://www.cnr.it/it/news/rss",
-      "code": "connection_error"
+      "code": "http_error"
     }
   ]
 }

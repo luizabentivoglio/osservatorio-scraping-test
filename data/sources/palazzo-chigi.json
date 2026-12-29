@@ -4,12 +4,40 @@
   "sourceId": "palazzo-chigi",
   "originUrl": "https://www.governo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-29T15:30:24.910456Z",
+  "collectedAt": "2026-12-29T23:57:45.874413Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.governo.it/feed/rss",
   "items": [
+    {
+      "title": "Guardia di Finanza, gli auguri del Presidente Meloni al Gen. Sirico",
+      "url": "https://www.governo.it/it/articolo/guardia-di-finanza-gli-auguri-del-presidente-meloni-al-gen-sirico/33380",
+      "excerpt": "Rivolgo gli auguri di buon lavoro al Generale Umberto Sirico per la nomina a Comandante Generale della Guardia di Finanza, deliberata oggi dal Consiglio dei Ministri. Rivolgo altresì un sincero ringraziamento al Generale Andrea De Gennaro per la professionalità e l'impegno al comando della Guardia di Finanza per quasi ",
+      "publishedAt": "2026-12-29T16:43:09Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dipartimento della Protezione civile, progressioni verticali in deroga",
+      "url": "https://www.governo.it/it/articolo/dipartimento-della-protezione-civile/33379",
+      "excerpt": "Procedura di selezione in deroga per il passaggio dalla Categoria “B” al parametro retributivo iniziale della Categoria “A” per 3 unità riservata al personale non dirigenziale appartenente al ruolo speciale tecnico amministrativo del Dipartimento della protezione civile della Presidenza del Consiglio dei ministri .",
+      "publishedAt": "2026-12-29T16:35:25Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Presidenza del Consiglio dei Ministri, progressioni verticali in deroga",
+      "url": "https://www.governo.it/it/articolo/presidenza-del-consiglio-dei-ministri-progressioni-verticali-deroga/33378",
+      "excerpt": "Procedura di selezione in deroga per il passaggio dalla Categoria “B” al parametro retributivo iniziale della Categoria “A” per 11 unità riservata al personale appartenente al ruolo non dirigenziale della Presidenza del Consiglio dei ministri.",
+      "publishedAt": "2026-12-29T16:32:54Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Comunicato stampa del Consiglio dei Ministri n. 204",
+      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-204/33377",
+      "excerpt": "Il Consiglio dei Ministri si è riunito martedì 29 dicembre 2026, alle ore 13.43 a Palazzo Chigi, sotto la presidenza del Presidente Giorgia Meloni. Segretario, il Sottosegretario alla Presidenza Alfredo Mantovano. ٠٠٠٠٠",
+      "publishedAt": "2026-12-29T16:25:20Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Convocazione del Consiglio dei Ministri n. 204",
       "url": "https://www.governo.it/it/articolo/convocazione-del-consiglio-dei-ministri-n-204/33374",
@@ -20,7 +48,7 @@
     {
       "title": "Consiglio dei Ministri n. 204",
       "url": "https://www.governo.it/it/articolo/consiglio-dei-ministri-n-204/33373",
-      "excerpt": "Si è svolta, a Palazzo Chigi, la riunione del Consiglio dei Ministri.",
+      "excerpt": "Si è svolta, a Palazzo Chigi, la riunione del Consiglio dei Ministri. Nel comunicato stampa i provvedimenti approvati.",
       "publishedAt": "2026-12-29T12:04:10Z",
       "dateEvidence": "feed:published"
     },
@@ -51,34 +79,6 @@
       "excerpt": "Il Sottosegretario alla Presidenza del Consiglio, Alfredo Mantovano, è stato questa mattina in visita al quartiere Parco Verde di Caivano, in occasione dell'avvio dei lavori di riqualificazione degli edifici residenziali di proprietà del Comune. Lo hanno accompagnato il Commissario straordinario per gli interventi infr",
       "publishedAt": "2026-12-23T12:02:26Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Comunicato stampa del Consiglio dei Ministri n. 203",
-      "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-203/33353",
-      "excerpt": "Il Consiglio dei ministri si è riunito martedì 22 dicembre 2026, alle ore 17.37 a Palazzo Chigi, sotto la presidenza del Presidente Giorgia Meloni. Segretario, il Sottosegretario alla Presidenza Alfredo Mantovano. ٠٠٠٠٠",
-      "publishedAt": "2026-12-22T21:53:27Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Riunione del CIPESS del 22 dicembre 2026",
-      "url": "https://www.governo.it/it/articolo/riunione-del-cipess-del-22-dicembre-2026/33351",
-      "excerpt": "Nella seduta odierna, il Comitato interministeriale per la programmazione economica e lo sviluppo sostenibile (CIPESS), presieduto dal Ministro per gli affari europei, il PNRR e le politiche di coesione, Tommaso Foti e con la presenza del Segretario del CIPESS, Sottosegretario di Stato alla Presidenza del Consiglio dei",
-      "publishedAt": "2026-12-22T18:08:55Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Esplosione di via dei Gordiani a Roma, il Presidente Meloni consegna le onorificenze ai soccorritori",
-      "url": "https://www.governo.it/it/articolo/esplosione-di-dei-gordiani-roma-il-presidente-meloni-consegna-le-onorificenze-ai",
-      "excerpt": "Il Presidente del Consiglio, Giorgia Meloni, ha consegnato a Palazzo Chigi le onorificenze dell’Ordine al Merito della Repubblica Italiana agli uomini e alle donne delle Forze dell’Ordine, dei Vigili del Fuoco, della Polizia Locale e della Protezione Civile di Roma Capitale e agli operatori del Centro sportivo Villa De",
-      "publishedAt": "2026-12-22T16:38:40Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Consiglio dei Ministri n. 203",
-      "url": "https://www.governo.it/it/articolo/consiglio-dei-ministri-n-203/33346",
-      "excerpt": "Si è svolta, a Palazzo Chigi, la riunione del Consiglio dei Ministri, iniziata presso la Sala del Governo della Camera dei deputati. All'interno del comunicato stampa i provvedimenti approvati.",
-      "publishedAt": "2026-12-22T12:24:43Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -100,5 +100,5 @@
     }
   ],
   "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
-  "durationSeconds": 30.13
+  "durationSeconds": 30.11
 }

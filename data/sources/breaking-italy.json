@@ -4,7 +4,7 @@
   "sourceId": "breaking-italy",
   "originUrl": "https://breakingitaly.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-29T15:29:38.002197Z",
+  "collectedAt": "2026-12-29T23:56:50.775266Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -15,13 +15,6 @@
       "url": "https://breakingitaly.it/newsletter/trump-ha-incontrato-per-la-prima-volta-eisenkot",
       "excerpt": "Trump ha incontrato per la prima volta Eisenkot",
       "publishedAt": "2026-12-23T00:00:00Z",
-      "dateEvidence": "html:newsletter-publication"
-    },
-    {
-      "title": "Il campo largo ha trovato un accordo sul programma di coalizione",
-      "url": "https://breakingitaly.it/newsletter/il-campolargo-ha-trovato-un-accordo-sul-programma-di-coalizione",
-      "excerpt": "Il campo largo ha trovato un accordo sul programma di coalizione",
-      "publishedAt": "2026-12-22T00:00:00Z",
       "dateEvidence": "html:newsletter-publication"
     }
   ],
@@ -35,19 +28,7 @@
       "status": 200
     },
     {
-      "url": "https://breakingitaly.it/night",
-      "status": 200
-    },
-    {
-      "url": "https://breakingitaly.it/focus/cosa-si-nasconde-dietro-il-mondo-della-moda",
-      "status": 200
-    },
-    {
-      "url": "https://breakingitaly.it/breaking-italy",
-      "status": 200
-    },
-    {
-      "url": "https://breakingitaly.it/breaking-italy/da-luglio-lo-stipendio-non-potra-piu-arrivare-sul-conto-cointestato-forse",
+      "url": "https://breakingitaly.it/feed",
       "status": 200
     },
     {
@@ -55,39 +36,65 @@
       "status": 200
     },
     {
-      "url": "https://breakingitaly.it/newsletter/il-campolargo-ha-trovato-un-accordo-sul-programma-di-coalizione",
+      "url": "https://breakingitaly.it/ventiquaranta-stati-uniti",
+      "status": 200
+    },
+    {
+      "url": "https://breakingitaly.it/lavora-con-noi",
+      "status": 200
+    },
+    {
+      "url": "https://breakingitaly.it/diventa-partner",
+      "status": 200
+    },
+    {
+      "url": "https://breakingitaly.it/privacy-policy",
+      "status": 200
+    },
+    {
+      "url": "https://breakingitaly.it/condizioni",
+      "status": 307
+    },
+    {
+      "url": "https://breakingitaly.it/condizioni-new",
       "status": 200
     }
   ],
-  "message": "2 notizie recenti con data verificata; copertura parziale.",
+  "message": "1 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
-      "url": "https://breakingitaly.it/night",
-      "title": "Il Night sta tornando!",
-      "h1": "Breaking Italy Night",
-      "dates": []
-    },
-    {
-      "url": "https://breakingitaly.it/focus/cosa-si-nasconde-dietro-il-mondo-della-moda",
-      "title": "Cosa si nasconde dietro il mondo della moda?",
+      "url": "https://breakingitaly.it/ventiquaranta-stati-uniti",
+      "title": "VentiQuaranta",
       "h1": null,
       "dates": []
     },
     {
-      "url": "https://breakingitaly.it/breaking-italy",
-      "title": "Breaking Italy",
+      "url": "https://breakingitaly.it/lavora-con-noi",
+      "title": "Lavora con noi",
       "h1": null,
       "dates": []
     },
     {
-      "url": "https://breakingitaly.it/breaking-italy/da-luglio-lo-stipendio-non-potra-piu-arrivare-sul-conto-cointestato-forse",
-      "title": "Da luglio lo stipendio non potrà più arrivare sul conto cointestato. Forse",
+      "url": "https://breakingitaly.it/diventa-partner",
+      "title": "Diventa partner",
       "h1": null,
+      "dates": []
+    },
+    {
+      "url": "https://breakingitaly.it/privacy-policy",
+      "title": "Privacy Policy",
+      "h1": "INFORMATIVA SUL TRATTAMENTO DEI DATI PERSONALI",
+      "dates": []
+    },
+    {
+      "url": "https://breakingitaly.it/condizioni-new",
+      "title": "Termini e condizioni",
+      "h1": "TERMINI E CONDIZIONI DEL SERVIZIO",
       "dates": []
     }
   ],
   "candidateCount": 12,
-  "datedCount": 2,
+  "datedCount": 1,
   "listingUrl": "https://breakingitaly.it/",
-  "durationSeconds": 3.95
+  "durationSeconds": 5.29
 }

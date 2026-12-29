@@ -4,7 +4,7 @@
   "sourceId": "mef",
   "originUrl": "https://www.mef.gov.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-29T15:30:18.323892Z",
+  "collectedAt": "2026-12-29T23:57:38.968462Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -15,6 +15,13 @@
       "url": "https://www.mef.gov.it/focus/Principali-misure-della-manovra-2027/",
       "excerpt": "Dal taglio delle tasse per i redditi fino a 55.000 euro al Fondo Valore nuovi nati; dalle misure per giovani e famiglie alle nuove risorse per la sanità, fino agli interventi per la casa e al sostegno a imprese e investimenti.Dal taglio delle tasse per i redditi fino a 55.000 euro al Fondo Valore nuovi nati; dalle misu",
       "publishedAt": "2026-12-22T19:53:02Z",
+      "dateEvidence": "meta:datepublished"
+    },
+    {
+      "title": "Auguri di Natale del ministro Giorgetti ai contingenti Gdf di Libia, Albania, Montenegro, Tunisia",
+      "url": "https://www.mef.gov.it/inevidenza/Auguri-di-Natale-del-ministro-Giorgetti-ai-contingenti-Gdf-di-Libia-Albania-Montenegro-Tunisia/",
+      "excerpt": "Confermate stima e fiducia nel corpo per il lavoro quotidiano svolto con dedizione, impegno e passione",
+      "publishedAt": "2026-12-21T17:28:00Z",
       "dateEvidence": "meta:datepublished"
     }
   ],
@@ -32,15 +39,15 @@
       "status": 200
     },
     {
+      "url": "https://www.mef.gov.it/inevidenza/Auguri-di-Natale-del-ministro-Giorgetti-ai-contingenti-Gdf-di-Libia-Albania-Montenegro-Tunisia/",
+      "status": 200
+    },
+    {
       "url": "https://www.mef.gov.it/inevidenza/Euro-digitale-Giorgetti-bene-intesa-passata-nostra-linea-su-zero-commissioni-fino-a-10-euro/",
       "status": 200
     },
     {
       "url": "https://www.mef.gov.it/inevidenza/Giorgetti-nominato-Cadetto-ad-honorem-dellAccademia-GdF/",
-      "status": 200
-    },
-    {
-      "url": "https://www.mef.gov.it/inevidenza/Giornata-della-legalita-finanziaria-il-ministro-Giorgetti-a-Siena-per-la-terza-edizione/",
       "status": 200
     },
     {
@@ -56,10 +63,10 @@
       "status": 200
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "2 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 11,
   "datedCount": 6,
   "listingUrl": "https://www.mef.gov.it/",
-  "durationSeconds": 5.04
+  "durationSeconds": 4.91
 }

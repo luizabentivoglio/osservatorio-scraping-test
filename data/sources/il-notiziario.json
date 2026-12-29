@@ -4,12 +4,19 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-29T15:30:11.761903Z",
+  "collectedAt": "2026-12-29T23:57:32.063208Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "Novate Milanese, cambia la viabilità in centro: dal 7 gennaio scatta l’area pedonale",
+      "url": "https://www.ilnotiziario.net/novate-milanese-cambia-la-viabilita-in-centro-dal-7-gennaio-scatta-larea-pedonale/",
+      "excerpt": "Novate Milanese, cambia la viabilità in centro: dal 7 gennaio scatta l’area pedonale A Novate Milanese cambia la viabilità nel...",
+      "publishedAt": "2026-12-29T16:25:18Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Sicurezza e Strade Sicure: 10mila militari e 152 milioni nel 2027",
       "url": "https://www.ilnotiziario.net/sicurezza-e-strade-sicure-10mila-militari-e-152-milioni-nel-2027/",
@@ -107,13 +114,6 @@
       "excerpt": "Scontro tra due auto nella tarda serata di ieri, domenica 27 dicembre, sulla Strada Provinciale 119, nel territorio di Lainate al...",
       "publishedAt": "2026-12-28T07:11:02Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "The Chosen, finale fra i Sassi di Matera. E con I Re Magi si torna alle origini",
-      "url": "https://www.ilnotiziario.net/the-chosen-finale-fra-i-sassi-di-matera-e-con-i-re-magi-si-torna-alle-origini/",
-      "excerpt": "di Stefano Di Maria È travolgente l’ultimo episodio della sesta stagione di THE CHOSEN. Dopo avere seguito per tanti episodi la...",
-      "publishedAt": "2026-12-27T15:24:01Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.01
+  "durationSeconds": 1.84
 }
