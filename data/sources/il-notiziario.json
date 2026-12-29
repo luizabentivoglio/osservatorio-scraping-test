@@ -4,7 +4,7 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-28T21:19:56.504196Z",
+  "collectedAt": "2026-12-29T04:26:52.011260Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.56
+  "durationSeconds": 0.97
 }

@@ -4,20 +4,34 @@
   "sourceId": "dc-rotondi",
   "originUrl": "https://dcconrotondi.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-28T21:19:39.203425Z",
-  "status": "error",
-  "diagnosticCode": "timeout",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
+  "collectedAt": "2026-12-29T04:26:33.384992Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://dcconrotondi.it/feed/",
+  "items": [
+    {
+      "title": "Intervento di Rotondi su don Giuseppe Dossetti alla Camera dei Deputati",
+      "url": "https://dcconrotondi.it/3508/news/intervento-di-rotondi-su-don-giuseppe-dossetti-alla-camera-dei-deputati/",
+      "excerpt": "﻿﻿ Trenta anni fa moriva don Giuseppe Dossetti, storico leader della Dc. Condivido qui il mio intervento in aula, alla Camera dei Deputati, nella sessione commemorativa voluta dal Presidente Fontana.",
+      "publishedAt": "2026-12-15T17:00:27Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
   "attempts": [
     {
       "url": "https://dcconrotondi.it/robots.txt",
       "status": 200
+    },
+    {
+      "url": "https://dcconrotondi.it/",
+      "status": 200
+    },
+    {
+      "url": "https://dcconrotondi.it/feed/",
+      "status": 200
     }
   ],
-  "message": "Timeout della fonte",
-  "httpStatus": null,
-  "failedUrl": "https://dcconrotondi.it/",
-  "durationSeconds": 17.16
+  "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
+  "durationSeconds": 17.96
 }

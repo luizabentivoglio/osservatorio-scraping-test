@@ -4,7 +4,7 @@
   "sourceId": "quirinale",
   "originUrl": "https://www.quirinale.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-28T21:20:16.694728Z",
+  "collectedAt": "2026-12-29T04:27:09.371729Z",
   "status": "blocked",
   "diagnosticCode": "access_restricted",
   "method": "html",
@@ -42,13 +42,9 @@
     {
       "url": "https://www.quirinale.it/it/notizie/nostra-repubblica-compie-ottant-anni-1",
       "status": 200
-    },
-    {
-      "url": "https://www.quirinale.it/it/notizie/auguri-mattarella-militari-italiani-impegnati-missioni-operazioni-italia-estero-2",
-      "status": 200
     }
   ],
-  "message": "Browser HTTP 403",
+  "message": "Verifica interattiva richiesta",
   "candidateSamples": [
     {
       "url": "https://www.quirinale.it/it/notizie/auguri-mattarella-militari-italiani-impegnati-missioni-operazioni-italia-estero-2",
@@ -144,5 +140,5 @@
   "candidateCount": 11,
   "datedCount": 0,
   "listingUrl": "https://www.quirinale.it/",
-  "durationSeconds": 4.32
+  "durationSeconds": 4.22
 }

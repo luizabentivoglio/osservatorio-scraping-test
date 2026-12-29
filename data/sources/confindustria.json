@@ -4,20 +4,12 @@
   "sourceId": "confindustria",
   "originUrl": "https://www.confindustria.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-28T21:19:28.705886Z",
+  "collectedAt": "2026-12-29T04:26:28.546024Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "RICERCA E SVILUPPO: CONFINDUSTRIA PREMIA 12 CAMPIONI DELL’INNOVAZIONE INDUSTRIALE",
-      "url": "https://www.confindustria.it/comunicati-stampa/ricerca-e-sviluppo-confindustria-premia-12-campioni-dellinnovazione-industriale",
-      "excerpt": "Roma, 15 dicembre 2026 – Sono 12 le aziende premiate da Confindustria nell’ambito della XV edizione del “Premio Imprese per Innovazione”, il riconoscimento destinato alle imprese che hanno investito con successo in ricerca, sviluppo e innovazione, che dalla sua istituzione ha coinvolto oltre 2.500 imprese. Le imprese p",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "dateEvidence": "html:press-release-header"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://www.confindustria.it/robots.txt",
@@ -52,10 +44,10 @@
       "status": 200
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "0 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.confindustria.it/comunicati-stampa",
-  "durationSeconds": 3.79
+  "durationSeconds": 3.88
 }
