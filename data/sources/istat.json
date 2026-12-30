@@ -4,12 +4,19 @@
   "sourceId": "istat",
   "originUrl": "https://www.istat.it/",
   "configuredFeedUrl": "https://www.istat.it/feed/",
-  "collectedAt": "2026-12-29T23:57:31.577263Z",
+  "collectedAt": "2026-12-30T09:56:32.850758Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.istat.it/feed/",
   "items": [
+    {
+      "title": "Fiducia dei consumatori e delle imprese – Dicembre 2026",
+      "url": "https://www.istat.it/comunicato-stampa/fiducia-dei-consumatori-e-delle-imprese-dicembre-2026/",
+      "excerpt": "A dicembre 2026 il clima di fiducia dei consumatori flette da 91,3 a 89,8, mentre l’indicatore composito del clima di fiducia delle imprese aumenta da 93,9 a 95,0",
+      "publishedAt": "2026-12-30T09:00:00Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "CIG BE7B1F2C2A – Servizio di registrazione su supporti informatici dei dati dei modelli cartacei ed elettronici e servizi strumentali relativi alle indagini statistiche dell’Istat della durata di 52 mesi",
       "url": "https://www.istat.it/bando-di-gara/cig-be7b1f2c2a-servizio-di-registrazione-su-supporti-informatici-dei-dati-dei-modelli-cartacei-ed-elettronici-e-servizi-strumentali-relativi-alle-indagini-statistiche-dellistat-della-durata/",
@@ -72,13 +79,6 @@
       "excerpt": "A novembre 2026 i prezzi alla produzione dell'industria crescono dello 0,3% su base mensile e del 15,2% in un anno. Prezzi alla produzione delle costruzioni per Edifici +0,1% su base mensile e +3,5% sull'anno",
       "publishedAt": "2026-12-22T09:00:00Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Concorso pubblico a 46 posti di tecnologo di III livello professionale a tempo indeterminato (cod",
-      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
-      "excerpt": "Pubblicato sul Portale inPA l'esito delle prove orali del concorso pubblico per Tecnologo di III livello area G e area E, sessioni del 21 dicembre 2026",
-      "publishedAt": "2026-12-22T08:18:03Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -92,5 +92,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 3.09
+  "durationSeconds": 2.72
 }

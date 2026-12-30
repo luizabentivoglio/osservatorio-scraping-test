@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T23:58:15.986074+00:00",
+  "generatedAt": "2026-12-30T09:57:15.626648+00:00",
   "sourceCount": 67,
-  "ok": 38,
-  "items": 146,
+  "ok": 37,
+  "items": 142,
   "results": [
     {
       "sourceId": "amnesty",
@@ -97,13 +97,13 @@
     },
     {
       "sourceId": "commissione-europea",
-      "status": "ok",
-      "method": "trafilatura",
-      "diagnosticCode": null,
-      "message": "1 notizie recenti con data verificata; copertura parziale.",
-      "candidateCount": 4,
-      "datedCount": 1,
-      "itemCount": 1
+      "status": "blocked",
+      "method": "html",
+      "diagnosticCode": "rate_limited",
+      "message": "HTTP 429: accesso limitato dalla fonte",
+      "candidateCount": null,
+      "datedCount": null,
+      "itemCount": 0
     },
     {
       "sourceId": "comune-bollate",
@@ -343,7 +343,7 @@
       "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 1
+      "itemCount": 0
     },
     {
       "sourceId": "ispi",
@@ -400,10 +400,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "3 notizie recenti con data verificata; copertura parziale.",
+      "message": "2 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 7,
       "datedCount": 3,
-      "itemCount": 3
+      "itemCount": 2
     },
     {
       "sourceId": "italia-viva",
@@ -480,10 +480,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "2 notizie recenti con data verificata; copertura parziale.",
+      "message": "1 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 8,
       "datedCount": 6,
-      "itemCount": 2
+      "itemCount": 1
     },
     {
       "sourceId": "pagella-politica",

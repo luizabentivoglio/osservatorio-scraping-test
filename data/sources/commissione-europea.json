@@ -4,20 +4,12 @@
   "sourceId": "commissione-europea",
   "originUrl": "https://commission.europa.eu/news-and-media_en",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-29T23:56:56.064862Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "trafilatura",
+  "collectedAt": "2026-12-30T09:56:05.890042Z",
+  "status": "blocked",
+  "diagnosticCode": "rate_limited",
+  "method": "html",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "Highlighted news",
-      "url": "https://commission.europa.eu/news-and-media/highlighted-news_en",
-      "excerpt": "Stay updated on the latest news from the European Commission, including developments on policies and initiatives, and about important events and milestones",
-      "publishedAt": "2026-12-22T12:00:00Z",
-      "dateEvidence": "html:publication-time"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://commission.europa.eu/robots.txt",
@@ -41,16 +33,40 @@
     },
     {
       "url": "https://commission.europa.eu/about/contact/press-services_en",
-      "status": 200
+      "status": 429
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "HTTP 429: accesso limitato dalla fonte",
   "candidateSamples": [
     {
       "url": "https://commission.europa.eu/news-and-media/news_en",
       "title": "News from Commission Departments",
       "h1": "News",
       "dates": [
+        {
+          "tag": "time",
+          "class": [],
+          "text": "30 December 2026",
+          "datetime": "2026-12-30T12:00:00Z"
+        },
+        {
+          "tag": "time",
+          "class": [],
+          "text": "28 December 2026",
+          "datetime": "2026-12-28T12:00:00Z"
+        },
+        {
+          "tag": "time",
+          "class": [],
+          "text": "22 December 2026",
+          "datetime": "2026-12-22T12:00:00Z"
+        },
+        {
+          "tag": "time",
+          "class": [],
+          "text": "17 December 2026",
+          "datetime": "2026-12-17T12:00:00Z"
+        },
         {
           "tag": "div",
           "class": [
@@ -115,38 +131,14 @@
         {
           "tag": "time",
           "class": [],
+          "text": "30 December 2026",
+          "datetime": "2026-12-30T12:00:00Z"
+        },
+        {
+          "tag": "time",
+          "class": [],
           "text": "28 December 2026",
           "datetime": "2026-12-28T12:00:00Z"
-        },
-        {
-          "tag": "time",
-          "class": [],
-          "text": "23 December 2026",
-          "datetime": "2026-12-23T12:00:00Z"
-        },
-        {
-          "tag": "time",
-          "class": [],
-          "text": "23 December 2026",
-          "datetime": "2026-12-23T12:00:00Z"
-        },
-        {
-          "tag": "time",
-          "class": [],
-          "text": "23 December 2026",
-          "datetime": "2026-12-23T12:00:00Z"
-        },
-        {
-          "tag": "time",
-          "class": [],
-          "text": "23 December 2026",
-          "datetime": "2026-12-23T12:00:00Z"
-        },
-        {
-          "tag": "time",
-          "class": [],
-          "text": "23 December 2026",
-          "datetime": "2026-12-23T12:00:00Z"
         },
         {
           "tag": "time",
@@ -161,16 +153,9 @@
       "title": "Visual stories",
       "h1": "Visual stories",
       "dates": []
-    },
-    {
-      "url": "https://commission.europa.eu/about/contact/press-services_en",
-      "title": "Press services",
-      "h1": "Press services and accreditation",
-      "dates": []
     }
   ],
-  "candidateCount": 4,
-  "datedCount": 1,
-  "listingUrl": "https://commission.europa.eu/news-and-media_en",
-  "durationSeconds": 2.86
+  "httpStatus": 429,
+  "failedUrl": "https://commission.europa.eu/about/contact/press-services_en",
+  "durationSeconds": 2.62
 }

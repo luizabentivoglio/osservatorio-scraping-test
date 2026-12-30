@@ -11,7 +11,7 @@
 | cisl | blocked | html | 0 | robots_disallowed |
 | cnr | error | html | 0 | connection_error |
 | coldiretti | ok | trafilatura | 2 | — |
-| commissione-europea | ok | trafilatura | 1 | — |
+| commissione-europea | blocked | html | 0 | rate_limited |
 | comune-bollate | ok | trafilatura | 2 | — |
 | confcommercio | ok | trafilatura | 2 | — |
 | confindustria | ok | trafilatura | 0 | — |
@@ -35,13 +35,13 @@
 | il-fatto | blocked | html | 0 | robots_disallowed |
 | il-notiziario | ok | rss | 15 | — |
 | il-post | ok | trafilatura | 6 | — |
-| ingv | ok | rss | 1 | — |
+| ingv | ok | rss | 0 | — |
 | ispi | ok | rss | 0 | — |
 | ispra | ok | rss | 0 | — |
 | iss | error | html | 0 | connection_error |
 | istat | ok | rss | 10 | — |
 | istituto-bruno-leoni | ok | trafilatura | 5 | — |
-| italia-domani-rizzo | ok | trafilatura | 3 | — |
+| italia-domani-rizzo | ok | trafilatura | 2 | — |
 | italia-viva | blocked | html | 0 | access_restricted |
 | la-stampa | ok | rss | 40 | — |
 | legambiente | ok | trafilatura | 0 | — |
@@ -49,7 +49,7 @@
 | mef | ok | trafilatura | 2 | — |
 | msf | ok | trafilatura | 6 | — |
 | osservatorio-cpi | ok | trafilatura | 6 | — |
-| oxfam | ok | trafilatura | 2 | — |
+| oxfam | ok | trafilatura | 1 | — |
 | pagella-politica | ok | trafilatura | 6 | — |
 | palazzo-chigi | ok | rss | 10 | — |
 | parlamento-europeo | blocked | html | 0 | access_restricted |

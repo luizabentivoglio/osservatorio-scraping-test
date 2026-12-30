@@ -4,7 +4,7 @@
   "sourceId": "italia-domani-rizzo",
   "originUrl": "https://www.italiadomanirizzo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-29T23:57:34.583169Z",
+  "collectedAt": "2026-12-30T09:56:35.089743Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -22,13 +22,6 @@
       "url": "https://www.italiadomanirizzo.it/liste-d-attesa-in-valle-d-aosta-approvato-il-piano-ma-i-citt/",
       "excerpt": "In Valle d'Aosta viene varato un nuovo piano per ridurre le liste d'attesa nella sanità pubblica, ma per gli utenti i tempi per accedere alle cure restano ancora troppo lunghi.",
       "publishedAt": "2026-12-26T00:00:00Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Marco Rizzo a Giulianova: Italia Domani in campo per il popolo contro le élite - Italia Domani",
-      "url": "https://www.italiadomanirizzo.it/marco-rizzo-a-giulianova-italia-domani-in-campo-per-il-popol/",
-      "excerpt": "A Giulianova Marco Rizzo denuncia il tradimento della sinistra neoliberista e chiarisce la linea di Italia Domani: fermare le armi e difendere gli italiani dai diktat esteri.",
-      "publishedAt": "2026-12-16T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -74,7 +67,7 @@
       "status": 200
     }
   ],
-  "message": "3 notizie recenti con data verificata; copertura parziale.",
+  "message": "2 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.italiadomanirizzo.it/il-partito/",
@@ -195,5 +188,5 @@
   "candidateCount": 7,
   "datedCount": 3,
   "listingUrl": "https://www.italiadomanirizzo.it/",
-  "durationSeconds": 6.81
+  "durationSeconds": 5.97
 }

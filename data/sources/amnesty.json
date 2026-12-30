@@ -4,24 +4,24 @@
   "sourceId": "amnesty",
   "originUrl": "https://www.amnesty.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-29T23:56:50.231682Z",
+  "collectedAt": "2026-12-30T09:55:59.392215Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "Dopo l’attacco militare Usa, a Cuba scatta la repressione",
+      "url": "https://www.amnesty.it/dopo-lattacco-militare-usa-a-cuba-scatta-la-repressione/",
+      "excerpt": "Dopo l'attacco Usa del 28 dicembre, da Cuba arrivano notizie di detenzioni arbitrarie, arresti domiciliari, minacce, interruzione dei dati mobili, allestimenti di cordoni di polizia e intimidazioni nei confronti di oppositori politici, giornalisti e attivisti.",
+      "publishedAt": "2026-12-30T08:36:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
       "title": "Attacco Usa contro Cuba: il commento della segretaria generale di Amnesty International",
       "url": "https://www.amnesty.it/attacco-usa-contro-cuba-il-commento-della-segretaria-generale-di-amnesty-international/",
       "excerpt": "Agnès Callamard, segretaria generale di Amnesty International, ha commentato l'attacco Usa di questa mattina contro Cuba.",
       "publishedAt": "2026-12-28T13:40:23Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Una birraia contro l’occupazione a Taybeh",
-      "url": "https://www.amnesty.it/una-birraia-contro-loccupazione-a-taybeh/",
-      "excerpt": "La testimonianza di Madees Khoury, birraia palestinese che deve fare ogni giorni i conti con l'occupazione israeliana.",
-      "publishedAt": "2026-12-23T15:47:31Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -51,11 +51,11 @@
       "status": 200
     },
     {
-      "url": "https://www.amnesty.it/attacco-usa-contro-cuba-il-commento-della-segretaria-generale-di-amnesty-international/",
+      "url": "https://www.amnesty.it/dopo-lattacco-militare-usa-a-cuba-scatta-la-repressione/",
       "status": 200
     },
     {
-      "url": "https://www.amnesty.it/una-birraia-contro-loccupazione-a-taybeh/",
+      "url": "https://www.amnesty.it/attacco-usa-contro-cuba-il-commento-della-segretaria-generale-di-amnesty-international/",
       "status": 200
     }
   ],
@@ -83,5 +83,5 @@
   "candidateCount": 12,
   "datedCount": 3,
   "listingUrl": "https://www.amnesty.it/",
-  "durationSeconds": 7.5
+  "durationSeconds": 6.5
 }
