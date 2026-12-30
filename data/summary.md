@@ -9,10 +9,10 @@
 | breaking-italy | ok | trafilatura | 1 | — |
 | camera | ok | trafilatura | 6 | — |
 | cisl | blocked | html | 0 | robots_disallowed |
-| cnr | error | html | 0 | connection_error |
+| cnr | ok | rss | 18 | — |
 | coldiretti | ok | trafilatura | 2 | — |
 | commissione-europea | blocked | html | 0 | rate_limited |
-| comune-bollate | ok | trafilatura | 2 | — |
+| comune-bollate | ok | trafilatura | 3 | — |
 | confcommercio | ok | trafilatura | 2 | — |
 | confindustria | ok | trafilatura | 0 | — |
 | consiglio-ue | blocked | html | 0 | access_restricted |
@@ -22,7 +22,7 @@
 | dc-rotondi | ok | rss | 0 | — |
 | demos-media | ok | trafilatura | 0 | — |
 | demos-partito | ok | rss | 0 | — |
-| emergency | ok | trafilatura | 2 | — |
+| emergency | ok | trafilatura | 1 | — |
 | eurostat | blocked | html | 0 | robots_disallowed |
 | factanza | blocked | html | 0 | access_restricted |
 | fanpage | blocked | html | 0 | access_restricted |
@@ -46,8 +46,8 @@
 | la-stampa | ok | rss | 40 | — |
 | legambiente | ok | trafilatura | 0 | — |
 | libera | ok | html | 3 | — |
-| mef | ok | trafilatura | 2 | — |
-| msf | ok | trafilatura | 6 | — |
+| mef | ok | trafilatura | 3 | — |
+| msf | ok | trafilatura | 5 | — |
 | osservatorio-cpi | ok | trafilatura | 6 | — |
 | oxfam | ok | trafilatura | 1 | — |
 | pagella-politica | ok | trafilatura | 6 | — |
@@ -67,7 +67,7 @@
 | senato | no_feed | crawl4ai | 0 | parsing_error |
 | sud-chiama-nord | blocked | html | 0 | access_restricted |
 | svp | ok | trafilatura | 0 | — |
-| tgr-lombardia | no_feed | crawl4ai | 0 | parsing_error |
+| tgr-lombardia | ok | crawl4ai | 0 | — |
 | wwf | ok | trafilatura | 6 | — |
 
 Le date sono verificate nei feed o nei metadati di pubblicazione dei singoli articoli. Nessun dato personale dell’archivio è letto o pubblicato.

@@ -4,12 +4,26 @@
   "sourceId": "pagella-politica",
   "originUrl": "https://pagellapolitica.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-30T09:56:44.787078Z",
+  "collectedAt": "2026-12-30T18:06:26.383847Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Che cosa deve decidere l’Unione europea nel 2027",
+      "url": "https://pagellapolitica.it/articoli/decisioni-unione-europea-2027",
+      "excerpt": "Dal bilancio alle regole sulle auto, i governi hanno rimandato diverse decisioni importanti. E all’inizio del 2028...",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
+    {
+      "title": "Guida all’ultimo cenone prima delle elezioni",
+      "url": "https://pagellapolitica.it/articoli/guida-ultimo-cenone-prima-elezioni",
+      "excerpt": "Dal condono edilizio alla patrimoniale, passando per la remigrazione, la nuova legge elettorale e i litigi nel...",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "dateEvidence": "html:post-date"
+    },
     {
       "title": "Mandare 12 Eurofighter italiani in Ucraina non è così facile",
       "url": "https://pagellapolitica.it/articoli/eurofighter-italiani-in-ucraina",
@@ -37,20 +51,6 @@
       "excerpt": "Il disegno di legge di Bilancio prevede nuovi fondi per assumere i lavoratori precari e prolungare i contratti in...",
       "publishedAt": "2026-12-22T00:00:00Z",
       "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Quanto si risparmierebbe in bolletta con la stretta sull’idroelettrico?",
-      "url": "https://pagellapolitica.it/articoli/risparmio-bolletta-idroelettrico",
-      "excerpt": "Secondo Calenda la misura farà risparmiare un miliardo a famiglie e imprese, mentre dalla Regione Lombardia hanno...",
-      "publishedAt": "2026-12-22T00:00:00Z",
-      "dateEvidence": "html:post-date"
-    },
-    {
-      "title": "Lollobrigida è molto cauto sulla norma USA contro i prodotti italiani",
-      "url": "https://pagellapolitica.it/articoli/lollobrigida-farm-bill",
-      "excerpt": "Il ministro ha ridimensionato le responsabilità di Trump, mentre in passato aveva usato toni più duri contro...",
-      "publishedAt": "2026-12-22T00:00:00Z",
-      "dateEvidence": "html:post-date"
     }
   ],
   "attempts": [
@@ -60,6 +60,14 @@
     },
     {
       "url": "https://pagellapolitica.it/articoli",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/decisioni-unione-europea-2027",
+      "status": 200
+    },
+    {
+      "url": "https://pagellapolitica.it/articoli/guida-ultimo-cenone-prima-elezioni",
       "status": 200
     },
     {
@@ -77,14 +85,6 @@
     {
       "url": "https://pagellapolitica.it/articoli/governo-limiti-assunzioni-ricerca-pubblica",
       "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/risparmio-bolletta-idroelettrico",
-      "status": 200
-    },
-    {
-      "url": "https://pagellapolitica.it/articoli/lollobrigida-farm-bill",
-      "status": 200
     }
   ],
   "message": "6 notizie recenti con data verificata; copertura parziale.",
@@ -92,5 +92,5 @@
   "candidateCount": 6,
   "datedCount": 6,
   "listingUrl": "https://pagellapolitica.it/articoli",
-  "durationSeconds": 5.98
+  "durationSeconds": 6.26
 }

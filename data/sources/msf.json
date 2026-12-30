@@ -4,7 +4,7 @@
   "sourceId": "msf",
   "originUrl": "https://www.medicisenzafrontiere.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-30T09:56:39.019702Z",
+  "collectedAt": "2026-12-30T18:06:21.542161Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -44,13 +44,6 @@
       "excerpt": "Medici Senza Frontiere condanna gli attacchi con bombe molotov contro strutture sanitarie avvenuti ieri, 16 dicembre, a Beni, nel Nord Kivu: 2 attacchi incendiari contro il centro di cura per l’Ebola di MSF e 1 attacco a un altro centro sanitario supportato dall’organizzazione. È la terza volta in soli 40 giorni che lo",
       "publishedAt": "2026-12-17T15:38:14Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Nasce SHIFT, il think tank di MSF in Italia per “ripensare l’azione umanitaria”",
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/nasce-shift-think-tank-msf-italia-per-ripensare-azione-umanitaria/",
-      "excerpt": "Medici Senza Frontiere lancia SHIFT, il nuovo think tank che nasce per promuovere ricerca e riflessione critica sull'azione umanitaria – il primo centro studi del genere in Italia. SHIFT - il nostro nuovo centro studi Come organizzazione umanitaria che opera in contesti di emergenza e di conflitto, denunciare pubblicam",
-      "publishedAt": "2026-12-16T16:00:53Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -87,10 +80,10 @@
       "status": 200
     }
   ],
-  "message": "6 notizie recenti con data verificata; copertura parziale.",
+  "message": "5 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.medicisenzafrontiere.it/",
-  "durationSeconds": 3.77
+  "durationSeconds": 4.09
 }

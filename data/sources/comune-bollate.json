@@ -4,12 +4,19 @@
   "sourceId": "comune-bollate",
   "originUrl": "https://comune.bollate.mi.it/it/news",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-30T09:56:08.514379Z",
+  "collectedAt": "2026-12-30T18:05:45.506942Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Variazioni orari Uffici comunali gennaio 2027",
+      "url": "https://comune.bollate.mi.it/it/news/orari-2102782",
+      "excerpt": "Sito ufficiale Comune di Bollate",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "dateEvidence": "html:news-date-label"
+    },
     {
       "title": "Avviso pubblico per la ricerca di personale comunale",
       "url": "https://comune.bollate.mi.it/it/news/ricerca-personale-2101853",
@@ -35,6 +42,10 @@
       "status": 200
     },
     {
+      "url": "https://comune.bollate.mi.it/it/news/orari-2102782",
+      "status": 200
+    },
+    {
       "url": "https://comune.bollate.mi.it/it/news/ricerca-personale-2101853",
       "status": 200
     },
@@ -53,16 +64,12 @@
     {
       "url": "https://comune.bollate.mi.it/it/news/mercato-2096568",
       "status": 200
-    },
-    {
-      "url": "https://comune.bollate.mi.it/it/news/carta-didentita-cartacea-dal-1-febbraio-2027-non-sara-piu-valida",
-      "status": 200
     }
   ],
-  "message": "2 notizie recenti con data verificata; copertura parziale.",
+  "message": "3 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comune.bollate.mi.it/it/news",
-  "durationSeconds": 3.9
+  "durationSeconds": 4.52
 }
