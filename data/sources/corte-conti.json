@@ -4,7 +4,7 @@
   "sourceId": "corte-conti",
   "originUrl": "https://www.corteconti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T00:05:52.728684Z",
+  "collectedAt": "2026-12-31T09:53:11.471939Z",
   "status": "no_feed",
   "diagnosticCode": "parsing_error",
   "method": "crawl4ai",
@@ -36,11 +36,11 @@
       "status": 200
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=83d0a652-afc0-41b3-96dd-d80f5018185d",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=7035f3a1-5f34-4b5d-8f0d-a3881df0da07",
       "status": 200
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=be110b92-3440-4f60-805e-b5380aa010cb",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=83d0a652-afc0-41b3-96dd-d80f5018185d",
       "status": 200
     },
     {
@@ -60,11 +60,11 @@
       "status": 200
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=83d0a652-afc0-41b3-96dd-d80f5018185d",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=7035f3a1-5f34-4b5d-8f0d-a3881df0da07",
       "status": 200
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=be110b92-3440-4f60-805e-b5380aa010cb",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=83d0a652-afc0-41b3-96dd-d80f5018185d",
       "status": 200
     }
   ],
@@ -95,14 +95,14 @@
       "dates": []
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=83d0a652-afc0-41b3-96dd-d80f5018185d",
-      "title": "PNRR, CORTE CONTI: IL QUADRO ATTUATIVO ALLA SCADENZA DEL PIANO DELLE INIZIATIVE ESAMINATE NEL 2026 Leggi di più",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=7035f3a1-5f34-4b5d-8f0d-a3881df0da07",
+      "title": "CONCORSO PUBBLICO, PER ESAMI, A 5 UNITA’ DI PERSONALE AMMINISTRATIVO (ELEVABILI A 10) AREA DEI FUNZIONARI-FAMIGLIA AMM. E GIUSCON.– CON ORIENTAMENTO PROFESSIONALE DI “INGEGNERI GESTIONALI\" Leggi di più",
       "h1": "Corte dei conti",
       "dates": []
     },
     {
-      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=be110b92-3440-4f60-805e-b5380aa010cb",
-      "title": "CORTE CONTI: LA GESTIONE FINANZIARIA 2023-2025 DEGLI ENTI LOCALI Leggi di più",
+      "url": "https://www.corteconti.it/HOME/StampaMedia/Notizie/DettaglioNotizia?Id=83d0a652-afc0-41b3-96dd-d80f5018185d",
+      "title": "PNRR, CORTE CONTI: IL QUADRO ATTUATIVO ALLA SCADENZA DEL PIANO DELLE INIZIATIVE ESAMINATE NEL 2026 Leggi di più",
       "h1": "Corte dei conti",
       "dates": []
     }
@@ -110,5 +110,5 @@
   "candidateCount": 12,
   "datedCount": 0,
   "listingUrl": "https://www.corteconti.it/",
-  "durationSeconds": 4.32
+  "durationSeconds": 3.93
 }

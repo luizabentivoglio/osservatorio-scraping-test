@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T00:06:55.308772+00:00",
+  "generatedAt": "2026-12-31T09:54:15.136840+00:00",
   "sourceCount": 67,
-  "ok": 38,
-  "items": 144,
+  "ok": 37,
+  "items": 152,
   "results": [
     {
       "sourceId": "amnesty",
@@ -77,13 +77,13 @@
     },
     {
       "sourceId": "cnr",
-      "status": "error",
-      "method": "html",
-      "diagnosticCode": "connection_error",
-      "message": "SSLError",
+      "status": "ok",
+      "method": "rss",
+      "diagnosticCode": null,
+      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 0
+      "itemCount": 17
     },
     {
       "sourceId": "coldiretti",
@@ -177,10 +177,10 @@
     },
     {
       "sourceId": "dc-rotondi",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
+      "status": "error",
+      "method": "html",
+      "diagnosticCode": "timeout",
+      "message": "Timeout della fonte",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -203,7 +203,7 @@
       "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
       "candidateCount": null,
       "datedCount": null,
-      "itemCount": 0
+      "itemCount": 1
     },
     {
       "sourceId": "emergency",
@@ -257,10 +257,10 @@
     },
     {
       "sourceId": "futuro-nazionale",
-      "status": "ok",
-      "method": "rss",
-      "diagnosticCode": null,
-      "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
+      "status": "error",
+      "method": "html",
+      "diagnosticCode": "robots_unavailable",
+      "message": "robots.txt non verificabile",
       "candidateCount": null,
       "datedCount": null,
       "itemCount": 0
@@ -280,10 +280,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "2 notizie recenti con data verificata; copertura parziale.",
+      "message": "1 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 5,
-      "itemCount": 2
+      "itemCount": 1
     },
     {
       "sourceId": "hrw",
@@ -378,12 +378,12 @@
     {
       "sourceId": "istat",
       "status": "ok",
-      "method": "rss",
+      "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-      "candidateCount": null,
-      "datedCount": null,
-      "itemCount": 10
+      "message": "6 notizie recenti con data verificata; copertura parziale.",
+      "candidateCount": 12,
+      "datedCount": 6,
+      "itemCount": 6
     },
     {
       "sourceId": "istituto-bruno-leoni",
@@ -460,10 +460,10 @@
       "status": "ok",
       "method": "trafilatura",
       "diagnosticCode": null,
-      "message": "5 notizie recenti con data verificata; copertura parziale.",
+      "message": "6 notizie recenti con data verificata; copertura parziale.",
       "candidateCount": 12,
       "datedCount": 6,
-      "itemCount": 5
+      "itemCount": 6
     },
     {
       "sourceId": "osservatorio-cpi",
@@ -657,23 +657,23 @@
     },
     {
       "sourceId": "tgr-lombardia",
-      "status": "no_feed",
+      "status": "ok",
       "method": "crawl4ai",
-      "diagnosticCode": "parsing_error",
-      "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
-      "candidateCount": 0,
-      "datedCount": 0,
+      "diagnosticCode": null,
+      "message": "Pagina resa con Crawl4AI; metadati degli articoli e date verificati.",
+      "candidateCount": 11,
+      "datedCount": 6,
       "itemCount": 0
     },
     {
       "sourceId": "wwf",
-      "status": "ok",
-      "method": "trafilatura",
-      "diagnosticCode": null,
-      "message": "6 notizie recenti con data verificata; copertura parziale.",
-      "candidateCount": 12,
-      "datedCount": 6,
-      "itemCount": 6
+      "status": "error",
+      "method": "html",
+      "diagnosticCode": "http_error",
+      "message": "HTTP 503",
+      "candidateCount": null,
+      "datedCount": null,
+      "itemCount": 0
     }
   ]
 }

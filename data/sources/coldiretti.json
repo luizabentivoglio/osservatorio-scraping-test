@@ -4,24 +4,24 @@
   "sourceId": "coldiretti",
   "originUrl": "https://www.coldiretti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T00:05:44.326568Z",
+  "collectedAt": "2026-12-31T09:53:03.746837Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "Capodanno, 700mila presenze attese in agriturismo",
+      "url": "https://www.coldiretti.it/economia/capodanno-700mila-presenze-attese-in-agriturismo",
+      "excerpt": "Previsioni Coldiretti, Campagna Amica e Terranostra: cenoni della tradizione, vacanza di prossimità e turismo esperienziale in campagna",
+      "publishedAt": "2026-12-31T08:32:00Z",
+      "dateEvidence": "meta:article:published_time"
+    },
+    {
       "title": "Capodanno: cenone da 93 euro a famiglia, -11%",
       "url": "https://www.coldiretti.it/economia/capodanno-cenone-da-93-euro-a-famiglia-11",
       "excerpt": "Per Capodanno il 79% festeggia in casa, sette commensali in media. Agriturismi in crescita del 6%, lenticchie e spumante in tavola",
       "publishedAt": "2026-12-29T08:53:31Z",
-      "dateEvidence": "meta:article:published_time"
-    },
-    {
-      "title": "Santo Stefano: 8 famiglie su 10 riciclano gli avanzi",
-      "url": "https://www.coldiretti.it/economia/santo-stefano-8-famiglie-su-10-riciclano-gli-avanzi",
-      "excerpt": "Indagine Coldiretti/Ixè: il 97% ritiene importante non buttare cibo a Natale. I consigli dei cuochi contadini di Campagna Amica",
-      "publishedAt": "2026-12-26T17:57:01Z",
       "dateEvidence": "meta:article:published_time"
     }
   ],
@@ -32,6 +32,10 @@
     },
     {
       "url": "https://www.coldiretti.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/capodanno-700mila-presenze-attese-in-agriturismo",
       "status": 200
     },
     {
@@ -53,10 +57,6 @@
     {
       "url": "https://www.coldiretti.it/economia/capodanno-cenone-da-93-euro-a-famiglia-11",
       "status": 200
-    },
-    {
-      "url": "https://www.coldiretti.it/economia/santo-stefano-8-famiglie-su-10-riciclano-gli-avanzi",
-      "status": 200
     }
   ],
   "message": "2 notizie recenti con data verificata; copertura parziale.",
@@ -64,5 +64,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.coldiretti.it/",
-  "durationSeconds": 8.99
+  "durationSeconds": 7.4
 }

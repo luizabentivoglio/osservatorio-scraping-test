@@ -4,12 +4,19 @@
   "sourceId": "istituto-bruno-leoni",
   "originUrl": "https://www.brunoleoni.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T00:06:12.539110Z",
+  "collectedAt": "2026-12-31T09:53:32.661896Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Retribuzioni, lotta alle violenze e parità di genere: L’occasione per non fermarsi alle promesse",
+      "url": "https://www.brunoleoni.it/retribuzioni-lotta-alle-violenze-e-parita-di-genere-loccasione-per-non-fermarsi-alle-promesse/",
+      "excerpt": "Di impegni a favore delle donne ne sentiremo molti, nel 2027. Di bilanci purtroppo pochi",
+      "publishedAt": "2026-12-31T09:04:04Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Buona fine e buon inizio dall’Istituto Bruno Leoni",
       "url": "https://www.brunoleoni.it/buona-fine-e-buon-inizio-dallistituto-bruno-leoni/",
@@ -29,13 +36,6 @@
       "url": "https://www.brunoleoni.it/perche-disprezziamo-la-mano-invisibile/",
       "excerpt": "Nel libro di Peter Foster, le radici psicologiche dell'anticapitalismo: una mente formata nella vita tribale fatica a riconoscere i benefici del libero mercato",
       "publishedAt": "2026-12-29T08:57:20Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "La prosperità incompresa",
-      "url": "https://www.brunoleoni.it/la-prosperita-incompresa/",
-      "excerpt": "Peter Foster indaga le radici psicologiche dell'ostilità al mercato",
-      "publishedAt": "2026-12-24T17:32:16Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
@@ -68,15 +68,15 @@
       "status": 200
     },
     {
+      "url": "https://www.brunoleoni.it/retribuzioni-lotta-alle-violenze-e-parita-di-genere-loccasione-per-non-fermarsi-alle-promesse/",
+      "status": 200
+    },
+    {
       "url": "https://www.brunoleoni.it/il-nord-produttivo-che-roma-ha-smesso-di-ascoltare/",
       "status": 200
     },
     {
       "url": "https://www.brunoleoni.it/perche-disprezziamo-la-mano-invisibile/",
-      "status": 200
-    },
-    {
-      "url": "https://www.brunoleoni.it/la-prosperita-incompresa/",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.brunoleoni.it/",
-  "durationSeconds": 9.05
+  "durationSeconds": 5.36
 }

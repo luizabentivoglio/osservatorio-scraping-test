@@ -4,12 +4,40 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-31T00:06:10.828381Z",
+  "collectedAt": "2026-12-31T09:53:31.681042Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "I libri più venduti del 2026: nella top ten tanti autori italiani. E voi quali avete letto?",
+      "url": "https://www.ilnotiziario.net/i-libri-piu-venduti-del-2026-nella-top-ten-tanti-autori-italiani-e-voi-quali-avete-letto/",
+      "excerpt": "Quali sono i libri più venduti in Italia nel 2026? A svelarlo sono i dati presentati durante Più libri più liberi, la fiera della...",
+      "publishedAt": "2026-12-31T08:20:33Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cesate, tutela dei minori: la spesa del 2026 sfiora i 400mila euro",
+      "url": "https://www.ilnotiziario.net/cesate-tutela-dei-minori-la-spesa-del-2026-sfiora-i-400mila-euro/",
+      "excerpt": "Cesate, tutela dei minori: la spesa del 2026 sfiora i 400mila euro. Continua a crescere la spesa per la tutela dei minori. L’anno...",
+      "publishedAt": "2026-12-31T07:45:18Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "“Rho all’alba”, censite 74 specie di uccelli in città",
+      "url": "https://www.ilnotiziario.net/rho-allalba-censite-74-specie-di-uccelli-in-citta/",
+      "excerpt": "Settantatré più una: sono 74 le specie di uccelli censite nel territorio comunale, di cui ben 60 considerate nidificanti. È...",
+      "publishedAt": "2026-12-31T07:44:26Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Boxe, Rho celebra il suo campione Francesco Paparo dopo il titolo europeo",
+      "url": "https://www.ilnotiziario.net/boxe-rho-celebra-il-suo-campione-francesco-paparo-dopo-il-titolo-europeo/",
+      "excerpt": "Boxe, Rho celebra il suo campione Francesco Paparo dopo il titolo europeo. Il pugile rhodense Francesco Paparo, neo campione...",
+      "publishedAt": "2026-12-31T07:27:12Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Saronno: Elio Fagioli lascia la Lega: “Caro Matteo, non mi hai dato retta”",
       "url": "https://www.ilnotiziario.net/saronno-elio-fagioli-lascia-la-lega-caro-matteo-non-mi-hai-dato-retta/",
@@ -85,34 +113,6 @@
       "url": "https://www.ilnotiziario.net/saronno-boom-di-pellegrini-al-santuario-nel-2026-circa-100-gruppi-in-visita/",
       "excerpt": "Saronno, boom di pellegrini al Santuario: nel 2026 circa 100 gruppi in visita Il Santuario di Saronno continua ad attirare fedeli...",
       "publishedAt": "2026-12-30T10:05:35Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Cesate, gran frastuono nella villetta: ladri in casa e cassaforte svuotata",
-      "url": "https://www.ilnotiziario.net/cesate-gran-frastuono-nella-villetta-ladri-in-casa-e-cassaforte-svuotata/",
-      "excerpt": "Cesate, assalto in villetta, cassaforte svuotata Non si fermano neppure durante le festività natalizie i furti nelle abitazioni....",
-      "publishedAt": "2026-12-30T10:05:18Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Influenza in Lombardia, quasi 80mila accessi ai pronto soccorso in una settimana",
-      "url": "https://www.ilnotiziario.net/influenza-in-lombardia-quasi-80mila-accessi-ai-pronto-soccorso-in-una-settimana/",
-      "excerpt": "Influenza in Lombardia, quasi 80mila accessi ai pronto soccorso in una settimana Sono quasi 80mila le persone che,...",
-      "publishedAt": "2026-12-30T09:38:58Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Saronno, tentata truffa con i finti carabinieri, nel mirino il commerciante Paolo Bocedi",
-      "url": "https://www.ilnotiziario.net/saronno-tentata-truffa-con-i-finti-carabinieri-nel-mirino-il-commerciante-paolo-bocedi/",
-      "excerpt": "Saronno, tentata truffa con i finti carabinieri, nel mirino il commerciante Paolo Bocedi Una videochiamata con un presunto...",
-      "publishedAt": "2026-12-30T09:15:33Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Prostitute con servizio anche a domicilio, sgominata la banda in Brianza",
-      "url": "https://www.ilnotiziario.net/prostitute-con-servizio-anche-a-domicilio-sgominata-la-banda-in-brianza/",
-      "excerpt": "Prostitute portate a casa per il servizio a domicilio, 5 arresti in Brianza, sgominata la banda. Un’organizzazione strutturata in...",
-      "publishedAt": "2026-12-30T08:34:43Z",
       "dateEvidence": "feed:published"
     }
   ],

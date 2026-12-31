@@ -4,55 +4,12 @@
   "sourceId": "wwf",
   "originUrl": "https://www.wwf.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T00:06:39.766175Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "trafilatura",
+  "collectedAt": "2026-12-31T09:54:00.510870Z",
+  "status": "error",
+  "diagnosticCode": "http_error",
+  "method": "html",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "2026: il clima presenta il conto, la natura resiste e la politica arretra",
-      "url": "https://www.wwf.it/pandanews/ambiente/2026-il-clima-presenta-il-conto-la-natura-resiste-e-la-politica-arretra/",
-      "excerpt": "Dalla COP31 senza svolta sui combustibili fossili alle minacce alla biodiversità: il bilancio di un anno di contraddizioni",
-      "publishedAt": "2026-12-29T10:08:40Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Avvelenamenti di fauna nel milanese, il WWF scrive alla Prefettura",
-      "url": "https://www.wwf.it/pandanews/animali/avvelenamenti-fauna-milanese/",
-      "excerpt": "Oltre 90 animali selvatici morti, preoccupa anche la dispersione di sostanze potenzialmente tossiche in un'area agricola",
-      "publishedAt": "2026-12-29T09:40:56Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Capodanno senza botti: facciamo pace con la notte di San Silvestro",
-      "url": "https://www.wwf.it/pandanews/animali/capodanno-senza-botti-facciamo-pace-con-la-notte-di-san-silvestro/",
-      "excerpt": "Per il passaggio al 2027, il WWF Italia invita a festeggiare senza petardi né fuochi d'artificio",
-      "publishedAt": "2026-12-28T14:01:38Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Strage di animali selvatici alle porte di Milano",
-      "url": "https://www.wwf.it/pandanews/animali/strage-animali-selvatici-lombardia/",
-      "excerpt": "A fare la scoperta sono state le Guardie del WWF Lombardia, intervenute il 23 dicembre dopo segnalazione",
-      "publishedAt": "2026-12-24T11:43:16Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Passi avanti per il Parco Nazionale della Costa dei Trabocchi e Teatina",
-      "url": "https://www.wwf.it/pandanews/ambiente/avanti-parco-nazionale-costa-teatina/",
-      "excerpt": "Questa mattina il Ministero dell’Ambiente e della Sicurezza Energetica ha notificato al WWF Italia il decreto firmato dal Ministro Pichetto Fratin",
-      "publishedAt": "2026-12-23T16:47:32Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Oasi WWF, il bilancio 2026 della lotta ai crimini di natura",
-      "url": "https://www.wwf.it/pandanews/animali/oasi-wwf-crimini-di-natura/",
-      "excerpt": "I CRAS rappresentano un presidio fondamentale per la tutela della biodiversità, offrendo cure e riabilitazione agli animali in difficoltà",
-      "publishedAt": "2026-12-22T10:25:18Z",
-      "dateEvidence": "jsonld:datePublished"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://www.wwf.it/robots.txt",
@@ -60,37 +17,11 @@
     },
     {
       "url": "https://www.wwf.it/",
-      "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/ambiente/2026-il-clima-presenta-il-conto-la-natura-resiste-e-la-politica-arretra/",
-      "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/avvelenamenti-fauna-milanese/",
-      "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/capodanno-senza-botti-facciamo-pace-con-la-notte-di-san-silvestro/",
-      "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/strage-animali-selvatici-lombardia/",
-      "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/ambiente/avanti-parco-nazionale-costa-teatina/",
-      "status": 200
-    },
-    {
-      "url": "https://www.wwf.it/pandanews/animali/oasi-wwf-crimini-di-natura/",
-      "status": 200
+      "status": 503
     }
   ],
-  "message": "6 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [],
-  "candidateCount": 12,
-  "datedCount": 6,
-  "listingUrl": "https://www.wwf.it/",
-  "durationSeconds": 5.49
+  "message": "HTTP 503",
+  "httpStatus": 503,
+  "failedUrl": "https://www.wwf.it/",
+  "durationSeconds": 0.76
 }

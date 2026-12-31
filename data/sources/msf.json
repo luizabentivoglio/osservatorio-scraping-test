@@ -4,12 +4,19 @@
   "sourceId": "msf",
   "originUrl": "https://www.medicisenzafrontiere.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T00:06:17.966762Z",
+  "collectedAt": "2026-12-31T09:53:38.020255Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Yemen, MSF: “Attacco vicino all’ospedale di Mokha. Struttura danneggiata, pazienti evacuati d’urgenza”",
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/yemen-msf-attacco-vicino-ospedale-mokha-struttura-danneggiata-pazienti-evacuati-urgenza/",
+      "excerpt": "In Yemen, l’ospedale generale di Mokha supportato da Medici Senza Frontiere è stato danneggiato a seguito di bombardamenti aerei avvenuti nei pressi della struttura nella notte del 28 dicembre. Tra i danni, porte e finestre rotte, il crollo di alcuni soffitti e la formazione di crepe nei muri. Attacchi vicino all’osped",
+      "publishedAt": "2026-12-30T17:34:28Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Sud Sudan, MSF sospende temporaneamente attività nelle cliniche di Boma e Maruwa dopo 2 attacchi armati",
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/sud-sudan-msf-sospende-temporaneamente-attivita-cliniche-boma-maruwa-dopo-2-attacchi-armati/",
@@ -56,6 +63,10 @@
       "status": 200
     },
     {
+      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/yemen-msf-attacco-vicino-ospedale-mokha-struttura-danneggiata-pazienti-evacuati-urgenza/",
+      "status": 200
+    },
+    {
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/sud-sudan-msf-sospende-temporaneamente-attivita-cliniche-boma-maruwa-dopo-2-attacchi-armati/",
       "status": 200
     },
@@ -74,16 +85,12 @@
     {
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/nord-kivu-rdc-3-nuovi-attacchi-contro-strutture-sanitarie-supportate-msf-tra-cui-centro-cura-ebola/",
       "status": 200
-    },
-    {
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/nasce-shift-think-tank-msf-italia-per-ripensare-azione-umanitaria/",
-      "status": 200
     }
   ],
-  "message": "5 notizie recenti con data verificata; copertura parziale.",
+  "message": "6 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.medicisenzafrontiere.it/",
-  "durationSeconds": 3.61
+  "durationSeconds": 3.68
 }

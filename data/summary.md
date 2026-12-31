@@ -9,7 +9,7 @@
 | breaking-italy | ok | trafilatura | 1 | — |
 | camera | ok | trafilatura | 6 | — |
 | cisl | blocked | html | 0 | robots_disallowed |
-| cnr | error | html | 0 | connection_error |
+| cnr | ok | rss | 17 | — |
 | coldiretti | ok | trafilatura | 2 | — |
 | commissione-europea | ok | trafilatura | 1 | — |
 | comune-bollate | ok | trafilatura | 3 | — |
@@ -19,17 +19,17 @@
 | copernicus | error | html | 0 | invalid_url |
 | coraggio-italia | no_feed | crawl4ai | 0 | parsing_error |
 | corte-conti | no_feed | crawl4ai | 0 | parsing_error |
-| dc-rotondi | ok | rss | 0 | — |
+| dc-rotondi | error | html | 0 | timeout |
 | demos-media | ok | trafilatura | 0 | — |
-| demos-partito | ok | rss | 0 | — |
+| demos-partito | ok | rss | 1 | — |
 | emergency | ok | trafilatura | 1 | — |
 | eurostat | blocked | html | 0 | robots_disallowed |
 | factanza | blocked | html | 0 | access_restricted |
 | fanpage | blocked | html | 0 | access_restricted |
 | forza-italia | ok | trafilatura | 0 | — |
-| futuro-nazionale | ok | rss | 0 | — |
+| futuro-nazionale | error | html | 0 | robots_unavailable |
 | good-morning-italia | blocked | html | 0 | access_restricted |
-| greenpeace | ok | trafilatura | 2 | — |
+| greenpeace | ok | trafilatura | 1 | — |
 | hrw | blocked | html | 0 | access_restricted |
 | iai | ok | trafilatura | 1 | — |
 | il-fatto | blocked | html | 0 | robots_disallowed |
@@ -39,7 +39,7 @@
 | ispi | ok | rss | 0 | — |
 | ispra | ok | rss | 0 | — |
 | iss | error | html | 0 | connection_error |
-| istat | ok | rss | 10 | — |
+| istat | ok | trafilatura | 6 | — |
 | istituto-bruno-leoni | ok | trafilatura | 5 | — |
 | italia-domani-rizzo | ok | trafilatura | 3 | — |
 | italia-viva | blocked | html | 0 | access_restricted |
@@ -47,7 +47,7 @@
 | legambiente | ok | trafilatura | 0 | — |
 | libera | ok | html | 3 | — |
 | mef | ok | trafilatura | 3 | — |
-| msf | ok | trafilatura | 5 | — |
+| msf | ok | trafilatura | 6 | — |
 | osservatorio-cpi | ok | trafilatura | 6 | — |
 | oxfam | ok | trafilatura | 1 | — |
 | pagella-politica | ok | trafilatura | 6 | — |
@@ -67,7 +67,7 @@
 | senato | no_feed | crawl4ai | 0 | parsing_error |
 | sud-chiama-nord | blocked | html | 0 | access_restricted |
 | svp | ok | trafilatura | 0 | — |
-| tgr-lombardia | no_feed | crawl4ai | 0 | parsing_error |
-| wwf | ok | trafilatura | 6 | — |
+| tgr-lombardia | ok | crawl4ai | 0 | — |
+| wwf | error | html | 0 | http_error |
 
 Le date sono verificate nei feed o nei metadati di pubblicazione dei singoli articoli. Nessun dato personale dell’archivio è letto o pubblicato.
