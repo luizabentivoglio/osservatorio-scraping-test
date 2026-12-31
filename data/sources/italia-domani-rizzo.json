@@ -4,12 +4,19 @@
   "sourceId": "italia-domani-rizzo",
   "originUrl": "https://www.italiadomanirizzo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-30T18:06:16.765861Z",
+  "collectedAt": "2026-12-31T00:06:13.809478Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Italia Domani cresce in Irpinia: Carmine D'Avanzo alla guida di Sicurezza e Legalità - Italia Domani",
+      "url": "https://www.italiadomanirizzo.it/italia-domani-cresce-in-irpinia-carmine-d-avanzo-alla-guida/",
+      "excerpt": "Prosegue il radicamento di Italia Domani in Campania: Carmine D'Avanzo è il nuovo responsabile provinciale per la Sicurezza, Giustizia e Legalità in Irpinia.",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Milano e disuguaglianze: salari sopra la media ma la festa è per pochi - Italia Domani",
       "url": "https://www.italiadomanirizzo.it/milano-e-disuguaglianze-salari-sopra-la-media-ma-la-festa-e/",
@@ -35,15 +42,15 @@
       "status": 200
     },
     {
+      "url": "https://www.italiadomanirizzo.it/italia-domani-cresce-in-irpinia-carmine-d-avanzo-alla-guida/",
+      "status": 200
+    },
+    {
       "url": "https://www.italiadomanirizzo.it/milano-e-disuguaglianze-salari-sopra-la-media-ma-la-festa-e/",
       "status": 200
     },
     {
       "url": "https://www.italiadomanirizzo.it/liste-d-attesa-in-valle-d-aosta-approvato-il-piano-ma-i-citt/",
-      "status": 200
-    },
-    {
-      "url": "https://www.italiadomanirizzo.it/marco-rizzo-a-giulianova-italia-domani-in-campo-per-il-popol/",
       "status": 200
     },
     {
@@ -67,7 +74,7 @@
       "status": 200
     }
   ],
-  "message": "2 notizie recenti con data verificata; copertura parziale.",
+  "message": "3 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.italiadomanirizzo.it/il-partito/",
@@ -91,6 +98,22 @@
           "class": [
             "elementor-post__meta-data"
           ],
+          "text": "30 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "elementor-post-date"
+          ],
+          "text": "30 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "div",
+          "class": [
+            "elementor-post__meta-data"
+          ],
           "text": "27 Dicembre 2026",
           "datetime": null
         },
@@ -148,22 +171,6 @@
             "elementor-post-date"
           ],
           "text": "13 Dicembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "div",
-          "class": [
-            "elementor-post__meta-data"
-          ],
-          "text": "12 Dicembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "span",
-          "class": [
-            "elementor-post-date"
-          ],
-          "text": "12 Dicembre 2026",
           "datetime": null
         },
         {
@@ -188,5 +195,5 @@
   "candidateCount": 7,
   "datedCount": 3,
   "listingUrl": "https://www.italiadomanirizzo.it/",
-  "durationSeconds": 6.01
+  "durationSeconds": 6.89
 }
