@@ -4,20 +4,20 @@
   "sourceId": "futuro-nazionale",
   "originUrl": "https://futuronazionale.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T18:15:59.941937Z",
+  "collectedAt": "2026-12-31T23:56:10.351430Z",
   "status": "error",
-  "diagnosticCode": "robots_unavailable",
+  "diagnosticCode": "http_error",
   "method": "html",
   "feedUrl": null,
   "items": [],
   "attempts": [
     {
       "url": "https://futuronazionale.it/robots.txt",
-      "status": 202
+      "status": 503
     }
   ],
-  "message": "robots.txt non verificabile",
-  "httpStatus": null,
-  "failedUrl": "https://futuronazionale.it/",
-  "durationSeconds": 0.48
+  "message": "HTTP 503",
+  "httpStatus": 503,
+  "failedUrl": "https://futuronazionale.it/robots.txt",
+  "durationSeconds": 0.8
 }

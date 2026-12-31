@@ -9,8 +9,8 @@
 | breaking-italy | ok | trafilatura | 1 | — |
 | camera | ok | trafilatura | 6 | — |
 | cisl | blocked | html | 0 | robots_disallowed |
-| cnr | blocked | html | 0 | rate_limited |
-| coldiretti | ok | trafilatura | 2 | — |
+| cnr | ok | rss | 10 | — |
+| coldiretti | error | html | 0 | timeout |
 | commissione-europea | ok | trafilatura | 1 | — |
 | comune-bollate | ok | trafilatura | 3 | — |
 | confcommercio | ok | trafilatura | 2 | — |
@@ -19,15 +19,15 @@
 | copernicus | error | html | 0 | invalid_url |
 | coraggio-italia | no_feed | crawl4ai | 0 | parsing_error |
 | corte-conti | no_feed | crawl4ai | 0 | parsing_error |
-| dc-rotondi | ok | rss | 0 | — |
+| dc-rotondi | error | html | 0 | timeout |
 | demos-media | ok | trafilatura | 0 | — |
 | demos-partito | error | html | 0 | connection_error |
-| emergency | ok | trafilatura | 1 | — |
+| emergency | no_feed | crawl4ai | 0 | parsing_error |
 | eurostat | blocked | html | 0 | robots_disallowed |
 | factanza | ok | rss | 2 | — |
 | fanpage | blocked | html | 0 | access_restricted |
 | forza-italia | ok | trafilatura | 0 | — |
-| futuro-nazionale | error | html | 0 | robots_unavailable |
+| futuro-nazionale | error | html | 0 | http_error |
 | good-morning-italia | ok | rss | 3 | — |
 | greenpeace | ok | trafilatura | 1 | — |
 | hrw | blocked | html | 0 | access_restricted |
@@ -48,7 +48,7 @@
 | libera | ok | html | 3 | — |
 | mef | ok | trafilatura | 3 | — |
 | msf | ok | trafilatura | 5 | — |
-| osservatorio-cpi | ok | trafilatura | 5 | — |
+| osservatorio-cpi | ok | trafilatura | 6 | — |
 | oxfam | ok | trafilatura | 1 | — |
 | pagella-politica | ok | trafilatura | 6 | — |
 | palazzo-chigi | ok | rss | 10 | — |
@@ -61,7 +61,7 @@
 | piu-uno | ok | trafilatura | 0 | — |
 | pri | no_feed | crawl4ai | 0 | parsing_error |
 | quirinale | blocked | html | 0 | access_restricted |
-| rassegnally | ok | rss | 8 | — |
+| rassegnally | ok | rss | 7 | — |
 | regione-lombardia | ok | rss | 40 | — |
 | reuters | blocked | html | 0 | robots_disallowed |
 | senato | no_feed | crawl4ai | 0 | parsing_error |

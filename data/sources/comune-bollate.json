@@ -4,7 +4,7 @@
   "sourceId": "comune-bollate",
   "originUrl": "https://comune.bollate.mi.it/it/news",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T18:15:35.499412Z",
+  "collectedAt": "2026-12-31T23:55:46.067148Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -58,11 +58,11 @@
       "status": 200
     },
     {
-      "url": "https://comune.bollate.mi.it/it/news/piao-2096533",
+      "url": "https://comune.bollate.mi.it/it/news/mercato-2096568",
       "status": 200
     },
     {
-      "url": "https://comune.bollate.mi.it/it/news/mercato-2096568",
+      "url": "https://comune.bollate.mi.it/it/news/carta-didentita-cartacea-dal-1-febbraio-2027-non-sara-piu-valida",
       "status": 200
     }
   ],
@@ -71,5 +71,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://comune.bollate.mi.it/it/news",
-  "durationSeconds": 4.93
+  "durationSeconds": 12.53
 }

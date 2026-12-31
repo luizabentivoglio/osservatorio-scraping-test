@@ -4,7 +4,7 @@
   "sourceId": "rassegnally",
   "originUrl": "https://rassegnally.substack.com/",
   "configuredFeedUrl": "https://rassegnally.substack.com/feed",
-  "collectedAt": "2026-12-31T18:16:30.266897Z",
+  "collectedAt": "2026-12-31T23:56:39.981661Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
@@ -58,13 +58,6 @@
       "excerpt": "È una delle 2 notizie di oggi",
       "publishedAt": "2026-12-18T18:22:58Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Comunque, la Camera americana ha ribaltato il veto di Trump sui file di Epstein",
-      "url": "https://rassegnally.substack.com/p/comunque-la-camera-americana-ha-ribaltato",
-      "excerpt": "È una delle 2 notizie di oggi",
-      "publishedAt": "2026-12-17T18:18:11Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -78,5 +71,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.68
+  "durationSeconds": 0.55
 }

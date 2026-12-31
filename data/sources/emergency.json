@@ -4,20 +4,12 @@
   "sourceId": "emergency",
   "originUrl": "https://www.emergency.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T18:15:57.515375Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "trafilatura",
+  "collectedAt": "2026-12-31T23:56:06.230451Z",
+  "status": "no_feed",
+  "diagnosticCode": "parsing_error",
+  "method": "crawl4ai",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "EMERGENCY sull’attacco a Cuba",
-      "url": "https://www.emergency.it/blog/pace-e-diritti/emergency-sullattacco-a-cuba/",
-      "excerpt": "EMERGENCY sull’attacco a Cuba Ieri notte aerei militari statunitensi hanno bombardato il porto dell’Avana, colpendo un’installazione militare e un cantiere navale. Il presidente degli Stati Uniti Donald Trump ha definito l’operazione come un “attacco di precisione”, giustificandolo con l’esistenza di un presunto progra",
-      "publishedAt": "2026-12-28T16:57:10Z",
-      "dateEvidence": "jsonld:datePublished"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://www.emergency.it/robots.txt",
@@ -41,7 +33,7 @@
     },
     {
       "url": "https://www.emergency.it/blog/pace-e-diritti/emergency-sullattacco-a-cuba/",
-      "status": 200
+      "status": 415
     },
     {
       "url": "https://www.emergency.it/blog/dai-progetti/kurdistan-iracheno-il-programma-di-formazione-dei-tecnici-ortopedici-etiopi/",
@@ -52,12 +44,12 @@
       "status": 415
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
   "candidateSamples": [],
-  "candidateCount": 8,
-  "datedCount": 1,
+  "candidateCount": 0,
+  "datedCount": 0,
   "listingUrl": "https://www.emergency.it/",
-  "durationSeconds": 4.72,
+  "durationSeconds": 4.68,
   "attemptErrors": [
     {
       "url": "https://www.emergency.it/blog/articoli/anche-durante-la-guerra-garantire-cure-di-base-e-possibile/",
@@ -69,6 +61,10 @@
     },
     {
       "url": "https://www.emergency.it/tessera/",
+      "code": "http_error"
+    },
+    {
+      "url": "https://www.emergency.it/blog/pace-e-diritti/emergency-sullattacco-a-cuba/",
       "code": "http_error"
     },
     {
