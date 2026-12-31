@@ -4,20 +4,12 @@
   "sourceId": "iai",
   "originUrl": "https://www.iai.it/it",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T09:53:26.068748Z",
+  "collectedAt": "2026-12-31T18:16:02.291084Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "Non è il momento di tagliare la difesa comune",
-      "url": "https://www.iai.it/it/pubblicazioni/c05/non-e-il-momento-di-tagliare-la-difesa-comune",
-      "excerpt": "Pubblichiamo un commento a firma dei membri dell’Armament Industry European Research (Ares) Group, una rete di esperti europei di difesa e politica industriale della difesa, nata nel 2016 e coordinata dall’Istituto francese di relazioni internazionali e strategiche (Iris).",
-      "publishedAt": "2026-12-17T12:00:00Z",
-      "dateEvidence": "html:publication-time"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://www.iai.it/robots.txt",
@@ -52,10 +44,10 @@
       "status": 200
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "0 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.iai.it/it/pubblicazioni/lista/iai-commentaries",
-  "durationSeconds": 4.44
+  "durationSeconds": 4.94
 }

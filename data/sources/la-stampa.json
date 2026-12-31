@@ -4,17 +4,143 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-31T09:53:35.758004Z",
+  "collectedAt": "2026-12-31T18:16:09.784567Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
     {
-      "title": "Inter, gol a raffica nel 2026: soltanto il Barcellona meglio dei nerazzurri",
-      "url": "https://www.lastampa.it/sport/2026/12/31/news/inter_102_gol_2026_barcellona_europa_serie_a-15840017/",
-      "excerpt": "La squadra di Chivu chiude l'anno con 102 reti, seconda in Europa dietro ai blaugrana (115). Un attacco da record che fa da contraltare ai 25 gol incassati in campionato: Marotta e Baccin cercano rinforzi per gennaio",
-      "publishedAt": "2026-12-31T08:13:00Z",
+      "title": "Sydney, il ponte si trasforma in una cascata di fuoco: lo spettacolare benvenuto al 2027",
+      "url": "https://www.lastampa.it/esteri/2026/12/31/video/sydney_capodanno_fuochi_artificio_ponte_cascata_fuoco-15840194/",
+      "excerpt": "Una doppia cascata di fuoco dal Sydney Harbour Bridge ha salutato l'arrivo del 2027 in Australia. Alle 14 del 31 dicembre, ora italiana, Sydney ha accolto il nuovo anno con il più grande spettacolo pirotecnico della sua storia, secondo gli organizzatori. Dodici minuti di spettacolo, oltre 40mila effetti pirotecnici e n",
+      "publishedAt": "2026-12-31T17:07:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Geopolitica sì, ma dopo le 18 buche: diario della passione per il golf di Donald Trump",
+      "url": "https://www.lastampa.it/esteri/2026/12/31/news/geopolitica_si_ma_dopo_le_18_buche_diario_della_passione_per_il_golf_di_donald_trump-15840191/",
+      "excerpt": "Attacchi contro Cuba, minacce all'Iran, chiamate con Putin: ma per il presidente Usa lo swing non si tocca. Dal 2025 a oggi ha trascorso sul green più di un giorno su cinque",
+      "publishedAt": "2026-12-31T17:04:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Avvocato Usa fa causa a Bocelli per il furto di Rolex e gioielli mentre alloggiava nella sua villa",
+      "url": "https://www.lastampa.it/cronaca/2026/12/31/news/avvocato_usa_fa_causa_a_bocelli_per_il_furto_di_rolex_e_gioielli_mentre_alloggiava_nella_sua_villa-15840187/",
+      "excerpt": "L’uomo si trovava in una delle residenze del tenore affittata nel luglio scorso per 70mila euro. Mentre era a cena fuori con la famiglia, vennero sottratti anche soldi, un anello con diamante e accessori Chanel",
+      "publishedAt": "2026-12-31T16:47:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il Papa al Te Deum: “Investire sull’educazione per arrivare alla pace”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/31/news/papa_te_deum_messaggio_pace_educazione-15840154/",
+      "excerpt": "Ai Vespri della Madre di Dio nella basilica di San Pietro l’omelia di ringraziamento di Leone XIV per l’anno trascorso",
+      "publishedAt": "2026-12-31T15:15:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Ecco che fine fanno i botti illegali sequestrati prima di Capodanno",
+      "url": "https://www.lastampa.it/cronaca/2026/12/31/video/gioia_tauro_botti_illegali_capodanno_esplosioni_esercito-15840176/",
+      "excerpt": "Un ingente quantitativo di fuochi d'artificio illegali, sequestrati nel porto di Gioia Tauro, è stato fatto brillare nell'ambito di un'operazione dell'Agenzia delle Dogane e dei Monopoli e della Guardia di finanza, con il supporto dell'Esercito italiano. L'intervento ha riguardato prodotti pirotecnici privi delle neces",
+      "publishedAt": "2026-12-31T14:46:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Per la prima volta dal 2004, un treno diretto collega Copenaghen e Oslo",
+      "url": "https://www.lastampa.it/viaggi/2026/12/31/news/per_la_prima_volta_dal_2004_un_treno_diretto_collega_copenaghen_e_oslo-15840174/",
+      "excerpt": "Ventidue anni dopo l’ultima corsa senza cambi, i binari tornano a unire le due capitali scandinave ogni sabato. L’occasione ideale per spezzare la vacanza in due, atterrare con un volo low cost e godersi il paesaggio attraverso tre Paesi",
+      "publishedAt": "2026-12-31T14:39:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Dopo Cuba, Trump torna a puntare l’Iran: il vertice segreto e il rischio di una nuova offensiva",
+      "url": "https://www.lastampa.it/esteri/2026/12/31/news/trump_nuovo_attacco_iran_guerra_raid_mar_a_lago_usa_teheran_israele-15840144/",
+      "excerpt": "Una decisione non è stata ancora presa: nell'amministrazione restano divisioni sull'efficacia di una nuova campagna militare e sui rischi di ritorsioni, soprattutto per il mercato energetico e i prezzi dei carburanti.",
+      "publishedAt": "2026-12-31T13:28:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La “nuova lunga marcia” di Xi tra IA, esercito, Trump e Putin",
+      "url": "https://www.lastampa.it/esteri/2026/12/31/news/la_nuova_lunga_marcia_di_xi_tra_ia_esercito_trump_e_putin-15840137/",
+      "excerpt": "Nel discorso di fine anno, il presidente cinese esalta l'avanzamento tecnologico della Cina e chiede la modernizzazione delle forze armate. Più morbido del solito su Taiwan, esalta il dialogo «storico» con Usa e Russia: «Porta stabilità globale»",
+      "publishedAt": "2026-12-31T13:09:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Firenze, donna trans trovata morta sotto un camion: si indaga per omicidio",
+      "url": "https://www.lastampa.it/cronaca/2026/12/31/news/ffirenze_persona_transgender_trovata_morta_viale_guidoni_ipotesi_omicidio_strangolamento-15840134/",
+      "excerpt": "La donna sarebbe stata presa a botte e strozzata a mani nude. Il cadavere è stato portato all'Istituto di medicina legale di Careggi",
+      "publishedAt": "2026-12-31T12:59:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Crans-Montana, Meloni a un anno dalla strage: “L’Italia è con voi, non siete soli”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/31/news/crans-montana-strage-anniversario-meloni-vittime-famiglie-verita-giustizia-15840129/",
+      "excerpt": "La premier ricorda i sei ragazzi italiani morti nel rogo di Capodanno e rinnova l’impegno del governo per la verità e la giustizia. Il pensiero ai sopravvissuti: «Portano ancora le ferite, visibili e invisibili, di quella tragica notte»",
+      "publishedAt": "2026-12-31T12:40:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Museo del Cinema di Torino, nuovo record: 760mila ingressi anche nel 2026. Boom di visitatori per i dinosauri",
+      "url": "https://www.lastampa.it/torino/2026/12/31/news/museo_nazionale_cinema_torino_visitatori_2026_mole_antonelliana_mostra_dinosauri_trex-15840124/",
+      "excerpt": "Si conferma una delle attrazioni più visitate in Piemonte. Tra le iniziative clou, grande successo per la mostra «T. rex vs. T. rex. Da fossili a icone del cinema» inaugurata a dicembre",
+      "publishedAt": "2026-12-31T12:30:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Trump chiude il mercato americano alle auto cinesi fino al 2042: è scontro con Pechino",
+      "url": "https://www.lastampa.it/economia/2026/12/31/news/trump_legge_divieto_auto_cinesi_stati_uniti_2042_pechino_guerra_commerciale-15840115/",
+      "excerpt": "Frontiere chiuse quindi alle quattro ruote «made in China» per almeno 15 anni",
+      "publishedAt": "2026-12-31T11:20:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La notte del Piemonte illuminata a giorno dal meteorite: la sorpresa nelle telecamere di sicurezza",
+      "url": "https://www.lastampa.it/vercelli/2026/12/31/video/meteorite_piemonte_vercelli_immagini-15840110/",
+      "excerpt": "Una scia luminosa attraversa il cielo sopra i tetti delle abitazioni alle 4.23 del 22 dicembre. Il filmato, ripreso da una telecamera di videosorveglianza e diffuso dal Centro Meteo Piemonte, mostra il passaggio del bolide avvistato nei cieli del Nord Italia. Secondo i ricercatori della rete Prisma, coordinata dall'Ist",
+      "publishedAt": "2026-12-31T11:07:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cyberattacchi, banche senza app fino al 4 gennaio. L’esperto: “Siamo dentro una tempesta perfetta”",
+      "url": "https://www.lastampa.it/economia/2026/12/31/news/attacco_hacker_banche_app_home_banking_notizie-15840101/",
+      "excerpt": "Servizi fermi dalle 18 di oggi alle 7 del 4 gennaio per gli istituti serviti da Cse, già colpito a Natale. Vertice a Palazzo Chigi con Mantovano: 1.422 incidenti in tre mesi. Battelli (Deloitte): «La risposta non può essere solo difensiva»",
+      "publishedAt": "2026-12-31T10:43:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Crans-Montana, rimossi i teloni dal memoriale. I famigliari delle vittime: “Ma è stata una vergogna”",
+      "url": "https://www.lastampa.it/cronaca/2026/12/31/news/crans_montana_memoriale_coperto_familiari_vittime-15840099/",
+      "excerpt": "Poi l'ex ambasciatore italiano annuncia: «La recinzione sarà abbassata». E in mattinata viene tolta",
+      "publishedAt": "2026-12-31T10:37:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Un anno di foto: i 12 scatti che raccontano il 2026",
+      "url": "https://www.lastampa.it/cronaca/2026/12/31/news/una_anno_di_foto_i_12_scatti_che_raccontano_il_2026-15840090/",
+      "excerpt": "Dalla frana di Niscemi alla Luna, le guerre e le sfide tecnologiche, le tragedie e le grandi imprese",
+      "publishedAt": "2026-12-31T10:28:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Accarezza una bambina, il padre lo getta a terra: l'aggressione a un 73enne ripresa dalle telecamere",
+      "url": "https://www.lastampa.it/esteri/2026/12/31/video/singapore_padre_aggredisce_73enne_carezze_figlia-15840074/",
+      "excerpt": "Un uomo di 73 anni accarezza la testa di una bambina mentre cammina tra i tavoli di un locale. La madre allontana la mano dell'anziano, mentre il padre interviene, lo affronta e lo scaraventa a terra. L'episodio, ripreso dalle telecamere di videosorveglianza del centro commerciale Roxy Square di Singapore, risale al 15",
+      "publishedAt": "2026-12-31T10:14:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Sondaggi politici, il campo largo supera il centrodestra: pesa l’effetto Futuro Nazionale",
+      "url": "https://www.lastampa.it/politica/2026/12/31/news/sondaggi_politici_campo_largo_supera_centrodestra_futuro_nazionale_vannacci-15840052/",
+      "excerpt": "L’ultima Supermedia Agi/YouTrend del 2026 fotografa il sorpasso delle opposizioni: 45,3% contro il 41,9% della coalizione di governo. Fratelli d’Italia resta il primo partito, arretra il Pd, cresce il Movimento 5 Stelle",
+      "publishedAt": "2026-12-31T09:24:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Un anno di fake: così l'intelligenza artificiale ha riscritto il 2026",
+      "url": "https://www.lastampa.it/cultura/2026/12/31/news/foto_false_2026_intelligenza_artificiale_new_yorker-15840050/",
+      "excerpt": "Il New Yorker ha deciso di pubblicare le foto false che hanno in qualche modo definito il 2026. Tra Intelligenza artificiale e strategia trumpiana",
+      "publishedAt": "2026-12-31T09:23:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -25,7 +151,7 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "India, valanga in Kashmir: si temono 60 morti in un villaggio, già 28 vittime per il maltempo",
+      "title": "India, valanga in Kashmir: si temono 63 morti, già 28 vittime accertate",
       "url": "https://www.lastampa.it/esteri/2026/12/31/news/india_valanga_villaggio_kashmir_himalaya_morti_nevicate-15840004/",
       "excerpt": "Le abbondanti nevicate, le più intense degli ultimi decenni, hanno isolato diverse località dell'Himalaya. Difficili le operazioni di soccorso",
       "publishedAt": "2026-12-31T07:51:00Z",
@@ -60,31 +186,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Borse, petrolio in forte rialzo: +4%. Gas in aumento al +2,7%",
-      "url": "https://www.lastampa.it/economia/2026/12/31/news/borse_petrolio_in_forte_rialzo_4_gas_in_aumento_al_27-15839958/",
-      "excerpt": "Wti a 79,88 dollari al barile, Brent a 87,97",
-      "publishedAt": "2026-12-31T06:48:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "A San Pietro la messa in memoria di Ratzinger, il Papa che sconvolse il mondo con le dimissioni",
-      "url": "https://www.lastampa.it/cronaca/2026/12/31/news/a_san_pietro_la_messa_in_memoria_di_ratzinger_il_papa_che_sconvolse_il_mondo_con_le_dimissioni-15839955/",
-      "excerpt": "A quattro anni dalla morte di Benedetto XVI, celebrazione nella basilica vaticana presieduta dall'arcivescovo Paul Gallagher. Leone XIV rende omaggio alla sua eredità teologica: «Ci ha insegnato a guardare l'umanità con gli occhi di Cristo»",
-      "publishedAt": "2026-12-31T06:45:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Morta a 47 anni Francesca Giubergia, una vita tra la finanza e l’impegno per i bambini di Paideia",
       "url": "https://www.lastampa.it/torino/2026/12/31/news/morta_francesca_giubergia_ersel_paideia-15839933/",
       "excerpt": "Scomparsa a Torino dopo una breve malattia, era la quarta generazione di Ersel. Prima donna manager del gruppo di famiglia, lascia il marito Stanislao e tre figli",
       "publishedAt": "2026-12-31T06:01:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Tingting Liu, una nuova sospetta spia cinese ha sedotto diplomatici dell’ambasciata Usa a Pechino",
-      "url": "https://www.lastampa.it/esteri/2026/12/31/news/tingting_liu_una_nuova_sospetta_spia_cinese_ha_sedotto_diplomatici_dell_ambasciata_usa_pechino-15839927/",
-      "excerpt": "Dopo Alice Huang, Tingting Liu: la Cina sta usando il sesso per spiare gli Usa? La donna era avvocata per il prestigioso studio WilmerHale, ora è sparita. Il Dipartimento di giustizia ha aperto un’indagine su di lei",
-      "publishedAt": "2026-12-31T05:50:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -102,9 +207,9 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Lo Zar manda gli auguri “agli amici”. Prodi li riceve e si smarca: si fermino le armi",
-      "url": "https://www.lastampa.it/esteri/2026/12/31/news/zar_auguri_prodi-15839853/",
-      "excerpt": "I messaggi da Mosca per il nuovo anno a Xi, Raúl Castro e Díaz-Canel, Schröder, Fico ed Erdogan",
+      "title": "Niente stoccate ai partiti, il discorso di Mattarella dalle guerre ai giovani",
+      "url": "https://www.lastampa.it/politica/2026/12/31/news/niente_stoccate_ai_partiti_il_discorso_di_mattarella_dalle_guerre_ai_giovani-15839839/",
+      "excerpt": "Le parole del capo dello Stato una risposta alle paure dei cittadini, il primo pensiero agli anziani soli e ai malati in attesa di cure",
       "publishedAt": "2026-12-31T03:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -116,30 +221,9 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Cuba, il Congresso sfida Trump: il piano dei democratici per fermare la guerra",
-      "url": "https://www.lastampa.it/esteri/2026/12/30/news/cuba_il_congresso_sfida_trump_il_piano_dei_democratici_per_fermare_la_guerra-15839768/",
-      "excerpt": "Domenica il capitolo riguardante l’isola sarà inserito in un pacchetto legislativo più ampio per sfruttare alcune norme del regolamento della Camera e andare così entro poche ore al voto",
-      "publishedAt": "2026-12-31T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Niente stoccate ai partiti, il discorso di Mattarella dalle guerre ai giovani",
-      "url": "https://www.lastampa.it/politica/2026/12/31/news/niente_stoccate_ai_partiti_il_discorso_di_mattarella_dalle_guerre_ai_giovani-15839839/",
-      "excerpt": "Le parole del capo dello Stato una risposta alle paure dei cittadini, il primo pensiero agli anziani soli e ai malati in attesa di cure",
-      "publishedAt": "2026-12-31T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "“Non trovo lavoro perché ho una disabilità”: la battaglia di Ilaria Muresu, ex atleta paralimpica",
-      "url": "https://www.lastampa.it/cronaca/2026/12/31/news/ilaria_muresu_lavoro_denuncia_disabilita-15839866/",
-      "excerpt": "La giovane, 28 anni, è un’attivista ed ex schermitrice paralimpica. Dopo la laurea ha fatto decine di colloqui come educatrice, senza risultato: «Nessuno ha il coraggio di dirmi la verità. Noi saremmo esempio di inclusione, ma veniamo esclusi»",
-      "publishedAt": "2026-12-31T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Per La Stampa è Kimi Antonelli lo sportivo dell’anno: “Grazie, significa molto per me”",
-      "url": "https://www.lastampa.it/sport/2026/12/31/news/kimi_antonelli_sportivo_dell_anno_la_stampa-15839742/",
-      "excerpt": "Il re più giovane della Formula 1: “Un anno speciale, ma è solo l’inizio”. Campione 73 anni dopo Ascari",
+      "title": "Chiara Canzian: “Io in scena con i Beatles, papà Red si è commosso”",
+      "url": "https://www.lastampa.it/spettacoli/2026/12/31/news/chiara_canzian_io_in_scena_con_i_beatles_papa_red_si_e_commosso-15839772/",
+      "excerpt": "L’artista debutta il 16 ad Assisi con “All You Need is love”",
       "publishedAt": "2026-12-31T03:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -158,13 +242,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Disabilità, Valentina Tomirotti: “E se il problema fosse voler fare tutto da sé?”",
-      "url": "https://www.lastampa.it/plus/rubriche/fuori-stereotipo/2026/12/31/news/valentina_tomirotti_disabilita_autonomia_indipendenza-15833091/",
-      "excerpt": "Ci insegnano che diventare adulti significa non avere bisogno di nessuno. La giornalista in sedia a ruote racconta perché vale la pena ripensarci",
-      "publishedAt": "2026-12-31T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Kalina Muhova: “Disegno un’infanzia assurda, ho iniziato scarabocchiando il muro di nascosto”",
       "url": "https://www.lastampa.it/plus/rubriche/il-sogno-in-un-fumetto/2026/12/31/news/kalina_muhova_disegno_un_infanzia_assurda_ho_iniziato_scarabocchiando_il_muro_di_nascosto-15839432/",
       "excerpt": "L’autrice bulgara impiantata in Italia: «Non sapevo cosa fosse il fumetto, nella Bulgaria post-comunista non c’era. E ho iniziato con le W.I.T.C.H.»",
@@ -172,23 +249,9 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Ospedali virtuali e giovani medici. Anche lo scudo penale nel decreto Sanità",
-      "url": "https://www.lastampa.it/economia/2026/12/31/news/ospedali_virtuali_e_giovani_medici_anche_lo_scudo_penale_nel_decreto_sanita-15839827/",
-      "excerpt": "Gli specializzandi verranno assunti già dal secondo anno. Le misure in uno dei Cdm di gennaio",
-      "publishedAt": "2026-12-31T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il fondo nuovi nati e i vantaggi della concorrenza",
-      "url": "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/31/news/legge_bilancio_fondo_nuovi_nati_cdp_inps-15839841/",
-      "excerpt": "La legge di Bilancio lancia fondi a favore dei bambini e non riserva l’esclusiva della loro gestione alla Cdp",
-      "publishedAt": "2026-12-31T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Chiara Canzian: “Io in scena con i Beatles, papà Red si è commosso”",
-      "url": "https://www.lastampa.it/spettacoli/2026/12/31/news/chiara_canzian_io_in_scena_con_i_beatles_papa_red_si_e_commosso-15839772/",
-      "excerpt": "L’artista debutta il 14 ad Assisi con “All You Need is love”",
+      "title": "Per La Stampa è Kimi Antonelli lo sportivo dell’anno: “Grazie, significa molto per me”",
+      "url": "https://www.lastampa.it/sport/2026/12/31/news/kimi_antonelli_sportivo_dell_anno_la_stampa-15839742/",
+      "excerpt": "Il re più giovane della Formula 1: “Un anno speciale, ma è solo l’inizio”. Campione 73 anni dopo Ascari",
       "publishedAt": "2026-12-31T03:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -196,6 +259,13 @@
       "title": "Cristiani perseguitati, il 2026 anno record: 13 uccisi al giorno. Quando la fede costa la vita",
       "url": "https://www.lastampa.it/esteri/2026/12/31/news/cristiani_perseguitati_anno_record-15839764/",
       "excerpt": "Quasi cinquemila vittime della “cristianofobia” nel mondo in dodici mesi. Il martirio ha coinvolto anche 21 missionari. In aumento anche discriminazioni, abusi e matrimoni forzati",
+      "publishedAt": "2026-12-31T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Lo Zar manda gli auguri “agli amici”. Prodi li riceve e si smarca: si fermino le armi",
+      "url": "https://www.lastampa.it/esteri/2026/12/31/news/zar_auguri_prodi-15839853/",
+      "excerpt": "I messaggi da Mosca per il nuovo anno a Xi, Raúl Castro e Díaz-Canel, Schröder, Fico ed Erdogan",
       "publishedAt": "2026-12-31T03:00:00Z",
       "dateEvidence": "feed:published"
     },
@@ -219,76 +289,6 @@
       "excerpt": "Presentato il report commissionato dal Comune: un’indagine sulla fascia 18-35. Nel capoluogo sono il 12,6 per cento i ragazzi che non lavorano e non studiano, picco tra i 24 e i 29 anni",
       "publishedAt": "2026-12-31T03:00:00Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Mansour Abbas: “La sfida degli arabi di Israele: una partnership con gli ebrei per un nuovo Medio Oriente. Hamas terrorista”",
-      "url": "https://www.lastampa.it/esteri/2026/12/31/news/mansour_abbas_israele_arabi_palestinesi_intervista-15839851/",
-      "excerpt": "Il leader del partito arabo Raam, decisivo per il governo Eisenkot, ha risposto alle nostre domande: “Lo Stato palestinese ha bisogno di nuovi capi, il modello è l’unità che creò Ben Gurion”",
-      "publishedAt": "2026-12-30T23:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Lorenzo d’Arabia, il Six Kings Slam è suo: a Musetti 6 milioni di dollari e una racchetta d’oro",
-      "url": "https://www.lastampa.it/sport/2026/12/31/news/musetti_vittoria_six_kings_slam_premio-15839880/",
-      "excerpt": "L’azzurro batte Djokovic al tie-break e succede a Sinner nel ricchissimo torneo esibizione di Riad: “Ho passato un periodo complicato, questa è la mia rinascita”",
-      "publishedAt": "2026-12-30T22:33:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Bombe prima della tregua. Trump sente Putin: “Nuovo round di colloqui a gennaio”",
-      "url": "https://www.lastampa.it/esteri/2026/12/31/diretta/guerra_russia_ucraina_news_oggi-15839859/",
-      "excerpt": "Lo Zar: «Mosca vuole la pace, non l’armistizio»",
-      "publishedAt": "2026-12-30T22:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Crans Montana, Sofia Donadio: “Devo accettare la nuova me. Voglio giustizia e non smetterò di parlare”",
-      "url": "https://www.lastampa.it/cronaca/2026/12/31/news/crans_montana_sofia_donadio_intervista-15839784/",
-      "excerpt": "La giovane è una delle superstiti della strage nel locale svizzero: “Tra me e Leo un supporto reciproco”",
-      "publishedAt": "2026-12-30T22:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Primarie, l’ingorgo dei centristi e il dilemma del doppio turno",
-      "url": "https://www.lastampa.it/politica/2026/12/30/news/primarie_l_ingorgo_dei_centristi_e_il_dilemma_del_doppio_turno-15839847/",
-      "excerpt": "Con la lista di candidati che si allunga, sale il rischio scontro tra Pd e M5S sulle regole",
-      "publishedAt": "2026-12-30T20:33:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Dopo le frasi sui clienti \"mucche da mungere\" arrivano le scuse di Luca de Meo: \"Sono andato troppo oltre\"",
-      "url": "https://www.lastampa.it/cronaca/2026/12/30/video/gucci_dopo_le_frasi_sui_clienti_mucche_da_mungere_arrivano_le_scuse_di_luca_de_meo_sono_andato_troppo_oltre-15839555/",
-      "excerpt": "Luca de Meo, amministratore delegato di Kering, si scusa pubblicamente con i clienti e i dipendenti di Gucci attraverso un videomessaggio pubblicato su LinkedIn. Il manager è finito al centro delle polemiche dopo la diffusione di alcuni estratti di un incontro aziendale tenutosi il 4 dicembre a Scandicci, durante il qu",
-      "publishedAt": "2026-12-30T15:44:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Cuba, Trump, Meloni alla prova: le paure del 2027",
-      "url": "https://www.lastampa.it/plus/2026/12/30/video/cuba_trump_meloni_alla_prova_le_paure_del_2027-15839537/",
-      "excerpt": "Dall'attacco americano a Cuba alle incognite della politica internazionale, fino alle sfide che attendono il governo di Giorgia Meloni. Nell'ultima puntata dell'anno di Transatlantico, Alessandro De Angelis e Maurizio Molinari analizzano le prospettive del 2027, tra le scelte di Donald Trump, i nuovi equilibri geopolit",
-      "publishedAt": "2026-12-30T15:31:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La Stampa incorona Kimi Antonelli sportivo dell'anno: il suo videomessaggio",
-      "url": "https://www.lastampa.it/sport/2026/12/30/video/la_stampa_incorona_kimi_antonelli_sportivo_dellanno_il_suo_videomessaggio-15839497/",
-      "excerpt": "È Andrea Kimi Antonelli lo sportivo dell'anno 2026 scelto da La Stampa. Al giovane pilota italiano di Formula 1, protagonista al volante della Mercedes, il quotidiano dedica due pagine nell'edizione del 31 dicembre, ripercorrendo il suo anno sportivo. Per l'occasione, Antonelli ha inviato alla redazione un videomessagg",
-      "publishedAt": "2026-12-30T14:25:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Bombe e diplomazia, il doppio gioco della Casa Bianca su Cuba: Rubio apre un negoziato segreto",
-      "url": "https://www.lastampa.it/esteri/2026/12/30/news/bombe_e_diplomazia_il_doppio_gioco_di_trump_su_cuba_rubio_apre_un_negoziato_segreto-15839390/",
-      "excerpt": "Washington punta a ridisegnare gli equilibri dell’isola. Ma resta il mistero su chi stia trattando davvero con gli americani e su quali concessioni l’Avana sia disposta a fare",
-      "publishedAt": "2026-12-30T12:03:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Cortina in tilt: piste chiuse, code, sciatori infuriati e marciapiedi ghiacciati",
-      "url": "https://www.lastampa.it/cronaca/2026/12/30/news/cortina_piste_chiuse_proteste_sciatori_traffico_code-15839367/",
-      "excerpt": "A dicembre sono stati contati 1 milione e 104mila transiti di veicoli, 308mila solo nella settimana di Natale",
-      "publishedAt": "2026-12-30T11:03:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.83
+  "durationSeconds": 0.71
 }

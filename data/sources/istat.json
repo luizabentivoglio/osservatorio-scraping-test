@@ -4,53 +4,81 @@
   "sourceId": "istat",
   "originUrl": "https://www.istat.it/",
   "configuredFeedUrl": "https://www.istat.it/feed/",
-  "collectedAt": "2026-12-31T09:53:31.367877Z",
+  "collectedAt": "2026-12-31T18:16:05.736732Z",
   "status": "ok",
   "diagnosticCode": null,
-  "method": "trafilatura",
-  "feedUrl": null,
+  "method": "rss",
+  "feedUrl": "https://www.istat.it/feed/",
   "items": [
+    {
+      "title": "L’Istituto nazionale di statistica e i suoi presidenti",
+      "url": "https://www.istat.it/produzione-editoriale/listituto-nazionale-di-statistica-e-i-suoi-presidenti/",
+      "excerpt": "Un volume che racconta attraverso documenti e immagini dall'archivio storico la storia dell'Istituto e dei suoi presidenti",
+      "publishedAt": "2026-12-30T17:29:59Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Procedura negoziata sotto soglia – Acquisizione dei certificati di Firma Digitale Remota Infocert",
+      "url": "https://www.istat.it/bando-di-gara/procedura-negoziata-sotto-soglia-acquisizione-dei-certificati-di-firma-digitale-remota-infocert/",
+      "excerpt": "Online la delibera a contrarre",
+      "publishedAt": "2026-12-30T16:15:47Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Concorso pubblico a 46 posti di tecnologo di III livello professionale a tempo indeterminato (cod",
+      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025/",
+      "excerpt": "Pubblicato sul Portale inPA il diario della prova orale area A e Area B",
+      "publishedAt": "2026-12-30T13:57:31Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Conti economici delle imprese: stima anticipata delle imprese con dipendenti – Anno 2025",
+      "url": "https://www.istat.it/tavole-di-dati/conti-economici-delle-imprese-stima-anticipata-delle-imprese-con-dipendenti-anno-2025/",
+      "excerpt": "Tavole su aggregati ed indicatori economici derivate dalla stima del Frame Anticipato per l’anno 2025 e alcuni indicatori della dinamica 2024-2025",
+      "publishedAt": "2026-12-30T10:00:00Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Fiducia dei consumatori e delle imprese – Dicembre 2026",
       "url": "https://www.istat.it/comunicato-stampa/fiducia-dei-consumatori-e-delle-imprese-dicembre-2026/",
       "excerpt": "A dicembre 2026 il clima di fiducia dei consumatori flette da 91,3 a 89,8, mentre l’indicatore composito del clima di fiducia delle imprese aumenta da 93,9 a 95,0",
-      "publishedAt": "2026-12-30T00:00:00Z",
-      "dateEvidence": "meta:datepublished"
+      "publishedAt": "2026-12-30T09:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "CIG BE7B1F2C2A – Servizio di registrazione su supporti informatici dei dati dei modelli cartacei ed elettronici e servizi strumentali relativi alle indagini statistiche dell’Istat della durata di 52 mesi",
+      "url": "https://www.istat.it/bando-di-gara/cig-be7b1f2c2a-servizio-di-registrazione-su-supporti-informatici-dei-dati-dei-modelli-cartacei-ed-elettronici-e-servizi-strumentali-relativi-alle-indagini-statistiche-dellistat-della-durata/",
+      "excerpt": "Online i documenti della gara",
+      "publishedAt": "2026-12-29T10:05:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Disuguaglianze nella mortalità per causa in Italia secondo caratteristiche demografiche, sociali e territoriali – Anno 2023",
+      "url": "https://www.istat.it/tavole-di-dati/disuguaglianze-nella-mortalita-per-causa-in-italia-secondo-caratteristiche-demografiche-sociali-e-territoriali-anno-2023/",
+      "excerpt": "Le disuguaglianze sociali nella mortalità per cause di morte. Aggiornamento per l’anno 2023",
+      "publishedAt": "2026-12-29T10:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Procedura negoziata sotto soglia- Licenze sistema integrato di Cyber Security con funzionalità EDR e XDR basato sul prodotto ACSIA SOS",
+      "url": "https://www.istat.it/bando-di-gara/procedura-negoziata-sotto-soglia-licenze-sistema-integrato-di-cyber-security-con-funzionalita-edr-e-xdr-basato-sul-prodotto-acsia-sos/",
+      "excerpt": "Online la Delibera a contrarre",
+      "publishedAt": "2026-12-28T11:10:11Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "#IstatNewsletter",
+      "url": "https://www.istat.it/newsletter/online-istatnewsletter-la-newsletter-dellistat/",
+      "excerpt": "Online il numero 48 del 2026. Lascia la tua email e riceverai ogni lunedì tutti gli aggiornamenti del sito Istat",
+      "publishedAt": "2026-12-28T10:51:45Z",
+      "dateEvidence": "feed:published"
     },
     {
       "title": "La struttura del costo del lavoro in Italia – Anno 2024",
       "url": "https://www.istat.it/comunicato-stampa/la-struttura-del-costo-del-lavoro-in-italia-anno-2024/",
       "excerpt": "Per le unità economiche con oltre 1.000 dipendenti, il costo del lavoro orario è pari in media a 34,9 euro, circa 11 euro in più di quello rilevato per le unità economiche con 10-49 dipendenti (23,8 euro)",
-      "publishedAt": "2026-12-28T00:00:00Z",
-      "dateEvidence": "meta:datepublished"
-    },
-    {
-      "title": "Commercio estero extra UE – Novembre 2026",
-      "url": "https://www.istat.it/comunicato-stampa/commercio-estero-extra-ue-novembre-2026/",
-      "excerpt": "A novembre 2026 si stima un aumento congiunturale per le esportazioni (+6,3%) e una diminuzione per le importazioni (-1,3%). Il saldo commerciale con i paesi extra Ue27 è pari a +4.407 milioni di euro",
-      "publishedAt": "2026-12-23T00:00:00Z",
-      "dateEvidence": "meta:datepublished"
-    },
-    {
-      "title": "Prezzi alla produzione dell’industria e delle costruzioni – Novembre 2026",
-      "url": "https://www.istat.it/comunicato-stampa/prezzi-alla-produzione-dellindustria-e-delle-costruzioni-novembre-2026/",
-      "excerpt": "A novembre 2026 i prezzi alla produzione dell'industria crescono dello 0,3% su base mensile e del 15,2% in un anno. Prezzi alla produzione delle costruzioni per Edifici +0,1% su base mensile e +3,5% sull'anno",
-      "publishedAt": "2026-12-22T00:00:00Z",
-      "dateEvidence": "meta:datepublished"
-    },
-    {
-      "title": "Nonni e nipoti in una società più longeva – Anno 2024",
-      "url": "https://www.istat.it/comunicato-stampa/nonni-e-nipoti-in-una-societa-piu-longeva/",
-      "excerpt": "Nel 2024, le persone di 35 anni e più che hanno almeno un nipote (figlio/a di figlio/a) sono quasi 11 milioni 600mila, nel 1998 erano circa 11 milioni",
-      "publishedAt": "2026-12-21T00:00:00Z",
-      "dateEvidence": "meta:datepublished"
-    },
-    {
-      "title": "Dati meteoclimatici nelle città – Anni 1971-2024",
-      "url": "https://www.istat.it/comunicato-stampa/dati-meteoclimatici-nelle-citta-anni-1971-2024/",
-      "excerpt": "Nel 2024, la temperatura media dei capoluoghi di regione segna un’anomalia di quasi +1,8°C rispetto ai valori del trentennio climatico di riferimento 1981-2010 (Normale Climatologica - CLINO)",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "dateEvidence": "meta:datepublished"
+      "publishedAt": "2026-12-28T10:00:00Z",
+      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -60,47 +88,9 @@
     },
     {
       "url": "https://www.istat.it/feed/",
-      "status": 500
-    },
-    {
-      "url": "https://www.istat.it/",
-      "status": 200
-    },
-    {
-      "url": "https://www.istat.it/comunicato-stampa/fiducia-dei-consumatori-e-delle-imprese-dicembre-2026/",
-      "status": 200
-    },
-    {
-      "url": "https://www.istat.it/comunicato-stampa/la-struttura-del-costo-del-lavoro-in-italia-anno-2024/",
-      "status": 200
-    },
-    {
-      "url": "https://www.istat.it/comunicato-stampa/commercio-estero-extra-ue-novembre-2026/",
-      "status": 200
-    },
-    {
-      "url": "https://www.istat.it/comunicato-stampa/prezzi-alla-produzione-dellindustria-e-delle-costruzioni-novembre-2026/",
-      "status": 200
-    },
-    {
-      "url": "https://www.istat.it/comunicato-stampa/nonni-e-nipoti-in-una-societa-piu-longeva/",
-      "status": 200
-    },
-    {
-      "url": "https://www.istat.it/comunicato-stampa/dati-meteoclimatici-nelle-citta-anni-1971-2024/",
       "status": 200
     }
   ],
-  "message": "6 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [],
-  "candidateCount": 12,
-  "datedCount": 6,
-  "listingUrl": "https://www.istat.it/",
-  "durationSeconds": 5.24,
-  "attemptErrors": [
-    {
-      "url": "https://www.istat.it/feed/",
-      "code": "http_error"
-    }
-  ]
+  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+  "durationSeconds": 3.53
 }

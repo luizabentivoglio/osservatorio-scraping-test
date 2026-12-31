@@ -4,20 +4,26 @@
   "sourceId": "dc-rotondi",
   "originUrl": "https://dcconrotondi.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T09:53:15.832275Z",
-  "status": "error",
-  "diagnosticCode": "timeout",
-  "method": "html",
-  "feedUrl": null,
+  "collectedAt": "2026-12-31T18:15:49.418161Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://dcconrotondi.it/feed/",
   "items": [],
   "attempts": [
     {
       "url": "https://dcconrotondi.it/robots.txt",
       "status": 200
+    },
+    {
+      "url": "https://dcconrotondi.it/",
+      "status": 200
+    },
+    {
+      "url": "https://dcconrotondi.it/feed/",
+      "status": 200
     }
   ],
-  "message": "Timeout della fonte",
-  "httpStatus": null,
-  "failedUrl": "https://dcconrotondi.it/",
-  "durationSeconds": 16.83
+  "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
+  "durationSeconds": 17.57
 }

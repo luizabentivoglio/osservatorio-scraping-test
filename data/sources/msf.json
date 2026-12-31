@@ -4,7 +4,7 @@
   "sourceId": "msf",
   "originUrl": "https://www.medicisenzafrontiere.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T09:53:38.020255Z",
+  "collectedAt": "2026-12-31T18:16:13.515090Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -44,13 +44,6 @@
       "excerpt": "Ad Haiti, migliaia di persone sono intrappolate a Carrefour a causa dell’intensificarsi delle violenze e delle strade bloccate. Le persone fanno fatica ad accedere a cibo, acqua potabile e assistenza sanitaria, mentre malati e feriti non possono accedere alle cure. Attività sospese a Carrefour Siamo stati costretti a s",
       "publishedAt": "2026-12-18T09:23:01Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Nord Kivu/RDC: 3 nuovi attacchi contro strutture sanitarie supportate da MSF, tra cui centro di cura per Ebola",
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/nord-kivu-rdc-3-nuovi-attacchi-contro-strutture-sanitarie-supportate-msf-tra-cui-centro-cura-ebola/",
-      "excerpt": "Medici Senza Frontiere condanna gli attacchi con bombe molotov contro strutture sanitarie avvenuti ieri, 16 dicembre, a Beni, nel Nord Kivu: 2 attacchi incendiari contro il centro di cura per l’Ebola di MSF e 1 attacco a un altro centro sanitario supportato dall’organizzazione. È la terza volta in soli 40 giorni che lo",
-      "publishedAt": "2026-12-17T15:38:14Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -87,10 +80,10 @@
       "status": 200
     }
   ],
-  "message": "6 notizie recenti con data verificata; copertura parziale.",
+  "message": "5 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.medicisenzafrontiere.it/",
-  "durationSeconds": 3.68
+  "durationSeconds": 3.7
 }

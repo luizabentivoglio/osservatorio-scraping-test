@@ -4,7 +4,7 @@
   "sourceId": "emergency",
   "originUrl": "https://www.emergency.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T09:53:22.807475Z",
+  "collectedAt": "2026-12-31T18:15:57.515375Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -29,15 +29,15 @@
     },
     {
       "url": "https://www.emergency.it/blog/articoli/anche-durante-la-guerra-garantire-cure-di-base-e-possibile/",
-      "status": 200
+      "status": 415
     },
     {
       "url": "https://www.emergency.it/io-obietto/",
-      "status": 200
+      "status": 415
     },
     {
       "url": "https://www.emergency.it/tessera/",
-      "status": 200
+      "status": 415
     },
     {
       "url": "https://www.emergency.it/blog/pace-e-diritti/emergency-sullattacco-a-cuba/",
@@ -45,69 +45,39 @@
     },
     {
       "url": "https://www.emergency.it/blog/dai-progetti/kurdistan-iracheno-il-programma-di-formazione-dei-tecnici-ortopedici-etiopi/",
-      "status": 200
+      "status": 415
     },
     {
       "url": "https://www.emergency.it/progetti/gaza-assistenza-sanitaria/",
-      "status": 200
+      "status": 415
     }
   ],
   "message": "1 notizie recenti con data verificata; copertura parziale.",
-  "candidateSamples": [
+  "candidateSamples": [],
+  "candidateCount": 8,
+  "datedCount": 1,
+  "listingUrl": "https://www.emergency.it/",
+  "durationSeconds": 4.72,
+  "attemptErrors": [
+    {
+      "url": "https://www.emergency.it/blog/articoli/anche-durante-la-guerra-garantire-cure-di-base-e-possibile/",
+      "code": "http_error"
+    },
     {
       "url": "https://www.emergency.it/io-obietto/",
-      "title": "“io obietto”: firma la LIP per il diritto all’obiezione di coscienza alla guerra",
-      "h1": null,
-      "dates": []
+      "code": "http_error"
     },
     {
       "url": "https://www.emergency.it/tessera/",
-      "title": "Fai la Tessera di EMERGENCY",
-      "h1": "Tessera di EMERGENCY",
-      "dates": []
+      "code": "http_error"
+    },
+    {
+      "url": "https://www.emergency.it/blog/dai-progetti/kurdistan-iracheno-il-programma-di-formazione-dei-tecnici-ortopedici-etiopi/",
+      "code": "http_error"
     },
     {
       "url": "https://www.emergency.it/progetti/gaza-assistenza-sanitaria/",
-      "title": "Scopri il nostro lavoro a Gaza",
-      "h1": "Gaza: assistenza sanitaria di base alla popolazione della Striscia",
-      "dates": [
-        {
-          "tag": "p",
-          "class": [
-            "entry-date"
-          ],
-          "text": "2 Dicembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "p",
-          "class": [
-            "entry-date"
-          ],
-          "text": "15 Ottobre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "p",
-          "class": [
-            "entry-date"
-          ],
-          "text": "10 Marzo 2026",
-          "datetime": null
-        },
-        {
-          "tag": "p",
-          "class": [
-            "entry-date"
-          ],
-          "text": "22 Gennaio 2026",
-          "datetime": null
-        }
-      ]
+      "code": "http_error"
     }
-  ],
-  "candidateCount": 8,
-  "datedCount": 3,
-  "listingUrl": "https://www.emergency.it/",
-  "durationSeconds": 7.58
+  ]
 }
