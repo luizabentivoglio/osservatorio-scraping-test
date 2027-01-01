@@ -4,15 +4,65 @@
   "sourceId": "coldiretti",
   "originUrl": "https://www.coldiretti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T23:55:45.184291Z",
-  "status": "error",
-  "diagnosticCode": "timeout",
-  "method": "html",
+  "collectedAt": "2027-01-01T10:16:50.537374Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "trafilatura",
   "feedUrl": null,
-  "items": [],
-  "attempts": [],
-  "message": "Timeout della fonte",
-  "httpStatus": null,
-  "failedUrl": "https://www.coldiretti.it/robots.txt",
-  "durationSeconds": 6.23
+  "items": [
+    {
+      "title": "Capodanno, 700mila presenze attese in agriturismo",
+      "url": "https://www.coldiretti.it/economia/capodanno-700mila-presenze-attese-in-agriturismo",
+      "excerpt": "Previsioni Coldiretti, Campagna Amica e Terranostra: cenoni della tradizione, vacanza di prossimità e turismo esperienziale in campagna",
+      "publishedAt": "2026-12-31T08:32:00Z",
+      "dateEvidence": "meta:article:published_time"
+    },
+    {
+      "title": "Capodanno: cenone da 93 euro a famiglia, -11%",
+      "url": "https://www.coldiretti.it/economia/capodanno-cenone-da-93-euro-a-famiglia-11",
+      "excerpt": "Per Capodanno il 79% festeggia in casa, sette commensali in media. Agriturismi in crescita del 6%, lenticchie e spumante in tavola",
+      "publishedAt": "2026-12-29T08:53:31Z",
+      "dateEvidence": "meta:article:published_time"
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://www.coldiretti.it/robots.txt",
+      "status": 404
+    },
+    {
+      "url": "https://www.coldiretti.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/capodanno-700mila-presenze-attese-in-agriturismo",
+      "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/pace-pane-15mila-agricoltori-coldiretti-a-san-pietro",
+      "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/proteine-artificiali-da-fitto-e-varhelyi-impegno-a-tenere-alta-lattenzione",
+      "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/cibo-artificiale-gesmundo-no-al-disegno-orwelliano-che-vuole-cancellare-lagricoltura",
+      "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/coldiretti-in-2mila-in-piazza-a-bruxelles-per-fermare-la-proteina-artificiale-che-vuole-uccidere-lagricoltura",
+      "status": 200
+    },
+    {
+      "url": "https://www.coldiretti.it/economia/capodanno-cenone-da-93-euro-a-famiglia-11",
+      "status": 200
+    }
+  ],
+  "message": "2 notizie recenti con data verificata; copertura parziale.",
+  "candidateSamples": [],
+  "candidateCount": 12,
+  "datedCount": 6,
+  "listingUrl": "https://www.coldiretti.it/",
+  "durationSeconds": 10.71
 }

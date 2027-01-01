@@ -4,7 +4,7 @@
   "sourceId": "osservatorio-cpi",
   "originUrl": "https://osservatoriocpi.unicatt.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T23:56:25.541564Z",
+  "collectedAt": "2027-01-01T10:17:42.175347Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -36,20 +36,6 @@
       "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/quanto-ha-speso-l-italia-per-aiuti-militari-all-ucraina.html",
       "excerpt": "Il decreto-legge che autorizza la cessione di materiale militare all’Ucraina è in scadenza, in un clima di divisione tra le forze politiche. Il sostegno militare italiano, tra aiuti diretti e quota degli aiuti forniti attraverso l’Unione Europea, ammonta in media a 3,4 miliardi l’anno nel periodo 2022-26, pari allo 0,1",
       "publishedAt": "2026-12-23T00:00:00Z",
-      "dateEvidence": "html:article-header"
-    },
-    {
-      "title": "Imposta di successione: come cambiarla?",
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/imposta-di-successione-come-cambiarla.html",
-      "excerpt": "In linea di principio, un aumento dell’imposta di successione può essere una buona misura per redistribuire la ricchezza, dato che in Italia l’imposta è caratterizzata da aliquote basse e franchigie elevate. Un dibattito sul suo potenziamento non può prescindere da una ridiscussione del sistema di esenzioni e del catas",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "dateEvidence": "html:article-header"
-    },
-    {
-      "title": "Raddoppia ancora la Tobin tax: chi la paga e con che effetti distorsivi?",
-      "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/raddoppia-ancora-la-tobin-tax-chi-la-paga-e-con-che-effetti-distorsivi.html",
-      "excerpt": "Il disegno di legge di bilancio per il 2027 prevede, per il secondo anno consecutivo, il raddoppio delle aliquote dell’imposta sulle transazioni finanziarie (ITF). L’aumento grava sui risparmiatori e sulle imprese emittenti, per le quali diventa più costoso finanziarsi tramite capitale di rischio. La tassa penalizza in",
-      "publishedAt": "2026-12-18T00:00:00Z",
       "dateEvidence": "html:article-header"
     }
   ],
@@ -87,10 +73,10 @@
       "status": 200
     }
   ],
-  "message": "6 notizie recenti con data verificata; copertura parziale.",
+  "message": "4 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://osservatoriocpi.unicatt.it/pubblicazioni.html",
-  "durationSeconds": 5.73
+  "durationSeconds": 6.66
 }

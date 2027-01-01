@@ -4,12 +4,19 @@
   "sourceId": "italia-domani-rizzo",
   "originUrl": "https://www.italiadomanirizzo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T23:56:19.308707Z",
+  "collectedAt": "2027-01-01T10:17:33.562311Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Emergenza sicurezza a Roma: Marco Rizzo denuncia l'ondata di ordigni nella Capitale - Italia Domani",
+      "url": "https://www.italiadomanirizzo.it/emergenza-sicurezza-a-roma-marco-rizzo-denuncia-l-ondata-di/",
+      "excerpt": "Marco Rizzo, presidente di Italia Domani, accende i riflettori sui 47 ordigni esplosi a Roma dal 2025 ad oggi e incalza le istituzioni: dove sono i controlli e dov'è il sindaco Gualtieri?",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Italia Domani cresce in Irpinia: Carmine D'Avanzo alla guida di Sicurezza e Legalità - Italia Domani",
       "url": "https://www.italiadomanirizzo.it/italia-domani-cresce-in-irpinia-carmine-d-avanzo-alla-guida/",
@@ -18,17 +25,10 @@
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "Milano e disuguaglianze: salari sopra la media ma la festa è per pochi - Italia Domani",
-      "url": "https://www.italiadomanirizzo.it/milano-e-disuguaglianze-salari-sopra-la-media-ma-la-festa-e/",
-      "excerpt": "A Milano stipendi mediamente più elevati non significano benessere per tutti: le disuguaglianze crescono e la ricchezza resta riservata a una ristretta minoranza.",
-      "publishedAt": "2026-12-27T00:00:00Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Liste d'attesa in Valle d'Aosta: approvato il piano ma i cittadini attendono ancora - Italia Domani",
-      "url": "https://www.italiadomanirizzo.it/liste-d-attesa-in-valle-d-aosta-approvato-il-piano-ma-i-citt/",
-      "excerpt": "In Valle d'Aosta viene varato un nuovo piano per ridurre le liste d'attesa nella sanità pubblica, ma per gli utenti i tempi per accedere alle cure restano ancora troppo lunghi.",
-      "publishedAt": "2026-12-26T00:00:00Z",
+      "title": "Vibo Valentia, De Angelis guarda a Italia Domani: «Ci sono interlocuzioni» - Italia Domani",
+      "url": "https://www.italiadomanirizzo.it/vibo-valentia-de-angelis-guarda-a-italia-domani-ci-sono-inte/",
+      "excerpt": "A Vibo Valentia, dopo lo strappo con Fratelli d'Italia, De Angelis si avvicina al progetto di Italia Domani con Marco Rizzo, confermando l'apertura di un dialogo.",
+      "publishedAt": "2026-12-30T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -42,15 +42,15 @@
       "status": 200
     },
     {
+      "url": "https://www.italiadomanirizzo.it/emergenza-sicurezza-a-roma-marco-rizzo-denuncia-l-ondata-di/",
+      "status": 200
+    },
+    {
       "url": "https://www.italiadomanirizzo.it/italia-domani-cresce-in-irpinia-carmine-d-avanzo-alla-guida/",
       "status": 200
     },
     {
-      "url": "https://www.italiadomanirizzo.it/milano-e-disuguaglianze-salari-sopra-la-media-ma-la-festa-e/",
-      "status": 200
-    },
-    {
-      "url": "https://www.italiadomanirizzo.it/liste-d-attesa-in-valle-d-aosta-approvato-il-piano-ma-i-citt/",
+      "url": "https://www.italiadomanirizzo.it/vibo-valentia-de-angelis-guarda-a-italia-domani-ci-sono-inte/",
       "status": 200
     },
     {
@@ -98,6 +98,38 @@
           "class": [
             "elementor-post__meta-data"
           ],
+          "text": "31 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "elementor-post-date"
+          ],
+          "text": "31 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "div",
+          "class": [
+            "elementor-post__meta-data"
+          ],
+          "text": "30 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "elementor-post-date"
+          ],
+          "text": "30 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "div",
+          "class": [
+            "elementor-post__meta-data"
+          ],
           "text": "30 Dicembre 2026",
           "datetime": null
         },
@@ -155,38 +187,6 @@
             "elementor-post-date"
           ],
           "text": "16 Dicembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "div",
-          "class": [
-            "elementor-post__meta-data"
-          ],
-          "text": "13 Dicembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "span",
-          "class": [
-            "elementor-post-date"
-          ],
-          "text": "13 Dicembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "div",
-          "class": [
-            "elementor-post__meta-data"
-          ],
-          "text": "12 Dicembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "span",
-          "class": [
-            "elementor-post-date"
-          ],
-          "text": "12 Dicembre 2026",
           "datetime": null
         }
       ]

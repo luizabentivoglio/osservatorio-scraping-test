@@ -4,93 +4,155 @@
   "sourceId": "cnr",
   "originUrl": "https://www.cnr.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T23:55:51.875918Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "rss",
-  "feedUrl": "https://www.cnr.it/it/news/rss",
-  "items": [
-    {
-      "title": "Anna Pelagotti nominata nel Gruppo di lavoro permanente del Ministero dell'Università e della Ricerca",
-      "url": "https://www.cnr.it/it/news/14942/anna-pelagotti-nominata-nel-gruppo-di-lavoro-permanente-del-ministero-dell-universita-e-della-ricerca",
-      "excerpt": "29/12/2026 . Con decreto del Ministro Anna Maria Bernini, Anna Pelagotti del CNR Liaison Office di Bruxelles, è stata nominata componente del Gruppo di lavoro permanente del Ministero dell’Università e della Ricerca, con funzioni di supporto tecnico-consultivo al Ministro per l’elaborazione di proposte e raccomandazion",
-      "publishedAt": "2026-12-29T19:24:01Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il CNR-ITC protagonista dell'evento su \"Risanamento, rigenerazione e sicurezza territoriale\" ospitato alla Presidenza del Consiglio dei Ministri",
-      "url": "https://www.cnr.it/it/news/14933/il-cnr-itc-protagonista-dell-evento-su-risanamento-rigenerazione-e-sicurezza-territoriale-ospitato-alla-presidenza-del-consiglio-dei-ministri",
-      "excerpt": "16/12/2026 . La condivisione della conoscenza scientifica come motore strategico per la riconversione e la sicurezza del Paese è stata al centro dell’incontro \"Risanamento, rigenerazione e sicurezza territoriale e infrastrutturale\", promosso dall'Istituto per le Tecnologie della Costruzione del Consiglio Nazionale dell",
-      "publishedAt": "2026-12-22T14:44:26Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Scomparsa di Luigi Donato: il ricordo della direttrice di CNR-IN Michela Fagiolini",
-      "url": "https://www.cnr.it/it/news/14935/scomparsa-di-luigi-donato-il-ricordo-della-direttrice-di-cnr-in-michela-fagiolini",
-      "excerpt": "22/12/2026 . Di seguito il messaggio di cordoglio di Michela Fagiolini, direttrice dell'Istituto di neuroscience del Cnr, per la scomparsa di Luigi Donato",
-      "publishedAt": "2026-12-22T14:38:51Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Primi abitanti della Sicilia, UniPa guida il progetto PRIN 2026 FIRST-SICILY",
-      "url": "https://www.cnr.it/it/news/14932/primi-abitanti-della-sicilia-unipa-guida-il-progetto-prin-2026-first-sicily",
-      "excerpt": "21/12/2026 . Oltre 1,3 milioni di euro per studiare l’arrivo di Homo sapiens nell’isola. Il progetto riunisce cinque unità di ricerca coordinate da ricercatrici e ricercatori under 40",
-      "publishedAt": "2026-12-22T10:58:10Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "CNR - ISMAR sviluppa e testa nuovi metodi per la mappatura e la raccolta dei rifiuti marini dai fondali",
-      "url": "https://www.cnr.it/it/news/14934/cnr-ismar-sviluppa-e-testa-nuovi-metodi-per-la-mappatura-e-la-raccolta-dei-rifiuti-marini-dai-fondali",
-      "excerpt": "21/12/2026 . In un nuovo articolo pubblicato su Journal of Hazardous Materials Advances (https://doi.org/10.1016/j.hazadv.2026.101858) da un gruppo di ricercatori dell'Istituto di Scienze Marine del Consiglio Nazionale delle Ricerche (CNR-ISMAR) in collaborazione con l’Università di Napoli Federico II, TECNALIA, LIRMM ",
-      "publishedAt": "2026-12-22T10:46:38Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Batterie agli ioni di litio, il machine learning aiuta a capire il degrado degli anodi al silicio",
-      "url": "https://www.cnr.it/it/news/14929/batterie-agli-ioni-di-litio-il-machine-learning-aiuta-a-capire-il-degrado-degli-anodi-al-silicio",
-      "excerpt": "21/12/2026 . Un nuovo metodo computazionale sviluppato da Cnr Nano, Università di Modena e Reggio Emilia ed EPFL combina fisica quantistica e intelligenza artificiale per comprendere le trasformazioni degli anodi al silicio durante il funzionamento delle batterie. Lo studio è stato pubblicato sulla rivista npj Computat",
-      "publishedAt": "2026-12-21T15:30:01Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Scuola e Ricerca: il public engagement per la cultura scientifica del futuro. Al via la seconda edizione",
-      "url": "https://www.cnr.it/it/news/14928/scuola-e-ricerca-il-public-engagement-per-la-cultura-scientifica-del-futuro-al-via-la-seconda-edizione",
-      "excerpt": "21/12/2026 . Dal 2 al 5 maggio 2027, a San Vincenzo (Livorno), si svolgerà la seconda conferenza nazionale promossa da CNR, INFN, INAF e INGV per rafforzare il dialogo e la collaborazione tra il mondo della scuola e quello della ricerca. È aperta la call for abstract.",
-      "publishedAt": "2026-12-21T11:19:45Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Endometriosi: dal sangue mestruale una nuova prospettiva per la diagnosi precoce",
-      "url": "https://www.cnr.it/it/news/14925/endometriosi-dal-sangue-mestruale-una-nuova-prospettiva-per-la-diagnosi-precoce",
-      "excerpt": "18/12/2026 . Il progetto SELENE (Screening Evidence-based su Lab-on-chip per l’Esame Noninvasivo dell’Endometriosi) nasce con l’obiettivo di sviluppare una strategia innovativa per la diagnosi precoce dell’endometriosi, patologia cronica che colpisce circa 190 milioni di donne nel mondo. Il progetto, della durata di 36",
-      "publishedAt": "2026-12-18T15:52:02Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "L'aliante sottomarino \"Teresa\" del CNR-ISMAR completa una nuova missione nel Mediterraneo occidentale",
-      "url": "https://www.cnr.it/it/news/14922/l-aliante-sottomarino-teresa-del-cnr-ismar-completa-una-nuova-missione-nel-mediterraneo-occidentale",
-      "excerpt": "18/12/2026 . Si è conclusa con successo una nuova missione del glider Teresa, il veicolo autonomo subacqueo del CNR-ISMAR impegnato nel programma di monitoraggio oceanografico SMART (Sardinia-Mallorca Repeated Transect), una delle più importanti e longeve serie osservative del Mar Mediterraneo occidentale. Il glider, l",
-      "publishedAt": "2026-12-18T12:01:21Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Pianificazione urbana e prospettive di genere: il contributo del Cnr-Iridis all'alta formazione per città e territori inclusivi",
-      "url": "https://www.cnr.it/it/news/14923/pianificazione-urbana-e-prospettive-di-genere-il-contributo-del-cnr-iridis-all-alta-formazione-per-citta-e-territori-inclusivi",
-      "excerpt": "18/12/2026 . Sono aperte le candidature alla quinta edizione del Master universitario di II livello \"Città di genere. Metodi e tecniche di pianificazione e progettazione urbana e territoriale\", per l’anno accademico 2026/2027, promosso dal Dipartimento di Architettura (DIDA) dell’Università degli Studi di Firenze, in c",
-      "publishedAt": "2026-12-18T11:36:57Z",
-      "dateEvidence": "feed:published"
-    }
-  ],
+  "collectedAt": "2027-01-01T10:16:57.095174Z",
+  "status": "no_feed",
+  "diagnosticCode": "parsing_error",
+  "method": "crawl4ai",
+  "feedUrl": null,
+  "items": [],
   "attempts": [
     {
       "url": "https://www.cnr.it/robots.txt",
       "status": 200
     },
     {
-      "url": "https://www.cnr.it/it/news/rss",
+      "url": "https://www.cnr.it/it/news",
+      "status": 200
+    },
+    {
+      "url": "https://www.cnr.it/it/rss",
+      "status": 200
+    },
+    {
+      "url": "https://www.cnr.it/it/news/14942/anna-pelagotti-nominata-nel-gruppo-di-lavoro-permanente-del-ministero-dell-universita-e-della-ricerca",
+      "status": 200
+    },
+    {
+      "url": "https://www.cnr.it/it/news/14935/scomparsa-di-luigi-donato-il-ricordo-della-direttrice-di-cnr-in-michela-fagiolini",
+      "status": 200
+    },
+    {
+      "url": "https://www.cnr.it/it/news/14929/batterie-agli-ioni-di-litio-il-machine-learning-aiuta-a-capire-il-degrado-degli-anodi-al-silicio",
+      "status": 200
+    },
+    {
+      "url": "https://www.cnr.it/it/news/14928/scuola-e-ricerca-il-public-engagement-per-la-cultura-scientifica-del-futuro-al-via-la-seconda-edizione",
+      "status": 200
+    },
+    {
+      "url": "https://www.cnr.it/it/news/14932/primi-abitanti-della-sicilia-unipa-guida-il-progetto-prin-2026-first-sicily",
+      "status": 200
+    },
+    {
+      "url": "https://www.cnr.it/it/news/14934/cnr-ismar-sviluppa-e-testa-nuovi-metodi-per-la-mappatura-e-la-raccolta-dei-rifiuti-marini-dai-fondali",
+      "status": 200
+    },
+    {
+      "url": "https://www.cnr.it/it/news/14942/anna-pelagotti-nominata-nel-gruppo-di-lavoro-permanente-del-ministero-dell-universita-e-della-ricerca",
       "status": 200
     }
   ],
-  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 10.23
+  "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
+  "candidateSamples": [
+    {
+      "url": "https://www.cnr.it/it/news/14942/anna-pelagotti-nominata-nel-gruppo-di-lavoro-permanente-del-ministero-dell-universita-e-della-ricerca",
+      "title": "Anna Pelagotti nominata nel Gruppo di lavoro permanente del Ministero dell'Università e della Ricerca",
+      "h1": "Anna Pelagotti nominata nel Gruppo di lavoro permanente del Ministero dell'Università e della Ricerca",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "data"
+          ],
+          "text": "29/12/2026",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnr.it/it/news/14935/scomparsa-di-luigi-donato-il-ricordo-della-direttrice-di-cnr-in-michela-fagiolini",
+      "title": "Scomparsa di Luigi Donato: il ricordo della direttrice di CNR-IN Michela Fagiolini",
+      "h1": "Scomparsa di Luigi Donato: il ricordo della direttrice di CNR-IN Michela Fagiolini",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "data"
+          ],
+          "text": "22/12/2026",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnr.it/it/news/14929/batterie-agli-ioni-di-litio-il-machine-learning-aiuta-a-capire-il-degrado-degli-anodi-al-silicio",
+      "title": "Batterie agli ioni di litio, il machine learning aiuta a capire il degrado degli anodi al silicio",
+      "h1": "Batterie agli ioni di litio, il machine learning aiuta a capire il degrado degli anodi al silicio",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "data"
+          ],
+          "text": "21/12/2026",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnr.it/it/news/14928/scuola-e-ricerca-il-public-engagement-per-la-cultura-scientifica-del-futuro-al-via-la-seconda-edizione",
+      "title": "Scuola e Ricerca: il public engagement per la cultura scientifica del futuro. Al via la seconda edizione",
+      "h1": "Scuola e Ricerca: il public engagement per la cultura scientifica del futuro. Al via la seconda edizione",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "data"
+          ],
+          "text": "21/12/2026",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnr.it/it/news/14932/primi-abitanti-della-sicilia-unipa-guida-il-progetto-prin-2026-first-sicily",
+      "title": "Primi abitanti della Sicilia, UniPa guida il progetto PRIN 2026 FIRST-SICILY",
+      "h1": "Primi abitanti della Sicilia, UniPa guida il progetto PRIN 2026 FIRST-SICILY",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "data"
+          ],
+          "text": "21/12/2026",
+          "datetime": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnr.it/it/news/14934/cnr-ismar-sviluppa-e-testa-nuovi-metodi-per-la-mappatura-e-la-raccolta-dei-rifiuti-marini-dai-fondali",
+      "title": "CNR - ISMAR sviluppa e testa nuovi metodi per la mappatura e la raccolta dei rifiuti marini dai fondali",
+      "h1": "CNR - ISMAR sviluppa e testa nuovi metodi per la mappatura e la raccolta dei rifiuti marini dai fondali",
+      "dates": [
+        {
+          "tag": "p",
+          "class": [
+            "data"
+          ],
+          "text": "21/12/2026",
+          "datetime": null
+        }
+      ]
+    }
+  ],
+  "candidateCount": 12,
+  "datedCount": 0,
+  "listingUrl": "https://www.cnr.it/it/news",
+  "durationSeconds": 80.69,
+  "attemptErrors": [
+    {
+      "url": "https://www.cnr.it/it/news/rss",
+      "code": "connection_error"
+    }
+  ]
 }

@@ -4,52 +4,52 @@
   "sourceId": "il-post",
   "originUrl": "https://www.ilpost.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T23:56:17.648433Z",
+  "collectedAt": "2027-01-01T10:17:30.684011Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "La storia della moneta che usiamo da 25 anni",
+      "url": "https://www.ilpost.it/2027/01/01/euro-25-anni/?homepagePosition=0",
+      "excerpt": "Per arrivare all'euro in poco tempo molti paesi si diedero regole rigide, accolte in Italia tra critiche e calcolatrici, anzi “euroconvertitori”",
+      "publishedAt": "2027-01-01T08:24:55Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Nel Regno Unito è entrato in vigore il divieto di vendere sigarette ai nati dal 2009 in poi",
+      "url": "https://www.ilpost.it/2027/01/01/divieto-sigarette-regno-unito-2/?bitPosition=1",
+      "excerpt": "Nel Regno Unito è entrato in vigore il divieto di vendere sigarette ai nati dal 2009 in poi Da oggi nel Regno Unito è vietato vendere sigarette e altri prodotti con tabacco alle persone nate dal 1° gennaio 2009. La legge era stata approvata dal parlamento britannico lo scorso aprile. È una misura pensata per creare la ",
+      "publishedAt": "2027-01-01T07:18:13Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Trump ha aumentato al 35 per cento i dazi sulle auto prodotte in Canada",
+      "url": "https://www.ilpost.it/2027/01/01/trump-dazi-auto-canada/?bitPosition=2",
+      "excerpt": "Trump ha aumentato al 35 per cento i dazi sulle auto prodotte in Canada Giovedì il presidente statunitense Donald Trump ha annunciato un aumento dal 25 al 35 per cento dei dazi sulle auto e sulle componenti automobilistiche importate dal Canada. L’aumento potrebbe avere conseguenze sull’intera industria automobilistica",
+      "publishedAt": "2027-01-01T05:54:42Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
       "title": "Dal primo gennaio viaggiare in autostrada costerà di più",
-      "url": "https://www.ilpost.it/2026/12/31/aumento-pedaggio-autostrada/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/31/aumento-pedaggio-autostrada/?bitPosition=3",
       "excerpt": "Dal primo gennaio viaggiare in autostrada costerà di più Dal primo gennaio 2027 il costo dei pedaggi in autostrada aumenterà del 2,1 per cento, in linea con l’inflazione programmata per il prossimo anno. L’adeguamento è stato deciso sulla base dei piani economici e finanziari firmati dai concessionari e dal ministero d",
       "publishedAt": "2026-12-31T17:34:17Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "I giornali statunitensi scrivono che Trump sta valutando nuovi bombardamenti sull’Iran",
-      "url": "https://www.ilpost.it/2026/12/31/nuovi-bombardamenti-iran-giornali/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/31/nuovi-bombardamenti-iran-giornali/?bitPosition=4",
       "excerpt": "I giornali statunitensi scrivono che Trump sta valutando nuovi bombardamenti sull’Iran Diversi giornali statunitensi hanno scritto che il presidente statunitense Donald Trump sta considerando di ordinare nuovi bombardamenti su larga scala sull’Iran. Non c’è niente di certo: secondo le fonti di Axios mercoledì Trump ha ",
       "publishedAt": "2026-12-31T14:50:37Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "A Bologna la polizia ha sgomberato con idranti e lacrimogeni un rave party nell’ex caserma Stamoto: ci sono stati scontri e feriti",
-      "url": "https://www.ilpost.it/2026/12/31/bologna-rave-sgombero-ex-caserma-stamoto/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/31/bologna-rave-sgombero-ex-caserma-stamoto/?bitPosition=5",
       "excerpt": "A Bologna la polizia ha sgomberato con idranti e lacrimogeni un rave party nell’ex caserma Stamoto: ci sono stati scontri e feriti Giovedì mattina la polizia ha sgomberato l’ex caserma Stamoto di Bologna, nella periferia est della città, dove dalla notte era in corso un rave party non autorizzato. Durante le operazioni",
       "publishedAt": "2026-12-31T13:34:45Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Le notizie più grosse del 2026",
-      "url": "https://www.ilpost.it/2026/12/31/notizie-2026/?homepagePosition=0",
-      "excerpt": "L'anno in cui abbiamo imparato tutto sullo stretto di Hormuz, su Nvidia, sulle carriere dei magistrati e sulle pietre del curling: e poi?",
-      "publishedAt": "2026-12-31T12:29:10Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Che anno è stato, con le fotografie",
-      "url": "https://www.ilpost.it/2026/12/28/foto-2026/?homepagePosition=0.2&referrerPost=3757539",
-      "excerpt": "Quelle che raccontano un po' delle cose successe nel 2026 e quelle più semplicemente belle da guardare",
-      "publishedAt": "2026-12-28T10:18:10Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Senza di te",
-      "url": "https://www.ilpost.it/2026/12/27/morti-2026/?homepagePosition=0.1&referrerPost=3757539",
-      "excerpt": "Quelli che non ci saranno più nel 2027, ma che fino al 2026 si erano fatti notare",
-      "publishedAt": "2026-12-27T10:58:14Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -63,27 +63,27 @@
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/31/notizie-2026/?homepagePosition=0",
+      "url": "https://www.ilpost.it/2027/01/01/euro-25-anni/?homepagePosition=0",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/27/morti-2026/?homepagePosition=0.1&referrerPost=3757539",
+      "url": "https://www.ilpost.it/2027/01/01/divieto-sigarette-regno-unito-2/?bitPosition=1",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/28/foto-2026/?homepagePosition=0.2&referrerPost=3757539",
+      "url": "https://www.ilpost.it/2027/01/01/trump-dazi-auto-canada/?bitPosition=2",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/31/aumento-pedaggio-autostrada/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/12/31/aumento-pedaggio-autostrada/?bitPosition=3",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/31/nuovi-bombardamenti-iran-giornali/?bitPosition=2",
+      "url": "https://www.ilpost.it/2026/12/31/nuovi-bombardamenti-iran-giornali/?bitPosition=4",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/31/bologna-rave-sgombero-ex-caserma-stamoto/?bitPosition=3",
+      "url": "https://www.ilpost.it/2026/12/31/bologna-rave-sgombero-ex-caserma-stamoto/?bitPosition=5",
       "status": 200
     }
   ],
@@ -92,5 +92,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.ilpost.it/",
-  "durationSeconds": 3.56
+  "durationSeconds": 3.54
 }

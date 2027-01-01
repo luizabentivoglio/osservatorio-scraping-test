@@ -4,12 +4,118 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2026-12-31T23:56:16.478607Z",
-  "status": "blocked",
-  "diagnosticCode": "access_restricted",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
+  "collectedAt": "2027-01-01T10:17:28.957614Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://www.ilnotiziario.net/feed/",
+  "items": [
+    {
+      "title": "Gravissimo incidente nella notte sulla Milano-Meda: possibile investimento di pedone",
+      "url": "https://www.ilnotiziario.net/gravissimo-incidente-nella-notte-sulla-milano-meda-possibile-investimento-di-pedone/",
+      "excerpt": "Un gravissimo incidente stradale si è verificato nella notte di Capodanno, intorno alle 4.35 di oggi, venerdì 1° gennaio, lungo...",
+      "publishedAt": "2027-01-01T07:58:17Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Vanzago: brucia il Conad, si indaga sui botti di Capodanno",
+      "url": "https://www.ilnotiziario.net/vanzago-brucia-il-conad-si-indaga-sui-botti-di-capodanno/",
+      "excerpt": "A Vanzago incendio nella notte al supermercato Conad, sospetti sui botti di Capodanno. Potrebbero essere stati i fuochi...",
+      "publishedAt": "2027-01-01T07:51:02Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il pugile di Novate Ituma è Campione Italiano",
+      "url": "https://www.ilnotiziario.net/il-pugile-di-novate-ituma-e-campione-italiano/",
+      "excerpt": "Il pugile di Novate Ituma è Campione Italiano. Fantastico risultato per il pugile novatese Daniel Ituma che ha coronato una...",
+      "publishedAt": "2026-12-31T18:10:58Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Milano, tentato furto in un’auto in sosta: arrestati due uomini",
+      "url": "https://www.ilnotiziario.net/milano-tentato-furto-in-unauto-in-sosta-arrestati-due-uomini/",
+      "excerpt": "Milano, tentato furto in un’auto in sosta: arrestati due uomini Due uomini sono stati arrestati a Milano dopo essere stati...",
+      "publishedAt": "2026-12-31T16:11:19Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Trenord, i dati sulla puntualità nel 2025: cinque linee su 59 raggiungono gli obiettivi",
+      "url": "https://www.ilnotiziario.net/trenord-i-dati-sulla-puntualita-nel-2025-cinque-linee-su-59-raggiungono-gli-obiettivi/",
+      "excerpt": "Trenord, i dati sulla puntualità nel 2025: cinque linee su 59 raggiungono gli obiettivi Nel 2025 soltanto cinque linee...",
+      "publishedAt": "2026-12-31T15:05:18Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Capodanno in Lombardia, Areu rafforza i soccorsi, più mezzi e personale",
+      "url": "https://www.ilnotiziario.net/capodanno-in-lombardia-areu-rafforza-i-soccorsi-piu-mezzi-e-personale/",
+      "excerpt": "Capodanno in Lombardia, Areu rafforza i soccorsi, più mezzi e personale In vista della notte di San Silvestro, in Lombardia si...",
+      "publishedAt": "2026-12-31T14:30:16Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cocaina in auto a Monza: due uomini arrestati, un terzo denunciato",
+      "url": "https://www.ilnotiziario.net/cocaina-in-auto-a-monza-due-uomini-arrestati-un-terzo-denunciato/",
+      "excerpt": "Cocaina in auto a Monza: due uomini arrestati, un terzo denunciato Un controllo stradale si è trasformato in un’operazione...",
+      "publishedAt": "2026-12-31T14:08:13Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Lainate: due sequestri di droga e patenti ritirate",
+      "url": "https://www.ilnotiziario.net/lainate-due-sequestri-di-droga-e-patenti-ritirate/",
+      "excerpt": "Non si fermano i controlli della Polizia Locale di Lainate sul territorio comunale durante le festività di fine anno. Nella...",
+      "publishedAt": "2026-12-31T13:34:28Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rovellasca, dalla Regione 20.000 euro per la Polizia Locale, in arrivo un nuovo mezzo",
+      "url": "https://www.ilnotiziario.net/rovellasca-dalla-regione-20-000-euro-per-la-polizia-locale-in-arrivo-un-nuovo-mezzo/",
+      "excerpt": "Rovellasca, dalla Regione 20.000 euro per la Polizia Locale, in arrivo un nuovo mezzo A Rovellasca arrivano nuove risorse per...",
+      "publishedAt": "2026-12-31T13:01:07Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Monza, aggressione al San Gerardo: arrestato un uomo per maltrattamenti",
+      "url": "https://www.ilnotiziario.net/monza-aggressione-al-san-gerardo-arrestato-un-uomo-per-maltrattamenti/",
+      "excerpt": "Monza, aggressione al San Gerardo: arrestato un uomo per maltrattamenti Un episodio di violenza domestica all’interno...",
+      "publishedAt": "2026-12-31T12:04:09Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Fuochi d’artificio illegali, maxi sequestro da oltre una tonnellata a Milano: cinque arresti",
+      "url": "https://www.ilnotiziario.net/fuochi-dartificio-illegali-maxi-sequestro-da-oltre-una-tonnellata-a-milano-cinque-arresti/",
+      "excerpt": "Fuochi d’artificio illegali, maxi sequestro da oltre una tonnellata a Milano: cinque arresti Oltre 1,4 tonnellate di materiale...",
+      "publishedAt": "2026-12-31T11:04:37Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Como, fuochi d’artificio in un ristorante: sequestrati 110 kg, locale chiuso",
+      "url": "https://www.ilnotiziario.net/como-fuochi-dartificio-in-un-ristorante-sequestrati-110-kg-locale-chiuso/",
+      "excerpt": "Como, fuochi d’artificio in un ristorante: sequestrati 110 kg, locale chiuso Un controllo della Polizia di Stato ha portato al...",
+      "publishedAt": "2026-12-31T10:03:44Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "I libri più venduti del 2026: nella top ten tanti autori italiani. E voi quali avete letto?",
+      "url": "https://www.ilnotiziario.net/i-libri-piu-venduti-del-2026-nella-top-ten-tanti-autori-italiani-e-voi-quali-avete-letto/",
+      "excerpt": "Quali sono i libri più venduti in Italia nel 2026? A svelarlo sono i dati presentati durante Più libri più liberi, la fiera della...",
+      "publishedAt": "2026-12-31T08:20:33Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cesate, tutela dei minori: la spesa del 2026 sfiora i 400mila euro",
+      "url": "https://www.ilnotiziario.net/cesate-tutela-dei-minori-la-spesa-del-2026-sfiora-i-400mila-euro/",
+      "excerpt": "Cesate, tutela dei minori: la spesa del 2026 sfiora i 400mila euro. Continua a crescere la spesa per la tutela dei minori. L’anno...",
+      "publishedAt": "2026-12-31T07:45:18Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "“Rho all’alba”, censite 74 specie di uccelli in città",
+      "url": "https://www.ilnotiziario.net/rho-allalba-censite-74-specie-di-uccelli-in-citta/",
+      "excerpt": "Settantatré più una: sono 74 le specie di uccelli censite nel territorio comunale, di cui ben 60 considerate nidificanti. È...",
+      "publishedAt": "2026-12-31T07:44:26Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
   "attempts": [
     {
       "url": "https://www.ilnotiziario.net/robots.txt",
@@ -17,11 +123,9 @@
     },
     {
       "url": "https://www.ilnotiziario.net/feed/",
-      "status": 403
+      "status": 200
     }
   ],
-  "message": "HTTP 403: accesso limitato dalla fonte",
-  "httpStatus": 403,
-  "failedUrl": "https://www.ilnotiziario.net/feed/",
-  "durationSeconds": 1.17
+  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
+  "durationSeconds": 1.72
 }

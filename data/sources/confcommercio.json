@@ -4,7 +4,7 @@
   "sourceId": "confcommercio",
   "originUrl": "https://www.confcommercio.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T23:55:48.081101Z",
+  "collectedAt": "2027-01-01T10:16:51.613396Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -15,13 +15,6 @@
       "url": "https://www.confcommercio.it/notizie/camera-commercio-molise",
       "excerpt": "Seduta d’insediamento il 21 dicembre scorso a Campobasso. Angiolilli: “un risultato che certifica la credibilità del nostro sistema associativo, al…",
       "publishedAt": "2026-12-22T00:00:00Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Federalberghi: 19 milioni di italiani in viaggio per le feste, giro d’affari da 16,2 miliardi",
-      "url": "https://www.confcommercio.it/notizie/fedrealberghi-tecne",
-      "excerpt": "Federalberghi-Tecnè: 19 milioni in viaggio per le feste 2026, 91% in Italia e 16,2 miliardi di giro d’affari. Pesa il carovita.",
-      "publishedAt": "2026-12-18T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -59,7 +52,7 @@
       "status": 200
     }
   ],
-  "message": "2 notizie recenti con data verificata; copertura parziale.",
+  "message": "1 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.confcommercio.it/approfondimenti/contratto-nazionale-commercio-terziario",
@@ -185,5 +178,5 @@
   "candidateCount": 12,
   "datedCount": 2,
   "listingUrl": "https://www.confcommercio.it/",
-  "durationSeconds": 5.88
+  "durationSeconds": 7.47
 }

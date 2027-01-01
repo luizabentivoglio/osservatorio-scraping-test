@@ -4,15 +4,34 @@
   "sourceId": "demos-partito",
   "originUrl": "https://www.democraziasolidale.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T23:56:02.112378Z",
-  "status": "error",
-  "diagnosticCode": "connection_error",
-  "method": "html",
-  "feedUrl": null,
-  "items": [],
-  "attempts": [],
-  "message": "SSLError",
-  "httpStatus": null,
-  "failedUrl": "https://www.democraziasolidale.it/robots.txt",
-  "durationSeconds": 4.12
+  "collectedAt": "2027-01-01T10:17:13.177349Z",
+  "status": "ok",
+  "diagnosticCode": null,
+  "method": "rss",
+  "feedUrl": "https://www.democraziasolidale.it/feed/",
+  "items": [
+    {
+      "title": "«Fuorisede sì, ma non invisibili»: Demos davanti alla Rai per chiedere la proroga",
+      "url": "https://www.democraziasolidale.it/fuorisede-non-invisibili-demos-rai-proroga/",
+      "excerpt": "Il 30 dicembre Demos era in via Teulada, a Roma: più informazione sul voto fuorisede e più tempo per iscriversi. Per chi studia o lavora già fuori regione il termine è il 31 dicembre 2026. L'articolo «Fuorisede sì, ma non invisibili»: Demos davanti alla Rai per chiedere la proroga proviene da Democrazia Solidale - DEMO",
+      "publishedAt": "2026-12-31T09:14:19Z",
+      "dateEvidence": "feed:published"
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://www.democraziasolidale.it/robots.txt",
+      "status": 200
+    },
+    {
+      "url": "https://www.democraziasolidale.it/",
+      "status": 200
+    },
+    {
+      "url": "https://www.democraziasolidale.it/feed/",
+      "status": 200
+    }
+  ],
+  "message": "Feed dichiarato dalla fonte; date di pubblicazione verificate.",
+  "durationSeconds": 2.31
 }

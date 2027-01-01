@@ -4,7 +4,7 @@
   "sourceId": "msf",
   "originUrl": "https://www.medicisenzafrontiere.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T23:56:23.446145Z",
+  "collectedAt": "2027-01-01T10:17:39.795785Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -36,13 +36,6 @@
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/news-e-storie-news-biscotti-senza-frontiere-come-e-andata/",
       "excerpt": "Oltre 200 piazze e circa 2.300 volontari e volontarie: grazie a chi ha sostenuto Biscotti Senza Frontiere 2026. Le biscottiere sono ancora online.",
       "publishedAt": "2026-12-18T15:40:15Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Haiti/Carrefour intrappolata dalle violenze: MSF costretta a sospendere le attività",
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/haiti-carrefour-msf-popolazione-intrappolata-da-violenze-costretti-sospendere-temporaneamente-attivita-evacuare-personale/",
-      "excerpt": "Ad Haiti, migliaia di persone sono intrappolate a Carrefour a causa dell’intensificarsi delle violenze e delle strade bloccate. Le persone fanno fatica ad accedere a cibo, acqua potabile e assistenza sanitaria, mentre malati e feriti non possono accedere alle cure. Attività sospese a Carrefour Siamo stati costretti a s",
-      "publishedAt": "2026-12-18T09:23:01Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -80,10 +73,10 @@
       "status": 200
     }
   ],
-  "message": "5 notizie recenti con data verificata; copertura parziale.",
+  "message": "4 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.medicisenzafrontiere.it/",
-  "durationSeconds": 3.66
+  "durationSeconds": 3.61
 }

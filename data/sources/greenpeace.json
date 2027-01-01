@@ -4,20 +4,12 @@
   "sourceId": "greenpeace",
   "originUrl": "https://www.greenpeace.org/italy/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T23:56:11.655179Z",
+  "collectedAt": "2027-01-01T10:17:20.884696Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
-  "items": [
-    {
-      "title": "Nel 2026 abbiamo fatto sentire la nostra voce",
-      "url": "https://www.greenpeace.org/italy/storia/32520/nel-2026-abbiamo-fatto-sentire-la-nostra-voce/",
-      "excerpt": "Un anno di lotte, mobilitazioni e vittorie importanti.",
-      "publishedAt": "2026-12-18T08:54:21Z",
-      "dateEvidence": "jsonld:datePublished"
-    }
-  ],
+  "items": [],
   "attempts": [
     {
       "url": "https://www.greenpeace.org/robots.txt",
@@ -60,7 +52,7 @@
       "status": 200
     }
   ],
-  "message": "1 notizie recenti con data verificata; copertura parziale.",
+  "message": "0 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [
     {
       "url": "https://www.greenpeace.org/italy/cosa-puoi-fare-tu/firma-le-petizioni/",
@@ -72,5 +64,5 @@
   "candidateCount": 12,
   "datedCount": 5,
   "listingUrl": "https://www.greenpeace.org/italy/",
-  "durationSeconds": 4.6
+  "durationSeconds": 4.64
 }

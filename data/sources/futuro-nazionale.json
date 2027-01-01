@@ -4,7 +4,7 @@
   "sourceId": "futuro-nazionale",
   "originUrl": "https://futuronazionale.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2026-12-31T23:56:10.351430Z",
+  "collectedAt": "2027-01-01T10:17:19.863918Z",
   "status": "error",
   "diagnosticCode": "http_error",
   "method": "html",
@@ -19,5 +19,5 @@
   "message": "HTTP 503",
   "httpStatus": 503,
   "failedUrl": "https://futuronazionale.it/robots.txt",
-  "durationSeconds": 0.8
+  "durationSeconds": 0.87
 }

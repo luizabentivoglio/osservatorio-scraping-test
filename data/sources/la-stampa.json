@@ -4,24 +4,80 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2026-12-31T23:56:20.133620Z",
+  "collectedAt": "2027-01-01T10:17:34.742864Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
     {
+      "title": "Mattarella, le parole più ricorrenti del discorso di fine anno",
+      "url": "https://www.lastampa.it/politica/2027/01/01/news/mattarella_le_parole_piu_ricorrenti_del_discorso_di_fine_anno-15840322/",
+      "excerpt": "L’analisi del messaggio del presidente della Repubblica: «Umanità» ricorre più di «pace» e «libertà». Sommando «giovani» e «ragazzi», le nuove generazioni sarebbero in testa alla classifica. E tra i verbi spicca «vivere»",
+      "publishedAt": "2027-01-01T08:34:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Crans-Montana un anno dopo: veglia dei familiari e campane a lutto all’ora della tragedia",
+      "url": "https://www.lastampa.it/cronaca/2027/01/01/news/crans-montana_un_anno_dopo_veglia_dei_familiari_e_campane_a_lutto_all_ora_della_tragedia-15840306/",
+      "excerpt": "L’ambasciatore italiano: «Spero in una sentenza entro il 2028». Davanti al memoriale delle 41 vittime il raccoglimento di parenti e amici dei ragazzi che hanno perso la vita nell’incendio dello scorso Capodanno",
+      "publishedAt": "2027-01-01T07:57:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "A L’Avana parla Raul Castro: “Cuba supererà ogni ostacolo”. Trump: i Castro se ne andranno",
+      "url": "https://www.lastampa.it/esteri/2027/01/01/news/raul_castro_rompe_il_silenzio_cuba_superera_ogni_ostacolo-15840289/",
+      "excerpt": "Messaggio al suo popolo per il nuovo anno, ma senza riferimenti diretti all'attacco Usa",
+      "publishedAt": "2027-01-01T07:05:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Torino, il Colle della Maddalena in fiamme: il Capodanno 2027 rischia di finire in disastro",
+      "url": "https://www.lastampa.it/torino/2027/01/01/video/il_colle_della_maddalena_in_fiamme_il_capodanno_2027_rischia_di_finire_in_disastro-15840277/",
+      "excerpt": "Al Colle della Maddalena la festa per il Capodanno 2027 ha rischiato di trasformarsi in disastro per l'incoscienza di chi ha acceso i fuochi troppo vicino a piante e rami ormai secchi. A mezzanotte è divampato un incendio che ha richiesto l'intervento dei vigili del fuoco. Il rogo ha rischiato di propagarsi e devastare",
+      "publishedAt": "2027-01-01T06:36:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Botti di Capodanno: 56 feriti in Campania. Una 18enne ustionata, 12enne colpita da un proiettile",
+      "url": "https://www.lastampa.it/cronaca/2027/01/01/news/botti_di_capodanno_bimba_di_12_anni_ferita_da_un_proiettile_a_napoli-15840264/",
+      "excerpt": "Ci sono anche tre ricoverati per le ferite a Palermo e due persone medicate a Matera",
+      "publishedAt": "2027-01-01T05:47:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Capodanno nel mondo, le immagini della mezzanotte: il primo Paese a brindare? Un atollo nel Pacifico",
+      "url": "https://www.lastampa.it/cronaca/2027/01/01/news/capodanno_nel_mondo_le_immagini_della_mezzanotte_il_primo_paese_a_brindare_un_atollo_nel_pacifico-15840253/",
+      "excerpt": "Il nuovo anno è arrivato in primis a Kiribati. Subito dopo, nelle Isole Chatham, in Nuova Zelanda e poi Tonga e Figi",
+      "publishedAt": "2027-01-01T05:22:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Zelensky: anche ferita l’Ucraina è una leonessa e ce la farà. La Russia gallina che si finge aquila",
+      "url": "https://www.lastampa.it/esteri/2027/01/01/diretta/zelensky_anche_ferita_l_ucraina_e_una_leonessa_e_ce_la_fara_la_russia_gallina_che_si_finge_aquila-15840249/",
+      "excerpt": "Bombe e droni, i russi violano la tregua: a Kiev, 6 morti e 15 feriti",
+      "publishedAt": "2027-01-01T05:16:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Scrittore in manette, il suo romanzo ha ispirato un delitto?",
+      "url": "https://www.lastampa.it/cultura/2027/01/01/news/scrittore_in_manette_il_suo_romanzo_ha_ispirato_un_delitto-15839644/",
+      "excerpt": "Dal Messico, una storia incredibile: un assassino dichiara di essersi rifatto al libro di un prolifico autore, che fra proteste e incredulità generale viene arrestato per induzione all’omicidio e poi scagionato. Non mancano i precedenti, da Salinger a Stephen King",
+      "publishedAt": "2027-01-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Temperature record, ghiacci ai minimi e incendi: così l’Artico cambia gli equilibri del pianeta",
+      "url": "https://www.lastampa.it/rubriche/il-respiro-delle-alpi/2027/01/01/news/artico_riscaldamento_globale_2026_ghiacci_scioglimento_arctic_report_card_cambiamento_climatico-15840181/",
+      "excerpt": "L’Artico si riscalda a una velocità che non ha precedenti e le conseguenze ormai investono l’intero pianeta, lo rivela l’Arctic Report Card 2026, pubblicato l’8 dicembre dall’American Geophysical Union",
+      "publishedAt": "2027-01-01T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
       "title": "MasterChef 16, di crosta ne crocchia una sola. E meno male che arriva Chef Tam",
       "url": "https://www.lastampa.it/spettacoli/2026/12/31/news/masterchef_16_di_crosta_ne_crocchia_una_sola_e_meno_male_che_arriva_chef_tam-15840142/",
       "excerpt": "Christian e Filippo salutano la competizione dopo errori e scelte decisive; nel finale, la presenza thailandese cambia il tono della serata",
       "publishedAt": "2026-12-31T21:50:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Guerriglia urbana a Bologna: 27 agenti feriti negli scontri per lo sgombero dal rave abusivo",
-      "url": "https://www.lastampa.it/cronaca/2026/12/31/news/guerriglia_urbana_a_bologna_27_agenti_feriti_negli_scontri_per_lo_sgombero_dal_rave_abusivo-15840240/",
-      "excerpt": "Scontri con bombe carte e la contrapposizione della Polizia con gli idranti per liberare la ex caserma Stamoto: 200 identificati",
-      "publishedAt": "2026-12-31T19:42:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -53,20 +109,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Geopolitica sì, ma dopo le 18 buche: diario della passione per il golf di Donald Trump",
-      "url": "https://www.lastampa.it/esteri/2026/12/31/news/geopolitica_si_ma_dopo_le_18_buche_diario_della_passione_per_il_golf_di_donald_trump-15840191/",
-      "excerpt": "Attacchi contro Cuba, minacce all'Iran, chiamate con Putin: ma per il presidente Usa lo swing non si tocca. Dal 2025 a oggi ha trascorso sul green più di un giorno su cinque",
-      "publishedAt": "2026-12-31T17:04:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Avvocato Usa fa causa a Bocelli per il furto di Rolex e gioielli mentre alloggiava nella sua villa",
-      "url": "https://www.lastampa.it/cronaca/2026/12/31/news/avvocato_usa_fa_causa_a_bocelli_per_il_furto_di_rolex_e_gioielli_mentre_alloggiava_nella_sua_villa-15840187/",
-      "excerpt": "L’uomo si trovava in una delle residenze del tenore affittata nel luglio scorso per 70mila euro. Mentre era a cena fuori con la famiglia, vennero sottratti anche soldi, un anello con diamante e accessori Chanel",
-      "publishedAt": "2026-12-31T16:47:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Il Papa al Te Deum: “Investire sull’educazione per arrivare alla pace”",
       "url": "https://www.lastampa.it/cronaca/2026/12/31/news/papa_te_deum_messaggio_pace_educazione-15840154/",
       "excerpt": "Ai Vespri della Madre di Dio nella basilica di San Pietro l’omelia di ringraziamento di Leone XIV per l’anno trascorso",
@@ -88,45 +130,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Dopo Cuba, Trump torna a puntare l’Iran: il vertice segreto e il rischio di una nuova offensiva",
-      "url": "https://www.lastampa.it/esteri/2026/12/31/news/trump_nuovo_attacco_iran_guerra_raid_mar_a_lago_usa_teheran_israele-15840144/",
-      "excerpt": "Una decisione non è stata ancora presa: nell'amministrazione restano divisioni sull'efficacia di una nuova campagna militare e sui rischi di ritorsioni, soprattutto per il mercato energetico e i prezzi dei carburanti.",
-      "publishedAt": "2026-12-31T13:28:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La “nuova lunga marcia” di Xi tra IA, esercito, Trump e Putin",
-      "url": "https://www.lastampa.it/esteri/2026/12/31/news/la_nuova_lunga_marcia_di_xi_tra_ia_esercito_trump_e_putin-15840137/",
-      "excerpt": "Nel discorso di fine anno, il presidente cinese esalta l'avanzamento tecnologico della Cina e chiede la modernizzazione delle forze armate. Più morbido del solito su Taiwan, esalta il dialogo «storico» con Usa e Russia: «Porta stabilità globale»",
-      "publishedAt": "2026-12-31T13:09:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Firenze, donna trans trovata morta sotto un camion: si indaga per omicidio",
-      "url": "https://www.lastampa.it/cronaca/2026/12/31/news/ffirenze_persona_transgender_trovata_morta_viale_guidoni_ipotesi_omicidio_strangolamento-15840134/",
-      "excerpt": "La donna sarebbe stata presa a botte e strozzata a mani nude. Il cadavere è stato portato all'Istituto di medicina legale di Careggi",
-      "publishedAt": "2026-12-31T12:59:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Crans-Montana, Meloni a un anno dalla strage: “L’Italia è con voi, non siete soli”",
-      "url": "https://www.lastampa.it/cronaca/2026/12/31/news/crans-montana-strage-anniversario-meloni-vittime-famiglie-verita-giustizia-15840129/",
-      "excerpt": "La premier ricorda i sei ragazzi italiani morti nel rogo di Capodanno e rinnova l’impegno del governo per la verità e la giustizia. Il pensiero ai sopravvissuti: «Portano ancora le ferite, visibili e invisibili, di quella tragica notte»",
-      "publishedAt": "2026-12-31T12:40:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Museo del Cinema di Torino, nuovo record: 760mila ingressi anche nel 2026. Boom di visitatori per i dinosauri",
       "url": "https://www.lastampa.it/torino/2026/12/31/news/museo_nazionale_cinema_torino_visitatori_2026_mole_antonelliana_mostra_dinosauri_trex-15840124/",
       "excerpt": "Si conferma una delle attrazioni più visitate in Piemonte. Tra le iniziative clou, grande successo per la mostra «T. rex vs. T. rex. Da fossili a icone del cinema» inaugurata a dicembre",
       "publishedAt": "2026-12-31T12:30:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Trump chiude il mercato americano alle auto cinesi fino al 2042: è scontro con Pechino",
-      "url": "https://www.lastampa.it/economia/2026/12/31/news/trump_legge_divieto_auto_cinesi_stati_uniti_2042_pechino_guerra_commerciale-15840115/",
-      "excerpt": "Frontiere chiuse quindi alle quattro ruote «made in China» per almeno 15 anni",
-      "publishedAt": "2026-12-31T11:20:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -207,13 +214,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Cnn, la Cia smentisce Trump: “I droni di Cuba non sono in grado di colpire gli Usa”",
-      "url": "https://www.lastampa.it/esteri/2026/12/31/news/rapporto_cia_droni_cuba_non_colpiscono_usa_trump_cnn-15839978/",
-      "excerpt": "Secondo l’agenzia di intelligence, Cuba sta cercando di potenziare la propria capacità di produzione di droni dall'operazione Usa in Venezuela",
-      "publishedAt": "2026-12-31T07:08:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Morta a 47 anni Francesca Giubergia, una vita tra la finanza e l’impegno per i bambini di Paideia",
       "url": "https://www.lastampa.it/torino/2026/12/31/news/morta_francesca_giubergia_ersel_paideia-15839933/",
       "excerpt": "Scomparsa a Torino dopo una breve malattia, era la quarta generazione di Ersel. Prima donna manager del gruppo di famiglia, lascia il marito Stanislao e tre figli",
@@ -256,13 +256,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Kalina Muhova: “Disegno un’infanzia assurda, ho iniziato scarabocchiando il muro di nascosto”",
-      "url": "https://www.lastampa.it/plus/rubriche/il-sogno-in-un-fumetto/2026/12/31/news/kalina_muhova_disegno_un_infanzia_assurda_ho_iniziato_scarabocchiando_il_muro_di_nascosto-15839432/",
-      "excerpt": "L’autrice bulgara impiantata in Italia: «Non sapevo cosa fosse il fumetto, nella Bulgaria post-comunista non c’era. E ho iniziato con le W.I.T.C.H.»",
-      "publishedAt": "2026-12-31T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Per La Stampa è Kimi Antonelli lo sportivo dell’anno: “Grazie, significa molto per me”",
       "url": "https://www.lastampa.it/sport/2026/12/31/news/kimi_antonelli_sportivo_dell_anno_la_stampa-15839742/",
       "excerpt": "Il re più giovane della Formula 1: “Un anno speciale, ma è solo l’inizio”. Campione 73 anni dopo Ascari",
@@ -289,6 +282,13 @@
       "excerpt": "Presentato il report commissionato dal Comune: un’indagine sulla fascia 18-35. Nel capoluogo sono il 12,6 per cento i ragazzi che non lavorano e non studiano, picco tra i 24 e i 29 anni",
       "publishedAt": "2026-12-31T03:00:00Z",
       "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Primarie, l’ingorgo dei centristi e il dilemma del doppio turno",
+      "url": "https://www.lastampa.it/politica/2026/12/30/news/primarie_l_ingorgo_dei_centristi_e_il_dilemma_del_doppio_turno-15839847/",
+      "excerpt": "Con la lista di candidati che si allunga, sale il rischio scontro tra Pd e M5S sulle regole",
+      "publishedAt": "2026-12-30T20:33:00Z",
+      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.72
+  "durationSeconds": 1.03
 }
