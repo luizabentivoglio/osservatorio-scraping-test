@@ -4,151 +4,17 @@
   "sourceId": "cnr",
   "originUrl": "https://www.cnr.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2027-01-01T10:16:57.095174Z",
-  "status": "no_feed",
-  "diagnosticCode": "parsing_error",
-  "method": "crawl4ai",
+  "collectedAt": "2027-01-01T18:34:52.541703Z",
+  "status": "error",
+  "diagnosticCode": "connection_error",
+  "method": "html",
   "feedUrl": null,
   "items": [],
-  "attempts": [
-    {
-      "url": "https://www.cnr.it/robots.txt",
-      "status": 200
-    },
-    {
-      "url": "https://www.cnr.it/it/news",
-      "status": 200
-    },
-    {
-      "url": "https://www.cnr.it/it/rss",
-      "status": 200
-    },
-    {
-      "url": "https://www.cnr.it/it/news/14942/anna-pelagotti-nominata-nel-gruppo-di-lavoro-permanente-del-ministero-dell-universita-e-della-ricerca",
-      "status": 200
-    },
-    {
-      "url": "https://www.cnr.it/it/news/14935/scomparsa-di-luigi-donato-il-ricordo-della-direttrice-di-cnr-in-michela-fagiolini",
-      "status": 200
-    },
-    {
-      "url": "https://www.cnr.it/it/news/14929/batterie-agli-ioni-di-litio-il-machine-learning-aiuta-a-capire-il-degrado-degli-anodi-al-silicio",
-      "status": 200
-    },
-    {
-      "url": "https://www.cnr.it/it/news/14928/scuola-e-ricerca-il-public-engagement-per-la-cultura-scientifica-del-futuro-al-via-la-seconda-edizione",
-      "status": 200
-    },
-    {
-      "url": "https://www.cnr.it/it/news/14932/primi-abitanti-della-sicilia-unipa-guida-il-progetto-prin-2026-first-sicily",
-      "status": 200
-    },
-    {
-      "url": "https://www.cnr.it/it/news/14934/cnr-ismar-sviluppa-e-testa-nuovi-metodi-per-la-mappatura-e-la-raccolta-dei-rifiuti-marini-dai-fondali",
-      "status": 200
-    },
-    {
-      "url": "https://www.cnr.it/it/news/14942/anna-pelagotti-nominata-nel-gruppo-di-lavoro-permanente-del-ministero-dell-universita-e-della-ricerca",
-      "status": 200
-    }
-  ],
-  "message": "Pagina accessibile, ma nessuna notizia con data di pubblicazione verificabile.",
-  "candidateSamples": [
-    {
-      "url": "https://www.cnr.it/it/news/14942/anna-pelagotti-nominata-nel-gruppo-di-lavoro-permanente-del-ministero-dell-universita-e-della-ricerca",
-      "title": "Anna Pelagotti nominata nel Gruppo di lavoro permanente del Ministero dell'Università e della Ricerca",
-      "h1": "Anna Pelagotti nominata nel Gruppo di lavoro permanente del Ministero dell'Università e della Ricerca",
-      "dates": [
-        {
-          "tag": "p",
-          "class": [
-            "data"
-          ],
-          "text": "29/12/2026",
-          "datetime": null
-        }
-      ]
-    },
-    {
-      "url": "https://www.cnr.it/it/news/14935/scomparsa-di-luigi-donato-il-ricordo-della-direttrice-di-cnr-in-michela-fagiolini",
-      "title": "Scomparsa di Luigi Donato: il ricordo della direttrice di CNR-IN Michela Fagiolini",
-      "h1": "Scomparsa di Luigi Donato: il ricordo della direttrice di CNR-IN Michela Fagiolini",
-      "dates": [
-        {
-          "tag": "p",
-          "class": [
-            "data"
-          ],
-          "text": "22/12/2026",
-          "datetime": null
-        }
-      ]
-    },
-    {
-      "url": "https://www.cnr.it/it/news/14929/batterie-agli-ioni-di-litio-il-machine-learning-aiuta-a-capire-il-degrado-degli-anodi-al-silicio",
-      "title": "Batterie agli ioni di litio, il machine learning aiuta a capire il degrado degli anodi al silicio",
-      "h1": "Batterie agli ioni di litio, il machine learning aiuta a capire il degrado degli anodi al silicio",
-      "dates": [
-        {
-          "tag": "p",
-          "class": [
-            "data"
-          ],
-          "text": "21/12/2026",
-          "datetime": null
-        }
-      ]
-    },
-    {
-      "url": "https://www.cnr.it/it/news/14928/scuola-e-ricerca-il-public-engagement-per-la-cultura-scientifica-del-futuro-al-via-la-seconda-edizione",
-      "title": "Scuola e Ricerca: il public engagement per la cultura scientifica del futuro. Al via la seconda edizione",
-      "h1": "Scuola e Ricerca: il public engagement per la cultura scientifica del futuro. Al via la seconda edizione",
-      "dates": [
-        {
-          "tag": "p",
-          "class": [
-            "data"
-          ],
-          "text": "21/12/2026",
-          "datetime": null
-        }
-      ]
-    },
-    {
-      "url": "https://www.cnr.it/it/news/14932/primi-abitanti-della-sicilia-unipa-guida-il-progetto-prin-2026-first-sicily",
-      "title": "Primi abitanti della Sicilia, UniPa guida il progetto PRIN 2026 FIRST-SICILY",
-      "h1": "Primi abitanti della Sicilia, UniPa guida il progetto PRIN 2026 FIRST-SICILY",
-      "dates": [
-        {
-          "tag": "p",
-          "class": [
-            "data"
-          ],
-          "text": "21/12/2026",
-          "datetime": null
-        }
-      ]
-    },
-    {
-      "url": "https://www.cnr.it/it/news/14934/cnr-ismar-sviluppa-e-testa-nuovi-metodi-per-la-mappatura-e-la-raccolta-dei-rifiuti-marini-dai-fondali",
-      "title": "CNR - ISMAR sviluppa e testa nuovi metodi per la mappatura e la raccolta dei rifiuti marini dai fondali",
-      "h1": "CNR - ISMAR sviluppa e testa nuovi metodi per la mappatura e la raccolta dei rifiuti marini dai fondali",
-      "dates": [
-        {
-          "tag": "p",
-          "class": [
-            "data"
-          ],
-          "text": "21/12/2026",
-          "datetime": null
-        }
-      ]
-    }
-  ],
-  "candidateCount": 12,
-  "datedCount": 0,
-  "listingUrl": "https://www.cnr.it/it/news",
-  "durationSeconds": 80.69,
+  "attempts": [],
+  "message": "SSLError",
+  "httpStatus": null,
+  "failedUrl": "https://www.cnr.it/robots.txt",
+  "durationSeconds": 0.92,
   "attemptErrors": [
     {
       "url": "https://www.cnr.it/it/news/rss",

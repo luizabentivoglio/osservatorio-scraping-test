@@ -4,7 +4,7 @@
   "sourceId": "msf",
   "originUrl": "https://www.medicisenzafrontiere.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2027-01-01T10:17:39.795785Z",
+  "collectedAt": "2027-01-01T18:35:20.557765Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
@@ -29,13 +29,6 @@
       "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/rdc-sud-kivu-continui-attacchi-ospedali-strutture-sanitarie-msf-rischio-accesso-cure-migliaia-persone/",
       "excerpt": "Nel Sud Kivu, nella parte orientale della Repubblica Democratica del Congo, l’intensificarsi dei combattimenti tra le Forze Armate della RDC, i Wazalendo e il Fronte per la Ricostruzione della Nazione, insieme ai ripetuti attacchi alle strutture sanitarie, sta costringendo pazienti e operatori sanitari a fuggire, limit",
       "publishedAt": "2026-12-28T14:19:02Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Biscotti Senza Frontiere 2026: grazie a chi ha riempito le piazze",
-      "url": "https://www.medicisenzafrontiere.it/news-e-storie/news/news-e-storie-news-biscotti-senza-frontiere-come-e-andata/",
-      "excerpt": "Oltre 200 piazze e circa 2.300 volontari e volontarie: grazie a chi ha sostenuto Biscotti Senza Frontiere 2026. Le biscottiere sono ancora online.",
-      "publishedAt": "2026-12-18T15:40:15Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -73,10 +66,10 @@
       "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "message": "3 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.medicisenzafrontiere.it/",
-  "durationSeconds": 3.61
+  "durationSeconds": 3.79
 }

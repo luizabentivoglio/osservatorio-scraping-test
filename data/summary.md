@@ -9,7 +9,7 @@
 | breaking-italy | ok | trafilatura | 1 | — |
 | camera | ok | trafilatura | 6 | — |
 | cisl | blocked | html | 0 | robots_disallowed |
-| cnr | no_feed | crawl4ai | 0 | parsing_error |
+| cnr | error | html | 0 | connection_error |
 | coldiretti | ok | trafilatura | 2 | — |
 | commissione-europea | blocked | html | 0 | rate_limited |
 | comune-bollate | ok | trafilatura | 3 | — |
@@ -47,8 +47,8 @@
 | legambiente | ok | trafilatura | 0 | — |
 | libera | ok | html | 3 | — |
 | mef | ok | trafilatura | 4 | — |
-| msf | ok | trafilatura | 4 | — |
-| osservatorio-cpi | ok | trafilatura | 4 | — |
+| msf | ok | trafilatura | 3 | — |
+| osservatorio-cpi | ok | trafilatura | 3 | — |
 | oxfam | ok | trafilatura | 1 | — |
 | pagella-politica | ok | trafilatura | 6 | — |
 | palazzo-chigi | ok | rss | 10 | — |
@@ -67,7 +67,7 @@
 | senato | no_feed | crawl4ai | 0 | parsing_error |
 | sud-chiama-nord | blocked | html | 0 | access_restricted |
 | svp | ok | trafilatura | 0 | — |
-| tgr-lombardia | ok | crawl4ai | 0 | — |
+| tgr-lombardia | no_feed | crawl4ai | 0 | parsing_error |
 | wwf | ok | trafilatura | 6 | — |
 
 Le date sono verificate nei feed o nei metadati di pubblicazione dei singoli articoli. Nessun dato personale dell’archivio è letto o pubblicato.
