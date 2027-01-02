@@ -4,12 +4,19 @@
   "sourceId": "mef",
   "originUrl": "https://www.mef.gov.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2027-01-01T18:35:21.038566Z",
+  "collectedAt": "2027-01-02T00:15:02.257840Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Torna la Carta Acquisti: contributo per bollette, spese alimentari e sanitarie",
+      "url": "https://www.mef.gov.it/inevidenza/Torna-la-Carta-Acquisti-contributo-per-bollette-spese-alimentari-e-sanitarie/",
+      "excerpt": "Online i nuovi moduli per richiedere l’accredito di 80 euro a sostegno di cittadini di età pari o superiore a 65 anni e genitori di bambini sotto 3 anni",
+      "publishedAt": "2027-01-02T00:07:00Z",
+      "dateEvidence": "meta:datepublished"
+    },
     {
       "title": "Carta Acquisti",
       "url": "https://www.mef.gov.it/focus/Carta-Acquisti/",
@@ -53,15 +60,15 @@
       "status": 200
     },
     {
+      "url": "https://www.mef.gov.it/inevidenza/Torna-la-Carta-Acquisti-contributo-per-bollette-spese-alimentari-e-sanitarie/",
+      "status": 200
+    },
+    {
       "url": "https://www.mef.gov.it/inevidenza/Auguri-di-Natale-del-ministro-Giorgetti-ai-contingenti-Gdf-di-Libia-Albania-Montenegro-Tunisia/",
       "status": 200
     },
     {
       "url": "https://www.mef.gov.it/inevidenza/Euro-digitale-Giorgetti-bene-intesa-passata-nostra-linea-su-zero-commissioni-fino-a-10-euro/",
-      "status": 200
-    },
-    {
-      "url": "https://www.mef.gov.it/inevidenza/Giorgetti-nominato-Cadetto-ad-honorem-dellAccademia-GdF/",
       "status": 200
     },
     {
@@ -77,10 +84,10 @@
       "status": 200
     }
   ],
-  "message": "4 notizie recenti con data verificata; copertura parziale.",
+  "message": "5 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 11,
   "datedCount": 6,
   "listingUrl": "https://www.mef.gov.it/",
-  "durationSeconds": 4.7
+  "durationSeconds": 4.88
 }

@@ -4,12 +4,19 @@
   "sourceId": "partito-liberaldemocratico",
   "originUrl": "https://partitoliberaldemocratico.com/",
   "configuredFeedUrl": null,
-  "collectedAt": "2027-01-01T18:35:28.853246Z",
+  "collectedAt": "2027-01-02T00:15:08.809057Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "La pace non è vassallaggio. La libertà non si riceve in dono. Nelle parole del P",
+      "url": "https://partitoliberaldemocratico.com/la-pace-non-e-vassallaggio-la-liberta-non-si-riceve-in-dono-nelle-parole-del-p/",
+      "excerpt": "La pace non è vassallaggio. La libertà non si riceve in dono. Nelle parole del P Partito Liberaldemocratico",
+      "publishedAt": "2026-12-31T20:45:43Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Se tanto ci dà tanto, abbiamo in Italia uno schieramento politico – favorito all",
       "url": "https://partitoliberaldemocratico.com/se-tanto-ci-da-tanto-abbiamo-in-italia-uno-schieramento-politico-favorito-all/",
@@ -30,13 +37,6 @@
       "excerpt": "La libertà non è una questione di schieramento. Si può essere radicalmente contr Partito Liberaldemocratico",
       "publishedAt": "2026-12-29T11:24:45Z",
       "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "La libertà non è una questione di schieramento. Si può essere radicalmente contr",
-      "url": "https://partitoliberaldemocratico.com/la-liberta-non-e-una-questione-di-schieramento-si-puo-essere-radicalmente-contr/",
-      "excerpt": "La libertà non è una questione di schieramento. Si può essere radicalmente contr Partito Liberaldemocratico",
-      "publishedAt": "2026-12-29T09:52:01Z",
-      "dateEvidence": "jsonld:datePublished"
     }
   ],
   "attempts": [
@@ -49,6 +49,10 @@
       "status": 200
     },
     {
+      "url": "https://partitoliberaldemocratico.com/la-pace-non-e-vassallaggio-la-liberta-non-si-riceve-in-dono-nelle-parole-del-p/",
+      "status": 200
+    },
+    {
       "url": "https://partitoliberaldemocratico.com/se-tanto-ci-da-tanto-abbiamo-in-italia-uno-schieramento-politico-favorito-all/",
       "status": 200
     },
@@ -58,10 +62,6 @@
     },
     {
       "url": "https://partitoliberaldemocratico.com/la-liberta-non-e-una-questione-di-schieramento-si-puo-essere-radicalmente-contr-2/",
-      "status": 200
-    },
-    {
-      "url": "https://partitoliberaldemocratico.com/la-liberta-non-e-una-questione-di-schieramento-si-puo-essere-radicalmente-contr/",
       "status": 200
     },
     {
@@ -91,5 +91,5 @@
   "candidateCount": 9,
   "datedCount": 4,
   "listingUrl": "https://partitoliberaldemocratico.com/",
-  "durationSeconds": 4.6
+  "durationSeconds": 4.49
 }

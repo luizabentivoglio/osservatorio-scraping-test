@@ -4,52 +4,45 @@
   "sourceId": "il-post",
   "originUrl": "https://www.ilpost.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2027-01-01T18:35:15.010463Z",
+  "collectedAt": "2027-01-02T00:14:55.310654Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "C’è qualche informazione in più sui droni di Cuba",
-      "url": "https://www.ilpost.it/2027/01/01/report-intelligence-stati-uniti-droni-cuba/?homepagePosition=0",
-      "excerpt": "Il regime ha ammesso che il sito bombardato ne produceva, ma per l’intelligence statunitense non erano una minaccia immediata",
-      "publishedAt": "2027-01-01T16:53:46Z",
+      "title": "Stati Uniti e Israele hanno ricominciato a bombardare l’Iran",
+      "url": "https://www.ilpost.it/2027/01/01/esplosioni-citta-iran/?homepagePosition=0",
+      "excerpt": "Ci sono state esplosioni in diverse città, dopo giorni di minacce da parte di Donald Trump",
+      "publishedAt": "2027-01-01T21:47:43Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
-      "title": "Ucraina e Russia si sono accusate di aver violato la tregua di Capodanno in migliaia di occasioni",
-      "url": "https://www.ilpost.it/2027/01/01/ucraina-russia-violazioni-tregua-capodanno/?bitPosition=1",
-      "excerpt": "Ucraina e Russia si sono accusate di aver violato la tregua di Capodanno in migliaia di occasioni Russia e Ucraina si sono accusate a vicenda di aver violato la tregua di Capodanno in migliaia di occasioni, in entrambi i casi principalmente con attacchi di droni e bombardamenti. L’Ucraina ha detto che la Russia ha ucci",
-      "publishedAt": "2027-01-01T14:26:31Z",
+      "title": "In Colombia un attacco aereo contro un gruppo paramilitare ha ucciso almeno 29 persone",
+      "url": "https://www.ilpost.it/2027/01/01/in-colombia-un-attacco-aereo-contro-un-gruppo-paramilitare-ha-ucciso-almeno-29-persone/?bitPosition=1",
+      "excerpt": "In Colombia un attacco aereo contro un gruppo paramilitare ha ucciso almeno 29 persone Il presidente colombiano Abelardo de la Espriella ha detto che un attacco aereo contro il gruppo paramilitare Autodefensas Conquistadoras de la Sierra Nevada (ACSN) ha ucciso almeno 29 persone, specificando che è un bilancio provviso",
+      "publishedAt": "2027-01-01T21:01:49Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "In Francia 550mila case sono senza elettricità a causa di una tempesta di pioggia e neve",
+      "url": "https://www.ilpost.it/2027/01/01/tempesta-francia-case-senza-corrente-2/?bitPosition=2",
+      "excerpt": "In Francia 550mila case sono senza elettricità a causa di una tempesta di pioggia e neve In Francia più di 550mila case sono rimaste senza corrente elettrica, a causa della tempesta Éric che ha portato soprattutto sull’ovest del paese neve, pioggia e vento molto forte, che ha superato i 100 chilometri orari. Il servizi",
+      "publishedAt": "2027-01-01T18:35:13Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Il Regno Unito ha ritirato il personale diplomatico dall’Iran per il timore di una ripresa degli attacchi statunitensi",
+      "url": "https://www.ilpost.it/2027/01/01/regno-unito-ritira-diplomatici-iran-timore-attacchi/?bitPosition=3",
+      "excerpt": "Il Regno Unito ha ritirato il personale diplomatico dall’Iran per il timore di una ripresa degli attacchi statunitensi Il ministero degli Esteri britannico ha ritirato temporaneamente il personale diplomatico dall’Iran, dicendo che l’ambasciata resterà operativa da remoto, e citando genericamente la situazione di sicur",
+      "publishedAt": "2027-01-01T18:03:35Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "Trump vuole punire le persone che sostengono Cuba con una legge anticomunista degli anni Cinquanta",
-      "url": "https://www.ilpost.it/2027/01/01/trump-legge-anticomunista-cuba/?bitPosition=2",
+      "url": "https://www.ilpost.it/2027/01/01/trump-legge-anticomunista-cuba/?bitPosition=4",
       "excerpt": "Trump vuole punire le persone che sostengono Cuba con una legge anticomunista degli anni Cinquanta Giovedì il presidente statunitense Donald Trump ha ordinato al procuratore generale Todd Blanche di individuare persone e organizzazioni che sostengono il regime di Cuba utilizzando una vecchia legge anticomunista del 195",
       "publishedAt": "2027-01-01T13:35:04Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Nella Repubblica Democratica del Congo è entrata in vigore una tregua di un mese tra il governo e i ribelli di Kabila",
-      "url": "https://www.ilpost.it/2027/01/01/repubblica-democratica-del-congo-ribelli-frn-kabila-tregua/?bitPosition=3",
-      "excerpt": "Nella Repubblica Democratica del Congo è entrata in vigore una tregua di un mese tra il governo e i ribelli di Kabila La Repubblica Democratica del Congo e i ribelli guidati dall’ex presidente Joseph Kabila hanno concordato una tregua di un mese nell’est del paese, dove sono in corso combattimenti da settimane. L’accor",
-      "publishedAt": "2027-01-01T10:54:34Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "L’esercito di Cuba è rimasto ai tempi dell’Unione Sovietica",
-      "url": "https://www.ilpost.it/2026/12/30/esercito-cuba-debole/?homepagePosition=0.1&referrerPost=3770950",
-      "excerpt": "Si ritiene abbia mezzi obsoleti e sempre meno soldi: una grossa differenza con i ben più potenti Stati Uniti",
-      "publishedAt": "2026-12-30T08:37:32Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "La scarsa pericolosità dei droni cubani mostrati da Trump",
-      "url": "https://www.ilpost.it/2026/12/29/dubbi-pericolosita-droni-cubani-stati-uniti/?homepagePosition=0.2&referrerPost=3770950",
-      "excerpt": "Secondo le analisi di diversi esperti, sono modelli rudimentali simili a quelli commerciali, con capacità distruttive limitate",
-      "publishedAt": "2026-12-29T05:21:36Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -63,34 +56,34 @@
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2027/01/01/report-intelligence-stati-uniti-droni-cuba/?homepagePosition=0",
+      "url": "https://www.ilpost.it/2027/01/01/esplosioni-citta-iran/?homepagePosition=0",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/30/esercito-cuba-debole/?homepagePosition=0.1&referrerPost=3770950",
+      "url": "https://www.ilpost.it/2026/11/16/iran-governo-guida-suprema-guardiani-rivoluzione/?homepagePosition=0.1&referrerPost=3771012",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/12/29/dubbi-pericolosita-droni-cubani-stati-uniti/?homepagePosition=0.2&referrerPost=3770950",
+      "url": "https://www.ilpost.it/2027/01/01/in-colombia-un-attacco-aereo-contro-un-gruppo-paramilitare-ha-ucciso-almeno-29-persone/?bitPosition=1",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2027/01/01/ucraina-russia-violazioni-tregua-capodanno/?bitPosition=1",
+      "url": "https://www.ilpost.it/2027/01/01/tempesta-francia-case-senza-corrente-2/?bitPosition=2",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2027/01/01/trump-legge-anticomunista-cuba/?bitPosition=2",
+      "url": "https://www.ilpost.it/2027/01/01/regno-unito-ritira-diplomatici-iran-timore-attacchi/?bitPosition=3",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2027/01/01/repubblica-democratica-del-congo-ribelli-frn-kabila-tregua/?bitPosition=3",
+      "url": "https://www.ilpost.it/2027/01/01/trump-legge-anticomunista-cuba/?bitPosition=4",
       "status": 200
     }
   ],
-  "message": "6 notizie recenti con data verificata; copertura parziale.",
+  "message": "5 notizie recenti con data verificata; copertura parziale.",
   "candidateSamples": [],
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.ilpost.it/",
-  "durationSeconds": 3.65
+  "durationSeconds": 3.53
 }

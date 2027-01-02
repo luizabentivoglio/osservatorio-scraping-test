@@ -4,12 +4,19 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2027-01-01T18:35:14.790252Z",
+  "collectedAt": "2027-01-02T00:14:55.112280Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "Pugni al volto per rubare un monopattino a Milano: due arresti in centro",
+      "url": "https://www.ilnotiziario.net/pugni-al-volto-per-rubare-un-monopattino-a-milano-due-arresti-in-centro/",
+      "excerpt": "Pugni al volto per rubare un monopattino a Milano: due arresti in centro Due giovani sono stati arrestati a Milano dopo aver...",
+      "publishedAt": "2027-01-01T18:38:35Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "L’isola e il maestro, recensione del gran finale su Netflix",
       "url": "https://www.ilnotiziario.net/l-isola-e-il-maestro-recensione-del-gran-finale-su-netflix/",
@@ -107,13 +114,6 @@
       "excerpt": "Non si fermano i controlli della Polizia Locale di Lainate sul territorio comunale durante le festività di fine anno. Nella...",
       "publishedAt": "2026-12-31T13:34:28Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Rovellasca, dalla Regione 20.000 euro per la Polizia Locale, in arrivo un nuovo mezzo",
-      "url": "https://www.ilnotiziario.net/rovellasca-dalla-regione-20-000-euro-per-la-polizia-locale-in-arrivo-un-nuovo-mezzo/",
-      "excerpt": "Rovellasca, dalla Regione 20.000 euro per la Polizia Locale, in arrivo un nuovo mezzo A Rovellasca arrivano nuove risorse per...",
-      "publishedAt": "2026-12-31T13:01:07Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.47
+  "durationSeconds": 1.8
 }

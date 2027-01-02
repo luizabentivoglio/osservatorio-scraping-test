@@ -4,17 +4,26 @@
   "sourceId": "cnr",
   "originUrl": "https://www.cnr.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2027-01-01T18:34:52.541703Z",
-  "status": "error",
-  "diagnosticCode": "connection_error",
+  "collectedAt": "2027-01-02T00:14:30.041489Z",
+  "status": "blocked",
+  "diagnosticCode": "rate_limited",
   "method": "html",
   "feedUrl": null,
   "items": [],
-  "attempts": [],
-  "message": "SSLError",
-  "httpStatus": null,
-  "failedUrl": "https://www.cnr.it/robots.txt",
-  "durationSeconds": 0.92,
+  "attempts": [
+    {
+      "url": "https://www.cnr.it/robots.txt",
+      "status": 200
+    },
+    {
+      "url": "https://www.cnr.it/it/news",
+      "status": 429
+    }
+  ],
+  "message": "HTTP 429: accesso limitato dalla fonte",
+  "httpStatus": 429,
+  "failedUrl": "https://www.cnr.it/it/news",
+  "durationSeconds": 10.78,
   "attemptErrors": [
     {
       "url": "https://www.cnr.it/it/news/rss",

@@ -4,12 +4,54 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2027-01-01T18:35:17.640901Z",
+  "collectedAt": "2027-01-02T00:14:58.198790Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
+    {
+      "title": "Trump scavalca i consiglieri e attacca l’Iran: le tre ragioni del tycoon nell’offensiva",
+      "url": "https://www.lastampa.it/esteri/2027/01/02/news/trump_iran_ragioni_attacco-15840958/",
+      "excerpt": "La rabbia per quanto si comportano male gli iraniani, il nucleare e il passaggio di consegne al Congresso dietro il raid voluto dal presidente Usa",
+      "publishedAt": "2027-01-01T22:58:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Usa e Israele attaccano l’Iran: “Nel mirino Khamenei Jr”. Esplosioni a Tel Aviv",
+      "url": "https://www.lastampa.it/esteri/2027/01/02/diretta/usa_israele_attacco_iran_diretta-15840948/",
+      "excerpt": "Trump dà il via libera all’offensiva: «Era mio dovere agire. Attacco di una portata raramente vista nell’era militare moderna»",
+      "publishedAt": "2027-01-01T22:33:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il blitz di Donald per evitare l’alt del Congresso",
+      "url": "https://www.lastampa.it/editoriali/lettere-e-idee/2027/01/02/news/israele_palestina_stato_ora_la_palla_e_nel_campo_israeliano_giordano_stabile-15840669/",
+      "excerpt": "Una riedizione, in un format più limitato, dell’attacco a sorpresa del 28 febbraio. Gli oltre 70 raid sull’Iran, che hanno preso di mira sia postazioni missilistiche, di difese ...",
+      "publishedAt": "2027-01-01T22:05:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cagliari, ammazza la moglie, poi chiama il 112: “L’ho uccisa al culmine di una lite”. Fermato 48enne",
+      "url": "https://www.lastampa.it/cronaca/2027/01/01/news/femminicidio_cagliari_uccide_moglie_chiama_112_fermato-15840922/",
+      "excerpt": "La polizia ha trovato in casa il corpo senza vita della donna. Portato in questura un maresciallo dell’Aeronautica",
+      "publishedAt": "2027-01-01T21:02:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Bardonecchia imbiancata, il 2027 porta la neve in Val di Susa",
+      "url": "https://www.lastampa.it/torino/2027/01/01/video/bardonecchia_imbiancata_il_2027_porta_la_neve_in_val_di_susa-15840709/",
+      "excerpt": "Il nuovo anno porta la neve in Val di Susa, con fiocchi anche a basse quote. Nel video Bardonecchia imbiancata",
+      "publishedAt": "2027-01-01T17:48:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La tragedia di Capodanno: investito da un Suv insieme alla figlia mentre va a visitare il presepe",
+      "url": "https://www.lastampa.it/cuneo/2027/01/01/news/investito_e_ucciso_da_un_auto_la_tragedia_a_vernante-15840610/",
+      "excerpt": "L’incidente mortale oggi a Vernante, in val Vermenagna. La vittima aveva 37 anni e abitava a Ventimiglia. La bambina è rimasta ferita ed è ricoverata all’ospedale di Cuneo insieme al resto della famiglia",
+      "publishedAt": "2027-01-01T16:27:00Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Due settimane senza allenamenti, il mistero di Robinio Vaz scuote l’Hull City e coinvolge la Roma",
       "url": "https://www.lastampa.it/sport/2027/01/01/news/robinio_vaz_irreperibile_hull_city_roma_jakirovic_prestito_riscatto_30_milioni-15840599/",
@@ -22,13 +64,6 @@
       "url": "https://www.lastampa.it/torino/2027/01/01/news/concerto_tamango_bocciofila_occupata_michelotti-15840586/",
       "excerpt": "Lo spettacolo si è svolto comunque con gli altri artisti in programma",
       "publishedAt": "2027-01-01T15:41:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Quanta voglia di nascere. Gabriel viene al mondo in casa, con l’aiuto (da remoto) dell’infermiera",
-      "url": "https://www.lastampa.it/torino/2027/01/01/news/gabriel_nasce_casa_infermiera_118-15840577/",
-      "excerpt": "Quando è arrivata la chiamata alla Centrale operativa del 118",
-      "publishedAt": "2027-01-01T15:11:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -71,13 +106,6 @@
       "url": "https://www.lastampa.it/esteri/2027/01/01/video/poliziotto_in_bici_insegue_ragazzo_col_coltello_viene_placcato_da_un_altro_agente_fuori_servizio-15840509/",
       "excerpt": "Un agente in bicicletta insegue un ragazzo tra le strade affollate del centro di Nottingham, mentre alcuni passanti intervengono per rallentarne la fuga. Davanti al centro commerciale Victoria Centre, un poliziotto fuori servizio appartenente a un altro corpo lo blocca e lo porta a terra, tra gli applausi della folla. ",
       "publishedAt": "2027-01-01T12:40:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "WhatsApp, cosa possono rivelare i metadati delle chat anche senza leggere i messaggi",
-      "url": "https://www.lastampa.it/tech/2027/01/01/news/whatsapp_cosa_possono_rivelare_i_metadati_delle_chat_anche_senza_leggere_i_messaggi-15840497/",
-      "excerpt": "Un’analisi dell’applicazione per Mac individua un registro con 198 possibili campi per ogni conversazione: dai profili consultati alle chiamate. Non sono state rilevate falle nella crittografia e non è dimostrato che tutti questi dati vengano trasmessi a Meta",
-      "publishedAt": "2027-01-01T12:18:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -144,20 +172,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Catania, spara contro un ristorante etnico e ferisce tre persone, poi si toglie la vita",
-      "url": "https://www.lastampa.it/cronaca/2027/01/01/news/catania-sparatoria-ristorante-etnico-tre-feriti-suicidio-1-gennaio-2027-15840355/",
-      "excerpt": "L’autore della sparatoria sarebbe un 65enne con problemi psichiatrici. I feriti non sono in gravi condizioni. I carabinieri indagano per chiarire il movente dell’aggressione",
-      "publishedAt": "2027-01-01T09:39:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La battaglia di Viola, la prima transgender a entrare a palazzo Chigi",
-      "url": "https://www.lastampa.it/cronaca/2027/01/01/news/la_battaglia_di_viola_la_prima_transgender_a_entrare_a_palazzo_chigi-15840350/",
-      "excerpt": "40 anni, attivista, influencer, studentessa, che da due mesi sta combattendo una battaglia per riuscire a ottenere l’affitto di una stanza senza discriminazioni",
-      "publishedAt": "2027-01-01T09:30:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Crans-Montana, la lettera delle famiglie dei sopravvissuti: “Non abbiamo la forza di tornare lì”",
       "url": "https://www.lastampa.it/cronaca/2027/01/01/news/crans-montana-anniversario-strage-lettera-famiglie-sopravvissuti-verita-giustizia-15840340/",
       "excerpt": "A un anno dalla strage, quattro famiglie italiane dei sopravvissuti scrivono alle autorità svizzere: «Chiediamo piena luce sulle responsabilità e risposte concrete per i nostri figli. Ogni rinvio pesa due volte»",
@@ -200,14 +214,14 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Botti di Capodanno: 300 feriti. Braccio amputato a un 21enne, 17enne colpito alla testa da un proiettile",
+      "title": "Pompei, 28enne muore per un petardo: 300 feriti a Capodanno. Braccio amputato a un 21enne",
       "url": "https://www.lastampa.it/cronaca/2027/01/01/news/botti_di_capodanno_bimba_di_12_anni_ferita_da_un_proiettile_a_napoli-15840264/",
       "excerpt": "A Napoli ustionata una diciottenne e colpita da un proiettile vagante una bimba di 12 anni. Ci sono anche tre ricoverati per le ferite a Palermo e due persone medicate a Matera",
       "publishedAt": "2027-01-01T05:47:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Zelensky: anche ferita l’Ucraina è una leonessa e ce la farà. La Russia gallina che si finge aquila",
+      "title": "Anche ferita l’Ucraina è una leonessa e ce la farà. La Russia gallina che si finge aquila",
       "url": "https://www.lastampa.it/esteri/2027/01/01/diretta/zelensky_anche_ferita_l_ucraina_e_una_leonessa_e_ce_la_fara_la_russia_gallina_che_si_finge_aquila-15840249/",
       "excerpt": "Bombe e droni, i russi violano la tregua: a Kiev, 6 morti e 15 feriti",
       "publishedAt": "2027-01-01T05:16:00Z",
@@ -235,13 +249,6 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Guerriglia urbana a Bologna: 27 agenti feriti negli scontri per lo sgombero dal rave abusivo",
-      "url": "https://www.lastampa.it/cronaca/2026/12/31/news/guerriglia_urbana_a_bologna_27_agenti_feriti_negli_scontri_per_lo_sgombero_dal_rave_abusivo-15840240/",
-      "excerpt": "Scontri con bombe carte e la contrapposizione della Polizia con gli idranti per liberare la ex caserma Stamoto: 200 identificati",
-      "publishedAt": "2026-12-31T19:42:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Giovani, guerre e Ai: il discorso integrale del presidente della Repubblica",
       "url": "https://www.lastampa.it/politica/2026/12/31/video/mattarella_discorso_capodanno_integrale-15840231/",
       "excerpt": "Dalle guerre ai rischi legati all'intelligenza artificiale, dalla diffusione dell'odio all'appello rivolto alle giovani generazioni. Il presidente della Repubblica Sergio Mattarella si rivolge agli italiani per il suo dodicesimo messaggio di fine anno, pronunciato dalla Galleria dei Busti del Quirinale. Il capo dello S",
@@ -253,13 +260,6 @@
       "url": "https://www.lastampa.it/politica/2026/12/31/news/la_magnifica_humanitas_di_mattarella-15840223/",
       "excerpt": "Libertà, solidarietà, comunità, umanità, senso critico nell’utilizzo delle nuove tecnologie. Si diranno tutti d’accordo a parole. La pratica potrebbe produrre non banali crisi di coscienza",
       "publishedAt": "2026-12-31T18:46:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Ecco che fine fanno i fuochi d'artificio illegali sequestrati prima di Capodanno",
-      "url": "https://www.lastampa.it/cronaca/2026/12/31/video/gioia_tauro_botti_illegali_capodanno_esplosioni_esercito-15840176/",
-      "excerpt": "Un ingente quantitativo di fuochi d'artificio illegali, sequestrati nel porto di Gioia Tauro, è stato fatto brillare nell'ambito di un'operazione dell'Agenzia delle Dogane e dei Monopoli e della Guardia di finanza, con il supporto dell'Esercito italiano. L'intervento ha riguardato prodotti pirotecnici privi delle neces",
-      "publishedAt": "2026-12-31T14:46:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.0
+  "durationSeconds": 0.74
 }
