@@ -4,35 +4,245 @@
   "sourceId": "la-stampa",
   "originUrl": "https://www.lastampa.it/",
   "configuredFeedUrl": "https://www.lastampa.it/rss/copertina.xml",
-  "collectedAt": "2027-01-02T00:14:58.198790Z",
+  "collectedAt": "2027-01-02T09:38:44.908464Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.lastampa.it/rss/copertina.xml",
   "items": [
     {
-      "title": "Trump scavalca i consiglieri e attacca l’Iran: le tre ragioni del tycoon nell’offensiva",
-      "url": "https://www.lastampa.it/esteri/2027/01/02/news/trump_iran_ragioni_attacco-15840958/",
-      "excerpt": "La rabbia per quanto si comportano male gli iraniani, il nucleare e il passaggio di consegne al Congresso dietro il raid voluto dal presidente Usa",
-      "publishedAt": "2027-01-01T22:58:00Z",
+      "title": "Iran, gli Usa sganciano la “madre di tutte le bombe” sull’isola dei Pasdaran",
+      "url": "https://www.lastampa.it/esteri/2027/01/02/video/iran-usa-madre-di-tutte-le-bombe-isola-pasdaran-golfo-15841078/",
+      "excerpt": "Il Comando centrale statunitense ha annunciato il lancio di una GBU-43/B MOAB, la più potente bomba convenzionale americana, su un’isola usata dai Pasdaran. Secondo i media Usa si tratta di Farsi, nel Golfo Persico. Il raid segna la ripresa delle ostilità dopo mesi di stallo su Hormuz e nucleare. Non c’è ancora un bila",
+      "publishedAt": "2027-01-02T08:33:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Usa e Israele attaccano l’Iran: “Nel mirino Khamenei Jr”. Esplosioni a Tel Aviv",
+      "title": "Riparte il cantiere del Terzo valico, i sindacati: “Più garanzie ai lavoratori lasciati a casa”",
+      "url": "https://www.lastampa.it/nord-ovest/2027/01/02/news/riparte_il_cantiere_del_terzo_valico_i_sindacati_piu_garanzie_ai_lavoratori_lasciati_a_casa-15841074/",
+      "excerpt": "Da lunedì 4 gennaio la ripresa dello scavo nei tratti alessandrini di Radimero e Val Lemme",
+      "publishedAt": "2027-01-02T08:23:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Israele, la notte della paura: pioggia di missili iraniani, il Paese torna a vivere nei rifugi",
+      "url": "https://www.lastampa.it/esteri/2027/01/02/news/israele_la_notte_della_paura_pioggia_di_missili_iraniani_il_paese_torna_a_vivere_nei_rifugi-15841054/",
+      "excerpt": "Risposta ai raid di Washington e Gerusalemme verso il paese islamico",
+      "publishedAt": "2027-01-02T07:37:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Luigi Marattin: “Così ho scelto il centrodestra. Con Calenda è impossibile lavorare”",
+      "url": "https://www.lastampa.it/politica/2027/01/02/news/luigi_marattin_cosi_ho_scelto_il_centrodestra_con_calenda_e_impossibile_lavorare-15841047/",
+      "excerpt": "Il leader del Partito Libdem rompe con Azione: “Ora dialogo con Forza Italia”",
+      "publishedAt": "2027-01-02T07:15:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Attacco all’Iran, Molinari: \"Usa e Israele colpiscono il cuore del regime di Teheran\"",
+      "url": "https://www.lastampa.it/esteri/2027/01/02/video/maurizio_molinari_iran_attacco_usa_israele_teheran_khamenei-15841046/",
+      "excerpt": "L’obiettivo dell’offensiva americana e israeliana è il cuore del regime iraniano. Maurizio Molinari, direttore editoriale del Gruppo SAE, analizza a Sky TG24 la portata strategica del nuovo attacco contro l’Iran e le implicazioni per la tenuta del potere degli ayatollah.",
+      "publishedAt": "2027-01-02T07:15:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Iran, la guerra totale di Trump: il giallo Khamenei, la superbomba e la rappresaglia nel Golfo",
+      "url": "https://www.lastampa.it/esteri/2027/01/02/news/guerra_iran_trump_israele_vera_alleanza_moab_stretto_hormuz_petroliere_houthi-15841029/",
+      "excerpt": "Gli Stati Uniti e Israele riaprono il fronte iraniano con una nuova offensiva su vasta scala, denominata «Vera Alleanza» dalle forze armate israeliane. Nel mirino Mashhad, dove è stata colpita l’area in cui si trovava la Guida suprema Mojtaba Khamenei",
+      "publishedAt": "2027-01-02T06:53:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Neve nella notte, mezzo metro in dono agli sciatori in val di Susa ma anche disagi alla viabilità",
+      "url": "https://www.lastampa.it/torino/2027/01/02/news/neve_bardonecchia_sestriere_sauze_cesana_viabilita-15841023/",
+      "excerpt": "Cresce anche il rischio valanghe anche a causa del forte vento in quota",
+      "publishedAt": "2027-01-02T06:43:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Missili iraniani, la notte di fuoco nei cieli della Giordania: lampi ed esplosioni",
+      "url": "https://www.lastampa.it/esteri/2027/01/02/video/missili_iraniani_la_notte_di_fuoco_nei_cieli_della_giordania_lampi_ed_esplosioni-15841006/",
+      "excerpt": "Il buio della notte squarciato da lampi improvvisi e scie di fuoco. Le immagini mostrano il passaggio dei missili iraniani nei cieli della Giordania durante la nuova offensiva in Medio Oriente. Il video racconta l’estensione del conflitto oltre i confini dell’Iran.",
+      "publishedAt": "2027-01-02T06:20:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Moab, cos’è la “madre di tutte le bombe” sganciata dagli Usa contro l’Iran e perché Trump l’ha usata / Video",
+      "url": "https://www.lastampa.it/esteri/2027/01/02/news/iran-madre-tutte-bombe-moab-cosa-e-trump-isola-farsi-15840989/",
+      "excerpt": "Per la prima volta nel conflitto contro Teheran gli Stati Uniti impiegano la Moab, uno dei più potenti ordigni convenzionali del loro arsenale. Nel mirino un avamposto dei Pasdaran nel Golfo Persico. Il precedente in Afghanistan nel 2017",
+      "publishedAt": "2027-01-02T06:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Rio de Janeiro, la “Porta del Cielo” della Rocinha: il mirador diventato una star dei social che conquista i turisti",
+      "url": "https://www.lastampa.it/viaggi/mondo/2027/01/02/news/rio_de_janeiro_porta_del_cielo_rocinha-15836515/",
+      "excerpt": "Nel cuore della Rocinha, una delle favelas più conosciute di Rio de Janeiro, una semplice porta su una terrazza è diventata una delle attrazioni più fotografate della città. Si chiama «Porta do ...",
+      "publishedAt": "2027-01-02T05:52:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Bambini a Torino: più nati in provetta e il 22% delle mamme non è di nazionalità italiana",
+      "url": "https://www.lastampa.it/torino/2027/01/02/news/nascite_parti_fecondazione_assistita_bambini_stranieri_maria_vittoria_sant_anna-15840985/",
+      "excerpt": "Il volume complessivo delle prestazioni di Pma al Maria Vittoria è passato da 5.028 a 6.182, + 22,95%. Il Sant’Anna riferimento per parti e nascite ma in flessione: 4.993 nel 2026 rispetto alle 5.294 del 2025",
+      "publishedAt": "2027-01-02T05:39:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Iran, perché Trump ha riaperto la guerra: il dossier Usa sulle armi chimiche e biologiche",
+      "url": "https://www.lastampa.it/esteri/2027/01/02/news/iran-trump-guerra-dossier-usa-armi-chimiche-biologiche-15840974/",
+      "excerpt": "Un alto funzionario dell’Amministrazione americana rivela a La Stampa i retroscena dell’offensiva: dai negoziati falliti alla presunta minaccia delle armi di distruzione di massa. L’intelligence declassificata da Washington non è stata ancora resa pubblica. L’operazione militare durerà giorni",
+      "publishedAt": "2027-01-02T05:17:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Vucic: “L’Europa rischia una grande guerra”",
+      "url": "https://www.lastampa.it/esteri/2027/01/02/news/vucic_serbia_europa_rischia_grande_guerra-15840837/",
+      "excerpt": "L’ex presidente serbo: “Studenti allo sbando, la gente si stuferà. Col dialogo Mosca avrebbe agito diversamente”",
+      "publishedAt": "2027-01-02T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "L’inafferrabile Donbass che per 15 volte lo Zar non è riuscito a conquistare",
+      "url": "https://www.lastampa.it/esteri/2027/01/02/news/donbass_russia_putin_ucraina_guerra_zelensky-15840863/",
+      "excerpt": "Il presidente russo lascia che siano i militari a fallire le previsioni. Per l’Istituto di studi sulla guerra Usa “sono scollegate dalla realtà”",
+      "publishedAt": "2027-01-02T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La Stella di David e il tappetino verde: Mansour Abbas, un leader sorprendente e ambiguo",
+      "url": "https://www.lastampa.it/esteri/2027/01/02/news/mansour_abbas_israele_hamas_palestinesi_netanyahu_eisenkot-15840802/",
+      "excerpt": "Provocatorio ma dialogante, capace di capire gli avversari e di usare sempre le parole giuste",
+      "publishedAt": "2027-01-02T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Cuba, il tramonto di una dinastia. L’ultimo Castro custode del potere e della rivoluzione appassita",
+      "url": "https://www.lastampa.it/esteri/2027/01/02/news/cuba_tramonto_dinastia_castro_potere_rivoluzione-15840829/",
+      "excerpt": "La saga della famiglia di Fidel si avvia alla fine dopo la sfida di Donald Trump",
+      "publishedAt": "2027-01-02T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Crans un anno dopo, il mea culpa della Svizzera. Assenti le famiglie italiane",
+      "url": "https://www.lastampa.it/cronaca/2027/01/02/news/crans_un_anno_dopo_mea_culpa_svizzera_assenti_famiglie_italiane-15840953/",
+      "excerpt": "Il presidente elvetico: «Avete diritto alla giustizia». Il sindaco non partecipa Charlotte, sopravvissuta alla strage: «Siamo arrivati in 12, ora siamo solo 6»",
+      "publishedAt": "2027-01-02T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Diano Marina: abusi sessuali su una bimba di 7 anni, carabinieri arrestano 70enne torinese",
+      "url": "https://www.lastampa.it/imperia-sanremo/2027/01/02/news/diano_marina_abusi_sessuali_su_una_bimba_di_7_anni_carabinieri_arrestano_70enne_torinese-15840730/",
+      "excerpt": "Secondo l’accusa l’uomo avrebbe palpeggiato le parti intime della minore",
+      "publishedAt": "2027-01-02T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Alla ricerca dell’equipaggio scomparso. “L’Italia riconosca il valore dei nostri cari”",
+      "url": "https://www.lastampa.it/cronaca/2027/01/02/news/alla_ricerca_dell_equipaggio_scomparso_sommergibile_1941_l_italia_riconosca_il_valore_dei_nostri_cari-15840925/",
+      "excerpt": "Il sommergibile Smeraldo si inabissò nel Mediterraneo nel 1941. I familiari delle vittime: «Vogliamo ritrovare il relitto»",
+      "publishedAt": "2027-01-02T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "I buchi di Milano-Cortina. Caccia a 300 milioni per far tornare i conti",
+      "url": "https://www.lastampa.it/milano/2027/01/02/news/milano_cortina_buco_300_milioni_conti-15840718/",
+      "excerpt": "Prorogato fino ad aprile il commissario per le Paralimpiadi",
+      "publishedAt": "2027-01-02T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "La radice della speranza siamo noi ragazzi: prendiamoci il presente",
+      "url": "https://www.lastampa.it/speciale/cultura/fuoriclasse/2027/01/01/news/la_radice_della_speranza_siamo_noi_ragazzi_prendiamoci_il_presente-15840778/",
+      "excerpt": "Abbiamo il dovere di farci sentire e di riportare la solidarietà al centro dell’attenzione",
+      "publishedAt": "2027-01-02T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il nostro nuovo inizio per costruire assieme un domani migliore",
+      "url": "https://www.lastampa.it/speciale/cultura/fuoriclasse/2027/01/02/news/il_nostro_nuovo_inizio_per_costruire_assieme_un_domani_migliore-15840785/",
+      "excerpt": "Il 2026 è da poco finito. Con l'inizio dell'anno nuovo un clima di speranza ci avvolge pensando all’anno che verrà e quello che cambierà per il mondo e per noi. Questi dodici mesi sono ...",
+      "publishedAt": "2027-01-02T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Walter Zenga: “Donnarumma criticato, ma resta un top. Lo cerca l’Inter: agli scarsi non succede”",
+      "url": "https://www.lastampa.it/sport/2027/01/02/news/walter_zenga_donnarumma_criticato_ma_resta_un_top_inter_lo_cerca-15840940/",
+      "excerpt": "L’ex portiere, ora voce di Sky, analizza il momento no del numero uno della Nazionale: «In quel ruolo conta parare»",
+      "publishedAt": "2027-01-02T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Yildiz, il Psg esce allo scoperto: offerta da 75 milioni, la Juve ne chiede 120",
+      "url": "https://www.lastampa.it/sport/2027/01/02/news/calcio_mercato_yildiz_psg_offerta_75_milioni_juventus-15840929/",
+      "excerpt": "Annunciata alla Juventus la prima offerta. Il 10 aspetta senza forzare, i bianconeri vogliono 120 milioni",
+      "publishedAt": "2027-01-02T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Venticinque anni di euro, la sfida geopolitica della moneta che ha tenuto insieme l’Europa",
+      "url": "https://www.lastampa.it/economia/2027/01/02/news/venticinque_anni_euro_moneta_unica_europa-15840648/",
+      "excerpt": "Dal primo gennaio 2002 le banconote comuni hanno sostituito dodici valute nazionali e superato crisi finanziarie, pandemia e guerre, allargando il club a ventuno Paesi. Dalla scelta del nome a Madrid fino alla staffetta Lagarde-de Cos e all’euro digitale, la parabola della divisa europea verso le prove del 2027",
+      "publishedAt": "2027-01-02T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Jean-Claude Trichet: “La moneta unica è un successo. Ora serve una federazione europea”",
+      "url": "https://www.lastampa.it/economia/2027/01/02/news/jean-claude_trichet_la_moneta_unica_e_un_successo_ora_una_federazione_europea-15840755/",
+      "excerpt": "L’ex presidente della Bce: «L’urgenza è saper trattare con Stati Uniti e Cina anche sulle valute»",
+      "publishedAt": "2027-01-02T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Conte & Celentano, Azzurro Italia: i compleanno di due miti della musica",
+      "url": "https://www.lastampa.it/spettacoli/2027/01/02/news/conte__celentano_azzurro_italiano-15840749/",
+      "excerpt": "Il 6 il Molleggiato ne fa 89 e l’avvocato di Asti 90. Due stili diversi uniti da una canzone simbolo del nostro Paese nel boom",
+      "publishedAt": "2027-01-02T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Guido Maria Brera: “Tolgono ai giovani la curiosità, ma chiamano terrorista chi protesta”",
+      "url": "https://www.lastampa.it/cultura/2027/01/02/news/guido_maria_brera_libro_intelligenza_artificiale_il_fiume-15840886/",
+      "excerpt": "L’autore del thriller Il fiume: “Rinchiudere il sapere in un data center è un danno grave”",
+      "publishedAt": "2027-01-02T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Viaggi di gusto 2027: dove andremo nel nuovo anno e perché",
+      "url": "https://www.lastampa.it/sapore/2027/01/02/news/viaggi_cibo_vino_2027_dove_andare_perche_anno_nuovo-15840690/",
+      "excerpt": "Dai frantoi ipogei della Puglia alle cantine umide della Bassa Parmense, fino ai vigneti emergenti della Danimarca e alle picanterías ai piedi dei vulcani peruviani: le dieci rotte dove contano il fango sugli scarponi, il gesto artigiano e la verità del piatto",
+      "publishedAt": "2027-01-02T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Precaria per otto anni sempre nella stessa scuola a Novara: il ministero dovrà risarcirla",
+      "url": "https://www.lastampa.it/novara/2027/01/02/news/precaria_scuola_novara_il_ministero_dovra_risarcirla-15840771/",
+      "excerpt": "Il tribunale di Novara ha accolto l’istanza di un’educatrice del convitto Carlo Alberto: c’è stato abuso dei contratti a tempo determinato",
+      "publishedAt": "2027-01-02T03:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Il dramma di Davide, investito e ucciso a 37 anni sotto gli occhi della moglie e dei 2 bimbi piccoli",
+      "url": "https://www.lastampa.it/cuneo/2027/01/01/news/il_dramma_di_davide_investito_e_ucciso_a_37_anni_sotto_gli_occhi_della_moglie_e_dei_2_bimbi_piccoli-15840807/",
+      "excerpt": "La tragedia a Capodanno a Vernante, nel Cuneese: a Sanremo l’avvocato Condrò era molto conosciuto stimato non solo per la sua attività professionale, ma anche per l’impegno civico e il legame profondo con il territorio. Lavorava nello studio legale di Alessandro Mager e Alessandro Sindoni, sindaco e assessore al Turism",
+      "publishedAt": "2027-01-01T23:00:00Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Usa e Israele attaccano l’Iran: “Dubbi sulla fine di Khamenei”. Furia di Teheran: colpiti Oman, Bahrein, Qatar e Iraq. La Casa Bianca: “Complotto per uccidere Trump”",
       "url": "https://www.lastampa.it/esteri/2027/01/02/diretta/usa_israele_attacco_iran_diretta-15840948/",
-      "excerpt": "Trump dà il via libera all’offensiva: «Era mio dovere agire. Attacco di una portata raramente vista nell’era militare moderna»",
+      "excerpt": "Trump dà il via libera all’offensiva: «Era mio dovere agire. Attacco di una portata raramente vista nell’era militare moderna». Teheran risponde con i missili. Pezeshkian avverte: «La risposta dell'Iran sarà schiacciante»",
       "publishedAt": "2027-01-01T22:33:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Il blitz di Donald per evitare l’alt del Congresso",
+      "title": "Il blitz di Donald per evitare l’alt del Congresso: “Mio dovere agire. Volevano spargere fentanyl nell'aria”",
       "url": "https://www.lastampa.it/editoriali/lettere-e-idee/2027/01/02/news/israele_palestina_stato_ora_la_palla_e_nel_campo_israeliano_giordano_stabile-15840669/",
       "excerpt": "Una riedizione, in un format più limitato, dell’attacco a sorpresa del 28 febbraio. Gli oltre 70 raid sull’Iran, che hanno preso di mira sia postazioni missilistiche, di difese ...",
       "publishedAt": "2027-01-01T22:05:00Z",
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Cagliari, ammazza la moglie, poi chiama il 112: “L’ho uccisa al culmine di una lite”. Fermato 48enne",
+      "title": "Cagliari, ammazza la moglie, poi chiama il 112: “L’ho uccisa al culmine di una lite”",
       "url": "https://www.lastampa.it/cronaca/2027/01/01/news/femminicidio_cagliari_uccide_moglie_chiama_112_fermato-15840922/",
       "excerpt": "La polizia ha trovato in casa il corpo senza vita della donna. Portato in questura un maresciallo dell’Aeronautica",
       "publishedAt": "2027-01-01T21:02:00Z",
@@ -43,13 +253,6 @@
       "url": "https://www.lastampa.it/torino/2027/01/01/video/bardonecchia_imbiancata_il_2027_porta_la_neve_in_val_di_susa-15840709/",
       "excerpt": "Il nuovo anno porta la neve in Val di Susa, con fiocchi anche a basse quote. Nel video Bardonecchia imbiancata",
       "publishedAt": "2027-01-01T17:48:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La tragedia di Capodanno: investito da un Suv insieme alla figlia mentre va a visitare il presepe",
-      "url": "https://www.lastampa.it/cuneo/2027/01/01/news/investito_e_ucciso_da_un_auto_la_tragedia_a_vernante-15840610/",
-      "excerpt": "L’incidente mortale oggi a Vernante, in val Vermenagna. La vittima aveva 37 anni e abitava a Ventimiglia. La bambina è rimasta ferita ed è ricoverata all’ospedale di Cuneo insieme al resto della famiglia",
-      "publishedAt": "2027-01-01T16:27:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -67,38 +270,10 @@
       "dateEvidence": "feed:published"
     },
     {
-      "title": "Crans Montana, Milano ricorda le vittime. I familiari: “L’Italia non ci ha lasciato soli”",
-      "url": "https://www.lastampa.it/milano/2027/01/01/news/crans_montana_milano_concerto_vittime_testimonianze-15840554/",
-      "excerpt": "Il padre di Francesca Nota, tra i feriti nel rogo del locale svizzero: “A mezzanotte ha pianto tanto. Ci siamo riuniti in casa, con altre famiglie di suoi amici e compagni del Virgilio”",
-      "publishedAt": "2027-01-01T14:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Sirene, attese, pane e salame Il Capodanno dei soccorritori",
-      "url": "https://www.lastampa.it/vercelli/2027/01/01/news/capodanno_croce_rossa_vercelli_chiamate_soccorsi-15840552/",
-      "excerpt": "La notte di San Silvestro trascorsa tra i soccorritori. Il primo brindisi di due volontari, poi si sale in ambulanza ad aiutare chi ha bisogno",
-      "publishedAt": "2027-01-01T13:50:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Milano, ragazza irlandese circondata e molestata da tre uomini nella folla di Capodanno",
-      "url": "https://www.lastampa.it/cronaca/2027/01/01/news/milano_ragazza_irlandese_circondata_e_molestata_da_tre_uomini_nella_folla_di_capodanno-15840547/",
-      "excerpt": "La 27enne sarebbe stata avvicinata in via Mazzini mentre raggiungeva piazza Duomo",
-      "publishedAt": "2027-01-01T13:42:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
       "title": "Gruppo SAE e Il Portico, si rafforza l’intesa: Davide Berti alla guida di Testimoni",
       "url": "https://www.lastampa.it/economia/2027/01/01/news/gruppo_sae_e_il_portico_si_rafforza_l_intesa_davide_berti_alla_guida_di_testimoni-15840537/",
       "excerpt": "Nell’anno del cinquantesimo anniversario della rivista, il nuovo progetto editoriale punta sul dialogo tra Chiesa e società, sull’attenzione alle giovani generazioni e sullo sviluppo digitale. Berti manterrà la direzione dei tre quotidiani emiliani del Gruppo SAE",
       "publishedAt": "2027-01-01T13:21:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Trump rispolvera la legge anticomunista del 1954: negli Usa torna lo spettro del maccartismo",
-      "url": "https://www.lastampa.it/esteri/2027/01/01/news/trump_legge_comunisti_maccartismo-15840522/",
-      "excerpt": "Il presidente Usa incarica il Dipartimento di Giustizia di valutare l'applicazione della norma contro persone e gruppi legati a Cuba. Nel mirino anche i Socialisti Democratici americani",
-      "publishedAt": "2027-01-01T12:55:00Z",
       "dateEvidence": "feed:published"
     },
     {
@@ -114,181 +289,6 @@
       "excerpt": "Un gabinetto alla turca che si solleva, un’apertura nel pavimento e una scala che conduce al nascondiglio: le immagini diffuse dalla polizia del West Kutch mostrano l’accesso a un deposito clandestino di alcolici in un’abitazione di Madhapar, nello Stato indiano del Gujarat. Durante il blitz gli agenti hanno sequestrat",
       "publishedAt": "2027-01-01T11:57:00Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Fuori i fuochi dentro la vita da proteggere: il Capodanno in Terapia intensiva neonatale al Niguarda",
-      "url": "https://www.lastampa.it/cronaca/2027/01/01/video/capodanno-niguarda-fuochi-terapia-intensiva-neonatale-15840460/",
-      "excerpt": "I fuochi d’artificio illuminano le finestre, mentre all’interno restano accesi i monitor della Terapia intensiva neonatale dell’ospedale Niguarda di Milano. È il Capodanno raccontato nel breve video pubblicato dal profilo Instagram del reparto, accompagnato da un messaggio dedicato ai piccoli ricoverati e alle loro fam",
-      "publishedAt": "2027-01-01T11:45:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Pedaggi, sigarette e telefono: tutti i rincari del 2027. Ma a pesare di più resta l’energia",
-      "url": "https://www.lastampa.it/economia/2027/01/01/news/aumenti_2027_pedaggi_sigarette_telefono_bollette-15840412/",
-      "excerpt": "Dai caselli alle tabaccherie, passando per treni e bollette: che cosa cambia da oggi per le famiglie, che cosa aumenterà nei prossimi mesi e dove invece si risparmia",
-      "publishedAt": "2027-01-01T10:57:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Iran, Trump minaccia Teheran dalla festa di Capodanno: “Si stanno comportando molto male”",
-      "url": "https://www.lastampa.it/esteri/2027/01/01/video/iran-trump-attacchi-avvertimento-teheran-capodanno-15840401/",
-      "excerpt": "“Niente di imminente, ma l'Iran si sta comportando male”. Al suo arrivo al gala di Capodanno a Mar-a-Lago, in Florida, il presidente americano Donald Trump ha risposto alle domande dei giornalisti sulla possibilità di nuovi attacchi contro Teheran, senza escludere ulteriori azioni militari. Interpellato sulle notizie n",
-      "publishedAt": "2027-01-01T10:38:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Napoli, spara ad altezza d'uomo per festeggiare Capodanno: il video della denuncia",
-      "url": "https://www.lastampa.it/cronaca/2027/01/01/video/napoli_spara_ad_altezza_duomo_per_festeggiare_capodanno_il_video_della_denuncia-15840395/",
-      "excerpt": "Un uomo esplode colpi d'arma da fuoco ad altezza d'uomo durante i festeggiamenti di Capodanno a Napoli. A denunciare l'episodio sui social è il deputato di Alleanza Verdi e Sinistra Francesco Emilio Borrelli. Il video documenta uno dei comportamenti pericolosi che hanno segnato la notte di San Silvestro. Il bilancio de",
-      "publishedAt": "2027-01-01T10:24:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Crans, Charlotte un anno dopo: “Eravamo in dodici, siamo usciti in sei. Ora ho paura anche di una candela”",
-      "url": "https://www.lastampa.it/cronaca/2027/01/01/news/crans-montana-charlotte-sopravvissuta-rogo-racconto-sei-amici-morti-15840391/",
-      "excerpt": "La testimonianza della giovane ginevrina alla cerimonia in ricordo delle vittime del Constellation. Gli amici perduti, il trauma e le difficoltà di tornare alla normalità. Una sofferenza condivisa dalla sedicenne milanese Sofia Donadio",
-      "publishedAt": "2027-01-01T10:06:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Strage di migranti a Capodanno al largo della Tunisia, donne e bambini tra i 25 morti",
-      "url": "https://www.lastampa.it/cronaca/2027/01/01/news/strage_di_migranti_a_capodanno_al_largo_della_tunisia_donne_e_bambini_tra_i_25_morti-15840383/",
-      "excerpt": "Sea Watch: un gommone ha urtato una piattaforma dismessa, si teme un bilancio più grave",
-      "publishedAt": "2027-01-01T09:52:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Papa Leone XIV, l’appello di Capodanno contro la guerra: “Disarmare la tecnica, servire la pace”",
-      "url": "https://www.lastampa.it/cronaca/2027/01/01/news/papa_leone_xiv_l_appello_di_capodanno_contro_la_guerra_disarmare_la_tecnica_servire_la_pace-15840359/",
-      "excerpt": "Il capo della Chiesa apre l’anno condannando le «moderne schiavitù» e le «ingiustizie» provocate da chi vuole «sovrastare» gli altri. Stop a «idee inumane, istinti superbi e passioni bellicose»",
-      "publishedAt": "2027-01-01T09:40:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Giovane ferito da un petardo che gli scoppia in mano: perde una parte del braccio",
-      "url": "https://www.lastampa.it/asti/2027/01/01/news/giovane_egiziano_petardo_mano_braccio_asti_amputazione-15840357/",
-      "excerpt": "Si è presentato in Pronto soccorso al Massaia con lesioni gravissime, l’amputazione necessaria per salvargli la vita",
-      "publishedAt": "2027-01-01T09:40:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Crans-Montana, la lettera delle famiglie dei sopravvissuti: “Non abbiamo la forza di tornare lì”",
-      "url": "https://www.lastampa.it/cronaca/2027/01/01/news/crans-montana-anniversario-strage-lettera-famiglie-sopravvissuti-verita-giustizia-15840340/",
-      "excerpt": "A un anno dalla strage, quattro famiglie italiane dei sopravvissuti scrivono alle autorità svizzere: «Chiediamo piena luce sulle responsabilità e risposte concrete per i nostri figli. Ogni rinvio pesa due volte»",
-      "publishedAt": "2027-01-01T09:24:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Mattarella, le parole più ricorrenti del discorso di fine anno",
-      "url": "https://www.lastampa.it/politica/2027/01/01/news/mattarella_le_parole_piu_ricorrenti_del_discorso_di_fine_anno-15840322/",
-      "excerpt": "L’analisi del messaggio del presidente della Repubblica: «Umanità» ricorre più di «pace» e «libertà». Sommando «giovani» e «ragazzi», le nuove generazioni sarebbero in testa alla classifica. E tra i verbi spicca «vivere»",
-      "publishedAt": "2027-01-01T08:34:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Il presidente Cassis: “Scoprire cos'è successo quella notte”",
-      "url": "https://www.lastampa.it/cronaca/2027/01/01/news/crans-montana_un_anno_dopo_veglia_dei_familiari_e_campane_a_lutto_all_ora_della_tragedia-15840306/",
-      "excerpt": "L’ambasciatore italiano: «Spero in una sentenza entro il 2028». Davanti al memoriale delle 41 vittime il raccoglimento di parenti e amici dei ragazzi che hanno perso la vita nell’incendio dello scorso Capodanno",
-      "publishedAt": "2027-01-01T07:57:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Capodanno di paura a Chiusanico: undici giovani intossicati da monossido di carbonio",
-      "url": "https://www.lastampa.it/imperia-sanremo/2027/01/01/news/capodanno_di_paura_a_chiusanico_undici_giovani_intossicati_da_monossido_di_carbonio-15840304/",
-      "excerpt": "L’incidente in una casa presa in affitto per l’ultimo dell’anno. Nessuno risulterebbe in pericolo di vita",
-      "publishedAt": "2027-01-01T07:41:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Cuba ammette: nel sito colpito venivano prodotti droni, ma per difesa. Raul Castro: “Supereremo ogni ostacolo”",
-      "url": "https://www.lastampa.it/esteri/2027/01/01/news/raul_castro_rompe_il_silenzio_cuba_superera_ogni_ostacolo-15840289/",
-      "excerpt": "Messaggio al suo popolo per il nuovo anno, ma senza riferimenti diretti all'attacco Usa",
-      "publishedAt": "2027-01-01T07:05:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Torino, il Colle della Maddalena in fiamme: il Capodanno 2027 rischia di finire in disastro",
-      "url": "https://www.lastampa.it/torino/2027/01/01/video/il_colle_della_maddalena_in_fiamme_il_capodanno_2027_rischia_di_finire_in_disastro-15840277/",
-      "excerpt": "Al Colle della Maddalena la festa per il Capodanno 2027 ha rischiato di trasformarsi in disastro per l'incoscienza di chi ha acceso i fuochi troppo vicino a piante e rami ormai secchi. A mezzanotte è divampato un incendio che ha richiesto l'intervento dei vigili del fuoco. Il rogo ha rischiato di propagarsi e devastare",
-      "publishedAt": "2027-01-01T06:36:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Pompei, 28enne muore per un petardo: 300 feriti a Capodanno. Braccio amputato a un 21enne",
-      "url": "https://www.lastampa.it/cronaca/2027/01/01/news/botti_di_capodanno_bimba_di_12_anni_ferita_da_un_proiettile_a_napoli-15840264/",
-      "excerpt": "A Napoli ustionata una diciottenne e colpita da un proiettile vagante una bimba di 12 anni. Ci sono anche tre ricoverati per le ferite a Palermo e due persone medicate a Matera",
-      "publishedAt": "2027-01-01T05:47:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Anche ferita l’Ucraina è una leonessa e ce la farà. La Russia gallina che si finge aquila",
-      "url": "https://www.lastampa.it/esteri/2027/01/01/diretta/zelensky_anche_ferita_l_ucraina_e_una_leonessa_e_ce_la_fara_la_russia_gallina_che_si_finge_aquila-15840249/",
-      "excerpt": "Bombe e droni, i russi violano la tregua: a Kiev, 6 morti e 15 feriti",
-      "publishedAt": "2027-01-01T05:16:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Scrittore in manette, il suo romanzo ha ispirato un delitto?",
-      "url": "https://www.lastampa.it/cultura/2027/01/01/news/scrittore_in_manette_il_suo_romanzo_ha_ispirato_un_delitto-15839644/",
-      "excerpt": "Dal Messico, una storia incredibile: un assassino dichiara di essersi rifatto al libro di un prolifico autore, che fra proteste e incredulità generale viene arrestato per induzione all’omicidio e poi scagionato. Non mancano i precedenti, da Salinger a Stephen King",
-      "publishedAt": "2027-01-01T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Temperature record, ghiacci ai minimi e incendi: così l’Artico cambia gli equilibri del pianeta",
-      "url": "https://www.lastampa.it/rubriche/il-respiro-delle-alpi/2027/01/01/news/artico_riscaldamento_globale_2026_ghiacci_scioglimento_arctic_report_card_cambiamento_climatico-15840181/",
-      "excerpt": "L’Artico si riscalda a una velocità che non ha precedenti e le conseguenze ormai investono l’intero pianeta, lo rivela l’Arctic Report Card 2026, pubblicato l’8 dicembre dall’American Geophysical Union",
-      "publishedAt": "2027-01-01T03:00:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Gli Usa alzano al 35% i dazi su auto e componenti importati dal Canada",
-      "url": "https://www.lastampa.it/esteri/2026/12/31/news/trump_35_dazi_canada-15840241/",
-      "excerpt": "Dopo la Cina il presidente rilancia la guerra commerciale anche con Ottawa. Il premier Carney: «Misure ingiustificate, così si violano gli accordi»",
-      "publishedAt": "2026-12-31T21:19:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Giovani, guerre e Ai: il discorso integrale del presidente della Repubblica",
-      "url": "https://www.lastampa.it/politica/2026/12/31/video/mattarella_discorso_capodanno_integrale-15840231/",
-      "excerpt": "Dalle guerre ai rischi legati all'intelligenza artificiale, dalla diffusione dell'odio all'appello rivolto alle giovani generazioni. Il presidente della Repubblica Sergio Mattarella si rivolge agli italiani per il suo dodicesimo messaggio di fine anno, pronunciato dalla Galleria dei Busti del Quirinale. Il capo dello S",
-      "publishedAt": "2026-12-31T19:06:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La magnifica humanitas di Mattarella",
-      "url": "https://www.lastampa.it/politica/2026/12/31/news/la_magnifica_humanitas_di_mattarella-15840223/",
-      "excerpt": "Libertà, solidarietà, comunità, umanità, senso critico nell’utilizzo delle nuove tecnologie. Si diranno tutti d’accordo a parole. La pratica potrebbe produrre non banali crisi di coscienza",
-      "publishedAt": "2026-12-31T18:46:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "La notte del Piemonte illuminata a giorno dal meteorite: la sorpresa nelle telecamere di sicurezza",
-      "url": "https://www.lastampa.it/vercelli/2026/12/31/video/meteorite_piemonte_vercelli_immagini-15840110/",
-      "excerpt": "Una scia luminosa attraversa il cielo sopra i tetti delle abitazioni alle 4.23 del 22 dicembre. Il filmato, ripreso da una telecamera di videosorveglianza e diffuso dal Centro Meteo Piemonte, mostra il passaggio del bolide avvistato nei cieli del Nord Italia. Secondo i ricercatori della rete Prisma, coordinata dall'Ist",
-      "publishedAt": "2026-12-31T11:07:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Cyberattacchi, banche senza app fino al 4 gennaio. L’esperto: “Siamo dentro una tempesta perfetta”",
-      "url": "https://www.lastampa.it/economia/2026/12/31/news/attacco_hacker_banche_app_home_banking_notizie-15840101/",
-      "excerpt": "Servizi fermi dalle 18 di oggi alle 7 del 4 gennaio per gli istituti serviti da Cse, già colpito a Natale. Vertice a Palazzo Chigi con Mantovano: 1.422 incidenti in tre mesi. Battelli (Deloitte): «La risposta non può essere solo difensiva»",
-      "publishedAt": "2026-12-31T10:43:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Un anno di foto: i 12 scatti che raccontano il 2026",
-      "url": "https://www.lastampa.it/cronaca/2026/12/31/news/una_anno_di_foto_i_12_scatti_che_raccontano_il_2026-15840090/",
-      "excerpt": "Dalla frana di Niscemi alla Luna, le guerre e le sfide tecnologiche, le tragedie e le grandi imprese",
-      "publishedAt": "2026-12-31T10:28:00Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Accarezza una bambina, il padre lo getta a terra: l'aggressione a un 73enne ripresa dalle telecamere",
-      "url": "https://www.lastampa.it/esteri/2026/12/31/video/singapore_padre_aggredisce_73enne_carezze_figlia-15840074/",
-      "excerpt": "Un uomo di 73 anni accarezza la testa di una bambina mentre cammina tra i tavoli di un locale. La madre allontana la mano dell'anziano, mentre il padre interviene, lo affronta e lo scaraventa a terra. L'episodio, ripreso dalle telecamere di videosorveglianza del centro commerciale Roxy Square di Singapore, risale al 15",
-      "publishedAt": "2026-12-31T10:14:00Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -302,5 +302,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.74
+  "durationSeconds": 0.85
 }

@@ -4,37 +4,20 @@
   "sourceId": "good-morning-italia",
   "originUrl": "https://goodmorningitalia.substack.com/",
   "configuredFeedUrl": "https://goodmorningitalia.substack.com/feed",
-  "collectedAt": "2027-01-02T00:14:48.245230Z",
-  "status": "ok",
-  "diagnosticCode": null,
-  "method": "rss",
-  "feedUrl": "https://goodmorningitalia.substack.com/feed",
-  "items": [
-    {
-      "title": "Che settimana! #53/26",
-      "url": "https://goodmorningitalia.substack.com/p/che-settimana-5326",
-      "excerpt": "Gli Stati Uniti attaccano Cuba | Ucraina-Russia, tregue a intermittenza tra ondate di attacchi | Via libero definitivo alla Legge di Bilancio | Stretta Usa sui chip, incriminata Megaspeed",
-      "publishedAt": "2026-12-31T13:02:38Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Che settimana! #52/26",
-      "url": "https://goodmorningitalia.substack.com/p/che-settimana-5226",
-      "excerpt": "Tregua di Natale in Ucraina dopo i raid | Eisenkot da Trump apre al dialogo sulla Siria | Campo largo, intesa sul programma | Manovra, via libera alla Camera | Strage di migranti a Lampedusa",
-      "publishedAt": "2026-12-24T13:02:27Z",
-      "dateEvidence": "feed:published"
-    }
-  ],
+  "collectedAt": "2027-01-02T09:38:33.773791Z",
+  "status": "blocked",
+  "diagnosticCode": "access_restricted",
+  "method": "html",
+  "feedUrl": null,
+  "items": [],
   "attempts": [
     {
       "url": "https://goodmorningitalia.substack.com/robots.txt",
-      "status": 200
-    },
-    {
-      "url": "https://goodmorningitalia.substack.com/feed",
-      "status": 200
+      "status": 403
     }
   ],
-  "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 0.62
+  "message": "HTTP 403: accesso limitato dalla fonte",
+  "httpStatus": 403,
+  "failedUrl": "https://goodmorningitalia.substack.com/robots.txt",
+  "durationSeconds": 0.16
 }

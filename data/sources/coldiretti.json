@@ -4,24 +4,24 @@
   "sourceId": "coldiretti",
   "originUrl": "https://www.coldiretti.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2027-01-02T00:14:23.595203Z",
+  "collectedAt": "2027-01-02T09:38:02.369105Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
+      "title": "Capodanno: 2,5 miliardi a tavola, 10 milioni fuori casa",
+      "url": "https://www.coldiretti.it/economia/capodanno-25-miliardi-a-tavola-10-milioni-fuori-casa",
+      "excerpt": "Bilancio Coldiretti/Ixè di Capodanno: spesa in calo dell'11%, quasi 40 milioni a casa, agriturismi oltre 700mila presenze e boom di lenticchie",
+      "publishedAt": "2027-01-01T09:25:28Z",
+      "dateEvidence": "meta:article:published_time"
+    },
+    {
       "title": "Capodanno, 700mila presenze attese in agriturismo",
       "url": "https://www.coldiretti.it/economia/capodanno-700mila-presenze-attese-in-agriturismo",
       "excerpt": "Previsioni Coldiretti, Campagna Amica e Terranostra: cenoni della tradizione, vacanza di prossimità e turismo esperienziale in campagna",
       "publishedAt": "2026-12-31T08:32:00Z",
-      "dateEvidence": "meta:article:published_time"
-    },
-    {
-      "title": "Capodanno: cenone da 93 euro a famiglia, -11%",
-      "url": "https://www.coldiretti.it/economia/capodanno-cenone-da-93-euro-a-famiglia-11",
-      "excerpt": "Per Capodanno il 79% festeggia in casa, sette commensali in media. Agriturismi in crescita del 6%, lenticchie e spumante in tavola",
-      "publishedAt": "2026-12-29T08:53:31Z",
       "dateEvidence": "meta:article:published_time"
     }
   ],
@@ -55,7 +55,7 @@
       "status": 200
     },
     {
-      "url": "https://www.coldiretti.it/economia/capodanno-cenone-da-93-euro-a-famiglia-11",
+      "url": "https://www.coldiretti.it/economia/capodanno-25-miliardi-a-tavola-10-milioni-fuori-casa",
       "status": 200
     }
   ],
@@ -64,5 +64,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.coldiretti.it/",
-  "durationSeconds": 9.81
+  "durationSeconds": 11.42
 }

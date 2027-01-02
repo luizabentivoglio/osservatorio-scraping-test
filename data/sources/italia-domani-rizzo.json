@@ -4,12 +4,19 @@
   "sourceId": "italia-domani-rizzo",
   "originUrl": "https://www.italiadomanirizzo.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2027-01-02T00:14:57.621475Z",
+  "collectedAt": "2027-01-02T09:38:43.161092Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
+    {
+      "title": "Carburanti: scade il tetto ai prezzi di benzina e diesel. Rischio rincari - Italia Domani",
+      "url": "https://www.italiadomanirizzo.it/carburanti-scade-il-tetto-ai-prezzi-di-benzina-e-diesel-risc/",
+      "excerpt": "Alla fine del 2026 scade il tetto volontario sui carburanti introdotto da Eni e Q8. Senza garanzie pubbliche, i cittadini restano esposti alle oscillazioni internazionali.",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
     {
       "title": "Emergenza sicurezza a Roma: Marco Rizzo denuncia l'ondata di ordigni nella Capitale - Italia Domani",
       "url": "https://www.italiadomanirizzo.it/emergenza-sicurezza-a-roma-marco-rizzo-denuncia-l-ondata-di/",
@@ -21,13 +28,6 @@
       "title": "Italia Domani cresce in Irpinia: Carmine D'Avanzo alla guida di Sicurezza e Legalità - Italia Domani",
       "url": "https://www.italiadomanirizzo.it/italia-domani-cresce-in-irpinia-carmine-d-avanzo-alla-guida/",
       "excerpt": "Prosegue il radicamento di Italia Domani in Campania: Carmine D'Avanzo è il nuovo responsabile provinciale per la Sicurezza, Giustizia e Legalità in Irpinia.",
-      "publishedAt": "2026-12-30T00:00:00Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Vibo Valentia, De Angelis guarda a Italia Domani: «Ci sono interlocuzioni» - Italia Domani",
-      "url": "https://www.italiadomanirizzo.it/vibo-valentia-de-angelis-guarda-a-italia-domani-ci-sono-inte/",
-      "excerpt": "A Vibo Valentia, dopo lo strappo con Fratelli d'Italia, De Angelis si avvicina al progetto di Italia Domani con Marco Rizzo, confermando l'apertura di un dialogo.",
       "publishedAt": "2026-12-30T00:00:00Z",
       "dateEvidence": "jsonld:datePublished"
     }
@@ -42,15 +42,15 @@
       "status": 200
     },
     {
+      "url": "https://www.italiadomanirizzo.it/carburanti-scade-il-tetto-ai-prezzi-di-benzina-e-diesel-risc/",
+      "status": 200
+    },
+    {
       "url": "https://www.italiadomanirizzo.it/emergenza-sicurezza-a-roma-marco-rizzo-denuncia-l-ondata-di/",
       "status": 200
     },
     {
       "url": "https://www.italiadomanirizzo.it/italia-domani-cresce-in-irpinia-carmine-d-avanzo-alla-guida/",
-      "status": 200
-    },
-    {
-      "url": "https://www.italiadomanirizzo.it/vibo-valentia-de-angelis-guarda-a-italia-domani-ci-sono-inte/",
       "status": 200
     },
     {
@@ -114,6 +114,22 @@
           "class": [
             "elementor-post__meta-data"
           ],
+          "text": "31 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "span",
+          "class": [
+            "elementor-post-date"
+          ],
+          "text": "31 Dicembre 2026",
+          "datetime": null
+        },
+        {
+          "tag": "div",
+          "class": [
+            "elementor-post__meta-data"
+          ],
           "text": "30 Dicembre 2026",
           "datetime": null
         },
@@ -171,22 +187,6 @@
             "elementor-post-date"
           ],
           "text": "26 Dicembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "div",
-          "class": [
-            "elementor-post__meta-data"
-          ],
-          "text": "16 Dicembre 2026",
-          "datetime": null
-        },
-        {
-          "tag": "span",
-          "class": [
-            "elementor-post-date"
-          ],
-          "text": "16 Dicembre 2026",
           "datetime": null
         }
       ]
@@ -195,5 +195,5 @@
   "candidateCount": 7,
   "datedCount": 3,
   "listingUrl": "https://www.italiadomanirizzo.it/",
-  "durationSeconds": 6.66
+  "durationSeconds": 7.95
 }

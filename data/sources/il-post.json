@@ -4,45 +4,45 @@
   "sourceId": "il-post",
   "originUrl": "https://www.ilpost.it/",
   "configuredFeedUrl": null,
-  "collectedAt": "2027-01-02T00:14:55.310654Z",
+  "collectedAt": "2027-01-02T09:38:40.639610Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "trafilatura",
   "feedUrl": null,
   "items": [
     {
-      "title": "Stati Uniti e Israele hanno ricominciato a bombardare l’Iran",
-      "url": "https://www.ilpost.it/2027/01/01/esplosioni-citta-iran/?homepagePosition=0",
-      "excerpt": "Ci sono state esplosioni in diverse città, dopo giorni di minacce da parte di Donald Trump",
+      "title": "Dove eravamo rimasti, con la guerra in Medio Oriente",
+      "url": "https://www.ilpost.it/2027/01/02/riassunto-guerra-medio-oriente/?homepagePosition=2",
+      "excerpt": "I bombardamenti più intensi si erano fermati con il cessate il fuoco di aprile, ma i negoziati sono entrati subito in stallo: un ripasso, ora che ci risiamo",
+      "publishedAt": "2027-01-02T08:12:47Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Sono state uccise 20 persone in nuovi attacchi israeliani sulla Striscia di Gaza",
+      "url": "https://www.ilpost.it/2027/01/02/attacchi-israele-gaza-persone-uccise/?bitPosition=1",
+      "excerpt": "Sono state uccise 20 persone in nuovi attacchi israeliani sulla Striscia di Gaza Venti persone palestinesi sono state uccise dagli attacchi israeliani sulla Striscia di Gaza il 1° gennaio. I bombardamenti israeliani non si sono mai interrotti nonostante un cessate il fuoco iniziato nell’ottobre del 2025, ma quelli di v",
+      "publishedAt": "2027-01-02T06:28:50Z",
+      "dateEvidence": "jsonld:datePublished"
+    },
+    {
+      "title": "Gli attacchi di Stati Uniti e Israele contro l’Iran",
+      "url": "https://www.ilpost.it/2027/01/01/esplosioni-citta-iran/?homepagePosition=2.1&referrerPost=3771196",
+      "excerpt": "Sono ricominciati per la prima volta dopo mesi e tra gli obiettivi c'è la Guida suprema Mojtaba Khamenei",
       "publishedAt": "2027-01-01T21:47:43Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "In Colombia un attacco aereo contro un gruppo paramilitare ha ucciso almeno 29 persone",
-      "url": "https://www.ilpost.it/2027/01/01/in-colombia-un-attacco-aereo-contro-un-gruppo-paramilitare-ha-ucciso-almeno-29-persone/?bitPosition=1",
+      "url": "https://www.ilpost.it/2027/01/01/in-colombia-un-attacco-aereo-contro-un-gruppo-paramilitare-ha-ucciso-almeno-29-persone/?bitPosition=2",
       "excerpt": "In Colombia un attacco aereo contro un gruppo paramilitare ha ucciso almeno 29 persone Il presidente colombiano Abelardo de la Espriella ha detto che un attacco aereo contro il gruppo paramilitare Autodefensas Conquistadoras de la Sierra Nevada (ACSN) ha ucciso almeno 29 persone, specificando che è un bilancio provviso",
       "publishedAt": "2027-01-01T21:01:49Z",
       "dateEvidence": "jsonld:datePublished"
     },
     {
       "title": "In Francia 550mila case sono senza elettricità a causa di una tempesta di pioggia e neve",
-      "url": "https://www.ilpost.it/2027/01/01/tempesta-francia-case-senza-corrente-2/?bitPosition=2",
+      "url": "https://www.ilpost.it/2027/01/01/tempesta-francia-case-senza-corrente-2/?bitPosition=3",
       "excerpt": "In Francia 550mila case sono senza elettricità a causa di una tempesta di pioggia e neve In Francia più di 550mila case sono rimaste senza corrente elettrica, a causa della tempesta Éric che ha portato soprattutto sull’ovest del paese neve, pioggia e vento molto forte, che ha superato i 100 chilometri orari. Il servizi",
       "publishedAt": "2027-01-01T18:35:13Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Il Regno Unito ha ritirato il personale diplomatico dall’Iran per il timore di una ripresa degli attacchi statunitensi",
-      "url": "https://www.ilpost.it/2027/01/01/regno-unito-ritira-diplomatici-iran-timore-attacchi/?bitPosition=3",
-      "excerpt": "Il Regno Unito ha ritirato il personale diplomatico dall’Iran per il timore di una ripresa degli attacchi statunitensi Il ministero degli Esteri britannico ha ritirato temporaneamente il personale diplomatico dall’Iran, dicendo che l’ambasciata resterà operativa da remoto, e citando genericamente la situazione di sicur",
-      "publishedAt": "2027-01-01T18:03:35Z",
-      "dateEvidence": "jsonld:datePublished"
-    },
-    {
-      "title": "Trump vuole punire le persone che sostengono Cuba con una legge anticomunista degli anni Cinquanta",
-      "url": "https://www.ilpost.it/2027/01/01/trump-legge-anticomunista-cuba/?bitPosition=4",
-      "excerpt": "Trump vuole punire le persone che sostengono Cuba con una legge anticomunista degli anni Cinquanta Giovedì il presidente statunitense Donald Trump ha ordinato al procuratore generale Todd Blanche di individuare persone e organizzazioni che sostengono il regime di Cuba utilizzando una vecchia legge anticomunista del 195",
-      "publishedAt": "2027-01-01T13:35:04Z",
       "dateEvidence": "jsonld:datePublished"
     }
   ],
@@ -56,27 +56,27 @@
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2027/01/01/esplosioni-citta-iran/?homepagePosition=0",
+      "url": "https://www.ilpost.it/2027/01/02/riassunto-guerra-medio-oriente/?homepagePosition=2",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2026/11/16/iran-governo-guida-suprema-guardiani-rivoluzione/?homepagePosition=0.1&referrerPost=3771012",
+      "url": "https://www.ilpost.it/2027/01/01/esplosioni-citta-iran/?homepagePosition=2.1&referrerPost=3771196",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2027/01/01/in-colombia-un-attacco-aereo-contro-un-gruppo-paramilitare-ha-ucciso-almeno-29-persone/?bitPosition=1",
+      "url": "https://www.ilpost.it/2026/11/16/iran-governo-guida-suprema-guardiani-rivoluzione/?homepagePosition=2.2&referrerPost=3771196",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2027/01/01/tempesta-francia-case-senza-corrente-2/?bitPosition=2",
+      "url": "https://www.ilpost.it/2027/01/02/attacchi-israele-gaza-persone-uccise/?bitPosition=1",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2027/01/01/regno-unito-ritira-diplomatici-iran-timore-attacchi/?bitPosition=3",
+      "url": "https://www.ilpost.it/2027/01/01/in-colombia-un-attacco-aereo-contro-un-gruppo-paramilitare-ha-ucciso-almeno-29-persone/?bitPosition=2",
       "status": 200
     },
     {
-      "url": "https://www.ilpost.it/2027/01/01/trump-legge-anticomunista-cuba/?bitPosition=4",
+      "url": "https://www.ilpost.it/2027/01/01/tempesta-francia-case-senza-corrente-2/?bitPosition=3",
       "status": 200
     }
   ],
@@ -85,5 +85,5 @@
   "candidateCount": 12,
   "datedCount": 6,
   "listingUrl": "https://www.ilpost.it/",
-  "durationSeconds": 3.53
+  "durationSeconds": 3.61
 }

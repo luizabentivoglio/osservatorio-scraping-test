@@ -4,12 +4,26 @@
   "sourceId": "il-notiziario",
   "originUrl": "https://www.ilnotiziario.net/",
   "configuredFeedUrl": "https://www.ilnotiziario.net/feed/",
-  "collectedAt": "2027-01-02T00:14:55.112280Z",
+  "collectedAt": "2027-01-02T09:38:40.609182Z",
   "status": "ok",
   "diagnosticCode": null,
   "method": "rss",
   "feedUrl": "https://www.ilnotiziario.net/feed/",
   "items": [
+    {
+      "title": "Vandali contro la panchina artistica dei disabili, il sindaco di Lazzate: “Veniamo a prendervi”",
+      "url": "https://www.ilnotiziario.net/vandali-contro-la-panchina-artistica-dei-disabili-il-sindaco-di-lazzate-veniamo-a-prendervi/",
+      "excerpt": "«Veniamo a prendervi a casa!». Con queste parole dure e senza filtri, il sindaco di Lazzate Andrea Monti si rivolge ai vandali...",
+      "publishedAt": "2027-01-02T08:57:02Z",
+      "dateEvidence": "feed:published"
+    },
+    {
+      "title": "Nerviano: Ignora l’ordinanza, la Polizia Locale chiude il ristorante",
+      "url": "https://www.ilnotiziario.net/nerviano-ignora-lordinanza-la-polizia-locale-chiude-il-ristorante/",
+      "excerpt": "Nuovo stop forzato per un ristorante giapponese situato lungo la Statale del Sempione, al confine tra Pogliano Milanese e...",
+      "publishedAt": "2027-01-02T07:18:18Z",
+      "dateEvidence": "feed:published"
+    },
     {
       "title": "Pugni al volto per rubare un monopattino a Milano: due arresti in centro",
       "url": "https://www.ilnotiziario.net/pugni-al-volto-per-rubare-un-monopattino-a-milano-due-arresti-in-centro/",
@@ -100,20 +114,6 @@
       "excerpt": "Capodanno in Lombardia, Areu rafforza i soccorsi, più mezzi e personale In vista della notte di San Silvestro, in Lombardia si...",
       "publishedAt": "2026-12-31T14:30:16Z",
       "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Cocaina in auto a Monza: due uomini arrestati, un terzo denunciato",
-      "url": "https://www.ilnotiziario.net/cocaina-in-auto-a-monza-due-uomini-arrestati-un-terzo-denunciato/",
-      "excerpt": "Cocaina in auto a Monza: due uomini arrestati, un terzo denunciato Un controllo stradale si è trasformato in un’operazione...",
-      "publishedAt": "2026-12-31T14:08:13Z",
-      "dateEvidence": "feed:published"
-    },
-    {
-      "title": "Lainate: due sequestri di droga e patenti ritirate",
-      "url": "https://www.ilnotiziario.net/lainate-due-sequestri-di-droga-e-patenti-ritirate/",
-      "excerpt": "Non si fermano i controlli della Polizia Locale di Lainate sul territorio comunale durante le festività di fine anno. Nella...",
-      "publishedAt": "2026-12-31T13:34:28Z",
-      "dateEvidence": "feed:published"
     }
   ],
   "attempts": [
@@ -127,5 +127,5 @@
     }
   ],
   "message": "Feed ufficiale letto; date di pubblicazione verificate.",
-  "durationSeconds": 1.8
+  "durationSeconds": 1.65
 }
